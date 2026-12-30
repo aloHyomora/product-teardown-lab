@@ -56,9 +56,11 @@ class ReportTests(unittest.TestCase):
             self.assertEqual((self.src/'demo'/file).read_bytes(),(self.web/'demo'/file).read_bytes())
 
     def test_html_without_explorer(self):
-        self.fixture('demo/report.html','<title>Demo</title><p>Starter</p>')
+        self.fixture('images/first.png','image')
+        self.fixture('demo/report.html','<title>Demo</title><p>Starter</p><img src="../images/first.png">')
         build.library()
         self.assertEqual(self.data('demo')['text']['rows'][0][1],'Starter')
+        self.assertTrue((self.web/'images/first.png').is_file())
 
     def test_pm_with_shared_image_ignores_drafts_and_existing_reports(self):
         self.fixture('pm-new.md','# 새 게임 — 최종 보고서\n\n![경로](images/game.jpg)\n\n본문')

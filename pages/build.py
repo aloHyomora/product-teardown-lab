@@ -247,7 +247,7 @@ def package_files(folder):
     if (src/'explorer.html').is_file():
         copy_asset(src/'explorer.html', WEB/folder/'explorer.html')
 
-def attach_files(tree, path, folder):
+def attach_files(tree, path):
     for el in tree.xpath('.//*[@src or @href]'):
         attr = 'src' if el.get('src') is not None else 'href'
         url = urlsplit(el.get(attr))
@@ -336,9 +336,15 @@ def new_report(folder, path, number):
                 n+=1
             seen.add(key)
             h.set('id',key)
-        attach_files(tree,path,folder)
+        attach_files(tree,path)
     else:
         tree=html.document_fromstring(raw,parser=html.HTMLParser(huge_tree=True))
+        # HTML exports may reuse the PM team's shared screenshot directory.
+        for url in tree.xpath('.//img/@src'):
+            if url.startswith('../images/'):
+                file = (path.parent/unquote(urlsplit(url).path)).resolve()
+                if file.is_relative_to(REPORTS/'images') and file.suffix.lower() in ASSETS:
+                    copy_asset(file, WEB/file.relative_to(REPORTS))
     headings=tree.xpath('.//h1') or tree.xpath('.//title')
     title=plain(headings[0]) if headings else folder
     if not title or not plain(tree):

@@ -4,6 +4,8 @@
 
 로그인이나 설치 없이 브라우저에서 보고서를 읽고 표를 검색할 수 있습니다.
 
+새 역기획은 `reports/<게임명>/report.md` 또는 `report.html`을 `main`에 올리면 웹 목록과 데이터 탐색기에 자동으로 반영됩니다. [등록 방법](pages/README.md) · [자동 배포 상태](https://github.com/aloHyomora/product-teardown-lab/actions/workflows/pages.yml)
+
 | 게임 | 웹 보고서 | 데이터 탐색기 |
 |---|---|---|
 | Road to Area 51 | [종합 보고서](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/report.html) · [핵심 질문 20개](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/report.html#cjudge) | [자료 검색](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html) · [시스템 평가](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html#bench) |

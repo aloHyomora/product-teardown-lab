@@ -1,52 +1,43 @@
-# 웹 보고서 배포
+# 역기획 보고서 자동 배포
 
-[전체 보고서](https://alohyomora.github.io/product-teardown-lab/)는 정적 사이트다. GitHub Pages가 `gh-pages` 브랜치 루트의 파일을 그대로 제공한다. `main`에는 원본과 생성 코드가 있다. 두 브랜치가 분리돼 있어 원고를 편집한 뒤 배포본을 별도로 갱신한다.
+[전체 보고서](https://alohyomora.github.io/product-teardown-lab/)는 `main`에 푸시하거나 PR을 병합하면 [GitHub Actions](https://github.com/aloHyomora/product-teardown-lab/actions/workflows/pages.yml)가 갱신한다. [배포된 커밋](https://alohyomora.github.io/product-teardown-lab/revision.txt)은 공개 사이트에서 확인할 수 있다.
 
-## 구성
+## 새 게임 추가
 
-- Road to Area 51은 원본 HTML에서 사진과 도식 95개를 바이트 단위로 대조해 별도 파일로 연결한다. 오프라인 HTML과 PDF 원본은 유지한다.
-- +1 Speed Vehicle Evolve는 보고서와 탈것 사진, QA, 담당자별 근거 자료를 연결한다. 표 21개의 CSV를 탐색기에 넣는다. 저장소에 없는 선행 조사 파일은 본문에 미포함으로 표시한다.
-- Snipe For Animals는 `build.py`의 `editions`에 지정한 네 원고를 변환한다. 표와 문단, 인용 링크는 같은 원고에서 추출한다. 외부 이미지가 열리지 않으면 원본 링크를 표시한다.
-- 새 분석을 추가할 때는 `index.html`의 목록과 건수, `build.py`의 입력과 출력, 저장소 README의 바로가기를 함께 수정한다.
+`reports/<게임명>/report.md`에 제목과 본문을 작성해서 `main`에 올린다. 폴더 이름은 주소가 되므로 공백 대신 하이픈을 권장한다. 빌드가 게임 목록, 보고서 수와 탐색기 링크를 갱신한다. 별도 목록 편집이나 배포 명령은 필요 없다.
 
-## 로컬 검증
+```text
+reports/my-game/
+  report.md
+  data/
+    items.csv
+  images/
+    first-play.webp
+```
 
-저장소 루트에서 Python 3.12와 새 가상환경을 사용한 예시다. 출력은 비어 있는 디렉터리를 지정한다.
+- Markdown은 첫 줄에 `# 게임 이름`을 쓰고 본문에 `![첫 플레이](images/first-play.webp)`처럼 상대 경로로 이미지를 연결한다. 첫 문단과 `cover.jpg` 등 표지 이미지 또는 첫 로컬 이미지를 목록에 사용한다.
+- 기존 PM 형식인 `reports/pm-<id>.md`도 첫 줄이 `# 제목`이면 자동으로 추가한다. 공용 이미지는 `images/파일명`으로 연결한다. 같은 보고서를 두 형식에 중복 등록하지 않는다.
+- 웹 보고서가 이미 있다면 `report.html`을 올린다. 같은 폴더에 Markdown도 있으면 HTML을 우선한다. 웹 전용 파일은 같은 폴더와 `assets`, `data`, `images`, `figures`, `output`, `css`, `js`, `fonts` 아래에 둔다. 브라우저에서 직접 열 수 있는 상대 경로를 쓴다.
+- `explorer.html`이 있으면 그대로 게시한다. 없으면 보고서의 표, 문단, 외부 출처 및 게임 폴더 바로 아래와 `data/`의 UTF-8 CSV에서 검색·정렬 가능한 탐색기를 만든다. CSV에 머리글을 넣고 열 수를 맞춘다.
+- 작업 중에는 게임 폴더에 `.draft` 파일을 두거나 폴더 이름을 `_`로 시작한다. PM 단일 원고는 제목에 `초안`을 넣는다. 이 표시는 Pages 목록에서만 제외하며 공개 저장소에 푸시한 파일은 GitHub에서 볼 수 있다.
+
+기존 Road to Area 51, +1 Speed Vehicle Evolve, Snipe For Animals는 원래의 경로와 맞춤 화면을 유지한다. Road to Area 51의 웹 본문과 탐색기처럼 원본이 HTML에 내장된 경우 해당 HTML도 최신 내용으로 커밋한다.
+
+## 오류 확인과 재배포
+
+[워크플로](../.github/workflows/pages.yml)는 테스트와 내부 링크 검사를 통과한 결과물만 배포한다. 실패하면 직전 공개본이 유지된다. Actions의 실패 단계에서 파일명과 원인을 확인해 수정한 뒤 다시 푸시한다. 일시적인 실행 장애는 Actions에서 `Run workflow`로 `main`을 선택해 재시도할 수 있다. 이전 커밋의 작업이 늦게 끝나면 최신 `main`을 확인한 뒤 배포를 건너뛴다.
+
+## 로컬에서 확인하기
+
+저장소 루트에서 Python 3.12를 사용한 예시다. 출력은 비어 있는 디렉터리를 지정한다.
 
 ```sh
 work=$(mktemp -d)
 python3 -m venv "$work/venv"
 "$work/venv/bin/python" -m pip install -r pages/requirements.txt
+"$work/venv/bin/python" -m unittest discover -s pages -p 'test_*.py' -v
 "$work/venv/bin/python" pages/build.py "$work/site"
 "$work/venv/bin/python" -m http.server 8000 --bind 127.0.0.1 --directory "$work/site"
 ```
 
-브라우저에서 [로컬 사이트](http://127.0.0.1:8000/)를 열어 표 검색, 원문 이동, 모바일 화면을 확인한 뒤 서버를 종료한다. 빌드가 실패하면 새 출력 디렉터리로 다시 실행한다.
-
-## 배포본 갱신
-
-아래는 위에서 검사한 `$work/site`만 별도 Git 인덱스에 담는 방법이다. 저장소 루트에서 같은 셸로 실행한다. 배포할 원본 변경은 먼저 `main`에 반영한다.
-
-```sh
-git fetch origin gh-pages
-gitdir=$(git rev-parse --absolute-git-dir)
-(
-  set -eu
-  cd "$work/site"
-  test -f index.html && test -f .nojekyll || exit 1
-  export GIT_DIR="$gitdir" GIT_WORK_TREE="$PWD" GIT_INDEX_FILE="$work/pages-index"
-  git read-tree --empty
-  git add -f -- .
-  git diff --cached --stat origin/gh-pages
-  git write-tree > "$work/pages-tree"
-)
-```
-
-변경 목록과 배포할 파일을 확인하고, 직전 배포를 부모로 둔 커밋을 올린다.
-
-```sh
-revision=$(git commit-tree "$(cat "$work/pages-tree")" -p origin/gh-pages -m "Refresh web reports")
-git push origin "${revision}:refs/heads/gh-pages"
-```
-
-[Pages 빌드 상태](https://github.com/aloHyomora/product-teardown-lab/actions)와 공개 주소에서 새 버전을 확인한다.
+[로컬 사이트](http://127.0.0.1:8000/)에서 새 카드와 탐색기 검색을 확인할 수 있다.
