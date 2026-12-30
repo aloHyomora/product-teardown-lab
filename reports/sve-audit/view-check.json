@@ -1,0 +1,45 @@
+{
+  "card": {
+    "count": 1,
+    "label": "먼저 볼 PM 보고서",
+    "background": "rgb(239, 246, 255)",
+    "text": "+1 Speed Vehicle Evolve — 공개 영상 4편과 원장 검증 후 PM 최종 검토본 제출"
+  },
+  "formatChecks": "보고서 형식 확인\nMarkdown 보고서 · 통과\n강조한 핵심 인사이트 · 통과\n근거 링크 · 통과\n모든 소제목에 본문 이미지 · 통과\n마지막 절에 Reference · 통과",
+  "dashboard": {
+    "images": 31,
+    "loaded": 31,
+    "tables": 23,
+    "sections": 22,
+    "last": "Reference",
+    "deletions": 0,
+    "timestampLinks": 475
+  },
+  "report": {
+    "images": 31,
+    "loaded": 31,
+    "tables": 23,
+    "sections": 22,
+    "last": "Reference",
+    "deletions": 0,
+    "timestampLinks": 475
+  },
+  "vehicles": {
+    "images": 14,
+    "loaded": 14,
+    "tables": 0,
+    "sections": 0,
+    "last": null,
+    "deletions": 0,
+    "timestampLinks": 43
+  },
+  "QA": {
+    "images": 2,
+    "loaded": 2,
+    "tables": 1,
+    "sections": 5,
+    "last": "최종 제출 결과",
+    "deletions": 0,
+    "timestampLinks": 6
+  }
+}

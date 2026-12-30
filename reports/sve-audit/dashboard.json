@@ -1,0 +1,33 @@
+{
+  "runId": "5e6201ea-8bd2-44b1-97a7-107a1b2896da",
+  "source": "local-pm-import / current session via executeRun",
+  "dashboardCommit": "bfd8907d88d034040be64e1fba4d681c4d5e05db",
+  "status": "completed",
+  "file": "pm-5e6201ea-8bd2-44b1-97a7-107a1b2896da.md",
+  "checks": [
+    {
+      "label": "Markdown report",
+      "passed": true
+    },
+    {
+      "label": "Highlighted insight",
+      "passed": true
+    },
+    {
+      "label": "Evidence link",
+      "passed": true
+    },
+    {
+      "label": "Image in each section",
+      "passed": true,
+      "details": []
+    },
+    {
+      "label": "Reference as final section",
+      "passed": true
+    }
+  ],
+  "reviewReady": true,
+  "inReviewReports": true,
+  "sameText": true
+}

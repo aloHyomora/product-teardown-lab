@@ -1,0 +1,166 @@
+﻿계열,레벨,다음 분모 표시,같은 장면의 우측 속도 표시(실속 미측정),구간 모형값,표시 환산값−모형,대표 시점,URL,정밀도
+RF,1,10,6,,,R2,https://www.youtube.com/watch?v=vAyAYE_-cio&t=2s,정수
+RF,2,,,,,,,미관측
+RF,3,,,,,,,미관측
+RF,4,,,,,,,미관측
+RF,5,,,,,,,미관측
+RF,6,,,,,,,미관측
+RF,7,79,18,,,R16,https://www.youtube.com/watch?v=vAyAYE_-cio&t=16s,정수
+RF,8,129,20,,,R40,https://www.youtube.com/watch?v=vAyAYE_-cio&t=40s,정수
+RF,9,160,22,,,R85,https://www.youtube.com/watch?v=vAyAYE_-cio&t=85s,정수
+RF,10,200,24,,,R155,https://www.youtube.com/watch?v=vAyAYE_-cio&t=155s,정수
+RF,11,252,26,252.0,0.0,R173,https://www.youtube.com/watch?v=vAyAYE_-cio&t=173s,정수
+RF,12,302,28,302.4,-0.4,R210,https://www.youtube.com/watch?v=vAyAYE_-cio&t=210s,정수
+RF,13,363,30,362.88,0.12,R250,https://www.youtube.com/watch?v=vAyAYE_-cio&t=250s,정수
+RF,14,435,32,435.456,-0.456,R289,https://www.youtube.com/watch?v=vAyAYE_-cio&t=289s,정수
+RF,15,523,34,522.547,0.453,R320,https://www.youtube.com/watch?v=vAyAYE_-cio&t=320s,정수
+RF,16,627,36,627.057,-0.057,R380,https://www.youtube.com/watch?v=vAyAYE_-cio&t=380s,정수
+RF,17,752,38,752.468,-0.468,R408,https://www.youtube.com/watch?v=vAyAYE_-cio&t=408s,정수
+RF,18,903,40,902.962,0.038,F132,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=132s,정수
+RF,19,1.1K,42,1083.554,16.446,R409,https://www.youtube.com/watch?v=vAyAYE_-cio&t=409s,K·M 축약
+RF,20,1.3K,44,1300.265,-0.265,R450,https://www.youtube.com/watch?v=vAyAYE_-cio&t=450s,K·M 축약
+RF,21,1.6K,46,1560.318,39.682,R530,https://www.youtube.com/watch?v=vAyAYE_-cio&t=530s,K·M 축약
+RF,22,1.9K,48,1872.381,27.619,F240,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=240s,K·M 축약
+RF,23,2.2K,50,2246.857,-46.857,F283,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=283s,K·M 축약
+RF,24,2.7K,52,2696.229,3.771,F303,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=303s,K·M 축약
+RF,25,3.2K,54,3235.475,-35.475,F351,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=351s,MAX · 카드 레벨 25로 대응 · K/M 축약
+S,1,251,미확인,251.0,0.0,S40,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=40s,정수
+S,2,289,미확인,288.65,0.35,S543,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=543s,정수
+S,3,332,미확인,331.947,0.053,S155,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=155s,정수
+S,4,,,381.74,,,,미관측
+S,5,439,미확인,439.001,-0.001,S210,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=210s,정수
+S,6,,,504.851,,,,미관측
+S,7,581,미확인,580.578,0.422,S240,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=240s,정수
+S,8,,,667.665,,,,미관측
+S,9,,,767.815,,,,미관측
+S,10,,,882.987,,,,미관측
+S,11,1.0K,미확인,1015.435,-15.435,S560,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=560s,K·M 축약
+S,12,,,1167.75,,,,미관측
+S,13,,,1342.913,,,,미관측
+S,14,,,1544.35,,,,미관측
+S,15,,,1776.002,,,,미관측
+S,16,,,2042.402,,,,미관측
+S,17,2.3K,미확인,2348.763,-48.763,S340,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=340s,K·M 축약
+S,18,,,2701.077,,,,미관측
+S,19,,,3106.239,,,,미관측
+S,20,3.5K,미확인,3572.175,-72.175,S450,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=450s,K·M 축약
+S,21,,,4108.001,,,,미관측
+S,22,,,4724.201,,,,미관측
+S,23,,,5432.831,,,,미관측
+S,24,6.2K,미확인,6247.756,-47.756,S470,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=470s,K·M 축약
+S,25,,,7184.919,,,,미관측
+S,26,,,8262.657,,,,미관측
+S,27,,,9502.056,,,,미관측
+S,28,,,10927.364,,,,미관측
+S,29,,,12566.469,,,,미관측
+S,30,,,14451.439,,,,미관측
+S,31,,,16619.155,,,,미관측
+S,32,19.1K,미확인,19112.028,-12.028,S565,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=565s,K·M 축약
+S,33,21.9K,미확인,21978.832,-78.832,S570,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=570s,K·M 축약
+S,33,22K,미확인,21978.832,21.168,S590,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=590s,K·M 축약
+S,34,25.2K,미확인,25275.657,-75.657,S625,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=625s,K·M 축약
+S2,36,25.2K,미확인,25200.0,0.0,S646,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=646s,K·M 축약
+S2,37,30.2K,미확인,30240.0,-40.0,S688,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=688s,K·M 축약
+S2,38,,,36288.0,,,,미관측
+S2,39,,,43545.6,,,,미관측
+S2,40,52.2K,,52254.72,-54.72,S722,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=722s,MAX · 직전 상한 40으로 추정 · K/M 축약
+D,1,25,8,25.0,0.0,D50,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=50s,정수
+D,2,29,10,28.75,0.25,D80,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=80s,정수
+D,3,,,33.062,,,,미관측
+D,4,,,38.022,,,,미관측
+D,5,44,16,43.725,0.275,D120,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=120s,정수
+D,6,50,18,50.284,-0.284,D160,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=160s,정수
+D,7,58,20,57.827,0.173,D200,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=200s,정수
+D,8,,,66.5,,,,미관측
+D,9,,,76.476,,,,미관측
+D,10,,,87.947,,,,미관측
+D,11,,,101.139,,,,미관측
+D,12,,,116.31,,,,미관측
+D,13,,,133.756,,,,미관측
+D,14,,,153.82,,,,미관측
+D,15,,,176.893,,,,미관측
+D,16,,,203.427,,,,미관측
+D,17,,,233.941,,,,미관측
+D,18,269,42,269.032,-0.032,D280,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=280s,정수
+D,19,,,309.386,,,,미관측
+D,20,356,46,355.794,0.206,D320,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=320s,정수
+D,21,,,409.163,,,,미관측
+D,22,,,470.538,,,,미관측
+D,23,,,541.119,,,,미관측
+D,24,,,622.286,,,,미관측
+D,25,,,715.629,,,,미관측
+D,26,,,822.974,,,,미관측
+D,27,,,946.42,,,,미관측
+D,28,,,1088.383,,,,미관측
+D,29,,,1251.64,,,,미관측
+D,30,,,1439.386,,,,미관측
+D,31,,,1655.294,,,,미관측
+D,32,,,1903.588,,,,미관측
+D,33,,,2189.127,,,,미관측
+D,34,2.5K,75.5,2517.496,-17.496,D450,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=450s,K·M 축약
+D,35,,,2895.12,,,,미관측
+D,36,3.3K,79.5,3329.388,-29.388,D482,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=482s,K·M 축약
+D,37,3.8K,81.5,3828.796,-28.796,D400,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=400s,K·M 축약
+D,38,4.4K,83.5,4403.116,-3.116,D440,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=440s,K·M 축약
+D,39,5.0K,85.5,5063.583,-63.583,D468,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=468s,K·M 축약
+D,40,,,5823.121,,,,미관측
+D,41,,,6696.589,,,,미관측
+D,42,,,7701.077,,,,미관측
+D,43,,,8856.238,,,,미관측
+D,44,,,10184.674,,,,미관측
+D,45,,,11712.375,,,,미관측
+D,46,,,13469.232,,,,미관측
+D,47,15.4K,104.5,15489.616,-89.616,D598,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=598s,K·M 축약
+D,48,17.8K,106.5,17813.059,-13.059,D600,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=600s,K·M 축약
+D,49,,,20485.018,,,,미관측
+D,50,,,23557.77,,,,미관측
+D,51,27.0K,111,27091.436,-91.436,D653,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=653s,K·M 축약
+D,52,,,31155.151,,,,미관측
+D,53,,,35828.424,,,,미관측
+D,54,41.2K,117,41202.688,-2.688,D720,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=720s,K·M 축약
+D,55,,,47383.091,,,,미관측
+D,56,,,54490.555,,,,미관측
+D,57,,,62664.138,,,,미관측
+D,58,72.0K,126.5,72063.758,-63.758,D620,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=620s,K·M 축약
+D,59,,,82873.322,,,,미관측
+D,60,95.3K,130.5,95304.321,-4.321,D850,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=850s,K·M 축약
+D,61,109.6K,132.5,109599.969,0.031,D625,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=625s,K·M 축약
+D,62,126.0K,134.5,126039.964,-39.964,D630,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=630s,K·M 축약
+D,63,,,144945.959,,,,미관측
+D,64,,,166687.852,,,,미관측
+D,65,,,191691.03,,,,미관측
+D,66,,,220444.685,,,,미관측
+D,67,,,253511.387,,,,미관측
+D,68,,,291538.095,,,,미관측
+D,69,,,335268.81,,,,미관측
+D,70,,,385559.131,,,,미관측
+D,71,,,443393.001,,,,미관측
+D,72,,,509901.951,,,,미관측
+D,73,,,586387.244,,,,미관측
+D,74,674.3K,160,674345.33,-45.33,D637,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=637s,K·M 축약
+D,75,,,775497.13,,,,미관측
+D,76,,,891821.699,,,,미관측
+D,77,,,1025594.954,,,,미관측
+D,78,,,1179434.197,,,,미관측
+D,79,,,1356349.327,,,,미관측
+D,80,1.5M,172,1559801.726,-59801.726,D670,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=670s,K·M 축약
+D,81,,,1793771.985,,,,미관측
+D,82,,,2062837.783,,,,미관측
+D,83,,,2372263.45,,,,미관측
+D,84,,,2728102.968,,,,미관측
+D,85,,,3137318.413,,,,미관측
+D,86,,,3607916.175,,,,미관측
+D,87,,,4149103.601,,,,미관측
+D,88,,,4771469.141,,,,미관측
+D,89,,,5487189.512,,,,미관측
+D,90,,,6310267.939,,,,미관측
+D,91,,,7256808.13,,,,미관측
+D,92,,,8345329.35,,,,미관측
+D,93,,,9597128.752,,,,미관측
+D,94,,,11036698.065,,,,미관측
+D,95,12.6M,203.5,12692202.775,-92202.775,D800,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=800s,K·M 축약
+D,96,14.5M,205.5,14596033.191,-96033.191,D852,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=852s,K·M 축약
+D,97,16.7M,207.5,16785438.17,-85438.17,D889,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=889s,K·M 축약
+D,98,19.3M,209.5,19303253.895,-3253.895,D910,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=910s,원장 외 추가 판독 · K/M 축약
+D,99,22.1M,211.5,22198741.979,-98741.979,D920,https://www.youtube.com/watch?v=LlSJSoFf-x4&t=920s,원장 외 추가 판독 · K/M 축약
+D,100,,,25528553.276,,,,미관측

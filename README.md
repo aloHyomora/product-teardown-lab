@@ -1,5 +1,15 @@
 # product-teardown-lab
 
+## +1 Speed Vehicle Evolve · Roblox 역기획
+
+**[보고서 읽기](reports/pm-5e6201ea-8bd2-44b1-97a7-107a1b2896da.md)** · [조사 자료](reports/sve-audit/) · [선행 조사 검증](reports/sve-audit/prior-review.csv) · [QA 기록](reports/sve-audit/QA.md)
+
+**더 멀리 달릴 수 있는데 언제 돌아오는 게 좋을까?** 첫 귀환대에서 1승을 받아 바로 진화한 플레이어와 10승까지 달려 진화 후 9승을 남긴 플레이어의 선택을 비교했다. 공개 영상 4편의 362개 시점과 Roblox 공개 자료를 대조했다. 직접 접속하거나 결제하지 않았다.
+
+[진화 경로](reports/images/sve-tree.png) · [레벨별 성장 비용](reports/sve-audit/levels.csv) · [초기화와 보존](reports/sve-audit/reset.csv) · [판매 상품 80개](reports/sve-audit/bm-audit.csv) · [비교 게임 14종](reports/sve-audit/market-peers.csv)
+
+오프라인에서 사진과 도식을 함께 보려면 저장소를 내려받아 압축을 풀고 `reports/sve-audit/report.html`을 연다.
+
 ## Road to Area 51 · Roblox 역기획
 
 **[보고서 읽기](reports/road-to-area-51/report.md)** · [최종 질문 20개](reports/road-to-area-51/report.md#최종-핵심-질문-20) · [PDF 125쪽](reports/road-to-area-51/output/pdf/Road-to-Area-51.pdf) · [자료 안내](reports/road-to-area-51/) · [CSV 45개](reports/road-to-area-51/data/)

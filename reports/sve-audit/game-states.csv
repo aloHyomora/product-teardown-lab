@@ -1,0 +1,77 @@
+영상,재생 시각,Level,Current,Current 오차,Speed,게이지 분자,게이지 분모,승리,환생 가산 가정,레벨 시작값,모델 합,표시 빼기 합,표시 허용폭,누적 판정,선행 시각 링크
+R,00:02,1,6,0,1,1,10,0,0,0,1,0,0,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=2s
+R,00:10,1,6,0,1,1,10,0,0,0,1,0,0,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=10s
+R,00:15,1,6,0,1,1,10,0,0,0,1,0,0,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=15s
+R,00:16,7,18,0,151,10,79,0,0,141,151,0,0,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=16s
+R,00:25,7,18,0,167,26,79,0,0,141,167,0,0,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=25s
+R,00:57,8,20,0,267,47,129,0,0,220,267,0,0,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=57s
+R,01:55,9,22,0,415,66,160,9,0,349,415,0,0,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=115s
+R,02:53,11,26,0,725.2,16.2,252,9,0,709,725.2,0,0,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=173s
+R,03:41,12,,,1.1K,118.4,302,9,0,961,1079.4,20.6,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=221s
+R,03:51,12,28,0,1.1K,163.4,302,9,0,961,1124.4,-24.4,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=231s
+R,04:49,14,32,0,1.6K,23.4,435,9,0,1626,1649.4,-49.4,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=289s
+R,05:47,15,34,0,2.4K,360.9,523,19,0,2061,2421.9,-21.9,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=347s
+R,05:57,15,34,0,,,,19,0,2061,,,0,표시 없음,https://www.youtube.com/watch?v=vAyAYE_-cio&t=357s
+R,06:07,15,34,0,,,,19,0,2061,,,0,표시 없음,https://www.youtube.com/watch?v=vAyAYE_-cio&t=367s
+R,06:44,16,36,0,3.1K,552.9,627,19,0,2584,3136.9,-36.9,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=404s
+R,06:54,19,42,0,5.3K,475.9,1.1K,19,0,4866,5341.9,-41.9,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=414s
+R,07:04,19,42,0,5.5K,650.9,1.1K,19,0,4866,5516.9,-16.9,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=424s
+R,07:10,19,42,0,5.6K,720.9,1.1K,19,0,4866,5586.9,13.1,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=430s
+R,07:11,19,42,0,5.6K,720.9,1.1K,29,0,4866,5586.9,13.1,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=431s
+R,07:14,19,42,0,5.6K,730.9,1.1K,4,0,4866,5596.9,3.1,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=434s
+R,07:24,19,42,0,5.9K,1K,1.1K,4,0,4866,5866,34,100,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=444s
+R,07:34,20,44,0,6.1K,114.9,1.3K,4,0,5950,6064.9,35.1,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=454s
+R,07:42,20,44,0,6.2K,258.9,1.3K,4,0,5950,6208.9,-8.9,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=462s
+R,08:40,20,44,0,7.1K,1.1K,1.3K,30,0,5950,7050,50,100,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=520s
+R,08:50,21,46,0,7.3K,50.9,1.6K,30,0,7250,7300.9,-0.9,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=530s
+R,09:00,21,46,0,7.5K,254.9,1.6K,30,0,7250,7504.9,-4.9,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=540s
+R,09:10,21,46,0,7.6K,374.9,1.6K,30,0,7250,7624.9,-24.9,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=550s
+R,09:20,21,46,0,7.6K,386.9,1.6K,30,0,7250,7636.9,-36.9,50,범위 내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=560s
+S,02:35,3,,,577,37,332,0,0,540,577,0,0,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=155s
+S,05:10,7,,,2.6K,274,581,9,0,2198,2472,128,50,불일치,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=310s
+S,06:27,17,,,14.9K,959,2.3K,49,0,13986,14945,-45,50,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=387s
+S,08:03,24,,,44.0K,4.0K,6.2K,50,0,39979,43979,21,100,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=483s
+S,08:13,24,,,,5.4K,6.2K,50,0,39979,45379,,50,표시 없음,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=493s
+S,08:23,MAX,,,48.8K,2.6K,7.1K,0,0,46227,48827,-27,100,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=503s
+S,08:43,MAX,,,53.8K,7.6K,7.1K,0,0,46227,53827,-27,100,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=523s
+S,08:53,MAX,,,54.3K,8.1K,7.1K,0,0,46227,54327,-27,100,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=533s
+S,08:58,1/40,,,54.3K,0,251,0,54300,0,54300,0,100,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=538s
+S,09:03,2/40,,,54.6K,68,289,0,54300,251,54619,-19,100,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=543s
+S,09:13,7/40,,,56.6K,141,581,0,54300,2198,56639,-39,100,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=553s
+S,09:50,33/40,,,207.7K,8.5K,21.9K,0,54300,144852,207652,48,150,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=590s
+S,10:00,33/40,,,209.9K,10.7K,21.9K,0,54300,144852,209852,48,150,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=600s
+S,10:10,33/40,,,211.3K,12.1K,21.9K,0,54300,144852,211252,48,150,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=610s
+S,10:20,33/40,,,212.2K,13.0K,21.9K,0,54300,144852,212152,48,150,범위 내,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=620s
+S,10:48,36/40,,,0,3.9K,25.2K,900,54300,221174,279374,-279374,100,불연속,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=648s
+S,10:58,36/40,,,0,4K,25.2K,900,54300,221174,279474,-279474,100,불연속,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=658s
+S,11:08,36/40,,,0,15K,25.2K,900,54300,221174,290474,-290474,100,불연속,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=668s
+S,11:18,36/40,,,0,24K,25.2K,900,54300,221174,299474,-299474,100,불연속,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=678s
+S,11:23,36/40,,,0,24K,25.2K,500,54300,221174,299474,-299474,100,불연속,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=683s
+S,11:28,37/40,,,0,6.7K,30.2K,500,54300,254601,315601,-315601,100,불연속,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=688s
+S,11:38,37/40,,,0,26.6K,30.2K,500,54300,254601,335501,-335501,100,불연속,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=698s
+F,00:08,1,6,0,6.6,6.6,10,0,0,0,6.6,0,0,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=8s
+F,00:23,7,,,192.9,51.9,79,0,0,141,192.9,0,0,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=23s
+F,00:28,7,,,210.5,69.5,79,0,0,141,210.5,0,0,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=28s
+F,00:33,8,,,230.3,10.3,129,0,0,220,230.3,0,0,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=33s
+F,00:38,8,,,250.1,30.1,129,1,0,220,250.1,0,0,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=38s
+F,00:41,8,20,0,261.1,41.1,129,1,0,220,261.1,0,0,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=41s
+F,00:43,8,,,268.1,48.1,129,0,0,220,268.1,0,0,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=43s
+F,00:53,8,,,311.7,91.7,129,0,0,220,311.7,0,0,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=53s
+F,01:03,9,,,2.9K,160,160,31,0,349,509,2391,50,지급 직후,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=63s
+F,01:13,16,,,2.9K,324.5,627,31,0,2584,2908.5,-8.5,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=73s
+F,01:23,16,,,2.9K,365.6,627,31,0,2584,2949.6,-49.6,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=83s
+F,01:33,16,,,3.1K,484.2,627,31,0,2584,3068.2,31.8,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=93s
+F,01:46,17,,,3.4K,165.2,752,21,0,3211,3376.2,23.8,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=106s
+F,01:56,17,,,3.6K,418.2,752,21,0,3211,3629.2,-29.2,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=116s
+F,03:32,21,46,0,7.9K,614.2,1.6K,0,0,7250,7864.2,35.8,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=212s
+F,04:26,22,,,10.5K,1.7K,1.9K,0,0,8810,10510,-10,100,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=266s
+F,04:43,23,,,11.3K,627.4,2.2K,50,0,10682,11309.4,-9.4,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=283s
+F,04:53,23,,,12.2K,1.5K,2.2K,0,0,10682,12182,18,100,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=293s
+F,05:03,24,,,13K,43.6,2.7K,0,0,12929,12972.6,27.4,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=303s
+F,05:33,24,,,15.2K,2.2K,2.7K,0,0,12929,15129,71,100,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=333s
+F,05:43,MAX,,,15.9K,304.4,3.2K,0,0,15625,15929.4,-29.4,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=343s
+F,05:53,MAX,,,16.2K,550.8,3.2K,25,0,15625,16175.8,24.2,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=353s
+F,06:03,MAX,,,16.4K,726.8,3.2K,25,0,15625,16351.8,48.2,50,범위 내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=363s
+F,06:12,MAX,,,,814.8,3.2K,25,0,15625,16439.8,,0,표시 없음,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=372s
+F,07:05,MAX,,,19.7K,3.2K,3.2K,25,0,15625,18825,875,100,MAX 초과분,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=425s
+F,07:59,MAX,54,0,22K,3.2K,3.2K,25,0,15625,18825,3175,100,MAX 초과분,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=479s

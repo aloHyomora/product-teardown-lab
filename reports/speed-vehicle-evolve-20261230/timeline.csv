@@ -1,0 +1,77 @@
+﻿영상,재생 초,분초,Speed 표시,Level 표시,Current 표시,승리,게이지 표시,관찰 메모,장면 링크
+R,2,00:02,1,1,6,0,1/10,킥보드로 시작. 훈련대로 가서 Lv5 도달 안내,https://www.youtube.com/watch?v=vAyAYE_-cio&t=2s
+R,10,00:10,1,1,6,0,1/10,바닥 화살표와 Upgrades,https://www.youtube.com/watch?v=vAyAYE_-cio&t=10s
+R,15,00:15,1,1,6,0,1/10,Daily 첫날 150 Speed 수령 가능,https://www.youtube.com/watch?v=vAyAYE_-cio&t=15s
+R,16,00:16,151,7,18,0,10/79,'+150 수령 문구. 목표가 첫 승리로 바뀜,https://www.youtube.com/watch?v=vAyAYE_-cio&t=16s
+R,25,00:25,167,7,18,0,26/79,도로 단절. 레벨 상승 배너가 수치보다 늦음,https://www.youtube.com/watch?v=vAyAYE_-cio&t=25s
+R,57,00:57,267,8,20,0,47/129,도로 우측 승리 반환 패드 접근,https://www.youtube.com/watch?v=vAyAYE_-cio&t=57s
+R,115,01:55,415,9,22,9,66/160,상점 +2와 +4 패드 사이 유료 +2500,https://www.youtube.com/watch?v=vAyAYE_-cio&t=115s
+R,173,02:53,725.2,11,26,9,16.2/252,다시 코스 진입,https://www.youtube.com/watch?v=vAyAYE_-cio&t=173s
+R,221,03:41,1.1K,12,,9,118.4/302,Barrel 전환 연출. 직전 승리 지급과 비용은 따로 판정하지 않음,https://www.youtube.com/watch?v=vAyAYE_-cio&t=221s
+R,231,03:51,1.1K,12,28,9,163.4/302,Barrel → Bike. 레벨 12/10과 승리 9/25,https://www.youtube.com/watch?v=vAyAYE_-cio&t=231s
+R,289,04:49,1.6K,14,32,9,23.4/435,긴 도로 끝의 보상과 ESCAPE,https://www.youtube.com/watch?v=vAyAYE_-cio&t=289s
+R,347,05:47,2.4K,15,34,19,360.9/523,훈련대 ×1과 환생 1회 ×1.5,https://www.youtube.com/watch?v=vAyAYE_-cio&t=347s
+R,357,05:57,,15,34,19,,Teleport 메뉴 Stage 3~8,https://www.youtube.com/watch?v=vAyAYE_-cio&t=357s
+R,367,06:07,,15,34,19,,Trails에서 Golden 50승 또는 9 R$,https://www.youtube.com/watch?v=vAyAYE_-cio&t=367s
+R,404,06:44,3.1K,16,36,19,552.9/627,Revive 문구와 코스 복귀,https://www.youtube.com/watch?v=vAyAYE_-cio&t=404s
+R,414,06:54,5.3K,19,42,19,475.9/1.1K,Stage 4 붉은 바닥. 앞 구간과 시간 불연속 가능,https://www.youtube.com/watch?v=vAyAYE_-cio&t=414s
+R,424,07:04,5.5K,19,42,19,650.9/1.1K,큰 구체를 피해 측면 이동,https://www.youtube.com/watch?v=vAyAYE_-cio&t=424s
+R,430,07:10,5.6K,19,42,19,720.9/1.1K,오른쪽 +10 Wins 귀환대,https://www.youtube.com/watch?v=vAyAYE_-cio&t=430s
+R,431,07:11,5.6K,19,42,29,720.9/1.1K,트로피 +10과 진화 가능 알림,https://www.youtube.com/watch?v=vAyAYE_-cio&t=431s
+R,434,07:14,5.6K,19,42,4,730.9/1.1K,Bike 진화 완료. 구간 보상 포함 순변동 -15,https://www.youtube.com/watch?v=vAyAYE_-cio&t=434s
+R,444,07:24,5.9K,19,42,4,1K/1.1K,자전거로 코스 재진입,https://www.youtube.com/watch?v=vAyAYE_-cio&t=444s
+R,454,07:34,6.1K,20,44,4,114.9/1.3K,경사로와 구체,https://www.youtube.com/watch?v=vAyAYE_-cio&t=454s
+R,462,07:42,6.2K,20,44,4,258.9/1.3K,Stage 6 표지와 자전거,https://www.youtube.com/watch?v=vAyAYE_-cio&t=462s
+R,520,08:40,7.1K,20,44,30,1.1K/1.3K,신발 아이콘 증가,https://www.youtube.com/watch?v=vAyAYE_-cio&t=520s
+R,530,08:50,7.3K,21,46,30,50.9/1.6K,구체가 있는 경사로,https://www.youtube.com/watch?v=vAyAYE_-cio&t=530s
+R,540,09:00,7.5K,21,46,30,254.9/1.6K,Revive 노출. 허브에서 자전거 유지,https://www.youtube.com/watch?v=vAyAYE_-cio&t=540s
+R,550,09:10,7.6K,21,46,30,374.9/1.6K,Stage 1 재진입 방향,https://www.youtube.com/watch?v=vAyAYE_-cio&t=550s
+R,560,09:20,7.6K,21,46,30,386.9/1.6K,다른 이용자의 통과 자전거가 같이 보임,https://www.youtube.com/watch?v=vAyAYE_-cio&t=560s
+S,155,02:35,577,3,,0,37/332,7월 6일 레벨 요구량. 다른 샘플과 분리,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=155s
+S,310,05:10,2.6K,7,,9,274/581,두 번째 속도 패드 장착 안내. 러닝머신,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=310s
+S,387,06:27,14.9K,17,,49,959/2.3K,'+25 Wins 지급,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=387s
+S,483,08:03,44.0K,24,,50,4.0K/6.2K,붉은 오토바이와 +47.3 팝업,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=483s
+S,493,08:13,,24,,50,5.4K/6.2K,Golden ×1.5와 Rainbow ×25 트레일 메뉴,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=493s
+S,503,08:23,48.8K,MAX,,0,2.6K/7.1K,노란 궤적과 +70.9. 환생 100%,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=503s
+S,523,08:43,53.8K,MAX,,0,7.6K/7.1K,'+50 Wins 반환 선택지,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=523s
+S,533,08:53,54.3K,MAX,,0,8.1K/7.1K,Revive와 Top Playtime 보드,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=533s
+S,538,08:58,54.3K,1/40,,0,0/251,환생 후 다음 배율 ×1.5→×2.0 및 상한 40→55,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=538s
+S,543,09:03,54.6K,2/40,,0,68/289,오토바이 재이동,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=543s
+S,553,09:13,56.6K,7/40,,0,141/581,빨간 ×1.5 훈련대,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=553s
+S,590,09:50,207.7K,33/40,,0,8.5K/21.9K,5승 귀환과 ×2 판매 패드,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=590s
+S,600,10:00,209.9K,33/40,,0,10.7K/21.9K,회전봉과 원형 발판,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=600s
+S,610,10:10,211.3K,33/40,,0,12.1K/21.9K,화살표 도로,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=610s
+S,620,10:20,212.2K,33/40,,0,13.0K/21.9K,허브로 복귀. Revive 9,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=620s
+S,648,10:48,0,36/40,,900,3.9K/25.2K,중간 Speed 표시 0. 단일 증가량으로 이어 붙일 수 없음,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=648s
+S,658,10:58,0,36/40,,900,4K/25.2K,'+15 및 +35 패드,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=658s
+S,668,11:08,0,36/40,,900,15K/25.2K,훈련대의 오토바이,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=668s
+S,678,11:18,0,36/40,,900,24K/25.2K,공중 +248.1 Speed 표기,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=678s
+S,683,11:23,0,36/40,,500,24K/25.2K,Car 진화. 잔액 400 감소,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=683s
+S,688,11:28,0,37/40,,500,6.7K/30.2K,파란 차체와 빨간 훈련대,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=688s
+S,698,11:38,0,37/40,,500,26.6K/30.2K,같은 훈련대. 팝업 +495.1,https://www.youtube.com/watch?v=kdRPVdXnFzQ&t=698s
+F,8,00:08,6.6,1,6,0,6.6/10,Friend Boost +10%. Top Wins·Top Speed 보드,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=8s
+F,23,00:23,192.9,7,,0,51.9/79,'+1.1 팝업. 첫 승리 안내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=23s
+F,28,00:28,210.5,7,,0,69.5/79,단절된 도로 점프,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=28s
+F,33,00:33,230.3,8,,0,10.3/129,우측 +1 승리 패드로 화살표,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=33s
+F,38,00:38,250.1,8,,1,30.1/129,Evolve 강조,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=38s
+F,41,00:41,261.1,8,20,1,41.1/129,Scooter→Rollers. Lv3·1승 요구,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=41s
+F,43,00:43,268.1,8,,0,48.1/129,Rollers로 진화 완료,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=43s
+F,53,00:53,311.7,8,,0,91.7/129,스타터팩 9 R$. 30승 및 2.5K,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=53s
+F,63,01:03,2.9K,9,,31,160/160,'+30승 애니메이션. 두 번째 패드 안내,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=63s
+F,73,01:13,2.9K,16,,31,324.5/627,승리 두 배 패드,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=73s
+F,83,01:23,2.9K,16,,31,365.6/627,승리 수 요구 패드와 유료 패드,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=83s
+F,93,01:33,3.1K,16,,31,484.2/627,Rollers → Barrel. Lv6·10승 요구,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=93s
+F,106,01:46,3.4K,17,,21,165.2/752,통 탑승. 차감 10승,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=106s
+F,116,01:56,3.6K,17,,21,418.2/752,Stage 4 방향 차단물,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=116s
+F,212,03:32,7.9K,21,46,0,614.2/1.6K,노란 자전거. 구체 옆 대피 공간. 4배 상품,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=212s
+F,266,04:26,10.5K,22,,0,1.7K/1.9K,물 위 발판과 수직 장애물,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=266s
+F,283,04:43,11.3K,23,,50,627.4/2.2K,Bike→Skateboard. Lv15·50승. Golden Trail도 가능,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=283s
+F,293,04:53,12.2K,23,,0,1.5K/2.2K,검은 보드로 이동,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=293s
+F,303,05:03,13K,24,,0,43.6/2.7K,Revive와 허브 복귀. 보드 유지,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=303s
+F,333,05:33,15.2K,24,,0,2.2K/2.7K,보드로 회전봉 구간,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=333s
+F,343,05:43,15.9K,MAX,,0,304.4/3.2K,환생 강조와 150승 반환대,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=343s
+F,353,05:53,16.2K,MAX,,25,550.8/3.2K,진화 알림과 환생 강조 중첩. 흰색 이동 수단,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=353s
+F,363,06:03,16.4K,MAX,,25,726.8/3.2K,플레이어 목록과 환생 강조,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=363s
+F,372,06:12,,MAX,,25,814.8/3.2K,Daily 7일 보상과 환생 강조,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=372s
+F,425,07:05,19.7K,MAX,,25,3.2K/3.2K,상한에서 영구 배율을 알리는 환생 유도,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=425s
+F,479,07:59,22K,MAX,54,25,3.2K/3.2K,Current 54. 환생 안내와 코스가 겹침,https://www.youtube.com/watch?v=Qgw88xP7F6E&t=479s
