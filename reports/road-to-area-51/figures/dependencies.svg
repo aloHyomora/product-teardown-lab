@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 610" width="1080" height="610" role="img" aria-labelledby="title desc"><title id="title">정차 판단과 결산을 연결하는 대표 의존 관계</title><desc id="desc">트럭에서 도보로 넘어가 수색하면 다시 주행을 돕거나 상점에서 장비를 갖춘다. 구조와 위협은 소생으로, 인물과 도착은 결산으로 이어진다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="610" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="34" y="42" fill="#132E3A" font-weight="800" font-size="24" text-anchor="start" letter-spacing="0">한 판을 이어 주는 입력과 결과</text>
+<text x="1041" y="42" fill="#425E68" font-weight="600" font-size="20" text-anchor="end" letter-spacing="0">숫자는 평가표 ID   /   공급하는 쪽 → 쓰는 쪽</text>
+<path d="M243.00,142.00 L304.00,142.00" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294.86,135.88 L304.00,142.00 L294.86,148.12" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.00,142.00 L571.00,142.00" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M561.86,135.88 L571.00,142.00 L561.86,148.12" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M777.00,142.00 L838.00,142.00" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M828.86,135.88 L838.00,142.00 L828.86,148.12" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M674.00,183.00 L674.00,244.00" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680.12,234.86 L674.00,244.00 L667.88,234.86" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M777.00,285.00 L838.00,285.00" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M828.86,278.88 L838.00,285.00 L828.86,291.12" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M674.00,326.00 L674.00,384.00" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680.12,374.86 L674.00,384.00 L667.88,374.86" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M941.00,326.00 L941.00,384.00" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M947.12,374.86 L941.00,384.00 L934.88,374.86" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140.00,183.00 L140.00,244.00" fill="none" stroke="#55717B" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146.12,234.86 L140.00,244.00 L133.88,234.86" fill="none" stroke="#55717B" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M407.00,183.00 L407.00,244.00" fill="none" stroke="#55717B" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M413.12,234.86 L407.00,244.00 L400.88,234.86" fill="none" stroke="#55717B" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M407.00,466.00 L407.00,511.00" fill="none" stroke="#55717B" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M413.12,501.86 L407.00,511.00 L400.88,501.86" fill="none" stroke="#55717B" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.00,552.00 L571.00,552.00" fill="none" stroke="#55717B" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M561.86,545.88 L571.00,552.00 L561.86,558.12" fill="none" stroke="#55717B" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M941.00,101.00 L941.00,70.00 L140.00,70.00 L140.00,101.00" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146.12,91.86 L140.00,101.00 L133.88,91.86" fill="none" stroke="#087E77" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.00,183.00 L101.00,211.00 L271.00,211.00 L271.00,425.00 L304.00,425.00" fill="none" stroke="#155F87" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294.86,418.88 L304.00,425.00 L294.86,431.12" fill="none" stroke="#155F87" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.00,285.00 L543.00,285.00 L543.00,500.00 L462.00,500.00 L462.00,511.00" fill="none" stroke="#155F87" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M468.12,501.86 L462.00,511.00 L455.88,501.86" fill="none" stroke="#155F87" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="256" y1="355" x2="286" y2="355" stroke="#F7F9F7" stroke-width="11" stroke-dasharray="none" />
+<path d="M367.00,327.00 L367.00,355.00 L173.00,355.00 L173.00,384.00" fill="none" stroke="#B84123" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179.12,374.86 L173.00,384.00 L166.88,374.86" fill="none" stroke="#B84123" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140.00,326.00 L140.00,384.00" fill="none" stroke="#B84123" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146.12,374.86 L140.00,384.00 L133.88,374.86" fill="none" stroke="#B84123" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38.00,285.00 L19.00,285.00 L19.00,552.00 L304.00,552.00" fill="none" stroke="#155F87" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M294.86,545.88 L304.00,552.00 L294.86,558.12" fill="none" stroke="#155F87" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="790" y1="526" x2="825" y2="526" stroke="#087E77" stroke-width="4" stroke-dasharray="none" />
+<text x="838" y="532" fill="#132E3A" font-weight="650" font-size="20" text-anchor="start" letter-spacing="0">물자·이동</text>
+<line x1="790" y1="557" x2="825" y2="557" stroke="#155F87" stroke-width="4" stroke-dasharray="none" />
+<text x="838" y="563" fill="#132E3A" font-weight="650" font-size="20" text-anchor="start" letter-spacing="0">진행·결산</text>
+<line x1="790" y1="588" x2="825" y2="588" stroke="#B84123" stroke-width="4" stroke-dasharray="none" />
+<text x="838" y="594" fill="#132E3A" font-weight="650" font-size="20" text-anchor="start" letter-spacing="0">구조</text>
+<rect x="40" y="103" width="200" height="78" rx="9" fill="#132E3A" stroke="#132E3A" stroke-width="1.5"/>
+<text x="140" y="138" fill="#FFF" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">02  트럭 주행</text>
+<text x="140" y="165" fill="#B3E0DC" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">위치와 속도</text>
+<rect x="307" y="103" width="200" height="78" rx="9" fill="#132E3A" stroke="#132E3A" stroke-width="1.5"/>
+<text x="407" y="138" fill="#FFF" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">03  정차·도보</text>
+<text x="407" y="165" fill="#B3E0DC" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">건물에 접근</text>
+<rect x="574" y="103" width="200" height="78" rx="9" fill="#132E3A" stroke="#132E3A" stroke-width="1.5"/>
+<text x="674" y="138" fill="#FFF" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">04  수색·적재</text>
+<text x="674" y="165" fill="#B3E0DC" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">물건과 폐품</text>
+<rect x="841" y="103" width="200" height="78" rx="9" fill="#132E3A" stroke="#132E3A" stroke-width="1.5"/>
+<text x="941" y="138" fill="#FFF" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">05  연료</text>
+<text x="941" y="165" fill="#B3E0DC" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">태워서 재출발</text>
+<rect x="40" y="246" width="200" height="78" rx="9" fill="#132E3A" stroke="#132E3A" stroke-width="1.5"/>
+<text x="140" y="281" fill="#FFF" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">07  위협과 피해</text>
+<text x="140" y="308" fill="#B3E0DC" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">체력 소진</text>
+<rect x="307" y="246" width="200" height="78" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="407" y="281" fill="#132E3A" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">09  NPC 구조</text>
+<text x="407" y="308" fill="#55717B" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">동행자 등록</text>
+<rect x="574" y="246" width="200" height="78" rx="9" fill="#132E3A" stroke="#132E3A" stroke-width="1.5"/>
+<text x="674" y="281" fill="#FFF" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">06  매각·보급</text>
+<text x="674" y="308" fill="#B3E0DC" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">현금과 거점</text>
+<rect x="841" y="246" width="200" height="78" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="941" y="281" fill="#132E3A" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">10  작업대</text>
+<text x="941" y="308" fill="#55717B" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">차체 개조</text>
+<rect x="40" y="386" width="200" height="78" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="140" y="421" fill="#132E3A" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">14  소생</text>
+<text x="140" y="448" fill="#55717B" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">다시 전장으로</text>
+<rect x="307" y="386" width="200" height="78" rx="9" fill="#132E3A" stroke="#132E3A" stroke-width="1.5"/>
+<text x="407" y="421" fill="#FFF" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">01  51마일 종점</text>
+<text x="407" y="448" fill="#B3E0DC" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">누적 진행</text>
+<rect x="574" y="386" width="200" height="78" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="674" y="421" fill="#132E3A" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">12  개인 화기</text>
+<text x="674" y="448" fill="#55717B" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">다음 전투 준비</text>
+<rect x="841" y="386" width="200" height="78" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="941" y="421" fill="#132E3A" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">11  총좌</text>
+<text x="941" y="448" fill="#55717B" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">운전자와 사수</text>
+<rect x="307" y="513" width="200" height="78" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="407" y="548" fill="#132E3A" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">20  결산</text>
+<text x="407" y="575" fill="#55717B" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">스탬프와 경험치</text>
+<rect x="574" y="513" width="200" height="78" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="674" y="548" fill="#132E3A" font-weight="740" font-size="21.5" text-anchor="middle" letter-spacing="0">19  직업</text>
+<text x="674" y="575" fill="#55717B" font-weight="550" font-size="18.5" text-anchor="middle" letter-spacing="0">다음 판의 장비</text>
+</svg>

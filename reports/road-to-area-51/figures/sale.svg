@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 287" width="1080" height="287" role="img" aria-labelledby="title desc"><title id="title">Z의 첫 두 악기 매각. 가방과 매장, HUD 잔액이 다른 시각에 바뀐다</title><desc id="desc">잔액 342에서 522로 증가. 재생 630초에 가게와 HUD의 값이 잠시 달랐다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="287" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="30" y="38" fill="#132E3A" font-weight="780" font-size="24" text-anchor="start" letter-spacing="0">가방을 비운 11초   /   Z</text>
+<text x="1049" y="38" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">현금 표시와 거래 결과가 바뀌는 순서</text>
+<rect x="27" y="65" width="160" height="193" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="107" y="102" fill="#425E68" font-weight="700" font-size="20" text-anchor="middle" letter-spacing="0">10:24</text>
+<text x="107" y="144" fill="#132E3A" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">주크박스 $90</text>
+<text x="107" y="176" fill="#425E68" font-weight="530" font-size="18.5" text-anchor="middle" letter-spacing="0">가방 0/10</text>
+<text x="107" y="232" fill="#132E3A" font-weight="800" font-size="32" text-anchor="middle" letter-spacing="0">$342</text>
+<rect x="200" y="65" width="160" height="193" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="280" y="102" fill="#425E68" font-weight="700" font-size="20" text-anchor="middle" letter-spacing="0">10:25</text>
+<text x="280" y="144" fill="#132E3A" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">피아노 $90</text>
+<text x="280" y="176" fill="#425E68" font-weight="530" font-size="18.5" text-anchor="middle" letter-spacing="0">가방 1/10</text>
+<text x="280" y="232" fill="#132E3A" font-weight="800" font-size="32" text-anchor="middle" letter-spacing="0">$342</text>
+<rect x="373" y="65" width="160" height="193" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="453" y="102" fill="#425E68" font-weight="700" font-size="20" text-anchor="middle" letter-spacing="0">10:28</text>
+<text x="453" y="144" fill="#132E3A" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">SELL 도착</text>
+<text x="453" y="176" fill="#425E68" font-weight="530" font-size="18.5" text-anchor="middle" letter-spacing="0">가방 2/10</text>
+<text x="453" y="232" fill="#132E3A" font-weight="800" font-size="32" text-anchor="middle" letter-spacing="0">$342</text>
+<rect x="546" y="65" width="160" height="193" rx="9" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="626" y="102" fill="#425E68" font-weight="700" font-size="20" text-anchor="middle" letter-spacing="0">10:29</text>
+<text x="626" y="144" fill="#132E3A" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">일괄 $180</text>
+<text x="626" y="176" fill="#425E68" font-weight="530" font-size="18.5" text-anchor="middle" letter-spacing="0">두 항목  ·  각 $90</text>
+<text x="626" y="232" fill="#132E3A" font-weight="800" font-size="32" text-anchor="middle" letter-spacing="0">$342</text>
+<rect x="719" y="65" width="160" height="193" rx="9" fill="#FCEBDF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="799" y="102" fill="#425E68" font-weight="700" font-size="20" text-anchor="middle" letter-spacing="0">10:30</text>
+<text x="799" y="144" fill="#B84123" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">거래창 $522</text>
+<text x="799" y="176" fill="#425E68" font-weight="530" font-size="18.5" text-anchor="middle" letter-spacing="0">HUD 잔액 대조</text>
+<text x="799" y="232" fill="#B84123" font-weight="800" font-size="32" text-anchor="middle" letter-spacing="0">$342</text>
+<rect x="892" y="65" width="160" height="193" rx="9" fill="#DDF1E9" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="972" y="102" fill="#425E68" font-weight="700" font-size="20" text-anchor="middle" letter-spacing="0">10:35</text>
+<text x="972" y="144" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">다음 상점</text>
+<text x="972" y="176" fill="#425E68" font-weight="530" font-size="18.5" text-anchor="middle" letter-spacing="0">가방 0/10</text>
+<text x="972" y="232" fill="#087E77" font-weight="800" font-size="32" text-anchor="middle" letter-spacing="0">$522</text>
+</svg>

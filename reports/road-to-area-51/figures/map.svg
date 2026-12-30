@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 867" width="1080" height="867" role="img" aria-labelledby="title desc"><title id="title">본선 다섯 마을과 대체 경로의 개념도</title><desc id="desc">본선은 K의 장 제목 순으로 표시했다. 가지는 선택 가능한 경로를 나타내며 분기점 거리나 방향을 보증하지 않는다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="867" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="26" y="44" fill="#132E3A" font-weight="750" font-size="25" text-anchor="start" letter-spacing="0">본선 · K 장 표지</text>
+<text x="1052" y="44" fill="#55717B" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">가로 위치와 간격은 실제 축척과 무관</text>
+<line x1="109" y1="82" x2="109" y2="778" stroke="#132E3A" stroke-width="17" stroke-dasharray="none" />
+<line x1="109" y1="87" x2="109" y2="778" stroke="#FFF" stroke-width="1.8" stroke-dasharray="9 8" />
+<text x="79" y="104" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">00:47</text>
+<circle cx="109" cy="98" r="16" fill="#132E3A" stroke="#FFF" stroke-width="4"/>
+<text x="147" y="106" fill="#132E3A" font-weight="800" font-size="25" text-anchor="start" letter-spacing="0">출발 주택</text>
+<text x="147" y="136" fill="#425E68" font-weight="500" font-size="20" text-anchor="start" letter-spacing="0">Haskins County · Earl</text>
+<path d="M478.00,98.00 L530.00,98.00 L580.00,110.00 L618.00,110.00" fill="none" stroke="#B84123" stroke-width="2.7" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608.86,103.88 L618.00,110.00 L608.86,116.12" fill="none" stroke="#B84123" stroke-width="2.7" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="625" y="71" width="420" height="84" rx="7" fill="#E5F0F7" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="835.0" y="109.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">로비 선택 → 북극</text>
+<text x="835.0" y="137.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">Mecha Santa  ·  51.0 MI</text>
+<text x="79" y="198" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">11:35</text>
+<circle cx="109" cy="192" r="16" fill="#087E77" stroke="#FFF" stroke-width="4"/>
+<text x="109" y="198" fill="#FFF" font-weight="800" font-size="17" text-anchor="middle" letter-spacing="0">1</text>
+<text x="147" y="200" fill="#087E77" font-weight="800" font-size="25" text-anchor="start" letter-spacing="0">Elder Creek</text>
+<text x="147" y="230" fill="#425E68" font-weight="500" font-size="20" text-anchor="start" letter-spacing="0">Hollow Pines · Ironback · Vance</text>
+<text x="79" y="292" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">25:42</text>
+<circle cx="109" cy="286" r="16" fill="#087E77" stroke="#FFF" stroke-width="4"/>
+<text x="109" y="292" fill="#FFF" font-weight="800" font-size="17" text-anchor="middle" letter-spacing="0">2</text>
+<text x="147" y="294" fill="#087E77" font-weight="800" font-size="25" text-anchor="start" letter-spacing="0">Timber Ridge</text>
+<text x="147" y="324" fill="#425E68" font-weight="500" font-size="20" text-anchor="start" letter-spacing="0">둥지 · Stiltwalker · 열차 · Dusty</text>
+<path d="M478.00,286.00 L530.00,286.00 L580.00,276.00 L618.00,276.00" fill="none" stroke="#B84123" stroke-width="2.7" stroke-dasharray="7 6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608.86,269.88 L618.00,276.00 L608.86,282.12" fill="none" stroke="#B84123" stroke-width="2.7" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="625" y="237" width="420" height="84" rx="7" fill="#FCEBDF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="835.0" y="275.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">교량 도약 → 도심</text>
+<text x="835.0" y="303.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">Mothership  ·  27.7 MI</text>
+<text x="79" y="386" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">43:38</text>
+<circle cx="109" cy="380" r="16" fill="#087E77" stroke="#FFF" stroke-width="4"/>
+<text x="109" y="386" fill="#FFF" font-weight="800" font-size="17" text-anchor="middle" letter-spacing="0">3</text>
+<text x="147" y="388" fill="#087E77" font-weight="800" font-size="25" text-anchor="start" letter-spacing="0">Copper Junction</text>
+<text x="147" y="418" fill="#425E68" font-weight="500" font-size="20" text-anchor="start" letter-spacing="0">Patient Zero · Badlands</text>
+<text x="79" y="480" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">53:47</text>
+<circle cx="109" cy="474" r="16" fill="#087E77" stroke="#FFF" stroke-width="4"/>
+<text x="109" y="480" fill="#FFF" font-weight="800" font-size="17" text-anchor="middle" letter-spacing="0">4</text>
+<text x="147" y="482" fill="#087E77" font-weight="800" font-size="25" text-anchor="start" letter-spacing="0">Rachel</text>
+<text x="147" y="512" fill="#425E68" font-weight="500" font-size="20" text-anchor="start" letter-spacing="0">Dr. Pike · Sand Worm</text>
+<path d="M429.00,474.00 L530.00,474.00 L580.00,425.00 L618.00,425.00" fill="none" stroke="#B84123" stroke-width="2.7" stroke-dasharray="7 6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608.86,418.88 L618.00,425.00 L608.86,431.12" fill="none" stroke="#B84123" stroke-width="2.7" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="625" y="386" width="420" height="84" rx="7" fill="#FCEBDF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="835.0" y="424.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">얼굴 인식 → 산</text>
+<text x="835.0" y="452.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">All Hands  ·  48.9 MI</text>
+<text x="79" y="574" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">60:44</text>
+<circle cx="109" cy="568" r="16" fill="#087E77" stroke="#FFF" stroke-width="4"/>
+<text x="109" y="574" fill="#FFF" font-weight="800" font-size="17" text-anchor="middle" letter-spacing="0">5</text>
+<text x="147" y="576" fill="#087E77" font-weight="800" font-size="25" text-anchor="start" letter-spacing="0">Last Chance</text>
+<text x="147" y="606" fill="#425E68" font-weight="500" font-size="20" text-anchor="start" letter-spacing="0">발사대 접근 · 마지막 상점</text>
+<path d="M478.00,568.00 L530.00,568.00 L580.00,574.00 L618.00,574.00" fill="none" stroke="#B84123" stroke-width="2.7" stroke-dasharray="7 6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608.86,567.88 L618.00,574.00 L608.86,580.12" fill="none" stroke="#B84123" stroke-width="2.7" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="625" y="535" width="420" height="84" rx="7" fill="#FCEBDF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="835.0" y="573.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">발사대 → 달</text>
+<text x="835.0" y="601.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">Grey Matter  ·  39.3 MI</text>
+<text x="79" y="668" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">66:14</text>
+<circle cx="109" cy="662" r="16" fill="#132E3A" stroke="#FFF" stroke-width="4"/>
+<text x="147" y="670" fill="#132E3A" font-weight="800" font-size="25" text-anchor="start" letter-spacing="0">Dreamland</text>
+<text x="147" y="700" fill="#425E68" font-weight="500" font-size="20" text-anchor="start" letter-spacing="0">방어선 질주 · 추격 차량</text>
+<text x="79" y="762" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">69:00</text>
+<circle cx="109" cy="756" r="16" fill="#132E3A" stroke="#FFF" stroke-width="4"/>
+<text x="147" y="764" fill="#132E3A" font-weight="800" font-size="25" text-anchor="start" letter-spacing="0">Area 51</text>
+<text x="147" y="794" fill="#425E68" font-weight="500" font-size="20" text-anchor="start" letter-spacing="0">릴레이 · 연구소 · Overseer</text>
+<path d="M478.00,756.00 L530.00,756.00 L580.00,735.00 L618.00,735.00" fill="none" stroke="#155F87" stroke-width="2.7" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M608.86,728.88 L618.00,735.00 L608.86,741.12" fill="none" stroke="#155F87" stroke-width="2.7" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="625" y="696" width="420" height="84" rx="7" fill="#DDF1E9" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="835.0" y="734.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">본선 완주</text>
+<text x="835.0" y="762.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">Overseer  ·  51.0 MI</text>
+<text x="626" y="204" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">실선  모드 또는 본선</text>
+<text x="626" y="230" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">점선  분기 구간은 공략 대조에 따른 추정</text>
+<text x="27" y="843" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">표시 거리는 각 경로에서 본 결과창의 값     /     시각은 영상 분·초     /     구조 인물은 판마다 달라진다</text>
+</svg>

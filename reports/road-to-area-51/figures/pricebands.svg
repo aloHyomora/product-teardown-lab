@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 349" width="1080" height="349" role="img" aria-labelledby="title desc"><title id="title">판매 플래그가 켜진 등록 439건의 Robux 가격대</title><desc id="desc">계정 구매와 선물용 상품을 분리했다. 분포는 구매량이 아닌 등록 수다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="349" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="28" y="38" fill="#132E3A" font-weight="820" font-size="23" text-anchor="start" letter-spacing="0">Robux 가격대별 등록 수</text>
+<rect x="748" y="19" width="20" height="20" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="778" y="37" fill="#425E68" font-weight="650" font-size="20" text-anchor="start" letter-spacing="0">일반 252</text>
+<text x="178" y="315" fill="#132E3A" font-weight="650" font-size="21" text-anchor="middle" letter-spacing="0">99 이하</text>
+<rect x="125" y="196.05" width="48" height="75.94999999999999" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="149" y="186.05" fill="#087E77" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">31</text>
+<text x="376" y="315" fill="#132E3A" font-weight="650" font-size="21" text-anchor="middle" letter-spacing="0">100~499</text>
+<rect x="323" y="183.8" width="48" height="88.19999999999999" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="347" y="173.8" fill="#087E77" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">36</text>
+<text x="574" y="315" fill="#132E3A" font-weight="650" font-size="21" text-anchor="middle" letter-spacing="0">500~999</text>
+<rect x="521" y="83.35" width="48" height="188.65" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="545" y="73.35" fill="#087E77" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">77</text>
+<text x="772" y="315" fill="#132E3A" font-weight="650" font-size="21" text-anchor="middle" letter-spacing="0">1,000~1,999</text>
+<rect x="719" y="105.39999999999998" width="48" height="166.60000000000002" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="743" y="95.39999999999998" fill="#087E77" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">68</text>
+<text x="970" y="315" fill="#132E3A" font-weight="650" font-size="21" text-anchor="middle" letter-spacing="0">2,000 이상</text>
+<rect x="917" y="174.0" width="48" height="98.0" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="941" y="164.0" fill="#087E77" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">40</text>
+<rect x="903" y="19" width="20" height="20" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="933" y="37" fill="#425E68" font-weight="650" font-size="20" text-anchor="start" letter-spacing="0">선물 187</text>
+<rect x="183" y="237.7" width="48" height="34.30000000000001" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="207" y="227.7" fill="#155F87" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="381" y="240.15" width="48" height="31.849999999999994" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="405" y="230.15" fill="#155F87" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="579" y="132.35" width="48" height="139.65" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="603" y="122.35" fill="#155F87" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">57</text>
+<rect x="777" y="117.64999999999998" width="48" height="154.35000000000002" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="801" y="107.64999999999998" fill="#155F87" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">63</text>
+<rect x="975" y="174.0" width="48" height="98.0" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="999" y="164.0" fill="#155F87" font-weight="730" font-size="21" text-anchor="middle" letter-spacing="0">40</text>
+<line x1="47" y1="273" x2="1030" y2="273" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+</svg>

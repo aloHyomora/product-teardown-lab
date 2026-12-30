@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="title desc"><title id="title">한 트럭의 세 가지 일을 인원별로 어떻게 나눌 수 있는가</title><desc id="desc">역할 전환 비용을 보여 주는 분석자 예시다. 직업의 필수 배정이나 측정한 처리량을 뜻하지 않는다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="300" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="26" y="38" fill="#132E3A" font-weight="790" font-size="24" text-anchor="start" letter-spacing="0">같은 순간에 처리할 일</text>
+<text x="1052" y="38" fill="#425E68" font-weight="650" font-size="19" text-anchor="end" letter-spacing="0">배분 예시  /  같은 글자는 같은 사람이 차례로 맡는 일</text>
+<text x="228" y="87" fill="#132E3A" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="0">계속 운전</text>
+<text x="463" y="87" fill="#132E3A" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="0">주변 경계</text>
+<text x="698" y="87" fill="#132E3A" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="0">짐 정리</text>
+<text x="933" y="87" fill="#132E3A" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="0">무전·출구 판단</text>
+<text x="36" y="125" fill="#132E3A" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">1인</text>
+<rect x="115" y="99" width="226" height="38" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="228" y="125" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="350" y="99" width="226" height="38" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="463" y="125" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="585" y="99" width="226" height="38" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="698" y="125" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="820" y="99" width="226" height="38" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="933" y="125" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">A</text>
+<text x="36" y="172" fill="#132E3A" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">2인</text>
+<rect x="115" y="146" width="226" height="38" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="228" y="172" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="350" y="146" width="226" height="38" rx="5" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="463" y="172" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="585" y="146" width="226" height="38" rx="5" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="698" y="172" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="820" y="146" width="226" height="38" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="933" y="172" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">A</text>
+<text x="36" y="219" fill="#132E3A" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">3인</text>
+<rect x="115" y="193" width="226" height="38" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="228" y="219" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="350" y="193" width="226" height="38" rx="5" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="463" y="219" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="585" y="193" width="226" height="38" rx="5" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="698" y="219" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="820" y="193" width="226" height="38" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="933" y="219" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">A</text>
+<text x="36" y="266" fill="#132E3A" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">4인</text>
+<rect x="115" y="240" width="226" height="38" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="228" y="266" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">A</text>
+<rect x="350" y="240" width="226" height="38" rx="5" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="463" y="266" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">B</text>
+<rect x="585" y="240" width="226" height="38" rx="5" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="698" y="266" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">C</text>
+<rect x="820" y="240" width="226" height="38" rx="5" fill="#64589A" stroke="none" stroke-width="1.5"/>
+<text x="933" y="266" fill="#FFF" font-weight="800" font-size="21" text-anchor="middle" letter-spacing="0">D</text>
+</svg>

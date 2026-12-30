@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 789" width="1080" height="789" role="img" aria-labelledby="title desc"><title id="title">로비부터 다섯 성공 경로와 전멸 후 재도전까지</title><desc id="desc">세로 흐름은 진행 순서이며 우측의 선은 구조 성공 때 주행에 다시 합류하는 길이다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="789" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<rect x="27" y="22" width="313" height="77" rx="7" fill="#E5F0F7" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="183.5" y="56.5" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">로비 · 차고</text>
+<text x="183.5" y="84.5" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">출석과 장비 선택</text>
+<path d="M342.00,60.00 L374.00,60.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M364.86,53.88 L374.00,60.00 L364.86,66.12" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="380" y="22" width="313" height="77" rx="7" fill="#E5F0F7" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="536.5" y="56.5" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">NEW TRIP</text>
+<text x="536.5" y="84.5" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">일반 / 북극 · 1~4인</text>
+<path d="M695.00,60.00 L727.00,60.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M717.86,53.88 L727.00,60.00 L717.86,66.12" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="733" y="22" width="313" height="77" rx="7" fill="#E5F0F7" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="889.5" y="56.5" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">주택 앞 트럭</text>
+<text x="889.5" y="84.5" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">사체·통·폐품 회수</text>
+<path d="M890.00,101.00 L890.00,120.00 L183.00,120.00 L183.00,141.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M189.12,131.86 L183.00,141.00 L176.88,131.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="27" y="145" width="313" height="77" rx="7" fill="#132E3A" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="183.5" y="179.5" fill="#FFF" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">주행 · 경로 확인</text>
+<text x="183.5" y="207.5" fill="#BFE7E5" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">무전과 갈림길</text>
+<path d="M342.00,183.00 L374.00,183.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M364.86,176.88 L374.00,183.00 L364.86,189.12" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="380" y="145" width="313" height="77" rx="7" fill="#132E3A" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="536.5" y="179.5" fill="#FFF" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">정차 · 하차</text>
+<text x="536.5" y="207.5" fill="#BFE7E5" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">전리품·구조·전투</text>
+<path d="M695.00,183.00 L727.00,183.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M717.86,176.88 L727.00,183.00 L717.86,189.12" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="733" y="145" width="313" height="77" rx="7" fill="#132E3A" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="889.5" y="179.5" fill="#FFF" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">보급 · 재출발</text>
+<text x="889.5" y="207.5" fill="#BFE7E5" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">주유·교역·부품</text>
+<path d="M922.00,224.00 L922.00,250.00 L180.00,250.00 L180.00,226.00" fill="none" stroke="#087E77" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M173.88,235.14 L180.00,226.00 L186.12,235.14" fill="none" stroke="#087E77" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="535" y1="251" x2="535" y2="281" stroke="#425E68" stroke-width="3" stroke-dasharray="none" />
+<line x1="130" y1="281" x2="944" y2="281" stroke="#425E68" stroke-width="3" stroke-dasharray="none" />
+<path d="M127.00,281.00 L127.00,313.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M133.12,303.86 L127.00,313.00 L120.88,303.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="29" y="318" width="196" height="82" rx="7" fill="#DDF1E9" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="127.0" y="355.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">본선</text>
+<text x="127.0" y="383.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">기지 침투</text>
+<path d="M127.00,402.00 L127.00,435.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M133.12,425.86 L127.00,435.00 L120.88,425.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="29" y="440" width="196" height="82" rx="7" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="127.0" y="477.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">Overseer</text>
+<text x="127.0" y="505.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">51.0 MI</text>
+<line x1="127" y1="522" x2="127" y2="544" stroke="#425E68" stroke-width="3" stroke-dasharray="none" />
+<path d="M331.00,281.00 L331.00,313.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337.12,303.86 L331.00,313.00 L324.88,303.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="233" y="318" width="196" height="82" rx="7" fill="#FCF1D5" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="331.0" y="355.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">도심</text>
+<text x="331.0" y="383.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">교량 · 시가전</text>
+<path d="M331.00,402.00 L331.00,435.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M337.12,425.86 L331.00,435.00 L324.88,425.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="233" y="440" width="196" height="82" rx="7" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="331.0" y="477.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">Mothership</text>
+<text x="331.0" y="505.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">27.7 MI</text>
+<line x1="331" y1="522" x2="331" y2="544" stroke="#425E68" stroke-width="3" stroke-dasharray="none" />
+<path d="M535.00,281.00 L535.00,313.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M541.12,303.86 L535.00,313.00 L528.88,303.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="437" y="318" width="196" height="82" rx="7" fill="#FCF1D5" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="535.0" y="355.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">달</text>
+<text x="535.0" y="383.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">로켓 · 달 기지</text>
+<path d="M535.00,402.00 L535.00,435.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M541.12,425.86 L535.00,435.00 L528.88,425.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="437" y="440" width="196" height="82" rx="7" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="535.0" y="477.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">Grey Matter</text>
+<text x="535.0" y="505.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">39.3 MI</text>
+<line x1="535" y1="522" x2="535" y2="544" stroke="#425E68" stroke-width="3" stroke-dasharray="none" />
+<path d="M739.00,281.00 L739.00,313.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M745.12,303.86 L739.00,313.00 L732.88,303.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="641" y="318" width="196" height="82" rx="7" fill="#FCF1D5" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="739.0" y="355.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">산</text>
+<text x="739.0" y="383.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">스캔 · 용암</text>
+<path d="M739.00,402.00 L739.00,435.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M745.12,425.86 L739.00,435.00 L732.88,425.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="641" y="440" width="196" height="82" rx="7" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="739.0" y="477.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">Mountain</text>
+<text x="739.0" y="505.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">48.9 MI</text>
+<line x1="739" y1="522" x2="739" y2="544" stroke="#425E68" stroke-width="3" stroke-dasharray="none" />
+<path d="M943.00,281.00 L943.00,313.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M949.12,303.86 L943.00,313.00 L936.88,303.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="845" y="318" width="196" height="82" rx="7" fill="#E5F0F7" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="943.0" y="355.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">북극</text>
+<text x="943.0" y="383.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">공장 · 눈사태</text>
+<path d="M943.00,402.00 L943.00,435.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M949.12,425.86 L943.00,435.00 L936.88,425.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="845" y="440" width="196" height="82" rx="7" fill="#FFF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="943.0" y="477.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">North Pole</text>
+<text x="943.0" y="505.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">51.0 MI</text>
+<line x1="943" y1="522" x2="943" y2="544" stroke="#425E68" stroke-width="3" stroke-dasharray="none" />
+<line x1="127" y1="544" x2="943" y2="544" stroke="#425E68" stroke-width="3" stroke-dasharray="none" />
+<path d="M535.00,544.00 L535.00,564.00" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M541.12,554.86 L535.00,564.00 L528.88,554.86" fill="none" stroke="#55717B" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="378" y="567" width="315" height="73" rx="7" fill="#DDF1E9" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="535.5" y="599.5" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">성공 정산</text>
+<text x="535.5" y="627.5" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">거리·시간·동료·보상</text>
+<path d="M1048.00,185.00 L1060.00,185.00 L1060.00,604.00 L1038.00,604.00" fill="none" stroke="#B84123" stroke-width="3" stroke-dasharray="6 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1046.31,609.56 L1038.00,604.00 L1046.31,598.44" fill="none" stroke="#B84123" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="731" y="567" width="302" height="73" rx="7" fill="#FCEBDF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="882.0" y="599.5" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">진행 중 다운</text>
+<text x="882.0" y="627.5" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">구조 시 해당 전투로 복귀</text>
+<rect x="731" y="677" width="302" height="78" rx="7" fill="#FCEBDF" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="882.0" y="712.0" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">전멸 정산</text>
+<text x="882.0" y="740.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">복귀 후에도 잔액 변동</text>
+<path d="M882.00,643.00 L882.00,673.00" fill="none" stroke="#B84123" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M888.12,663.86 L882.00,673.00 L875.88,663.86" fill="none" stroke="#B84123" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="27" y="567" width="311" height="73" rx="7" fill="#EDF4F3" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="182.5" y="599.5" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">도중 회복</text>
+<text x="182.5" y="627.5" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">구조·부활 뒤 조작 재개</text>
+<path d="M535.00,643.00 L535.00,716.00 L339.00,716.00" fill="none" stroke="#087E77" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M348.14,722.12 L339.00,716.00 L348.14,709.88" fill="none" stroke="#087E77" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M728.00,716.00 L543.00,716.00" fill="none" stroke="#B84123" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M552.14,722.12 L543.00,716.00 L552.14,709.88" fill="none" stroke="#B84123" stroke-width="3" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="27" y="677" width="308" height="78" rx="7" fill="#132E3A" stroke="#D7E4E2" stroke-width="1.5"/>
+<text x="181.0" y="712.0" fill="#FFF" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">로비 · 다음 판</text>
+<text x="181.0" y="740.0" fill="#BFE7E5" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">직업·수집·다른 경로</text>
+<path d="M338.00,605.00 L357.00,605.00 L357.00,270.00 L1015.00,270.00 L1015.00,228.00" fill="none" stroke="#087E77" stroke-width="2" stroke-dasharray="5 6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1009.44,236.31 L1015.00,228.00 L1020.56,236.31" fill="none" stroke="#087E77" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1032.00,567.00 L1032.00,556.00 L362.00,556.00 L362.00,583.00 L342.00,583.00" fill="none" stroke="#087E77" stroke-width="2" stroke-dasharray="5 6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M349.48,588.01 L342.00,583.00 L349.48,577.99" fill="none" stroke="#087E77" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
