@@ -2,7 +2,7 @@
 
 ## Road to Area 51 · Roblox 역기획
 
-**[보고서 읽기](reports/road-to-area-51/report.md)** · [최종 질문 20개](reports/road-to-area-51/report.md#cjudge) · [PDF 125쪽](reports/road-to-area-51/output/pdf/Road-to-Area-51.pdf) · [자료 안내](reports/road-to-area-51/) · [CSV 45개](reports/road-to-area-51/data/)
+**[보고서 읽기](reports/road-to-area-51/report.md)** · [최종 질문 20개](reports/road-to-area-51/report.md#최종-핵심-질문-20) · [PDF 125쪽](reports/road-to-area-51/output/pdf/Road-to-Area-51.pdf) · [자료 안내](reports/road-to-area-51/) · [CSV 45개](reports/road-to-area-51/data/)
 
 **언제 트럭을 세우고, 누구와 무엇을 태울까?** 길에서 구한 동료가 다음 위기에서 플레이어를 살린다. 2인 플레이 영상에서 [11분 15초에 탑승한 Earl](https://www.youtube.com/watch?v=N8t2__5-Cjw&t=675s)이 [31분 15초에 플레이어를 소생시킨다](https://www.youtube.com/watch?v=N8t2__5-Cjw&t=1875s).
 

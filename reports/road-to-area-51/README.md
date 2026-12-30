@@ -6,7 +6,7 @@
 
 ## 보고서 열기
 
-**GitHub에서 바로 읽으려면** [요약과 전체 본문](report.md), [시스템 평가](report.md#crank), [최종 질문 20개](report.md#cjudge)로 이동한다. 아래의 웹 보고서와 탐색기 링크는 [저장소 ZIP](https://github.com/aloHyomora/product-teardown-lab/archive/refs/heads/main.zip)을 풀고 `reports/road-to-area-51` 폴더에서 사용할 수 있다.
+**GitHub에서 바로 읽으려면** [요약과 전체 본문](report.md), [시스템 평가](report.md#시스템-중요도와-의존-관계), [최종 질문 20개](report.md#최종-핵심-질문-20)로 이동한다. 아래의 웹 보고서와 탐색기 링크는 [저장소 ZIP](https://github.com/aloHyomora/product-teardown-lab/archive/refs/heads/main.zip)을 풀고 `reports/road-to-area-51` 폴더에서 사용할 수 있다.
 
 - [웹 보고서](report.html)에서 목차로 이동하고 그림을 누르면 확대할 수 있다. 표 이름과 실측 번호를 누르면 [데이터 탐색기](explorer.html)가 열린다. 폴더 구조를 유지하면 본문, 그래프, 사진, 데이터 조회가 오프라인에서도 작동한다. 영상과 외부 출처는 인터넷 연결이 필요하다.
 - [인쇄용 PDF](output/pdf/Road-to-Area-51.pdf)는 A4 125쪽이다. 책갈피로 장과 질문에 이동할 수 있다. 첨부 파일 패널을 지원하는 뷰어에서는 45개 CSV를 추출할 수 있다. [data 폴더](data/)의 파일과 내용이 같다.
