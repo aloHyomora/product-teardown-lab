@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 205" width="1080" height="205" role="img" aria-labelledby="title desc"><title id="title">34개 비YouTube 글의 태도와 첫 승리 관련 주제 겹침</title><desc id="desc">글별 단일 태도 6건 긍정, 4건 부정, 2건 혼합, 22건 중립. 첫 승리와 쉬움이 겹치는 글은 4건이다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="205" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="29" y="43" fill="#132E3A" font-weight="760" font-size="23" text-anchor="start" letter-spacing="0">공개 글 34건   /   글마다 태도 하나</text>
+<text x="1052" y="43" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">질문과 경험 보고가 중립에 포함된다</text>
+<rect x="31" y="72" width="177" height="47" rx="5" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="119.5" y="104" fill="#FFF" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">6</text>
+<text x="119.5" y="154" fill="#087E77" font-weight="620" font-size="19.4" text-anchor="middle" letter-spacing="0">긍정</text>
+<rect x="211" y="72" width="117" height="47" rx="5" fill="#B84123" stroke="none" stroke-width="1.5"/>
+<text x="269.5" y="104" fill="#FFF" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">4</text>
+<text x="269.5" y="154" fill="#B84123" font-weight="620" font-size="19.4" text-anchor="middle" letter-spacing="0">부정</text>
+<rect x="331" y="72" width="57" height="47" rx="5" fill="#64589A" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="104" fill="#FFF" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">2</text>
+<text x="359.5" y="154" fill="#64589A" font-weight="620" font-size="19.4" text-anchor="middle" letter-spacing="0">혼합</text>
+<rect x="391" y="72" width="657" height="47" rx="5" fill="#425E68" stroke="none" stroke-width="1.5"/>
+<text x="719.5" y="104" fill="#FFF" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">22</text>
+<text x="719.5" y="154" fill="#425E68" font-weight="620" font-size="19.4" text-anchor="middle" letter-spacing="0">중립</text>
+</svg>

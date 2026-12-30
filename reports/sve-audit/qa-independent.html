@@ -1,0 +1,77 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>QA 독립 검증 기록 · Product Teardown Lab</title><link rel="stylesheet" href="../../lab.css"></head>
+<body><header class="mast"><div class="bar"><a class="brand" href="../../" aria-label="전체 보고서 목록"><span class="mark"></span>Product Teardown Lab</a>
+<nav class="tools"><a href="../../">전체 보고서</a><a href="report.html">웹 보고서</a><a href="explorer.html">데이터 탐색기</a></nav></div></header><main class="reader"><aside class="rail"><strong>+1 Speed Vehicle Evolve</strong><a href="README.html">근거 자료 색인</a><a href="QA.html">검증 기록</a><details open><summary>이 문서의 목차</summary><a href="#s1">판정을 바꾸는 장면</a><a href="#s2">수치 검산</a><a href="#s3">공식 수집 자료와 제한</a></details></aside>
+<article class="prose"><div><h1>QA 독립 검증 기록</h1>
+<p>2026년 12월 30일 KST. 선행 76행 검산과 공개 영상의 재판독을 구분했다. 공개 영상에서 초 단위로 지정해 얻은 화면을 검토했다. 재생 초 안에서도 표시가 달라질 수 있어 작은 차이를 전부 전사 오류로 판정하지 않았다. 원본 영상의 재생 속도와 편집은 통제되지 않았다. 게임 접속과 실제 결제는 하지 않았다.</p>
+<h2 id="s1">판정을 바꾸는 장면</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>점검</th>
+<th>영상 관찰 및 수정</th>
+<th>판정의 경계</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>첫 진화</td>
+<td><a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=41s">F 00:41</a> 레벨 8, 1승, Evolve 강조. <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=42s">00:42</a> 이미 Rollers 성공 문구, 0승, Current 20 유지</td>
+<td>43초는 완료 후 화면이다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=110s">S 01:50</a>에는 레벨 1에 이미 1승이 있다. 레벨을 먼저 채운다는 해석은 표본별로 다르다.</td>
+</tr>
+<tr>
+<td>스타터팩</td>
+<td><a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=53s">F 00:53</a> 상품 창과 0승, <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=58s">00:58</a> 이미 1승, <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=62s">01:02</a> StarterPack 9 구매창과 Speed 348, <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=63s">01:03</a> 구매 완료 메시지와 +30, 잔액 31</td>
+<td>공개 영상 제작자 한 명의 화면이다. 거래 ID와 수익은 미확인이다. 01:03 분자는 1.4/160으로 읽힌다. <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=64s">01:04</a> 배너는 8→9지만 하단은 이미 16이다.</td>
+</tr>
+<tr>
+<td>보상과 구매</td>
+<td><a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=431s">R 07:11</a> 19승, <a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=432s">07:12</a> +10과 29승, <a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=434s">07:14</a> 아직 29/25승 카드, <a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=440s">07:20</a> 자전거와 4승</td>
+<td>19+10−25=4는 재현된다. 07:14 시점을 차감 완료 증거로 쓸 수 없다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=387s">S 06:27</a>에도 24승과 +25 귀환대가 함께 보이며 <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=388s">06:28</a>에 49승과 +25 팝업이 보인다.</td>
+</tr>
+<tr>
+<td>보드 뒤의 탈것</td>
+<td><a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=450s">S 07:30</a> Motorbike ×3와 <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=351s">F 05:51</a> ShoppingCart ×2.5는 모두 보드에서 레벨 20과 125승으로 제시된다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=470s">S 07:50</a> 50승과 오토바이, <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=352s">F 05:52</a> 25승과 카트가 보인다.</td>
+<td>두 영상을 한 트리의 연속 두 단계로 연결할 수 없다. 단일 빌드의 분기 선택 여부도 불명이다.</td>
+</tr>
+<tr>
+<td>환생</td>
+<td><a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=534s">S 08:54</a> 25/25, ×1→1.5와 상한 25→40. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=535s">08:55</a> 1/40, 0/251, 54.3K. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=540s">09:00</a> 이륜차와 노란 궤적</td>
+<td>40→55와 ×1.5→2는 다음 예고다. 전후 0승은 양수 잔액 보존 근거가 될 수 없다.</td>
+</tr>
+<tr>
+<td>위험과 우회</td>
+<td><a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=630s">S 10:30</a> 34/40에 +150승 귀환대와 권장 레벨 50이 보인다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=635s">10:35</a> 가시벽 도로 앞, <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=640s">10:40</a> 허브 Revive, 계속 0승</td>
+<td>권장 수치와 강제 입장 제한은 구별한다. 실패 원인이나 수령해 둔 150승의 손실을 입증하지 못한다.</td>
+</tr>
+<tr>
+<td>편집 경계</td>
+<td><a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=645s">S 10:45</a> 236.1K, 34/40, 0승, 친구 2명 +10% XP, 환생 85%. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=646s">10:46</a> 0, 36/40, 900승, Friend Boost +0%, 환생 67%</td>
+<td>위치와 UI가 함께 변한다. 900승의 출처나 Speed 초기화 원인, 동일 세션의 연속성을 주장할 수 없다.</td>
+</tr>
+<tr>
+<td>Car</td>
+<td><a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=682s">S 11:22</a> Motorbike ×3에서 Car ×4, 레벨 30, 900/400승. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=683s">11:23</a> 500승과 성공 문구</td>
+<td>레벨 36은 구매 당시 상태다. 요구 레벨은 30으로 판독된다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=730s">12:10</a>과 <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=760s">12:40</a>에서는 200승과 MAX, 차가 유지되고 뒤 장면에 Revive가 보인다.</td>
+</tr>
+<tr>
+<td>Toxic</td>
+<td><a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=712s">S 11:52</a> Golden 장착 중, 500승. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=715s">11:55</a> 200승, 기존 ×1.5 옆에 Equipped, Toxic ×2 옆에는 Equip. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=718s">11:58</a> 다색 궤적과 +441</td>
+<td>300승 차감 후 장착 동작이 따로 필요한 사례로 보인다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=722s">12:02</a>부터 <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=728s">12:08</a> 사이 Stage 2에서 4로 이동해도 잔액은 200승이다.</td>
+</tr>
+</tbody>
+</table>
+</div><h2 id="s2">수치 검산</h2>
+<ul>
+<li>[계산] <a title="선행 원본은 현재 자료에 포함되지 않음">기존 시점</a>에서 숫자 레벨과 Current를 함께 읽은 30행, 고유 레벨 12개 모두 2L+4다. 이는 기존 전사 재계산이다. 추가 관찰 <a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=155s">R 02:35</a>, <a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=250s">04:10</a>, <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=135s">F 02:15</a>는 레벨 10·13·18에서 Current 24·30·40과 분모 200·363·903을 보인다. 20%식 예측 210·362.88·902.96 중 첫 값이 빗나간다. F 05:51 카드의 25/20과 MAX·54도 동시에 보인다.</li>
+<li>[계산] F 01:04의 분자 267.6을 레벨 16 시작 모델값에 더하면 2,584+267.6=2,851.6이다. 직전 348과 묶음의 2,500을 빼면 3.6이다. 획득량 1.21을 세 번 더한 값에 가깝다. 팩의 지급과 이동은 혼재할 수 있다.</li>
+<li>[계산] <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=310s">S 05:10</a>은 2.4K, 274/581이다. 15% 모형상 2,198+274=2,472라면 백 미만을 버렸을 때 양립한다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=590s">09:50</a>은 207.5K와 8.4K/22K로 보인다. 같은 레벨의 앞뒤 장면에는 21.9K도 보여 원값은 보류했다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=600s">10:00</a>, <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=610s">10:10</a>, <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=620s">10:20</a>의 Speed에서 분자를 빼면 모두 199.2K다. 환생 직전 값 54,300에 1~32레벨의 15%식 정수합 144,852를 더하면 199,152다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=625s">10:25</a>부터 10:45까지 5초 간격의 34레벨 다섯 장면도 모두 221.2K이고, 계산은 221,131이다. 10:46부터 이 모형을 적용하지 않았다.</li>
+<li>[계산] <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=668s">S 11:08</a> 붉은 훈련대의 오토바이 +372.1을 <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=678s">11:18</a> 허브 +248.1로 나누면 1.500에 가깝다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=688s">11:28</a>과 <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=698s">11:38</a> 붉은 훈련대의 차 +496.1을 +372.1로 나누면 1.333이다. 훈련대 ×1.5와 차종비 4/3에 각각 부합한다. 11:28 게이지 분자는 5.7K, 11:38은 26.6K다. 장착 상태를 완전히 통제하지 못했고 지급 빈도와 실제 이동 성능은 별도다.</li>
+<li>[분석 가설] 10:46 이후 분모 25.2K·30.2K는 인접 레벨에서 1.198배다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=710s">11:50</a>의 MAX가 40이라면 25.2K×1.2⁴≈52.25K로 표기 52.2K에 가깝다. 그러나 252×1.2²⁵≈24,040이어서 36레벨의 출발값과 다르다. 성장률 비슷함과 완전히 같은 곡선은 구별한다.</li>
+</ul>
+<h2 id="s3">공식 수집 자료와 제한</h2>
+<p><a href="https://github.com/aloHyomora/product-teardown-lab/blob/main/reports/sve-audit/raw/bm-passes.json">패스</a>와 <a href="https://github.com/aloHyomora/product-teardown-lab/blob/main/reports/sve-audit/raw/bm-products.json">개발자 상품</a>을 따로 읽어 <a title="선행 원본은 현재 자료에 포함되지 않음">선행 원장</a>의 유형·ID·이름·가격·판매 여부·생성·수정 일시로 구성한 행 집합과 대조했다. 대칭차 0건, 판매 79건, 원문 고유명 73개, 공백 및 대소문자 통합 71개다. Skip Evolve 23개 가격 합계 8,757, 중앙값 419 Robux를 재현했다. 14개 목적군은 분류자의 판단이다.</p>
+<p><a href="explorer.html#market-peers">시장 표</a>의 대상 포함 15행을 API 원본과 Universe ID로 연결해 Place ID·동접·방문·즐겨찾기·찬반 수가 모두 일치함을 확인했다. 4,279/4,728은 90.5034%다. <a href="https://github.com/aloHyomora/product-teardown-lab/blob/main/reports/sve-audit/raw/market-group.json">그룹 소유자</a>와 <a href="https://github.com/aloHyomora/product-teardown-lab/blob/main/reports/sve-audit/raw/market-portfolio.json">제작자 사이트 발췌</a>의 프로필 번호는 일치하나 최고 동접 1.1K의 측정 기간은 확인하지 못했다.</p>
+<p><a href="explorer.html#read-S">S 재판독 원장</a>은 선행 S 22시점 및 추가 장면을 포함한다. Current는 판독할 수 없어 일괄 미확인으로 뒀다. 화면이 비어 있는 재생 시도와 진행자 단독 장면은 제외했다. <a href="game.html">게임 기획 검산</a>과 <a href="bm.html">BM 대조</a>의 선행 전사 가정은 재현용으로 유지되므로 충돌 시 위의 새 화면 판독을 우선한다.</p>
+</div><a href="#" class="up">맨 위로 ↑</a></article></main><script src="../../reader.js"></script></body></html>

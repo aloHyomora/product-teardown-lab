@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 674" width="1080" height="674" role="img" aria-labelledby="title desc"><title id="title">K의 열두 장면에서 예상한 여섯 감정의 상대 곡선</title><desc id="desc">K의 열두 장면에서 예상한 여섯 감정의 상대 곡선</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="674" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="22" y="36" fill="#132E3A" font-weight="700" font-size="21" text-anchor="start" letter-spacing="0">[해석]   순서 척도  1 낮음 ~ 5 높음</text>
+<text x="1050" y="36" fill="#425E68" font-weight="550" font-size="19" text-anchor="end" letter-spacing="0">장면 간격은 균등 배치 · 시간 비례 아님</text>
+<line x1="67" y1="274" x2="1034" y2="274" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="280" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="67" y1="234" x2="1034" y2="234" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="240" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="67" y1="194" x2="1034" y2="194" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="200" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="67" y1="154" x2="1034" y2="154" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="160" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="67" y1="114" x2="1034" y2="114" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="120" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="65" y1="70" x2="103" y2="70" stroke="#B84123" stroke-width="5" stroke-dasharray="none" />
+<text x="116" y="76" fill="#B84123" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">긴장감</text>
+<path d="M82.00,274.00 L167.00,194.00 L252.00,274.00 L337.00,154.00 L422.00,114.00 L507.00,154.00 L592.00,274.00 L677.00,154.00 L762.00,234.00 L847.00,114.00 L932.00,114.00 L1017.00,274.00" fill="none" stroke="#B84123" stroke-width="3.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82" cy="274" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="167" cy="194" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="252" cy="274" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="337" cy="154" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="422" cy="114" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="507" cy="154" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="592" cy="274" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="677" cy="154" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="762" cy="234" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="847" cy="114" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="932" cy="114" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="1017" cy="274" r="7.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<line x1="276" y1="70" x2="314" y2="70" stroke="#155F87" stroke-width="5" stroke-dasharray="8 5" />
+<text x="327" y="76" fill="#155F87" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">재미</text>
+<path d="M82.00,194.00 L167.00,154.00 L252.00,194.00 L337.00,194.00 L422.00,194.00 L507.00,114.00 L592.00,194.00 L677.00,154.00 L762.00,194.00 L847.00,154.00 L932.00,114.00 L1017.00,114.00" fill="none" stroke="#155F87" stroke-width="3.9" stroke-dasharray="9 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82" cy="194" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="167" cy="154" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="252" cy="194" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="337" cy="194" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="422" cy="194" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="507" cy="114" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="592" cy="194" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="677" cy="154" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="762" cy="194" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="847" cy="154" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="932" cy="114" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="1017" cy="114" r="5.5" fill="#FFF" stroke="#155F87" stroke-width="2.4"/>
+<line x1="487" y1="70" x2="525" y2="70" stroke="#087E77" stroke-width="5" stroke-dasharray="2 6" />
+<text x="538" y="76" fill="#087E77" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">기대감</text>
+<path d="M82.00,154.00 L167.00,154.00 L252.00,154.00 L337.00,154.00 L422.00,114.00 L507.00,194.00 L592.00,154.00 L677.00,154.00 L762.00,114.00 L847.00,114.00 L932.00,114.00 L1017.00,194.00" fill="none" stroke="#087E77" stroke-width="3.9" stroke-dasharray="2 6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82" cy="154" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="167" cy="154" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="252" cy="154" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="337" cy="154" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="422" cy="114" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="507" cy="194" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="592" cy="154" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="677" cy="154" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="762" cy="114" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="847" cy="114" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="932" cy="114" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<circle cx="1017" cy="194" r="4.0" fill="#087E77" stroke="#087E77" stroke-width="2.4"/>
+<text x="82" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">준비</text>
+<text x="167" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">농장</text>
+<text x="252" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">마을</text>
+<text x="337" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">모텔 전</text>
+<text x="422" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">다운</text>
+<text x="507" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">열차</text>
+<text x="592" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">재정비</text>
+<text x="677" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">벌레</text>
+<text x="762" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">막마을</text>
+<text x="847" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">해킹</text>
+<text x="932" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">2단계</text>
+<text x="1017" y="310" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">결산</text>
+<line x1="67" y1="553" x2="1034" y2="553" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="559" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="67" y1="513" x2="1034" y2="513" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="519" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="67" y1="473" x2="1034" y2="473" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="479" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="67" y1="433" x2="1034" y2="433" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="439" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">4</text>
+<line x1="67" y1="393" x2="1034" y2="393" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="44" y="399" fill="#425E68" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">5</text>
+<line x1="65" y1="349" x2="103" y2="349" stroke="#155F87" stroke-width="5" stroke-dasharray="none" />
+<text x="116" y="355" fill="#155F87" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">보상 체감</text>
+<path d="M82.00,513.00 L167.00,473.00 L252.00,433.00 L337.00,553.00 L422.00,553.00 L507.00,433.00 L592.00,393.00 L677.00,513.00 L762.00,433.00 L847.00,513.00 L932.00,473.00 L1017.00,393.00" fill="none" stroke="#155F87" stroke-width="3.9" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82" cy="513" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="167" cy="473" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="252" cy="433" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="337" cy="553" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="422" cy="553" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="507" cy="433" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="592" cy="393" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="677" cy="513" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="762" cy="433" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="847" cy="513" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="932" cy="473" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<circle cx="1017" cy="393" r="7.0" fill="#155F87" stroke="#155F87" stroke-width="2.4"/>
+<line x1="276" y1="349" x2="314" y2="349" stroke="#64589A" stroke-width="5" stroke-dasharray="8 5" />
+<text x="327" y="355" fill="#64589A" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">지루함</text>
+<path d="M82.00,553.00 L167.00,553.00 L252.00,513.00 L337.00,513.00 L422.00,553.00 L507.00,553.00 L592.00,473.00 L677.00,553.00 L762.00,473.00 L847.00,553.00 L932.00,553.00 L1017.00,553.00" fill="none" stroke="#64589A" stroke-width="3.9" stroke-dasharray="9 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82" cy="553" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="167" cy="553" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="252" cy="513" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="337" cy="513" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="422" cy="553" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="507" cy="553" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="592" cy="473" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="677" cy="553" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="762" cy="473" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="847" cy="553" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="932" cy="553" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<circle cx="1017" cy="553" r="5.5" fill="#FFF" stroke="#64589A" stroke-width="2.4"/>
+<line x1="487" y1="349" x2="525" y2="349" stroke="#B84123" stroke-width="5" stroke-dasharray="2 6" />
+<text x="538" y="355" fill="#B84123" font-weight="700" font-size="20" text-anchor="start" letter-spacing="0">피로도</text>
+<path d="M82.00,553.00 L167.00,553.00 L252.00,513.00 L337.00,513.00 L422.00,473.00 L507.00,473.00 L592.00,473.00 L677.00,433.00 L762.00,433.00 L847.00,393.00 L932.00,393.00 L1017.00,433.00" fill="none" stroke="#B84123" stroke-width="3.9" stroke-dasharray="2 6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="82" cy="553" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="167" cy="553" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="252" cy="513" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="337" cy="513" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="422" cy="473" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="507" cy="473" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="592" cy="473" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="677" cy="433" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="762" cy="433" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="847" cy="393" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="932" cy="393" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<circle cx="1017" cy="433" r="4.0" fill="#B84123" stroke="#B84123" stroke-width="2.4"/>
+<text x="82" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">준비</text>
+<text x="82" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">01:15</text>
+<text x="167" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">농장</text>
+<text x="167" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">10:15</text>
+<text x="252" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">마을</text>
+<text x="252" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">13:45</text>
+<text x="337" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">모텔 전</text>
+<text x="337" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">21:45</text>
+<text x="422" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">다운</text>
+<text x="422" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">31:15</text>
+<text x="507" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">열차</text>
+<text x="507" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">36:15</text>
+<text x="592" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">재정비</text>
+<text x="592" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">46:15</text>
+<text x="677" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">벌레</text>
+<text x="677" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">58:15</text>
+<text x="762" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">막마을</text>
+<text x="762" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">61:45</text>
+<text x="847" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">해킹</text>
+<text x="847" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">70:45</text>
+<text x="932" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">2단계</text>
+<text x="932" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">74:15</text>
+<text x="1017" y="589" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">결산</text>
+<text x="1017" y="617" fill="#425E68" font-weight="550" font-size="17" text-anchor="middle" letter-spacing="0">75:25</text>
+</svg>

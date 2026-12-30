@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 287" width="1080" height="287" role="img" aria-labelledby="title desc"><title id="title">교량 진입 전후 35초, 장면이 바뀌어도 남은 세 가지 단서</title><desc id="desc">R 11:58~12:33을 5초 간격으로 관찰했다. 시네마틱과 일반 HUD 구간을 구별했다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="287" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="27" y="40" fill="#132E3A" font-weight="800" font-size="24" text-anchor="start" letter-spacing="0">교량 앞뒤 35초   /   R</text>
+<text x="1051" y="39" fill="#425E68" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">5초 간격   ·   운전석과 연출 시점의 전환</text>
+<rect x="412" y="62" width="509" height="142" rx="7" fill="#FCEBDF" stroke="none" stroke-width="1.5"/>
+<line x1="84" y1="114" x2="994" y2="114" stroke="#425E68" stroke-width="2.5" stroke-dasharray="none" />
+<circle cx="84" cy="114" r="7" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="84" y="92" fill="#087E77" font-weight="650" font-size="19.8" text-anchor="middle" letter-spacing="0">11:58</text>
+<text x="84" y="155" fill="#132E3A" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">77 MPH</text>
+<text x="84" y="186" fill="#425E68" font-weight="580" font-size="18.8" text-anchor="middle" letter-spacing="0">연료 26</text>
+<circle cx="214" cy="114" r="7" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="214" y="92" fill="#087E77" font-weight="650" font-size="19.8" text-anchor="middle" letter-spacing="0">12:03</text>
+<text x="214" y="155" fill="#132E3A" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">76 MPH</text>
+<text x="214" y="186" fill="#425E68" font-weight="580" font-size="18.8" text-anchor="middle" letter-spacing="0">연료 20</text>
+<circle cx="344" cy="114" r="7" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="344" y="92" fill="#087E77" font-weight="650" font-size="19.8" text-anchor="middle" letter-spacing="0">12:08</text>
+<text x="344" y="155" fill="#132E3A" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">77 MPH</text>
+<text x="344" y="186" fill="#425E68" font-weight="580" font-size="18.8" text-anchor="middle" letter-spacing="0">연료 16</text>
+<circle cx="474" cy="114" r="7" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="474" y="92" fill="#B84123" font-weight="650" font-size="19.8" text-anchor="middle" letter-spacing="0">12:13</text>
+<text x="474" y="155" fill="#132E3A" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">도약</text>
+<text x="474" y="186" fill="#425E68" font-weight="580" font-size="18.8" text-anchor="middle" letter-spacing="0">측면</text>
+<circle cx="604" cy="114" r="7" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="604" y="92" fill="#B84123" font-weight="650" font-size="19.8" text-anchor="middle" letter-spacing="0">12:18</text>
+<text x="604" y="155" fill="#132E3A" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">반대편</text>
+<text x="604" y="186" fill="#425E68" font-weight="580" font-size="18.8" text-anchor="middle" letter-spacing="0">구도 변화</text>
+<circle cx="734" cy="114" r="7" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="734" y="92" fill="#B84123" font-weight="650" font-size="19.8" text-anchor="middle" letter-spacing="0">12:23</text>
+<text x="734" y="155" fill="#132E3A" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">추락</text>
+<text x="734" y="186" fill="#425E68" font-weight="580" font-size="18.8" text-anchor="middle" letter-spacing="0">절벽 아래</text>
+<circle cx="864" cy="114" r="7" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="864" y="92" fill="#B84123" font-weight="650" font-size="19.8" text-anchor="middle" letter-spacing="0">12:28</text>
+<text x="864" y="155" fill="#132E3A" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">잔해</text>
+<text x="864" y="186" fill="#425E68" font-weight="580" font-size="18.8" text-anchor="middle" letter-spacing="0">연기</text>
+<circle cx="994" cy="114" r="7" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="994" y="92" fill="#087E77" font-weight="650" font-size="19.8" text-anchor="middle" letter-spacing="0">12:33</text>
+<text x="994" y="155" fill="#132E3A" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">00 MPH</text>
+<text x="994" y="186" fill="#425E68" font-weight="580" font-size="18.8" text-anchor="middle" letter-spacing="0">연료 14</text>
+<text x="32" y="249" fill="#132E3A" font-weight="670" font-size="21" text-anchor="start" letter-spacing="0">첫 화면과 마지막 화면에 모두 보임</text>
+<text x="1043" y="249" fill="#087E77" font-weight="780" font-size="22" text-anchor="end" letter-spacing="0">방어 20%     /     폐품 51     /     현금 $855</text>
+</svg>

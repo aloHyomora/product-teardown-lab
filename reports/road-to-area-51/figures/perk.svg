@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 244" width="1080" height="244" role="img" aria-labelledby="title desc"><title id="title">초반 폐품 20으로 기본 조합과 Mechanic 공략 가정을 대조</title><desc id="desc">Mechanic은 시작 25와 제작 할인 25%를 가정했다. 기본 캐릭터가 20에 한 장치를 만드는 것과 대조한다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="244" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="29" y="39" fill="#132E3A" font-weight="780" font-size="24" text-anchor="start" letter-spacing="0">폐품 20을 주웠을 때</text>
+<text x="1049" y="38" fill="#425E68" font-weight="600" font-size="20" text-anchor="end" letter-spacing="0">수량 비교    /    Mechanic 특성은 공략 가정</text>
+<rect x="512" y="64" width="20" height="19" rx="4" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="542" y="81" fill="#132E3A" font-weight="650" font-size="19.5" text-anchor="start" letter-spacing="0">총좌</text>
+<rect x="689" y="64" width="20" height="19" rx="4" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="719" y="81" fill="#132E3A" font-weight="650" font-size="19.5" text-anchor="start" letter-spacing="0">전면 장갑</text>
+<rect x="866" y="64" width="20" height="19" rx="4" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="896" y="81" fill="#132E3A" font-weight="650" font-size="19.5" text-anchor="start" letter-spacing="0">남은 폐품</text>
+<text x="33" y="134" fill="#132E3A" font-weight="670" font-size="21.5" text-anchor="start" letter-spacing="0">기본 20</text>
+<rect x="231" y="104" width="808" height="45" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<rect x="231" y="104" width="358" height="45" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="410.0" y="135" fill="#FFF" font-weight="750" font-size="24" text-anchor="middle" letter-spacing="0">20</text>
+<text x="33" y="197" fill="#132E3A" font-weight="670" font-size="21.5" text-anchor="start" letter-spacing="0">Mechanic 45</text>
+<rect x="231" y="167" width="808" height="45" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<rect x="231" y="167" width="268" height="45" rx="5" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="365.0" y="198" fill="#FFF" font-weight="750" font-size="24" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="501" y="167" width="268" height="45" rx="5" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="635.0" y="198" fill="#FFF" font-weight="750" font-size="24" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="771" y="167" width="268" height="45" rx="5" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="905.0" y="198" fill="#FFF" font-weight="750" font-size="24" text-anchor="middle" letter-spacing="0">15</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 285" width="1080" height="285" role="img" aria-labelledby="title desc"><title id="title">화면에서 읽은 낮·밤과 안내색 12개</title><desc id="desc">같은 해상도에서 각 표본점 주변의 5×5 픽셀 중앙값을 반올림한 참고색</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="285" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<rect x="20" y="15" width="164" height="55" rx="5" fill="#93BAD9" stroke="#CCD6D7" stroke-width="1"/>
+<text x="102" y="98" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">낮 하늘</text>
+<text x="102" y="124" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#93BAD9</text>
+<rect x="195" y="15" width="164" height="55" rx="5" fill="#B1CAF2" stroke="#CCD6D7" stroke-width="1"/>
+<text x="277" y="98" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">설원</text>
+<text x="277" y="124" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#B1CAF2</text>
+<rect x="370" y="15" width="164" height="55" rx="5" fill="#354767" stroke="#CCD6D7" stroke-width="1"/>
+<text x="452" y="98" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">노면</text>
+<text x="452" y="124" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#354767</text>
+<rect x="545" y="15" width="164" height="55" rx="5" fill="#0F1627" stroke="#CCD6D7" stroke-width="1"/>
+<text x="627" y="98" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">밤 하늘</text>
+<text x="627" y="124" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#0F1627</text>
+<rect x="720" y="15" width="164" height="55" rx="5" fill="#7482B3" stroke="#CCD6D7" stroke-width="1"/>
+<text x="802" y="98" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">밤 눈밭</text>
+<text x="802" y="124" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#7482B3</text>
+<rect x="895" y="15" width="164" height="55" rx="5" fill="#64646C" stroke="#CCD6D7" stroke-width="1"/>
+<text x="977" y="98" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">적재함</text>
+<text x="977" y="124" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#64646C</text>
+<rect x="20" y="148" width="164" height="55" rx="5" fill="#346844" stroke="#CCD6D7" stroke-width="1"/>
+<text x="102" y="231" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">길 안내</text>
+<text x="102" y="257" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#346844</text>
+<rect x="195" y="148" width="164" height="55" rx="5" fill="#7CCC69" stroke="#CCD6D7" stroke-width="1"/>
+<text x="277" y="231" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">동료</text>
+<text x="277" y="257" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#7CCC69</text>
+<rect x="370" y="148" width="164" height="55" rx="5" fill="#D85948" stroke="#CCD6D7" stroke-width="1"/>
+<text x="452" y="231" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">위험</text>
+<text x="452" y="257" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#D85948</text>
+<rect x="545" y="148" width="164" height="55" rx="5" fill="#E7B554" stroke="#CCD6D7" stroke-width="1"/>
+<text x="627" y="231" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">회복 중</text>
+<text x="627" y="257" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#E7B554</text>
+<rect x="720" y="148" width="164" height="55" rx="5" fill="#EAC048" stroke="#CCD6D7" stroke-width="1"/>
+<text x="802" y="231" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">열쇠</text>
+<text x="802" y="257" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#EAC048</text>
+<rect x="895" y="148" width="164" height="55" rx="5" fill="#FCFB91" stroke="#CCD6D7" stroke-width="1"/>
+<text x="977" y="231" fill="#132E3A" font-weight="720" font-size="22" text-anchor="middle" letter-spacing="0">전구</text>
+<text x="977" y="257" fill="#425E68" font-weight="570" font-size="19" text-anchor="middle" letter-spacing="0">#FCFB91</text>
+</svg>

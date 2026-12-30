@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 500" width="1080" height="500" role="img" aria-labelledby="title desc"><title id="title">첫 주택 HUD를 기준으로 준비와 출발까지 걸린 시간</title><desc id="desc">첫 주택 HUD를 기준으로 준비와 출발까지 걸린 시간</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="500" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="24" y="42" fill="#132E3A" font-weight="750" font-size="25" text-anchor="start" letter-spacing="0">같은 목표를 네 가지 방식으로 통과한 장면</text>
+<text x="1050" y="42" fill="#425E68" font-weight="600" font-size="20" text-anchor="end" letter-spacing="0">출발 주택 HUD = 0초</text>
+<line x1="213.0" y1="91" x2="213.0" y2="420" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="213.0" y="78" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">0분</text>
+<line x1="310.8" y1="91" x2="310.8" y2="420" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="310.8" y="78" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">1분</text>
+<line x1="408.6" y1="91" x2="408.6" y2="420" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="408.6" y="78" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">2분</text>
+<line x1="506.4" y1="91" x2="506.4" y2="420" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="506.4" y="78" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">3분</text>
+<line x1="604.2" y1="91" x2="604.2" y2="420" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="604.2" y="78" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">4분</text>
+<line x1="702.0" y1="91" x2="702.0" y2="420" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="702.0" y="78" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">5분</text>
+<line x1="799.8" y1="91" x2="799.8" y2="420" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="799.8" y="78" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">6분</text>
+<line x1="897.5999999999999" y1="91" x2="897.5999999999999" y2="420" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="897.5999999999999" y="78" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">7분</text>
+<line x1="995.4" y1="91" x2="995.4" y2="420" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="995.4" y="78" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">8분</text>
+<text x="25" y="135" fill="#132E3A" font-weight="750" font-size="22" text-anchor="start" letter-spacing="0">A   일반 조사</text>
+<text x="25" y="161" fill="#425E68" font-weight="500" font-size="19" text-anchor="start" letter-spacing="0">제작 메뉴 확인</text>
+<line x1="213" y1="136" x2="1002.5719999999999" y2="136" stroke="#087E77" stroke-width="10" stroke-dasharray="none" />
+<circle cx="1002.5719999999999" cy="136" r="10" fill="#087E77" stroke="none" stroke-width="2"/>
+<circle cx="234.19" cy="136" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="234.19" y="117" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">첫 수거</text>
+<circle cx="574.045" cy="136" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="574.045" y="117" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">사체 급유</text>
+<circle cx="760.028" cy="136" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="760.028" y="117" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">폐품</text>
+<circle cx="944.381" cy="136" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="944.381" y="117" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">총좌</text>
+<text x="1002.5719999999999" y="169" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">주행 8분 4초</text>
+<text x="25" y="219" fill="#132E3A" font-weight="750" font-size="22" text-anchor="start" letter-spacing="0">B   일반 실험</text>
+<text x="25" y="245" fill="#425E68" font-weight="500" font-size="19" text-anchor="start" letter-spacing="0">제작 생략</text>
+<line x1="213" y1="220" x2="789.694" y2="220" stroke="#087E77" stroke-width="10" stroke-dasharray="none" />
+<circle cx="789.694" cy="220" r="10" fill="#087E77" stroke="none" stroke-width="2"/>
+<circle cx="223.432" cy="220" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="223.432" y="201" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">첫 수거</text>
+<circle cx="522.211" cy="220" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="522.211" y="201" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">사체 급유</text>
+<text x="789.694" y="253" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">주행 5분 54초</text>
+<text x="25" y="303" fill="#132E3A" font-weight="750" font-size="22" text-anchor="start" letter-spacing="0">C   북극 실험</text>
+<text x="25" y="329" fill="#425E68" font-weight="500" font-size="19" text-anchor="start" letter-spacing="0">먼저 운전</text>
+<line x1="213" y1="304" x2="325.959" y2="304" stroke="#087E77" stroke-width="10" stroke-dasharray="none" />
+<circle cx="325.959" cy="304" r="10" fill="#087E77" stroke="none" stroke-width="2"/>
+<circle cx="220.009" cy="304" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="220.009" y="285" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">수거</text>
+<circle cx="387.573" cy="304" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="387.573" y="285" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">뒤늦은 급유</text>
+<text x="325.959" y="337" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">주행 1분 9초</text>
+<text x="25" y="387" fill="#132E3A" font-weight="750" font-size="22" text-anchor="start" letter-spacing="0">Y10   4인 방송</text>
+<text x="25" y="413" fill="#425E68" font-weight="500" font-size="19" text-anchor="start" letter-spacing="0">분담 진행</text>
+<line x1="213" y1="388" x2="539.0" y2="388" stroke="#087E77" stroke-width="10" stroke-dasharray="none" />
+<circle cx="539.0" cy="388" r="10" fill="#087E77" stroke="none" stroke-width="2"/>
+<circle cx="327.1" cy="388" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="327.1" y="369" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">동료 총좌</text>
+<circle cx="433.04999999999995" cy="388" r="7" fill="#DE6031" stroke="none" stroke-width="2"/>
+<text x="433.04999999999995" y="369" fill="#B84123" font-weight="650" font-size="18" text-anchor="middle" letter-spacing="0">트럼펫</text>
+<text x="539.0" y="421" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">주행 3분 20초</text>
+<line x1="25" y1="428" x2="1055" y2="428" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="25" y="469" fill="#425E68" font-weight="500" font-size="19" text-anchor="start" letter-spacing="0">A 첫 W, B·C 첫 속력 판독, Y10 42 MPH. 조사 정지·메뉴 체류 포함. 영상은 재생 경과로 계산.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 422" width="1080" height="422" role="img" aria-labelledby="title desc"><title id="title">마을 이름을 읽은 시각 사이의 간격과 세 편의 평균</title><desc id="desc">일반 경로 세 편에서 마지막 구간이 모두 가장 짧다. 각 구간의 평균은 14분 38초, 16분 24초, 13분 47초, 6분 59초다. 4인 영상의 두 번째 마을은 작업대에 가려진 시간이 있다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="422" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="26" y="39" fill="#132E3A" font-weight="800" font-size="25" text-anchor="start" letter-spacing="0">마을 사이 재생 시간</text>
+<text x="1057" y="39" fill="#55717B" font-weight="600" font-size="20" text-anchor="end" letter-spacing="0">분:초</text>
+<rect x="488" y="21" width="21" height="21" rx="4" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="520" y="39" fill="#132E3A" font-weight="700" font-size="21" text-anchor="start" letter-spacing="0">Z  솔로</text>
+<rect x="642" y="21" width="21" height="21" rx="4" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="674" y="39" fill="#132E3A" font-weight="700" font-size="21" text-anchor="start" letter-spacing="0">K  2인</text>
+<rect x="796" y="21" width="21" height="21" rx="4" fill="#64589A" stroke="none" stroke-width="1.5"/>
+<text x="828" y="39" fill="#132E3A" font-weight="700" font-size="21" text-anchor="start" letter-spacing="0">Y10  4인</text>
+<rect x="804" y="60" width="243" height="347" rx="11" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="55" y="333.0" fill="#55717B" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">0</text>
+<line x1="68" y1="327.0" x2="1048" y2="327.0" stroke="#55717B" stroke-width="1.5" stroke-dasharray="none" />
+<text x="55" y="272.0" fill="#55717B" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">5</text>
+<line x1="68" y1="266.0" x2="1048" y2="266.0" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="55" y="211.0" fill="#55717B" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">10</text>
+<line x1="68" y1="205.0" x2="1048" y2="205.0" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="55" y="150.0" fill="#55717B" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">15</text>
+<line x1="68" y1="144.0" x2="1048" y2="144.0" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="55" y="89.0" fill="#55717B" font-weight="600" font-size="19" text-anchor="end" letter-spacing="0">20</text>
+<line x1="68" y1="83.0" x2="1048" y2="83.0" stroke="#D7E4E2" stroke-width="1.5" stroke-dasharray="none" />
+<text x="192" y="360" fill="#132E3A" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="0">1 → 2번째 마을</text>
+<text x="192" y="391" fill="#132E3A" font-weight="800" font-size="23" text-anchor="middle" letter-spacing="0">평균  14:38</text>
+<rect x="100" y="153.96333333333334" width="46" height="173.03666666666666" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="123" y="143.96333333333334" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">14:11</text>
+<rect x="169" y="155.18333333333334" width="46" height="171.81666666666666" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="192" y="145.18333333333334" fill="#155F87" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">14:05</text>
+<rect x="238" y="136.47666666666666" width="46" height="190.52333333333334" rx="3" fill="#64589A" stroke="none" stroke-width="1.5"/>
+<text x="261" y="126.47666666666666" fill="#64589A" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">15:37∗</text>
+<text x="436" y="360" fill="#132E3A" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="0">2 → 3번째 마을</text>
+<text x="436" y="391" fill="#132E3A" font-weight="800" font-size="23" text-anchor="middle" letter-spacing="0">평균  16:24</text>
+<rect x="344" y="145.83" width="46" height="181.17" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="367" y="135.83" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">14:51</text>
+<rect x="413" y="108.62" width="46" height="218.38" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="436" y="98.62" fill="#155F87" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">17:54</text>
+<rect x="482" y="126.51333333333335" width="46" height="200.48666666666665" rx="3" fill="#64589A" stroke="none" stroke-width="1.5"/>
+<text x="505" y="116.51333333333335" fill="#64589A" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">16:26∗</text>
+<text x="680" y="360" fill="#132E3A" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="0">3 → 4번째 마을</text>
+<text x="680" y="391" fill="#132E3A" font-weight="800" font-size="23" text-anchor="middle" letter-spacing="0">평균  13:47</text>
+<rect x="588" y="159.45333333333335" width="46" height="167.54666666666665" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="611" y="149.45333333333335" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">13:44</text>
+<rect x="657" y="204.79666666666668" width="46" height="122.20333333333333" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="680" y="194.79666666666668" fill="#155F87" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">10:01</text>
+<rect x="726" y="112.48333333333332" width="46" height="214.51666666666668" rx="3" fill="#64589A" stroke="none" stroke-width="1.5"/>
+<text x="749" y="102.48333333333332" fill="#64589A" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">17:35</text>
+<text x="924" y="360" fill="#132E3A" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="0">4 → 5번째 마을</text>
+<text x="924" y="391" fill="#087E77" font-weight="800" font-size="23" text-anchor="middle" letter-spacing="0">평균  06:59</text>
+<rect x="832" y="228.79000000000002" width="46" height="98.21" rx="3" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="855" y="218.79000000000002" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">08:03</text>
+<rect x="901" y="240.38" width="46" height="86.61999999999999" rx="3" fill="#155F87" stroke="none" stroke-width="1.5"/>
+<text x="924" y="230.38" fill="#155F87" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">07:06</text>
+<rect x="970" y="256.24" width="46" height="70.75999999999999" rx="3" fill="#64589A" stroke="none" stroke-width="1.5"/>
+<text x="993" y="246.24" fill="#64589A" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">05:48</text>
+</svg>

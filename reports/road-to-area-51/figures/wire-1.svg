@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 702" width="1080" height="702" role="img" aria-labelledby="title desc"><title id="title">파티·직업·도보·주행 화면의 정보 우선순위</title><desc id="desc">파티·직업·도보·주행 화면의 정보 우선순위</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="702" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="22" y="40" fill="#132E3A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">01    로비 · 파티</text>
+<text x="527" y="40" fill="#55717B" font-weight="650" font-size="19" text-anchor="end" letter-spacing="0">Q166</text>
+<rect x="22" y="60" width="505" height="270" rx="7" fill="#FFF" stroke="#9BB2B8" stroke-width="2"/>
+<rect x="35" y="70" width="125" height="31" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="97.5" y="91.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">초대 · 타이머</text>
+<rect x="406" y="275" width="108" height="38" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="460.0" y="300.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">눈송이</text>
+<rect x="35" y="110" width="65" height="34" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="67.5" y="133.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">샵</text>
+<rect x="35" y="150" width="65" height="34" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="67.5" y="173.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">직업</text>
+<rect x="35" y="190" width="65" height="34" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="67.5" y="213.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">도감</text>
+<rect x="35" y="230" width="65" height="34" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="67.5" y="253.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">배지</text>
+<rect x="35" y="270" width="65" height="34" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="67.5" y="293.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">차고</text>
+<rect x="131" y="102" width="274" height="36" rx="4" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="268.0" y="126.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">일반    /    북극   2D 14H</text>
+<rect x="131" y="145" width="274" height="45" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="268.0" y="173.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">1        2        3        4</text>
+<rect x="131" y="198" width="274" height="42" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="268.0" y="225.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">공개   /   친구만</text>
+<rect x="155" y="249" width="226" height="43" rx="4" fill="#F9BA43" stroke="none" stroke-width="1.5"/>
+<text x="268.0" y="276.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">PLAY</text>
+<rect x="419" y="125" width="95" height="67" rx="4" fill="#FCEBDF" stroke="none" stroke-width="1.5"/>
+<text x="466.5" y="164.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">한정 딜</text>
+<text x="554" y="40" fill="#132E3A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">02    클래스</text>
+<text x="1059" y="40" fill="#55717B" font-weight="650" font-size="19" text-anchor="end" letter-spacing="0">Q4</text>
+<rect x="554" y="60" width="505" height="270" rx="7" fill="#FFF" stroke="#9BB2B8" stroke-width="2"/>
+<rect x="568" y="72" width="164" height="33" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="650.0" y="94.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">직업   ·   잔액</text>
+<rect x="568" y="113" width="79" height="59" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="607.5" y="148.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">기본</text>
+<rect x="651" y="113" width="79" height="59" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="690.5" y="148.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">75</text>
+<rect x="568" y="178" width="79" height="59" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="607.5" y="213.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">75</text>
+<rect x="651" y="178" width="79" height="59" rx="4" fill="#FCF1D5" stroke="none" stroke-width="1.5"/>
+<text x="690.5" y="213.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">175</text>
+<rect x="568" y="243" width="79" height="59" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="607.5" y="278.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">175</text>
+<rect x="651" y="243" width="79" height="59" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="690.5" y="278.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">250</text>
+<rect x="739" y="72" width="306" height="33" rx="4" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="892.0" y="94.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">SCAVENGER</text>
+<rect x="783" y="124" width="140" height="98" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="853.0" y="179.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">모형</text>
+<rect x="942" y="181" width="102" height="129" rx="4" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="993.0" y="251.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">특전 3개</text>
+<rect x="743" y="267" width="190" height="43" rx="4" fill="#FCF1D5" stroke="none" stroke-width="1.5"/>
+<text x="838.0" y="294.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">32 부족</text>
+<text x="22" y="382" fill="#132E3A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">03    도보 · 회수</text>
+<text x="527" y="382" fill="#55717B" font-weight="650" font-size="19" text-anchor="end" letter-spacing="0">Q42·43</text>
+<rect x="22" y="402" width="505" height="270" rx="7" fill="#FFF" stroke="#9BB2B8" stroke-width="2"/>
+<rect x="163" y="414" width="223" height="29" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="274.5" y="434.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">출발  ·····  트럭  ·····  끝</text>
+<rect x="410" y="484" width="102" height="82" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="461.0" y="531.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">키 도움</text>
+<rect x="161" y="500" width="228" height="42" rx="4" fill="#FCF1D5" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="527.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">F    합금   $80</text>
+<rect x="40" y="591" width="85" height="68" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="82.5" y="631.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">폐품 · $</text>
+<rect x="159" y="566" width="230" height="27" rx="4" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="274.0" y="585.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">체력 · 질주 후보</text>
+<rect x="152" y="599" width="245" height="25" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="274.5" y="617.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">가방   $12  |  $80</text>
+<rect x="174" y="630" width="202" height="32" rx="4" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="652.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">1       2       3    …</text>
+<rect x="413" y="627" width="96" height="35" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="461.0" y="650.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">탄약</text>
+<text x="554" y="382" fill="#132E3A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">04    터치 운전</text>
+<text x="1059" y="382" fill="#55717B" font-weight="650" font-size="19" text-anchor="end" letter-spacing="0">Z 02:30</text>
+<rect x="554" y="402" width="505" height="270" rx="7" fill="#FFF" stroke="#9BB2B8" stroke-width="2"/>
+<rect x="692" y="414" width="213" height="28" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="798.5" y="434.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">진행 · 목적지</text>
+<rect x="946" y="414" width="99" height="33" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="995.5" y="436.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">시점</text>
+<rect x="707" y="464" width="202" height="52" rx="4" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="808.0" y="496.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">전방 · 차로</text>
+<rect x="660" y="533" width="292" height="30" rx="4" fill="#FCF1D5" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="554.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">무전 · 출구 · FT</text>
+<rect x="567" y="602" width="102" height="54" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="618.0" y="635.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">←    →</text>
+<rect x="955" y="562" width="91" height="92" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="1000.5" y="614.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">↑↑  ↑  ↓</text>
+<rect x="923" y="467" width="120" height="39" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="983.0" y="492.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">경적</text>
+<rect x="736" y="588" width="139" height="35" rx="4" fill="#FCEBDF" stroke="none" stroke-width="1.5"/>
+<text x="805.5" y="611.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">STAND</text>
+<rect x="684" y="631" width="262" height="27" rx="4" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="815.0" y="650.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">연료     /     속력</text>
+</svg>

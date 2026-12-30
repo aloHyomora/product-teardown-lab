@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 681" width="1080" height="681" role="img" aria-labelledby="title desc"><title id="title">트럭을 위에서 내려다본 기능 배치와 자원 의존 관계</title><desc id="desc">관찰 장면에서 위치와 기능을 추린 구조도로 실제 모델, 스케일과 일치하지 않는다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="681" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<rect x="408" y="41" width="255" height="567" rx="38" fill="#BCCFCC" stroke="#132E3A" stroke-width="4"/>
+<rect x="395" y="112" width="29" height="78" rx="8" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<rect x="395" y="387" width="29" height="78" rx="8" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<rect x="395" y="478" width="29" height="78" rx="8" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<rect x="646" y="112" width="29" height="78" rx="8" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<rect x="646" y="387" width="29" height="78" rx="8" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<rect x="646" y="478" width="29" height="78" rx="8" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<rect x="418" y="37" width="232" height="23" rx="5" fill="#DE6031" stroke="none" stroke-width="1.5"/>
+<text x="534" y="26" fill="#425E68" font-weight="650" font-size="19" text-anchor="middle" letter-spacing="0">진행 방향  ↑</text>
+<rect x="420" y="78" width="231" height="136" rx="12" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<rect x="430" y="94" width="211" height="42" rx="6" fill="#ACD8D3" stroke="none" stroke-width="1.5"/>
+<text x="535" y="127" fill="#132E3A" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">운전석</text>
+<text x="535" y="179" fill="#FFF" font-weight="750" font-size="23" text-anchor="middle" letter-spacing="0">지붕 총좌</text>
+<rect x="424" y="226" width="222" height="348" rx="4" fill="#E9D7BC" stroke="#A98762" stroke-width="1.5"/>
+<line x1="426" y1="254" x2="644" y2="254" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="277" x2="644" y2="277" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="300" x2="644" y2="300" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="323" x2="644" y2="323" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="346" x2="644" y2="346" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="369" x2="644" y2="369" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="392" x2="644" y2="392" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="415" x2="644" y2="415" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="438" x2="644" y2="438" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="461" x2="644" y2="461" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="484" x2="644" y2="484" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="507" x2="644" y2="507" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="530" x2="644" y2="530" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<line x1="426" y1="553" x2="644" y2="553" stroke="#D0B692" stroke-width="2" stroke-dasharray="none" />
+<rect x="434" y="236" width="202" height="63" rx="7" fill="#F9BA43" stroke="none" stroke-width="1.5"/>
+<text x="535.0" y="274.5" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">탱크 · 화로</text>
+<circle cx="535" cy="373" r="52" fill="#132E3A" stroke="none" stroke-width="2"/>
+<text x="535" y="383" fill="#FFF" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">총좌</text>
+<rect x="438" y="440" width="194" height="59" rx="6" fill="#FFF" stroke="none" stroke-width="1.5"/>
+<text x="535" y="477" fill="#132E3A" font-weight="700" font-size="21" text-anchor="middle" letter-spacing="0">동료 · 화물</text>
+<rect x="438" y="507" width="194" height="55" rx="7" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="535.0" y="541.5" fill="#132E3A" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">작업대¹</text>
+<line x1="535" y1="608" x2="535" y2="627" stroke="#132E3A" stroke-width="7" stroke-dasharray="none" />
+<rect x="439" y="627" width="191" height="40" rx="6" fill="#425E68" stroke="none" stroke-width="1.5"/>
+<text x="535" y="655" fill="#FFF" font-weight="700" font-size="20" text-anchor="middle" letter-spacing="0">트레일러 연계</text>
+<line x1="351" y1="83" x2="405" y2="83" stroke="#B84123" stroke-width="2" stroke-dasharray="none" />
+<circle cx="405" cy="83" r="4" fill="#B84123" stroke="none" stroke-width="2"/>
+<text x="26" y="74" fill="#B84123" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">앞을 열거나 회수한다</text>
+<text x="26" y="106" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">전면 장갑 → 잔해 돌파</text>
+<text x="26" y="134" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">Steel Ram · Grinder</text>
+<line x1="351" y1="223" x2="405" y2="223" stroke="#087E77" stroke-width="2" stroke-dasharray="none" />
+<circle cx="405" cy="223" r="4" fill="#087E77" stroke="none" stroke-width="2"/>
+<text x="26" y="214" fill="#087E77" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">이동할 시간을 산다</text>
+<text x="26" y="246" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">기본 연료·예비통·급유</text>
+<text x="26" y="274" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">빈 탱크에서도 저속 이동</text>
+<line x1="351" y1="372" x2="405" y2="372" stroke="#155F87" stroke-width="2" stroke-dasharray="none" />
+<circle cx="405" cy="372" r="4" fill="#155F87" stroke="none" stroke-width="2"/>
+<text x="26" y="363" fill="#155F87" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">적재함을 방어한다</text>
+<text x="26" y="395" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">사수·탄약·시야 필요</text>
+<text x="26" y="423" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">오르기 방해·피해 경감</text>
+<line x1="351" y1="531" x2="405" y2="531" stroke="#64589A" stroke-width="2" stroke-dasharray="none" />
+<circle cx="405" cy="531" r="4" fill="#64589A" stroke="none" stroke-width="2"/>
+<text x="26" y="522" fill="#64589A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">부품을 조합한다</text>
+<text x="26" y="554" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">폐품 20 → 총좌 / 전면 장갑</text>
+<text x="26" y="582" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">장소와 선행 부품이 잠금 조건</text>
+<line x1="706" y1="114" x2="666" y2="114" stroke="#087E77" stroke-width="2" stroke-dasharray="none" />
+<circle cx="666" cy="114" r="4" fill="#087E77" stroke="none" stroke-width="2"/>
+<text x="725" y="105" fill="#087E77" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">길을 고른다</text>
+<text x="725" y="137" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">속도·차선·조명·경적</text>
+<text x="725" y="165" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">나간 동안 운전석이 빈다</text>
+<line x1="706" y1="262" x2="666" y2="262" stroke="#B84123" stroke-width="2" stroke-dasharray="none" />
+<circle cx="666" cy="262" r="4" fill="#B84123" stroke="none" stroke-width="2"/>
+<text x="725" y="253" fill="#B84123" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">연료와 돈을 맞바꾼다</text>
+<text x="725" y="285" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">사체 $12 한 구 → 0%에서 33%</text>
+<text x="725" y="313" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">뒤에 팔 기회를 포기한다</text>
+<line x1="706" y1="411" x2="666" y2="411" stroke="#155F87" stroke-width="2" stroke-dasharray="none" />
+<circle cx="666" cy="411" r="4" fill="#155F87" stroke="none" stroke-width="2"/>
+<text x="725" y="402" fill="#155F87" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">총좌와 짐칸이 겹친다</text>
+<text x="725" y="434" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">사수·동료·물건·적이 한곳에</text>
+<text x="725" y="462" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">높은 적재물은 시야와 경쟁</text>
+<line x1="706" y1="564" x2="666" y2="564" stroke="#64589A" stroke-width="2" stroke-dasharray="none" />
+<circle cx="666" cy="564" r="4" fill="#64589A" stroke="none" stroke-width="2"/>
+<text x="725" y="555" fill="#64589A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">뒤를 넓힌다</text>
+<text x="725" y="587" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">Tow Trailer 40</text>
+<text x="725" y="615" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">Trailer Gun은 후방 담당</text>
+<text x="24" y="654" fill="#55717B" font-weight="600" font-size="18" text-anchor="start" letter-spacing="0">¹ 기능을 나눠 그린 모식도</text>
+</svg>

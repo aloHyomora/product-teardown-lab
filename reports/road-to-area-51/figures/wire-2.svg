@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 702" width="1080" height="702" role="img" aria-labelledby="title desc"><title id="title">거래·작업대·다운·성공 정산의 정보 우선순위</title><desc id="desc">거래·작업대·다운·성공 정산의 정보 우선순위</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="702" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="22" y="40" fill="#132E3A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">05    거래</text>
+<text x="527" y="40" fill="#55717B" font-weight="650" font-size="19" text-anchor="end" letter-spacing="0">Z 10:29</text>
+<rect x="22" y="60" width="505" height="270" rx="7" fill="#FFF" stroke="#9BB2B8" stroke-width="2"/>
+<rect x="36" y="71" width="477" height="38" rx="4" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="274.5" y="96.0" fill="#FFF" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">TRADING POST                  $342     ×</text>
+<rect x="37" y="125" width="69" height="62" rx="4" fill="#FCF1D5" stroke="none" stroke-width="1.5"/>
+<text x="71.5" y="162.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">$90</text>
+<rect x="113" y="125" width="69" height="62" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="147.5" y="162.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">$90</text>
+<rect x="189" y="125" width="69" height="62" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="223.5" y="162.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">·</text>
+<rect x="37" y="192" width="69" height="62" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="71.5" y="229.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">·</text>
+<rect x="113" y="192" width="69" height="62" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="147.5" y="229.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">·</text>
+<rect x="189" y="192" width="69" height="62" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="223.5" y="229.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">·</text>
+<rect x="278" y="125" width="234" height="90" rx="4" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="395.0" y="176.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">PIANO   ·   RARE</text>
+<rect x="278" y="227" width="234" height="42" rx="4" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="395.0" y="254.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">SELL     $90</text>
+<rect x="278" y="276" width="234" height="41" rx="4" fill="#F9BA43" stroke="none" stroke-width="1.5"/>
+<text x="395.0" y="302.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">SELL ALL     $180</text>
+<rect x="37" y="278" width="218" height="37" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="146.0" y="302.5" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">보유품 목록</text>
+<text x="554" y="40" fill="#132E3A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">06    작업대</text>
+<text x="1059" y="40" fill="#55717B" font-weight="650" font-size="19" text-anchor="end" letter-spacing="0">Q108·124</text>
+<rect x="554" y="60" width="505" height="270" rx="7" fill="#FFF" stroke="#9BB2B8" stroke-width="2"/>
+<rect x="568" y="71" width="477" height="38" rx="4" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<text x="806.5" y="96.0" fill="#FFF" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">WORKBENCH              폐품 0     ×</text>
+<rect x="569" y="118" width="162" height="36" rx="4" fill="#FCF1D5" stroke="none" stroke-width="1.5"/>
+<text x="650.0" y="142.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">총좌 20</text>
+<rect x="569" y="158" width="162" height="36" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="650.0" y="182.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">전면 20</text>
+<rect x="569" y="198" width="162" height="36" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="650.0" y="222.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">드럼 25</text>
+<rect x="569" y="238" width="162" height="36" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="650.0" y="262.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">선행 필요</text>
+<rect x="569" y="278" width="162" height="36" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="650.0" y="302.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">마을 잠금</text>
+<rect x="743" y="119" width="304" height="110" rx="4" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="895.0" y="180.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">차량과 설치 위치</text>
+<rect x="743" y="241" width="186" height="72" rx="4" fill="#EDF4F3" stroke="none" stroke-width="1.5"/>
+<text x="836.0" y="283.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">효과 · 조건</text>
+<rect x="939" y="241" width="108" height="72" rx="4" fill="#FCEBDF" stroke="none" stroke-width="1.5"/>
+<text x="993.0" y="283.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">20 부족</text>
+<text x="22" y="382" fill="#132E3A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">07    다운 · 구조 중</text>
+<text x="527" y="382" fill="#55717B" font-weight="650" font-size="19" text-anchor="end" letter-spacing="0">K 31:15</text>
+<rect x="22" y="402" width="505" height="270" rx="7" fill="#FFF" stroke="#9BB2B8" stroke-width="2"/>
+<rect x="34" y="414" width="480" height="245" rx="4" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<rect x="167" y="432" width="215" height="38" rx="4" fill="#425E68" stroke="none" stroke-width="1.5"/>
+<text x="274.5" y="457.0" fill="#FFF" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">동료 관전</text>
+<rect x="148" y="484" width="253" height="49" rx="4" fill="#FCEBDF" stroke="none" stroke-width="1.5"/>
+<text x="274.5" y="514.5" fill="#B84123" font-weight="700" font-size="24" text-anchor="middle" letter-spacing="0">DOWN    0:09</text>
+<rect x="136" y="548" width="277" height="40" rx="4" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="274.5" y="574.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">EARL 구조 진행 중</text>
+<rect x="179" y="600" width="191" height="35" rx="4" fill="#D7E4E2" stroke="none" stroke-width="1.5"/>
+<text x="274.5" y="623.5" fill="#425E68" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">부활   R$45</text>
+<text x="554" y="382" fill="#132E3A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">08    성공 · 귀환</text>
+<text x="1059" y="382" fill="#55717B" font-weight="650" font-size="19" text-anchor="end" letter-spacing="0">K 75:25</text>
+<rect x="554" y="402" width="505" height="270" rx="7" fill="#FFF" stroke="#9BB2B8" stroke-width="2"/>
+<rect x="566" y="414" width="480" height="245" rx="4" fill="#132E3A" stroke="none" stroke-width="1.5"/>
+<rect x="687" y="428" width="239" height="38" rx="4" fill="#425E68" stroke="none" stroke-width="1.5"/>
+<text x="806.5" y="453.0" fill="#FFF" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">OVERSEER</text>
+<rect x="749" y="474" width="115" height="42" rx="4" fill="#F9BA43" stroke="none" stroke-width="1.5"/>
+<text x="806.5" y="501.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">+223</text>
+<rect x="608" y="524" width="396" height="32" rx="4" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="546.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">Earl  ✓    Vance  ✓    Dusty  ✓    Pike  ✓</text>
+<rect x="591" y="566" width="432" height="32" rx="4" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="588.0" fill="#132E3A" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">75 MIN       51.0 MI       +2,173 XP</text>
+<rect x="656" y="607" width="300" height="40" rx="4" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="633.0" fill="#FFF" font-weight="700" font-size="18" text-anchor="middle" letter-spacing="0">BACK TO LOBBY    0:39</text>
+</svg>

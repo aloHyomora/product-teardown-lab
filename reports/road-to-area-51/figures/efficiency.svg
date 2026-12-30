@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 445" width="1080" height="445" role="img" aria-labelledby="title desc"><title id="title">경험 효율 상위 세 개와 하위 세 개, 한 항목씩 1점 변동 범위</title><desc id="desc">목적지와 거리의 최소값은 연료 체계의 최대값보다 높다. 두 최하위 외형과 선물은 구간이 겹친다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="445" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="28" y="39" fill="#132E3A" font-weight="780" font-size="24" text-anchor="start" letter-spacing="0">경험 기여 ÷ 구현 부담</text>
+<line x1="554" y1="31" x2="611" y2="31" stroke="#678088" stroke-width="4" stroke-dasharray="none" />
+<circle cx="582" cy="31" r="8" fill="#087E77" stroke="none" stroke-width="2"/>
+<text x="624" y="38" fill="#425E68" font-weight="600" font-size="20" text-anchor="start" letter-spacing="0">기본값과 한 번에 한 항목씩 ±1점 변동</text>
+<line x1="260" y1="90" x2="260" y2="419" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="260" y="80" fill="#55717B" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="412" y1="90" x2="412" y2="419" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="412" y="80" fill="#55717B" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="564" y1="90" x2="564" y2="419" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="564" y="80" fill="#55717B" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">2</text>
+<line x1="716" y1="90" x2="716" y2="419" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="716" y="80" fill="#55717B" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">3</text>
+<line x1="868" y1="90" x2="868" y2="419" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="868" y="80" fill="#55717B" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">4</text>
+<text x="25" y="128" fill="#087E77" font-weight="700" font-size="19" text-anchor="start" letter-spacing="0">01</text>
+<text x="68" y="129" fill="#132E3A" font-weight="680" font-size="20" text-anchor="start" letter-spacing="0">목적지와 거리</text>
+<line x1="669.93944" y1="122" x2="904.1912" y2="122" stroke="#63808B" stroke-width="4" stroke-dasharray="none" />
+<line x1="669.93944" y1="113" x2="669.93944" y2="131" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<line x1="904.1912" y1="113" x2="904.1912" y2="131" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<circle cx="761.0376" cy="122" r="8.5" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="1045" y="128" fill="#087E77" font-weight="760" font-size="22" text-anchor="end" letter-spacing="0">3.296</text>
+<text x="25" y="181" fill="#087E77" font-weight="700" font-size="19" text-anchor="start" letter-spacing="0">05</text>
+<text x="68" y="182" fill="#132E3A" font-weight="680" font-size="20" text-anchor="start" letter-spacing="0">연료와 대체 투입</text>
+<line x1="547.83024" y1="175" x2="646.51472" y2="175" stroke="#63808B" stroke-width="4" stroke-dasharray="none" />
+<line x1="547.83024" y1="166" x2="547.83024" y2="184" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<line x1="646.51472" y1="166" x2="646.51472" y2="184" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<circle cx="589.9509599999999" cy="175" r="8.5" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="1045" y="181" fill="#087E77" font-weight="760" font-size="22" text-anchor="end" letter-spacing="0">2.171</text>
+<text x="25" y="234" fill="#087E77" font-weight="700" font-size="19" text-anchor="start" letter-spacing="0">17</text>
+<text x="68" y="235" fill="#132E3A" font-weight="680" font-size="20" text-anchor="start" letter-spacing="0">무전·출구 예고</text>
+<line x1="477.86616000000004" y1="228" x2="532.33384" y2="228" stroke="#63808B" stroke-width="4" stroke-dasharray="none" />
+<line x1="477.86616000000004" y1="219" x2="477.86616000000004" y2="237" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<line x1="532.33384" y1="219" x2="532.33384" y2="237" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<circle cx="502.07367999999997" cy="228" r="8.5" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="1045" y="234" fill="#087E77" font-weight="760" font-size="22" text-anchor="end" letter-spacing="0">1.593</text>
+<line x1="26" y1="248" x2="1050" y2="248" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="25" y="300" fill="#B84123" font-weight="700" font-size="19" text-anchor="start" letter-spacing="0">35</text>
+<text x="68" y="301" fill="#132E3A" font-weight="680" font-size="20" text-anchor="start" letter-spacing="0">한정 재고·시간 간판</text>
+<line x1="345.67328" y1="294" x2="370.54504" y2="294" stroke="#63808B" stroke-width="4" stroke-dasharray="none" />
+<line x1="345.67328" y1="285" x2="345.67328" y2="303" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<line x1="370.54504" y1="285" x2="370.54504" y2="303" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<circle cx="358.10839999999996" cy="294" r="8.5" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="1045" y="300" fill="#B84123" font-weight="760" font-size="22" text-anchor="end" letter-spacing="0">0.645</text>
+<text x="25" y="353" fill="#B84123" font-weight="700" font-size="19" text-anchor="start" letter-spacing="0">33</text>
+<text x="68" y="354" fill="#132E3A" font-weight="680" font-size="20" text-anchor="start" letter-spacing="0">동료 선물 결제</text>
+<line x1="331.1284" y1="347" x2="348.66616" y2="347" stroke="#63808B" stroke-width="4" stroke-dasharray="none" />
+<line x1="331.1284" y1="338" x2="331.1284" y2="356" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<line x1="348.66616" y1="338" x2="348.66616" y2="356" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<circle cx="339.89728" cy="347" r="8.5" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="1045" y="353" fill="#B84123" font-weight="760" font-size="22" text-anchor="end" letter-spacing="0">0.526</text>
+<text x="25" y="406" fill="#B84123" font-weight="700" font-size="19" text-anchor="start" letter-spacing="0">32</text>
+<text x="68" y="407" fill="#132E3A" font-weight="680" font-size="20" text-anchor="start" letter-spacing="0">동형 차체 외형 확장</text>
+<line x1="326.2568" y1="400" x2="343.79456" y2="400" stroke="#63808B" stroke-width="4" stroke-dasharray="none" />
+<line x1="326.2568" y1="391" x2="326.2568" y2="409" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<line x1="343.79456" y1="391" x2="343.79456" y2="409" stroke="#63808B" stroke-width="2.5" stroke-dasharray="none" />
+<circle cx="335.02567999999997" cy="400" r="8.5" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="1045" y="406" fill="#B84123" font-weight="760" font-size="22" text-anchor="end" letter-spacing="0">0.494</text>
+</svg>

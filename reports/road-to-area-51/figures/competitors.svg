@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 366" width="1080" height="366" role="img" aria-labelledby="title desc"><title id="title">네 작품의 최근 7일과 24시간 최고 동접, 조사 시점 동접</title><desc id="desc">같은 시점 1만명 근처 이상인 네 게임을 0부터 그렸다. 24시간 최고와 7일 최고는 외부 집계다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="366" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="32" y="42" fill="#132E3A" font-weight="800" font-size="23" text-anchor="start" letter-spacing="0">동시접속자  /  명</text>
+<rect x="403" y="25" width="37" height="17" rx="3" fill="#C9DAD9" stroke="none" stroke-width="1.5"/>
+<text x="450" y="41" fill="#132E3A" font-weight="650" font-size="21" text-anchor="start" letter-spacing="0">7일 최고</text>
+<rect x="617" y="25" width="37" height="17" rx="3" fill="#538298" stroke="none" stroke-width="1.5"/>
+<text x="664" y="41" fill="#132E3A" font-weight="650" font-size="21" text-anchor="start" letter-spacing="0">24시간 최고</text>
+<circle cx="875" cy="34" r="10" fill="#087E77" stroke="none" stroke-width="2"/>
+<text x="903" y="41" fill="#132E3A" font-weight="650" font-size="21" text-anchor="start" letter-spacing="0">조사 시점</text>
+<line x1="238" y1="92" x2="238" y2="335" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="238" y="82" fill="#55717B" font-weight="550" font-size="18" text-anchor="middle" letter-spacing="0">0</text>
+<line x1="436" y1="92" x2="436" y2="335" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="436" y="82" fill="#55717B" font-weight="550" font-size="18" text-anchor="middle" letter-spacing="0">3만</text>
+<line x1="634" y1="92" x2="634" y2="335" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="634" y="82" fill="#55717B" font-weight="550" font-size="18" text-anchor="middle" letter-spacing="0">6만</text>
+<line x1="832" y1="92" x2="832" y2="335" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="832" y="82" fill="#55717B" font-weight="550" font-size="18" text-anchor="middle" letter-spacing="0">9만</text>
+<line x1="1030" y1="92" x2="1030" y2="335" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="1030" y="82" fill="#55717B" font-weight="550" font-size="18" text-anchor="middle" letter-spacing="0">12만</text>
+<text x="32" y="128" fill="#132E3A" font-weight="730" font-size="22" text-anchor="start" letter-spacing="0">Road to Area 51</text>
+<rect x="238" y="109" width="741.3384" height="24" rx="2" fill="#C9DAD9" stroke="none" stroke-width="1.5"/>
+<rect x="238" y="109" width="397.089" height="24" rx="2" fill="#538298" stroke="none" stroke-width="1.5"/>
+<circle cx="508.5472" cy="121" r="11" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="992.3384" y="128" fill="#132E3A" font-weight="680" font-size="19" text-anchor="start" letter-spacing="0">112,324</text>
+<text x="32" y="190" fill="#132E3A" font-weight="730" font-size="22" text-anchor="start" letter-spacing="0">Dead Rails</text>
+<rect x="238" y="171" width="296.1024" height="24" rx="2" fill="#C9DAD9" stroke="none" stroke-width="1.5"/>
+<rect x="238" y="171" width="251.9682" height="24" rx="2" fill="#538298" stroke="none" stroke-width="1.5"/>
+<circle cx="389.19939999999997" cy="183" r="11" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="547.1024" y="190" fill="#132E3A" font-weight="680" font-size="19" text-anchor="start" letter-spacing="0">44,864</text>
+<text x="32" y="252" fill="#132E3A" font-weight="730" font-size="22" text-anchor="start" letter-spacing="0">Cross Country</text>
+<rect x="238" y="233" width="198.9438" height="24" rx="2" fill="#C9DAD9" stroke="none" stroke-width="1.5"/>
+<rect x="238" y="233" width="141.7218" height="24" rx="2" fill="#538298" stroke="none" stroke-width="1.5"/>
+<circle cx="333.5152" cy="245" r="11" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="449.9438" y="252" fill="#132E3A" font-weight="680" font-size="19" text-anchor="start" letter-spacing="0">30,143</text>
+<text x="32" y="314" fill="#132E3A" font-weight="730" font-size="22" text-anchor="start" letter-spacing="0">a dusty trip</text>
+<rect x="238" y="295" width="108.24" height="24" rx="2" fill="#C9DAD9" stroke="none" stroke-width="1.5"/>
+<rect x="238" y="295" width="100.4784" height="24" rx="2" fill="#538298" stroke="none" stroke-width="1.5"/>
+<circle cx="297.07" cy="307" r="11" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="359.24" y="314" fill="#132E3A" font-weight="680" font-size="19" text-anchor="start" letter-spacing="0">16,400</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 401" width="1080" height="401" role="img" aria-labelledby="title desc"><title id="title">소총탄 일곱 묶음의 실지출 가격과 잔액 변화</title><desc id="desc">소총탄 일곱 묶음의 실지출 가격과 잔액 변화</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="401" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="25" y="45" fill="#132E3A" font-weight="800" font-size="24" text-anchor="start" letter-spacing="0">한 매장에서 산 소총탄 일곱 묶음의 가격</text>
+<text x="1048" y="45" fill="#425E68" font-weight="650" font-size="20" text-anchor="end" letter-spacing="0">Z 26:09~26:11  /  $</text>
+<text x="25" y="119" fill="#425E68" font-weight="650" font-size="20" text-anchor="start" letter-spacing="0">가격</text>
+<line x1="137" y1="276.0" x2="1029" y2="276.0" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="110" y="282.0" fill="#55717B" font-weight="500" font-size="19" text-anchor="end" letter-spacing="0">0</text>
+<line x1="137" y1="190.25" x2="1029" y2="190.25" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="110" y="196.25" fill="#55717B" font-weight="500" font-size="19" text-anchor="end" letter-spacing="0">35</text>
+<line x1="137" y1="104.5" x2="1029" y2="104.5" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="110" y="110.5" fill="#55717B" font-weight="500" font-size="19" text-anchor="end" letter-spacing="0">70</text>
+<rect x="160" y="146.14999999999998" width="76" height="129.85000000000002" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="198" y="136.14999999999998" fill="#132E3A" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">$53</text>
+<text x="198" y="307" fill="#087E77" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">+30</text>
+<text x="198" y="346" fill="#425E68" font-weight="600" font-size="21" text-anchor="middle" letter-spacing="0">$506</text>
+<rect x="286" y="138.79999999999998" width="76" height="137.20000000000002" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="324" y="128.79999999999998" fill="#132E3A" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">$56</text>
+<text x="324" y="307" fill="#087E77" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">+30</text>
+<text x="324" y="346" fill="#425E68" font-weight="600" font-size="21" text-anchor="middle" letter-spacing="0">$450</text>
+<rect x="412" y="133.89999999999998" width="76" height="142.10000000000002" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="450" y="123.89999999999998" fill="#132E3A" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">$58</text>
+<text x="450" y="307" fill="#087E77" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">+30</text>
+<text x="450" y="346" fill="#425E68" font-weight="600" font-size="21" text-anchor="middle" letter-spacing="0">$392</text>
+<rect x="538" y="126.54999999999998" width="76" height="149.45000000000002" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="576" y="116.54999999999998" fill="#132E3A" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">$61</text>
+<text x="576" y="307" fill="#087E77" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">+30</text>
+<text x="576" y="346" fill="#425E68" font-weight="600" font-size="21" text-anchor="middle" letter-spacing="0">$331</text>
+<rect x="664" y="119.19999999999999" width="76" height="156.8" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="702" y="109.19999999999999" fill="#132E3A" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">$64</text>
+<text x="702" y="307" fill="#087E77" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">+30</text>
+<text x="702" y="346" fill="#425E68" font-weight="600" font-size="21" text-anchor="middle" letter-spacing="0">$267</text>
+<rect x="790" y="114.29999999999998" width="76" height="161.70000000000002" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="828" y="104.29999999999998" fill="#132E3A" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">$66</text>
+<text x="828" y="307" fill="#087E77" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">+30</text>
+<text x="828" y="346" fill="#425E68" font-weight="600" font-size="21" text-anchor="middle" letter-spacing="0">$201</text>
+<rect x="916" y="106.94999999999999" width="76" height="169.05" rx="2" fill="#DE6031" stroke="none" stroke-width="1.5"/>
+<text x="954" y="96.94999999999999" fill="#132E3A" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">$69</text>
+<text x="954" y="307" fill="#B84123" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">+20</text>
+<text x="954" y="346" fill="#425E68" font-weight="600" font-size="21" text-anchor="middle" letter-spacing="0">$132</text>
+<text x="25" y="307" fill="#425E68" font-weight="650" font-size="19" text-anchor="start" letter-spacing="0">탄수 증가</text>
+<text x="25" y="346" fill="#425E68" font-weight="650" font-size="19" text-anchor="start" letter-spacing="0">산술 잔액</text>
+</svg>

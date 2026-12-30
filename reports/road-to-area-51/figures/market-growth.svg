@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 351" width="1080" height="351" role="img" aria-labelledby="title desc"><title id="title">완전한 하루의 방문 순증과 누적 방문 이정표</title><desc id="desc">완전한 하루의 방문 순증과 누적 방문 이정표</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="351" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="28" y="46" fill="#132E3A" font-weight="750" font-size="26" text-anchor="start" letter-spacing="0">하루 방문 순증</text>
+<text x="1045" y="46" fill="#425E68" font-weight="500" font-size="20" text-anchor="end" letter-spacing="0">12월 8~29일 · UTC 자정 간 차이</text>
+<line x1="114" y1="285" x2="1046" y2="285" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="102" y="291" fill="#55717B" font-weight="500" font-size="19" text-anchor="end" letter-spacing="0">0</text>
+<line x1="114" y1="220" x2="1046" y2="220" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="102" y="226" fill="#55717B" font-weight="500" font-size="19" text-anchor="end" letter-spacing="0">500만</text>
+<line x1="114" y1="155" x2="1046" y2="155" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="102" y="161" fill="#55717B" font-weight="500" font-size="19" text-anchor="end" letter-spacing="0">1,000만</text>
+<line x1="114" y1="90" x2="1046" y2="90" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="102" y="96" fill="#55717B" font-weight="500" font-size="19" text-anchor="end" letter-spacing="0">1,500만</text>
+<rect x="122" y="230.17645199999998" width="30" height="54.823548" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="137" y="220.17645199999998" fill="#087E77" font-weight="800" font-size="19" text-anchor="middle" letter-spacing="0">422만</text>
+<text x="137" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">8</text>
+<rect x="164" y="223.892083" width="30" height="61.107917" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="179" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">9</text>
+<rect x="206" y="207.889161" width="30" height="77.110839" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="221" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">10</text>
+<rect x="248" y="189.784412" width="30" height="95.215588" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="263" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="290" y="126.776636" width="30" height="158.223364" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="305" y="116.776636" fill="#087E77" font-weight="800" font-size="19" text-anchor="middle" letter-spacing="0">1,217만</text>
+<text x="305" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">12</text>
+<rect x="332" y="120.371614" width="30" height="164.628386" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="347" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">13</text>
+<rect x="374" y="169.651117" width="30" height="115.34888300000001" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="389" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">14</text>
+<rect x="416" y="170.762019" width="30" height="114.237981" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="431" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="458" y="170.180204" width="30" height="114.81979600000001" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="473" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">16</text>
+<rect x="500" y="167.976496" width="30" height="117.023504" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="515" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">17</text>
+<rect x="542" y="149.158203" width="30" height="135.841797" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="557" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">18</text>
+<rect x="584" y="107.45184999999998" width="30" height="177.54815000000002" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="599" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">19</text>
+<rect x="626" y="98.04905400000001" width="30" height="186.950946" rx="2" fill="#DE6031" stroke="none" stroke-width="1.5"/>
+<text x="641" y="88.04905400000001" fill="#B84123" font-weight="800" font-size="19" text-anchor="middle" letter-spacing="0">1,438만</text>
+<text x="641" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">20</text>
+<rect x="668" y="124.05795899999998" width="30" height="160.94204100000002" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="683" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">21</text>
+<rect x="710" y="138.027252" width="30" height="146.972748" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="725" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">22</text>
+<rect x="752" y="142.921999" width="30" height="142.078001" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="767" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">23</text>
+<rect x="794" y="160.230953" width="30" height="124.769047" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="809" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">24</text>
+<rect x="836" y="167.84303799999998" width="30" height="117.15696200000001" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="851" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">25</text>
+<rect x="878" y="163.558901" width="30" height="121.44109900000001" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="893" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">26</text>
+<rect x="920" y="179.47927299999998" width="30" height="105.52072700000001" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="935" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">27</text>
+<rect x="962" y="195.701817" width="30" height="89.298183" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="977" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">28</text>
+<rect x="1004" y="207.171301" width="30" height="77.828699" rx="2" fill="#087E77" stroke="none" stroke-width="1.5"/>
+<text x="1019" y="197.171301" fill="#087E77" font-weight="800" font-size="19" text-anchor="middle" letter-spacing="0">599만</text>
+<text x="1019" y="316" fill="#425E68" font-weight="600" font-size="18" text-anchor="middle" letter-spacing="0">29</text>
+</svg>

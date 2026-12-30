@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 348" width="1080" height="348" role="img" aria-labelledby="title desc"><title id="title">모텔 체력 표시 길이 · 전투와 대기</title><desc id="desc">막대가 다 찬 시점의 길이를 100으로 설정한 표시 비율. 기울기는 내부 단위 회복률이 아니다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="348" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="30" y="39" fill="#132E3A" font-weight="800" font-size="22" text-anchor="start" letter-spacing="0">왼쪽 체력 막대 길이  /  %</text>
+<text x="1044" y="39" fill="#425E68" font-weight="600" font-size="20" text-anchor="end" letter-spacing="0">Q131의 388px = 100%   ·   가로축 초</text>
+<line x1="73" y1="286.0" x2="1040" y2="286.0" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="56" y="293.0" fill="#425E68" font-weight="600" font-size="18" text-anchor="end" letter-spacing="0">0</text>
+<line x1="73" y1="236.5" x2="1040" y2="236.5" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="56" y="243.5" fill="#425E68" font-weight="600" font-size="18" text-anchor="end" letter-spacing="0">25</text>
+<line x1="73" y1="187.0" x2="1040" y2="187.0" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="56" y="194.0" fill="#425E68" font-weight="600" font-size="18" text-anchor="end" letter-spacing="0">50</text>
+<line x1="73" y1="137.5" x2="1040" y2="137.5" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="56" y="144.5" fill="#425E68" font-weight="600" font-size="18" text-anchor="end" letter-spacing="0">75</text>
+<line x1="73" y1="88.0" x2="1040" y2="88.0" stroke="#D7E4E2" stroke-width="1.4" stroke-dasharray="none" />
+<text x="56" y="95.0" fill="#425E68" font-weight="600" font-size="18" text-anchor="end" letter-spacing="0">100</text>
+<rect x="262.8400000000005" y="87" width="451.62000000000023" height="198" rx="0" fill="#D9EFE7" stroke="none" stroke-width="1.5"/>
+<text x="488.6500000000006" y="124" fill="#087E77" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">별도 입력 없이 77.2초</text>
+<text x="488.6500000000006" y="155" fill="#132E3A" font-weight="800" font-size="22" text-anchor="middle" letter-spacing="0">47 → 132px</text>
+<path d="M85.00,88.00 L185.62,88.00 L232.42,265.01 L262.84,262.04 L714.46,218.68 L758.34,214.52 L873.00,203.83 L957.82,195.12 L994.67,255.31" fill="none" stroke="#425E68" stroke-width="3" stroke-dasharray="6 6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="85.0" cy="88.0" r="7" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<text x="85.0" y="320" fill="#425E68" font-weight="650" font-size="19" text-anchor="middle" letter-spacing="0">Q131</text>
+<text x="85.0" y="71.0" fill="#132E3A" font-weight="720" font-size="20" text-anchor="middle" letter-spacing="0">100</text>
+<circle cx="185.62000000000026" cy="88.0" r="7" fill="#087E77" stroke="#FFF" stroke-width="2"/>
+<circle cx="232.42000000000024" cy="265.012" r="7" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<circle cx="262.8400000000005" cy="262.04200000000003" r="7" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="262.8400000000005" y="320" fill="#425E68" font-weight="650" font-size="19" text-anchor="middle" letter-spacing="0">Q135</text>
+<text x="262.8400000000005" y="245.04200000000003" fill="#132E3A" font-weight="720" font-size="20" text-anchor="middle" letter-spacing="0">12.1</text>
+<circle cx="714.4600000000007" cy="218.68" r="7" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="714.4600000000007" y="320" fill="#425E68" font-weight="650" font-size="19" text-anchor="middle" letter-spacing="0">Q136</text>
+<text x="714.4600000000007" y="201.68" fill="#132E3A" font-weight="720" font-size="20" text-anchor="middle" letter-spacing="0">34</text>
+<circle cx="758.3350000000007" cy="214.522" r="7" fill="#F9BA43" stroke="#FFF" stroke-width="2"/>
+<circle cx="872.9950000000002" cy="203.82999999999998" r="7" fill="#F9BA43" stroke="#FFF" stroke-width="2"/>
+<circle cx="957.8200000000002" cy="195.118" r="7" fill="#F9BA43" stroke="#FFF" stroke-width="2"/>
+<text x="944.8200000000002" y="320" fill="#425E68" font-weight="650" font-size="19" text-anchor="middle" letter-spacing="0">Q141</text>
+<text x="957.8200000000002" y="178.118" fill="#132E3A" font-weight="720" font-size="20" text-anchor="middle" letter-spacing="0">45.9</text>
+<circle cx="994.675" cy="255.31" r="7" fill="#B84123" stroke="#FFF" stroke-width="2"/>
+<text x="1007.675" y="320" fill="#425E68" font-weight="650" font-size="19" text-anchor="middle" letter-spacing="0">Q142</text>
+<text x="994.675" y="238.31" fill="#132E3A" font-weight="720" font-size="20" text-anchor="middle" letter-spacing="0">15.5</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 575" width="1080" height="575" role="img" aria-labelledby="title desc"><title id="title">거래·차량·계정의 세 장부와 유료 진입점</title><desc id="desc">거래·차량·계정의 세 장부와 유료 진입점</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="575" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="24" y="56" fill="#087E77" font-weight="800" font-size="24" text-anchor="start" letter-spacing="0">현금  $</text>
+<text x="24" y="86" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">판 안의 개인 소비</text>
+<rect x="192" y="24" width="195" height="82" rx="7" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="289.5" y="61.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">전리품</text>
+<text x="289.5" y="89.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">사체·귀중품</text>
+<path d="M388.00,65.00 L407.00,65.00" fill="none" stroke="#087E77" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400.35,60.55 L407.00,65.00 L400.35,69.45" fill="none" stroke="#087E77" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="412" y="24" width="195" height="82" rx="7" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="509.5" y="61.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">매입처</text>
+<text x="509.5" y="89.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">일괄 / 낱개 판매</text>
+<path d="M608.00,65.00 L627.00,65.00" fill="none" stroke="#087E77" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620.35,60.55 L627.00,65.00 L620.35,69.45" fill="none" stroke="#087E77" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="24" width="195" height="82" rx="7" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="729.5" y="61.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">총포상·일반점</text>
+<text x="729.5" y="89.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">총기·탄·가방</text>
+<path d="M828.00,65.00 L847.00,65.00" fill="none" stroke="#087E77" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M840.35,60.55 L847.00,65.00 L840.35,69.45" fill="none" stroke="#087E77" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="852" y="24" width="195" height="82" rx="7" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="949.5" y="61.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">다음 정차</text>
+<text x="949.5" y="89.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">생존·회수량</text>
+<line x1="24" y1="129" x2="1056" y2="129" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="24" y="184" fill="#155F87" font-weight="800" font-size="24" text-anchor="start" letter-spacing="0">폐품</text>
+<text x="24" y="214" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">차량에 투자</text>
+<rect x="192" y="152" width="195" height="82" rx="7" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="289.5" y="189.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">현장 회수</text>
+<text x="289.5" y="217.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">잔해·추락지</text>
+<path d="M388.00,193.00 L407.00,193.00" fill="none" stroke="#155F87" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400.35,188.55 L407.00,193.00 L400.35,197.45" fill="none" stroke="#155F87" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="412" y="152" width="195" height="82" rx="7" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="509.5" y="189.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">작업대</text>
+<text x="509.5" y="217.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">제작 조건 확인</text>
+<path d="M608.00,193.00 L627.00,193.00" fill="none" stroke="#155F87" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620.35,188.55 L627.00,193.00 L620.35,197.45" fill="none" stroke="#155F87" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="152" width="195" height="82" rx="7" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="729.5" y="189.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">총좌·장갑</text>
+<text x="729.5" y="217.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">속도·탱크·탄</text>
+<path d="M828.00,193.00 L847.00,193.00" fill="none" stroke="#155F87" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M840.35,188.55 L847.00,193.00 L840.35,197.45" fill="none" stroke="#155F87" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="852" y="152" width="195" height="82" rx="7" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="949.5" y="189.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">차량 성능</text>
+<text x="949.5" y="217.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">이동·엄호</text>
+<line x1="24" y1="257" x2="1056" y2="257" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="24" y="312" fill="#64589A" font-weight="800" font-size="24" text-anchor="start" letter-spacing="0">스탬프</text>
+<text x="24" y="342" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">계정 단위 잔액</text>
+<rect x="192" y="280" width="195" height="82" rx="7" fill="#ECEAF5" stroke="none" stroke-width="1.5"/>
+<text x="289.5" y="317.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">정산·출석</text>
+<text x="289.5" y="345.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">배지·도감</text>
+<path d="M388.00,321.00 L407.00,321.00" fill="none" stroke="#64589A" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400.35,316.55 L407.00,321.00 L400.35,325.45" fill="none" stroke="#64589A" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="412" y="280" width="195" height="82" rx="7" fill="#ECEAF5" stroke="none" stroke-width="1.5"/>
+<text x="509.5" y="317.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">로비 잔액</text>
+<text x="509.5" y="345.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">부족량 표시</text>
+<path d="M608.00,321.00 L627.00,321.00" fill="none" stroke="#64589A" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620.35,316.55 L627.00,321.00 L620.35,325.45" fill="none" stroke="#64589A" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="280" width="195" height="82" rx="7" fill="#ECEAF5" stroke="none" stroke-width="1.5"/>
+<text x="729.5" y="317.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">클래스 등</text>
+<text x="729.5" y="345.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">출발 장비·특성</text>
+<path d="M828.00,321.00 L847.00,321.00" fill="none" stroke="#64589A" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M840.35,316.55 L847.00,321.00 L840.35,325.45" fill="none" stroke="#64589A" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="852" y="280" width="195" height="82" rx="7" fill="#ECEAF5" stroke="none" stroke-width="1.5"/>
+<text x="949.5" y="317.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">새 여행</text>
+<text x="949.5" y="345.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">역할·경로 선택</text>
+<line x1="24" y1="385" x2="1056" y2="385" stroke="#D7E4E2" stroke-width="2" stroke-dasharray="none" />
+<text x="24" y="440" fill="#B84123" font-weight="800" font-size="24" text-anchor="start" letter-spacing="0">Robux</text>
+<text x="24" y="470" fill="#425E68" font-weight="550" font-size="19" text-anchor="start" letter-spacing="0">플랫폼 결제</text>
+<rect x="192" y="408" width="195" height="82" rx="7" fill="#FCEBDF" stroke="none" stroke-width="1.5"/>
+<text x="289.5" y="445.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">입구·위기</text>
+<text x="289.5" y="473.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">로비·마당·다운</text>
+<path d="M388.00,449.00 L407.00,449.00" fill="none" stroke="#B84123" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400.35,444.55 L407.00,449.00 L400.35,453.45" fill="none" stroke="#B84123" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="412" y="408" width="195" height="82" rx="7" fill="#FCEBDF" stroke="none" stroke-width="1.5"/>
+<text x="509.5" y="445.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">구매 제안</text>
+<text x="509.5" y="473.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">선택·선물</text>
+<path d="M608.00,449.00 L627.00,449.00" fill="none" stroke="#B84123" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620.35,444.55 L627.00,449.00 L620.35,453.45" fill="none" stroke="#B84123" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="408" width="195" height="82" rx="7" fill="#FCEBDF" stroke="none" stroke-width="1.5"/>
+<text x="729.5" y="445.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">기능과 외형</text>
+<text x="729.5" y="473.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">팩·트럭·부활</text>
+<path d="M828.00,449.00 L847.00,449.00" fill="none" stroke="#B84123" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M840.35,444.55 L847.00,449.00 L840.35,453.45" fill="none" stroke="#B84123" stroke-width="2.5" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="852" y="408" width="195" height="82" rx="7" fill="#FCEBDF" stroke="none" stroke-width="1.5"/>
+<text x="949.5" y="445.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">사용 범위</text>
+<text x="949.5" y="473.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">한 판 / 계정</text>
+<text x="26" y="542" fill="#425E68" font-weight="700" font-size="21" text-anchor="start" letter-spacing="0">별도 경로    사체 → 연료    ·    Robux → 스탬프 묶음    ·    눈송이 → 시즌 보상    ·    XP → 레벨</text>
+</svg>

@@ -1,0 +1,112 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>게임 기획 조사 기록 · 어떤 순간에 더 달려야 하는가 · Product Teardown Lab</title><link rel="stylesheet" href="../../lab.css"></head>
+<body><header class="mast"><div class="bar"><a class="brand" href="../../" aria-label="전체 보고서 목록"><span class="mark"></span>Product Teardown Lab</a>
+<nav class="tools"><a href="../../">전체 보고서</a><a href="report.html">웹 보고서</a><a href="explorer.html">데이터 탐색기</a></nav></div></header><main class="reader"><aside class="rail"><strong>+1 Speed Vehicle Evolve</strong><a href="README.html">근거 자료 색인</a><a href="QA.html">검증 기록</a><details open><summary>이 문서의 목차</summary><a href="#s1">첫 목표는 같은데 두 경로가 갈린다</a><a href="#s2">성장 계산의 적용 경계</a><a href="#s3">성장량과 대기 시간의 관계</a><a href="#s4">판정을 가를 관찰</a><a href="#s5">BM 담당 원장과 대조</a></details></aside>
+<article class="prose"><div><h1>게임 기획 조사 기록 · 어떤 순간에 더 달려야 하는가</h1>
+<blockquote>
+<p><strong>핵심 인사이트 · 결론</strong></p>
+<p>첫 승리를 받으면 탈것이 바뀐다. 그다음부터는 “계속 달리면 강해진다”와 “지금 돌아가야 바꿀 수 있다”가 서로 다른 행동을 요구한다. 남은 승리 수에 따라 같은 귀환대의 가치가 달라진다.</p>
+</blockquote>
+<p><strong>판독 범위</strong>　게임 기획 담당자가 <a title="선행 원본은 현재 자료에 포함되지 않음">선행 76시점</a>을 다시 계산했다. 아래 시각은 그 표의 원본 위치다. 이 기록은 영상 재판독 표본으로 중복 집계하지 않는다. <a href="https://games.roblox.com/v1/games?universeIds=10313492194">공식 설명</a>과 <a href="https://badges.roblox.com/v1/universes/10313492194/badges?limit=100&amp;sortOrder=Asc">공식 배지</a>를 별도로 조회했다. 공식 설명은 걸음당 성장, 구역 완수 시 승리, 환생 배율, 친구의 Cash Boost를 명시한다. 공개 배지 0건으로 게임 내 과제나 도감 보상 유무를 판정할 수 없다. F의 친구 +10% 표기와 Cash의 단위도 대조가 필요하다.</p>
+<h2 id="s1">첫 목표는 같은데 두 경로가 갈린다</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>선행 기록의 장면</th>
+<th>검산 및 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=2s">R 00:02</a> → <a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=16s">00:16</a></td>
+<td>훈련대로 가서 5레벨을 만들라는 목표가 일일 보상 +150으로 지나간다. 1+150=151, 7레벨의 문턱 141을 10 초과한다. 빠르게 출발하지만 훈련대를 왜 써야 하는지 학습했다는 보장은 없다.</td>
+</tr>
+<tr>
+<td><a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=33s">F 00:33</a> → <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=43s">00:43</a></td>
+<td>첫 승리 패드와 진화 강조 뒤 레벨 8에서 1승을 쓴다. 요구 레벨 3을 5만큼 넘었으므로 마지막에 충족한 조건은 승리다. 첫 진화를 43초 보장으로 읽을 수 없다.</td>
+</tr>
+<tr>
+<td><a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=231s">R 03:51</a> → <a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=430s">07:10</a> → <a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=431s">07:11</a> → <a href="https://www.youtube.com/watch?v=vAyAYE_-cio&amp;t=434s">07:14</a></td>
+<td>통에서 자전거로 바꾸려면 25승이 필요하다. 9승일 때는 10승을 받아도 다시 달려야 한다. 19승부터는 10승 한 번이면 바꾼다. 같은 패드를 지나칠 이유가 달라진다. 19+10−25=4다.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>[분석 가설]</strong> 진화까지 남은 승리를 d, 지금 받는 양을 a, 다음 양을 b라고 놓는다. d≤a라면 지금 받아도 다음 탈것이 열린다. a&lt;d≤b라면 위험을 감수해 한 번에 끝낼 이유가 생긴다. b&lt;d라면 이동 시간 대비 승리가 중요해진다. 앞 패드 미수령 시 다음 보상에 합산되는지, 실패 후 바로 재시작 가능한지에 따라 실제 최적점은 다르다. 도달할 때마다 d와 패드 선택, 실패, 다음 출발을 같이 기록해야 검증 가능하다.</p>
+<h2 id="s2">성장 계산의 적용 경계</h2>
+<p><a href="explorer.html#game-levels">레벨별 표</a>와 <a href="explorer.html#game-states">시점별 회계 검산</a>의 빈칸은 미관측이다. 분모 모델과 관찰 표시를 다른 열로 뒀다. 100 단위 두 열은 K 표시 방식 비교용이다. 수치가 작은 구간에서는 정수 반올림으로 비교한다. 모델을 표 밖에 연장한 행은 반례를 찾기 위한 계산이다.</p>
+<ul>
+<li><strong>[계산]</strong> R과 F에서 Current와 숫자 레벨이 같이 있는 30행의 잔차는 모두 0이다. 서로 다른 레벨은 1·7·8·9·11·12·14·15·16·19·20·21의 12개뿐이다. MAX=25를 가정하면 F 07:59의 54도 맞는다. S에서 Current는 비어 있다. 이동 거리, 시간, 가속, 사용자 지정 상한을 따로 재지 않아 물리 속도표로 변환하지 않았다.</li>
+<li><strong>[계산]</strong> R의 00:16, 00:57, 01:55, 02:53에 Speed에서 게이지 분자를 빼면 141, 220, 349, 709다. 9레벨 분모 160을 더하면 10레벨 시작값은 509다. 이 기간 누적 보정이 없다는 전제에서 10레벨 분모는 <strong>709−509=200</strong>이다. 11레벨 이후 식을 거꾸로 쓴 210과 다르다. 이 차분으로 2~6레벨의 분모 합계 131까지 추정할 수 있다. 개별 값은 나눌 근거가 없다.</li>
+<li><strong>[계산]</strong> R·F는 252×1.2^(L−11)을 대입했다. 11·12·14·15·16·17의 정수 표시는 오차 0.47 미만, 19~24는 100 단위 반올림으로 맞는다. 13과 18은 선행 원장에 없다.</li>
+<li><strong>[분석 가설]</strong> S는 환생 직후 251, 289의 비율에서 <strong>251×1.15^(L−1)</strong>을 도출했다. 3·7에서 332·581로 맞는다. 17·24·25 가정·33의 2,349·6,248·7,185·21,979는 100 미만 버림이면 화면의 2.3K·6.2K·7.1K·21.9K와 양립한다. 반올림이면 뒤 두 값이 맞지 않는다. 36·37은 각각 예측이 약 8.2K 높다. Speed가 0인 구간이다. 원인은 모델 변화, 판독, 표시 오류 중 미확인이다. 게시일만으로 빌드 차를 단정할 수 없다.</li>
+</ul>
+<p><strong>[계산] 누적 검산</strong>　각 레벨 분모를 정수로 반올림해 합산했다. R·F는 11레벨부터 709에 더하고 그 이전은 위의 차분을 사용했다. S는 1레벨부터 합산하고 08:58부터 54,300을 가산했다. 여기에 현재 분자를 더해 Speed와 비교했다. K로 줄인 가산값·분자·Speed 각각에 ±50을 허용했다. 소수점 없는 1K 등도 1.0K로 읽은 가정이다. 분모 표기에서 검토한 버림 가설과 구별한다.</p>
+<p>76행 중 허용폭 안 61행, 비교 불가 4행, 이탈 11행이다. 모형의 출발값과 같은 행도 포함해 독립 적중률로 해석할 수 없다.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>범위</th>
+<th>무엇이 달랐나</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=310s">S 05:10</a></td>
+<td>2,198+274=2,472인데 2.6K다. 차이 128을 해소하지 못했다.</td>
+</tr>
+<tr>
+<td><a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=63s">F 01:03</a> → <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=73s">01:13</a></td>
+<td>첫 화면에서는 2.9K와 레벨 9의 160/160이 어긋난다. 10초 뒤 레벨 16에서 2,584+324.5=2,908.5로 맞는다. 보상 직후 연출 지연 후보로 분리했다.</td>
+</tr>
+<tr>
+<td><a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=425s">F 07:05</a> → <a href="https://www.youtube.com/watch?v=Qgw88xP7F6E&amp;t=479s">07:59</a></td>
+<td>MAX의 표시 분자는 3.2K에서 멈추고 Speed는 19.7K에서 22K로 오른다. 두 행에서 모델보다 875, 3,175 높다. S 08:53의 8.1K/7.1K는 초과분 표시도 가능하다는 반례다.</td>
+</tr>
+<tr>
+<td><a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=648s">S 10:48</a> 이후 7행</td>
+<td>분자가 증가하고 승리 900→500으로 바뀌어도 Speed가 0이다. 레벨과 잔액의 움직임을 근거로 모든 성장이 초기화됐다고 볼 수 없다.</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>[계산] 환생</strong>　<a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=533s">S 08:53</a> → <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=538s">08:58</a>에서 54.3K가 유지된다. 1~32레벨 분모의 모델 정수합은 144,852다. <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=590s">09:50</a>에는 54,300+144,852+8,500=207,652, <a href="https://www.youtube.com/watch?v=kdRPVdXnFzQ&amp;t=620s">10:20</a>에는 212,152다. 표시 207.7K와 212.2K에 모두 가깝다. 환생 이전의 값이 이후에도 합산되는 구간이 있다는 해석을 지지한다. 같은 7레벨의 분모는 05:10과 09:13 모두 581이다. 승리 0→0은 보존과 초기화 모두 가능하다.</p>
+<h2 id="s3">성장량과 대기 시간의 관계</h2>
+<p><strong>[분석 가설]</strong> <a title="선행 원본은 현재 자료에 포함되지 않음">패드와 친구 표시</a>, <a title="선행 원본은 현재 자료에 포함되지 않음">탈것 카드</a>의 배율을 서로 곱한다고 가정했다. 다음은 같은 레벨에 머문 두 시점 사이의 게이지 차이다.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>구간</th>
+<th>정확한 증가량</th>
+<th>설명할 수 있는 지급 단위</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R 통 03:41~03:51, 06:54~07:04, 07:04~07:10</td>
+<td>45, 175, 70</td>
+<td>4×1.25=5라면 9·35·14회</td>
+</tr>
+<tr>
+<td>R 자전거 07:34~07:42, 08:50~09:00, 09:00~09:10, 09:10~09:20</td>
+<td>144, 204, 120, 12</td>
+<td>4×1.5=6이라면 24·34·20·2회</td>
+</tr>
+<tr>
+<td>F 통 01:46~01:56</td>
+<td>253</td>
+<td>4×1.25×1.1=5.5라면 46회</td>
+</tr>
+</tbody>
+</table>
+</div><p>실제 장착한 패드와 발생 횟수는 미확인이다. 자전거의 네 수는 12로도 나눠진다. 하나의 설명만 가능하다는 뜻은 아니다. R의 21레벨 자전거가 똑같은 영상 10초 동안 204·120·12를 얻는다. 움직임·메뉴·실패·편집 구간을 분리하기 전에는 시간당 성장과 장시간 플레이를 예측하지 않는다.</p>
+<p><strong>[계산]</strong> R 03:51과 07:10 모두 통을 탔다. 12에서 19레벨이 되면서 다음 한 레벨의 요구량은 모델상 1.2^7=3.58배, Current는 28에서 42로 1.5배가 된다. 같은 장비와 쉬지 않는 이동을 가정하면 시간당 지급이 일정한 경우 3.58배, 실제 속도가 Current에 비례하고 거리마다 지급하면 2.39배의 시간이 필요하다. 후자의 경우에도 자전거로 바꿔 지급량이 1.5/1.25배가 되면 약 1.99배가 남는다. 승리를 어디에 쓸지 고민할 이유가 커지는 대목이다. 실측 시간으로 해석할 수 없다.</p>
+<h2 id="s4">판정을 가를 관찰</h2>
+<ul>
+<li>같은 장비로 아무 입력 없이 서기, 벽에 붙어 전진하기, 평지 전진, 점프, 훈련대 탑승을 구분한다. 같은 시간과 같은 거리 두 조건에서 Current만 달리하고, 신발 표시와 분자가 달라지는 프레임을 각각 기록해야 입력·거리·애니메이션 가설을 가를 수 있다. 공중 팝업 하나로 공중 지급을 확정하지 않는다.</li>
+<li>같은 지형에서 출발 직후와 이동 중 구간 시간을 나누고 고정된 두 위치 사이 통과 시간을 비교한다. 외부 영상의 카메라 이동과 실제 가속을 구별해야 한다.</li>
+<li>실패 직전의 위치와 승리, 허브 복귀, 부활 버튼, 다음 출발 위치를 연속 확인한다. 일반 충돌·낙사·사망·수동 초기화·재접속을 합치지 않는다. 환생 직전에는 양수 승리와 장착 중이 아닌 해금품의 보유 여부가 보이는 화면이 필요하다.</li>
+<li>이 검증에서는 플레이 계정을 사용하지 않았다. 자동 이동, 오프라인 보상, 데이터 저장 및 구매 후 실제 효율은 미확인이다.</li>
+</ul>
+<h2 id="s5">BM 담당 원장과 대조</h2>
+<p><a href="explorer.html#bm-audit">재수집 원장</a>에서 Starter Pack 패스와 Golden Trail 개발자 상품의 9 Robux 표기는 선행 전사와 맞는다. F 00:53의 311.7에 묶음의 2,500을 더하면 2,811.7이다. F 01:13 모델값 2,908.5와 96.8의 차이가 있다. 30승 상품만으로 0승이 31승이 될 수도 없다. 중간 플레이나 다른 지급을 배제할 수 없어 이 구간 전체를 구매 효과로 잡지 않았다. 31승에서 통에 10승을 쓰면 21승이다. 16레벨이면 자전거 레벨 조건은 넘지만 25승까지 4승이 더 필요하다. 이 조합에서는 묶음을 받아도 다음 귀환을 선택할 동기가 남는다.</p>
+</div><a href="#" class="up">맨 위로 ↑</a></article></main><script src="../../reader.js"></script></body></html>

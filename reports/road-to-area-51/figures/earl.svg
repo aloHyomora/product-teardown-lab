@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 383" width="1080" height="383" role="img" aria-labelledby="title desc"><title id="title">다운 29초부터 Earl 구조와 조작 복귀까지</title><desc id="desc">이용자가 쓰러진 뒤 Earl 접근 중에도 45 Robux 버튼이 보였다.</desc><style>text{font-family:"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans CJK KR",Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1080" height="383" rx="0" fill="#F7F9F7" stroke="none" stroke-width="1.5"/>
+<text x="28" y="41" fill="#132E3A" font-weight="750" font-size="24" text-anchor="start" letter-spacing="0">표시된 남은 시간</text>
+<text x="1050" y="41" fill="#425E68" font-weight="550" font-size="20" text-anchor="end" letter-spacing="0">K · 5초씩 이동해 판독</text>
+<path d="M93.00,90.60 L221.00,113.60 L349.00,136.60 L477.00,159.60 L605.00,182.60 L733.00,182.60" fill="none" stroke="#B84123" stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="93" cy="90.60000000000002" r="6" fill="#B84123" stroke="none" stroke-width="2"/>
+<text x="93" y="73.60000000000002" fill="#B84123" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">0:29</text>
+<text x="93" y="248" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">30:55</text>
+<circle cx="221" cy="113.60000000000001" r="6" fill="#B84123" stroke="none" stroke-width="2"/>
+<text x="221" y="96.60000000000001" fill="#B84123" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">0:24</text>
+<text x="221" y="248" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">31:00</text>
+<circle cx="349" cy="136.60000000000002" r="6" fill="#B84123" stroke="none" stroke-width="2"/>
+<text x="349" y="119.60000000000002" fill="#B84123" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">0:19</text>
+<text x="349" y="248" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">31:05</text>
+<circle cx="477" cy="159.60000000000002" r="6" fill="#B84123" stroke="none" stroke-width="2"/>
+<text x="477" y="142.60000000000002" fill="#B84123" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">0:14</text>
+<text x="477" y="248" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">31:10</text>
+<circle cx="605" cy="182.6" r="6" fill="#B84123" stroke="none" stroke-width="2"/>
+<text x="605" y="165.6" fill="#B84123" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">0:09</text>
+<text x="605" y="248" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">31:15</text>
+<circle cx="733" cy="182.6" r="6" fill="#B84123" stroke="none" stroke-width="2"/>
+<text x="733" y="165.6" fill="#B84123" font-weight="750" font-size="21" text-anchor="middle" letter-spacing="0">0:09</text>
+<text x="733" y="248" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">31:20</text>
+<text x="861" y="170" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">REVIVED</text>
+<text x="861" y="248" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">31:25</text>
+<text x="989" y="170" fill="#087E77" font-weight="750" font-size="20" text-anchor="middle" letter-spacing="0">무기 복귀</text>
+<text x="989" y="248" fill="#425E68" font-weight="600" font-size="19" text-anchor="middle" letter-spacing="0">31:30</text>
+<rect x="30" y="268" width="377" height="84" rx="7" fill="#DDF1E9" stroke="none" stroke-width="1.5"/>
+<text x="218.5" y="306.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">구조 예고 전</text>
+<text x="218.5" y="334.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">초록 R$45</text>
+<rect x="414" y="268" width="121" height="84" rx="7" fill="#FCF1D5" stroke="none" stroke-width="1.5"/>
+<text x="474.5" y="306.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">접근</text>
+<text x="474.5" y="334.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">초록 45</text>
+<rect x="542" y="268" width="248" height="84" rx="7" fill="#D7E4E2" stroke="none" stroke-width="1.5"/>
+<text x="666.0" y="306.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">Earl 구조 중</text>
+<text x="666.0" y="334.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">회색 R$45</text>
+<rect x="797" y="268" width="253" height="84" rx="7" fill="#E5F0F7" stroke="none" stroke-width="1.5"/>
+<text x="923.5" y="306.0" fill="#132E3A" font-weight="750" font-size="22" text-anchor="middle" letter-spacing="0">직접 조작</text>
+<text x="923.5" y="334.0" fill="#425E68" font-weight="500" font-size="19" text-anchor="middle" letter-spacing="0">폐품 104 · $399</text>
+</svg>
