@@ -26,7 +26,7 @@ function link(href, label) {
 }
 function field(value) {
   const td = element('td');
-  if (/^[a-z]+\.html#p\d+$/.test(value)) td.append(link(value,'본문 보기'));
+  if (/^(?:report|integrated|followup|final)\.html(?:#[^\s]*)?$/.test(value)) td.append(link(value,'본문 보기'));
   else if (/^(?:\.\.\/)?images\/sve-[\w-]+\.(?:jpg|png)$/.test(value)) {
     const url = value.replace(/^images\//, '../images/');
     const a = link(url,'');

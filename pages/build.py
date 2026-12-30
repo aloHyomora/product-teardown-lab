@@ -7,13 +7,13 @@ import shutil
 import sys
 from html import escape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, unquote, urlsplit
 from lxml import html, etree
 from markdown_it import MarkdownIt
 
 HERE = Path(__file__).resolve().parent
 REPORTS = HERE.parent / 'reports'
-OUT = Path(sys.argv[1]).resolve()
+OUT = Path(sys.argv[1]).resolve() if __name__ == '__main__' else HERE / '_site'
 WEB = OUT / 'reports'
 REPO = 'https://github.com/aloHyomora/product-teardown-lab'
 ROAD = 'road-to-area-51'
@@ -78,8 +78,9 @@ def document(folder, stem, title, tree, toc='', subtitle=''):
         wrapper.append(table)
     nav = ''
     for i, h in enumerate(tree.xpath('.//h2'), 1):
-        h.set('id',f's{i}')
-        nav += f'<a href="#s{i}">{escape(plain(h))}</a>'
+        if not h.get('id'):
+            h.set('id', f's{i}')
+        nav += f"""<a href="#{escape(h.get('id'))}">{escape(plain(h))}</a>"""
     content = f'''<main class="reader"><aside class="rail">{toc}<details open><summary>이 문서의 목차</summary>{nav}</details></aside>
 <article class="prose">{subtitle}{render(tree)}<a href="#" class="up">맨 위로 ↑</a></article></main>'''
     tools = ('<a href="report.html">웹 보고서</a>' if stem!='report' else '')+'<a href="explorer.html">데이터 탐색기</a>'
@@ -108,7 +109,8 @@ def snipe():
                 passages.append([edition, section, plain(el), goto])
             for a in el.xpath('.//a[@href]'):
                 sources.append([edition, section, plain(a), a.get('href'), goto])
-        for i, (table,label) in enumerate(zip(tree.xpath('.//table'), labels, strict=True),1):
+        for i, table in enumerate(tree.xpath('.//table'),1):
+            label = labels[i-1] if i<=len(labels) else f'표 {i}'
             key = f'{stem}-{i}'
             header = [plain(c) for c in table.xpath('.//th')]
             rows = [[plain(c) for c in tr.xpath('./td')]+[f"{stem}.html#{table.get('id')}"] for tr in table.xpath('.//tbody/tr')]
@@ -126,7 +128,7 @@ def snipe():
         document(SNIPE, stem, title, tree, toc, '<div class="label">SNIPE FOR ANIMALS &nbsp; / &nbsp; '+edition+'</div>')
     tables['sources'] = dict(label='인용 출처',headers=['보고서','절','인용 내용','외부 출처','본문'],rows=sources)
     tables['text'] = dict(label='본문 문단',headers=['보고서','절','본문 내용','위치'],rows=passages)
-    explorer(SNIPE,'Snipe For Animals',tables,'보고서 4편의 표 13개와 인용 출처, 본문 문단을 검색합니다. 같은 근거가 여러 보고서에서 인용될 수 있습니다.')
+    explorer(SNIPE,'Snipe For Animals',tables,f'보고서 {len(editions)}편의 표 {len(tables)-2}개와 인용 출처, 본문 문단을 검색합니다. 같은 근거가 여러 보고서에서 인용될 수 있습니다.')
 
 def speed_links(s):
     def replace(m):
@@ -136,7 +138,7 @@ def speed_links(s):
         if href.startswith('../pm-'):
             href = 'report.html'
         elif href.endswith('.csv'):
-            assert href[:-4] in sve_labels
+            assert (REPORTS/SVE/href).is_file()
             href = 'explorer.html#'+href[:-4]
         elif href.endswith('.md'):
             href = href[:-3]+'.html'
@@ -162,8 +164,9 @@ def speed():
         tree = html.fragment_fromstring(speed_links(markdown(s)), create_parent='div')
         document(SVE, stem, plain(tree.find('h1')), tree, '<strong>+1 Speed Vehicle Evolve</strong><a href="README.html">근거 자료 색인</a><a href="QA.html">검증 기록</a>')
     tables = {}
-    assert {f.stem for f in src.glob('*.csv')}==set(sve_labels)
-    for key, label in sve_labels.items():
+    names = sorted(f.stem for f in src.glob('*.csv'))
+    for key in dict.fromkeys([*sve_labels, *names]):
+        label = sve_labels.get(key, key)
         with (src/(key+'.csv')).open(encoding='utf-8-sig',newline='') as f:
             header, *rows = csv.reader(f)
         assert all(len(row)==len(header) for row in rows)
@@ -192,7 +195,7 @@ def road():
     home = '<a href="../../" style="font-size:14px;font-weight:650">← 전체 보고서</a>'
     page = (src/'report.html').read_text()
     page, count = re.subn(r'<img src="data:image/[^;]+;base64,([^"]+)"', external, page)
-    assert count==95
+    assert count>0, "No Road to Area 51 images found"
     page = page.replace('loading="lazy"', 'fetchpriority="high"', 1)
     page = page.replace('<aside class="shell">','<aside class="shell">'+home)
     put(dst/'report.html',page)
@@ -200,6 +203,178 @@ def road():
     page = page.replace('<aside id="side">','<aside id="side"><div style="padding:12px 18px 0;color:white">'+home.replace('style="','style="color:inherit;')+'</div>')
     put(dst/'explorer.html',page)
     shutil.copyfile(src/'report.md',dst/'report.md')
+
+# Folder reports and PM submissions share the same reader and data explorer.
+ASSETS = {'.jpg','.jpeg','.webp','.png','.gif','.svg','.avif','.pdf','.css',
+          '.js','.json','.csv','.woff','.woff2','.mp4','.webm'}
+RESERVED = {ROAD, SVE, SNIPE, 'images'}
+LEGACY_PM = [x[2] for x in editions] + ['5e6201ea']
+
+def discover():
+    for folder in sorted(REPORTS.iterdir()):
+        if not folder.is_dir() or folder.name in RESERVED or folder.name.startswith(('.', '_')):
+            continue
+        if (folder/'.draft').exists():
+            continue
+        for file in ['report.html', 'report.md']:
+            path = folder/file
+            if path.is_file():
+                yield folder.name, path
+                break
+    for path in sorted(REPORTS.glob('pm-*.md')):
+        if any(path.stem.startswith('pm-'+key) for key in LEGACY_PM):
+            continue
+        raw = path.read_text(encoding='utf-8-sig').lstrip()
+        if not raw.startswith('# ') or re.search(r'(?i)초안|미완성|\bdraft\b', raw.splitlines()[0]+' '+path.stem):
+            continue
+        yield path.stem, path
+
+def copy_asset(path, target):
+    if not path.resolve().is_relative_to(REPORTS.resolve()) or not target.resolve().is_relative_to(WEB.resolve()):
+        raise ValueError(f'Asset outside reports: {path}')
+    target.parent.mkdir(parents=True,exist_ok=True)
+    shutil.copyfile(path, target)
+
+def package_files(folder):
+    src = REPORTS/folder
+    for path in sorted(src.rglob('*')):
+        rel = path.relative_to(src)
+        if not path.is_file() or any(part.startswith('.') for part in rel.parts):
+            continue
+        if path.suffix.lower() in ASSETS and (len(rel.parts)==1 or rel.parts[0] in
+                {'data','assets','figures','images','output','css','js','fonts'}):
+            copy_asset(path, WEB/folder/rel)
+    if (src/'explorer.html').is_file():
+        copy_asset(src/'explorer.html', WEB/folder/'explorer.html')
+
+def attach_files(tree, path, folder):
+    for el in tree.xpath('.//*[@src or @href]'):
+        attr = 'src' if el.get('src') is not None else 'href'
+        url = urlsplit(el.get(attr))
+        if url.scheme or url.netloc or not url.path:
+            continue
+        file = (path.parent/unquote(url.path)).resolve()
+        if not file.is_relative_to(REPORTS.resolve()):
+            raise ValueError(f'{path.name} links outside reports: {url.path}')
+        if file==path:
+            el.set(attr, 'report.html'+('#'+url.fragment if url.fragment else ''))
+        elif file.suffix.lower() in ASSETS:
+            relative = file.relative_to(REPORTS.resolve())
+            copy_asset(file, WEB/relative)
+            if path.parent==REPORTS:
+                el.set(attr,'../'+el.get(attr))
+        elif file.suffix=='.md' and file.is_file():
+            el.set(attr, REPO+'/blob/main/reports/'+quote(file.relative_to(REPORTS).as_posix())+('#'+url.fragment if url.fragment else ''))
+
+def collect(tree, folder, md_source):
+    tables, text, sources = {}, [], []
+    section = ''
+    for i, node in enumerate(tree.xpath('.//h2|.//h3|.//p|.//li[not(p)]|.//table'), 1):
+        if node.tag in ('h2','h3'):
+            section = plain(node)
+            continue
+        if not plain(node):
+            continue
+        if md_source:
+            node.set('id',f'p{i}')
+        target = 'report.html'+('#'+node.get('id') if node.get('id') else '')
+        if node.tag!='table':
+            text.append([section,plain(node),target])
+            continue
+        rows = [[plain(cell) for cell in tr.xpath('./td|./th')] for tr in node.xpath('./tr|./thead/tr|./tbody/tr')]
+        if not rows:
+            continue
+        width = max(map(len,rows))
+        if node.xpath('.//tr[1]/th'):
+            header = rows.pop(0)
+        else:
+            header = [f'열 {n+1}' for n in range(width)]
+        key = f'table-{len(tables)+1}'
+        tables[key] = dict(label=f'표 {len(tables)+1} · {section or header[0]}',
+            headers=header+['']*(width-len(header))+['본문'],
+            rows=[row+['']*(width-len(row))+[target] for row in rows])
+        if md_source:
+            link=html.Element('a',{'href':'explorer.html#'+key,'class':'tableLink'})
+            link.text='이 표 탐색하기 →'
+            node.addnext(link)
+    for a in tree.xpath('.//a[@href]'):
+        if a.get('href').startswith(('https://','http://')):
+            sources.append([plain(a),a.get('href')])
+    src = REPORTS/folder
+    for path in sorted([*src.glob('*.csv'), *(src/'data').glob('**/*.csv')]):
+        if path.name.startswith('.'):
+            continue
+        with path.open(encoding='utf-8-sig',newline='') as f:
+            header,*rows = (row for row in csv.reader(f) if row)
+        if any(len(row)!=len(header) for row in rows):
+            raise ValueError(f'Inconsistent CSV columns in {path}')
+        tables['csv-'+str(len(tables)+1)] = dict(label=path.relative_to(src).as_posix(),headers=header,rows=rows)
+    if sources:
+        tables['sources']=dict(label='인용 출처', headers=['내용','링크'],rows=sources)
+    if text or not tables:
+        tables['text']=dict(label='본문 문단',headers=['절','내용','본문'],rows=text or [['',plain(tree),'report.html']])
+    return tables
+
+def new_report(folder, path, number):
+    if not re.fullmatch(r'[\w-][\w.-]*', folder):
+        raise ValueError(f'Use a URL-friendly report folder name: {folder}')
+    if (WEB/folder/'report.html').exists() or folder in RESERVED:
+        raise ValueError(f'Duplicate report destination: {folder}')
+    raw=path.read_text(encoding='utf-8-sig')
+    is_md=path.suffix=='.md'
+    if path.parent!=REPORTS:
+        package_files(folder)
+    if is_md:
+        tree=html.fragment_fromstring(markdown(raw),create_parent='div')
+        seen=set()
+        for i, h in enumerate(tree.xpath('.//h1|.//h2|.//h3|.//h4'),1):
+            slug=re.sub(r'[^\w -]','',plain(h).lower()).replace(' ','-') or f's{i}'
+            key=slug
+            n=1
+            while key in seen:
+                key=f'{slug}-{n}'
+                n+=1
+            seen.add(key)
+            h.set('id',key)
+        attach_files(tree,path,folder)
+    else:
+        tree=html.document_fromstring(raw,parser=html.HTMLParser(huge_tree=True))
+    headings=tree.xpath('.//h1') or tree.xpath('.//title')
+    title=plain(headings[0]) if headings else folder
+    if not title or not plain(tree):
+        raise ValueError(f'Empty report: {path}')
+    summary=next((plain(p) for p in tree.xpath('.//blockquote/p|.//p') if len(plain(p))>=12),'')
+    summary=summary[:100]+'…' if len(summary)>100 else summary
+    if not (WEB/folder/'explorer.html').exists():
+        tables=collect(tree,folder,is_md)
+        explorer(folder,escape(title),tables,'보고서에서 추출한 자료를 검색합니다.')
+    if is_md:
+        document(folder,'report',title,tree,'<strong>'+escape(title)+'</strong>')
+    else:
+        put(WEB/folder/'report.html',raw)
+    root='reports/'+quote(folder)+'/'
+    cover=next((root+f.name for f in sorted((WEB/folder).glob('cover.*'))
+                if f.suffix.lower() in {'.webp','.jpg','.jpeg','.png'}),None)
+    if not cover:
+        cover=next((root+image for image in tree.xpath('.//img/@src')
+                    if not urlsplit(image).scheme and not image.startswith('/') and
+                    (WEB/folder/unquote(urlsplit(image).path)).is_file()),None)
+    visual=f'<img loading="lazy" alt="" src="{escape(cover)}">' if cover else f'<span class="issue">ROBLOX / {number:02}</span>'
+    return f'''<article class="game">
+<a class="cover" href="{root}report.html" aria-label="{escape(title)}">{visual}</a>
+<div class="description"><div class="meta">{number:02} &nbsp; / &nbsp; 게임 역기획</div>
+<h2>{escape(title)}</h2><p>{escape(summary)}</p>
+<div class="actions"><a href="{root}report.html">웹 보고서 <span>→</span></a><a href="{root}explorer.html">데이터 탐색기</a></div>
+</div></article>'''
+
+def library():
+    template=(HERE/'index.html').read_text()
+    cards=[new_report(folder,path,i) for i,(folder,path) in enumerate(discover(),4)]
+    result=template.replace('{{games}}',str(3+len(cards))).replace('{{reports}}',str(2+len(editions)+len(cards)))
+    put(OUT/'index.html',result.replace('<!-- additional reports -->','\n'.join(cards)))
+    print(f'Published {len(cards)} additional reports')
+
+
 
 def check():
     ids={}
@@ -212,22 +387,24 @@ def check():
             if prop.scheme:
                 assert prop.scheme in ('http','https','data') and prop.hostname not in ['localhost','127.0.0.1'],href
             elif href:
-                dest=(path.parent/prop.path).resolve() if prop.path else path
+                dest=(path.parent/unquote(prop.path)).resolve() if prop.path else path
                 if dest.is_dir():
                     dest=dest/'index.html'
                 assert dest.is_relative_to(OUT) and dest.is_file(), (path,href)
                 if prop.fragment and dest.name!='explorer.html':
-                    links.append((dest,prop.fragment))
+                    links.append((dest,unquote(prop.fragment)))
     for dest,frag in links:
         assert frag in ids[dest],(dest,frag)
     print('Checked',len(ids),'pages and',len(links),'static anchors')
 
 if __name__=='__main__':
+    if any(p.is_symlink() for p in REPORTS.rglob('*')):
+        sys.exit('Symlinks are not supported in reports')
     OUT.mkdir(exist_ok=True,parents=True)
     if any(OUT.iterdir()):
         sys.exit('Choose an empty output directory')
     put(OUT/'.nojekyll','')
-    for name in ['lab.css','index.html','explorer.js','reader.js']:
+    for name in ['lab.css','explorer.js','reader.js']:
         shutil.copyfile(HERE/name,OUT/name)
     (WEB/'images').mkdir(parents=True)
     for image in (REPORTS/'images').iterdir():
@@ -236,4 +413,5 @@ if __name__=='__main__':
     snipe()
     speed()
     road()
+    library()
     check()

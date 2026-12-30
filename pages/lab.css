@@ -111,3 +111,4 @@ button:disabled{opacity:.5;cursor:default}
 .prose pre{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;background:var(--ground);padding:16px;font-size:14px;border-radius:6px}
 .prose img[src^="https"]{aspect-ratio:16/9;object-fit:contain;width:100%}
 .grid td img{aspect-ratio:16/9;object-fit:contain}
+.issue{display:grid;height:100%;place-items:center;background:var(--ink);color:#97ecd7;letter-spacing:.13em;font-weight:750}.cover:has(.issue){text-decoration:none}
