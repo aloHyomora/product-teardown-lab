@@ -6,6 +6,8 @@
 
 ## 보고서 열기
 
+[웹 보고서](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/report.html)와 [데이터 탐색기](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html)는 브라우저에서 바로 열립니다. [전체 목록](https://alohyomora.github.io/product-teardown-lab/)에서 다른 게임도 볼 수 있습니다.
+
 **GitHub에서 바로 읽으려면** [요약과 전체 본문](report.md), [시스템 평가](report.md#시스템-중요도와-의존-관계), [최종 질문 20개](report.md#최종-핵심-질문-20)로 이동한다. 아래의 웹 보고서와 탐색기 링크는 [저장소 ZIP](https://github.com/aloHyomora/product-teardown-lab/archive/refs/heads/main.zip)을 풀고 `reports/road-to-area-51` 폴더에서 사용할 수 있다.
 
 - [웹 보고서](report.html)에서 목차로 이동하고 그림을 누르면 확대할 수 있다. 표 이름과 실측 번호를 누르면 [데이터 탐색기](explorer.html)가 열린다. 폴더 구조를 유지하면 본문, 그래프, 사진, 데이터 조회가 오프라인에서도 작동한다. 영상과 외부 출처는 인터넷 연결이 필요하다.
