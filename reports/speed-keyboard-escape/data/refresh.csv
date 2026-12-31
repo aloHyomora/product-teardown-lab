@@ -1,0 +1,20 @@
+ID,지표,재확인값,단위,조회 KST,별도 검산창,검증 상태,출처 URL
+CK01,동접 스냅숏,10392,명,2026-12-31 14:35:03,조회 시점 단건,[공식 자료],https://games.roblox.com/v1/games?universeIds=9584852943
+CK02,누적 방문,6852102286,회,2026-12-31 14:35:03,조회 시점 단건,[공식 자료],https://games.roblox.com/v1/games?universeIds=9584852943
+CK03,즐겨찾기,7439038,건,2026-12-31 14:35:03,조회 시점 단건,[공식 자료],https://games.roblox.com/v1/games?universeIds=9584852943
+CK04,좋아요,10163099,건,2026-12-31 14:35:03,조회 시점 단건,[공식 자료],https://games.roblox.com/v1/games/votes?universeIds=9584852943
+CK05,싫어요,354070,건,2026-12-31 14:35:03,조회 시점 단건,[공식 자료],https://games.roblox.com/v1/games/votes?universeIds=9584852943
+CK06,Bloxdex 평균,17154.09861,명,2026-12-31 14:35:05,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+CK07,Bloxdex 중앙,14848.5,명,2026-12-31 14:35:05,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+CK08,Bloxdex 최근 7일,16358.47024,명,2026-12-31 14:35:05,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+CK09,Bloxdex 직전 7일,18346.24405,명,2026-12-31 14:35:05,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+CK10,Bloxdex 전주 대비,-10.83477,%,2026-12-31 14:35:05,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+CK11,Bloxdex 정시 최저,7000,명,2026-12-31 14:35:05,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+CK12,Bloxdex 정시 최고,295278,명,2026-12-31 14:35:05,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+CK13,Rolimon’s 평균,17054.7956,명,2026-12-31 14:35:06,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://www.rolimons.com/game/95082159892680
+CK14,Rolimon’s 중앙,14927.41667,명,2026-12-31 14:35:06,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://www.rolimons.com/game/95082159892680
+CK15,Rolimon’s 최근 7일,16354.49107,명,2026-12-31 14:35:06,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://www.rolimons.com/game/95082159892680
+CK16,Rolimon’s 직전 7일,18117.11508,명,2026-12-31 14:35:06,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://www.rolimons.com/game/95082159892680
+CK17,Rolimon’s 전주 대비,-9.72905,%,2026-12-31 14:35:06,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://www.rolimons.com/game/95082159892680
+CK18,Rolimon’s 정시 최저,6927,명,2026-12-31 14:35:06,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://www.rolimons.com/game/95082159892680
+CK19,Rolimon’s 정시 최고,221709,명,2026-12-31 14:35:06,2026-12-01 14:00~2026-12-31 14:00 직전. 720시간 동일 가중. Rolimon’s는 시간 안 평균,[외부 통계] [계산],https://www.rolimons.com/game/95082159892680

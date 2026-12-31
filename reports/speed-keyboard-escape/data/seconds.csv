@@ -1,0 +1,182 @@
+ID,영상,재생초,재생시각,기준점이후초,주요 화면,레벨,게이지 분자,요구량,Current,승리 잔고,게이지 합산 Speed,직전 1초 증가,검증 상태,기준·제약,출처 URL
+KT001,K,1,00:01,0,정지·소개 자막,1,0,100,12,0,0,,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=1s
+KT002,K,2,00:02,1,정지·소개 자막,1,0,100,12,0,0,0,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=2s
+KT003,K,3,00:03,2,정지·소개 자막,1,0,100,12,0,0,0,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=3s
+KT004,K,4,00:04,3,정지·소개 자막,1,0,100,12,0,0,0,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=4s
+KT005,K,5,00:05,4,정지·소개 자막,1,0,100,12,0,0,0,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=5s
+KT006,K,6,00:06,5,정지·소개 자막,1,0,100,12,0,0,0,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=6s
+KT007,K,7,00:07,6,정지·소개 자막,1,0,100,12,0,0,0,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=7s
+KT008,K,8,00:08,7,로비 회전 주행,1,8,100,12,0,8,8,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=8s
+KT009,K,9,00:09,8,로비 회전 주행,1,20,100,12,0,20,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=9s
+KT010,K,10,00:10,9,로비 회전 주행,1,32,100,12,0,32,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=10s
+KT011,K,11,00:11,10,로비 회전 주행,1,44,100,12,0,44,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=11s
+KT012,K,12,00:12,11,로비 회전 주행,1,56,100,12,0,56,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=12s
+KT013,K,13,00:13,12,로비 회전 주행,1,68,100,12,0,68,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=13s
+KT014,K,14,00:14,13,로비 회전 주행,1,80,100,12,0,80,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=14s
+KT015,K,15,00:15,14,로비 회전 주행,1,92,100,12,0,92,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=15s
+KT016,K,16,00:16,15,로비 회전 주행,2,4,115,14,0,104,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=16s
+KT017,K,17,00:17,16,로비 회전 주행,2,16,115,14,0,116,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=17s
+KT018,K,18,00:18,17,로비 회전 주행,2,28,115,14,0,128,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=18s
+KT019,K,19,00:19,18,로비 회전 주행,2,41,115,14,0,141,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=19s
+KT020,K,20,00:20,19,로비 회전 주행,2,53,115,14,0,153,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=20s
+KT021,K,21,00:21,20,로비 회전 주행,2,65,115,14,0,165,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=21s
+KT022,K,22,00:22,21,로비 회전 주행,2,77,115,14,0,177,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=22s
+KT023,K,23,00:23,22,로비 회전 주행,2,89,115,14,0,189,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=23s
+KT024,K,24,00:24,23,로비 회전 주행,2,102,115,14,0,202,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=24s
+KT025,K,25,00:25,24,로비 회전 주행,2,114,115,14,0,214,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=25s
+KT026,K,26,00:26,25,로비 회전 주행,3,11,132,16,0,226,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=26s
+KT027,K,27,00:27,26,로비 회전 주행,3,24,132,16,0,239,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=27s
+KT028,K,28,00:28,27,로비 회전 주행,3,36,132,16,0,251,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=28s
+KT029,K,29,00:29,28,로비 회전 주행,3,48,132,16,0,263,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=29s
+KT030,K,30,00:30,29,로비 회전 주행,3,61,132,16,0,276,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=30s
+KT031,K,31,00:31,30,로비 회전 주행,3,73,132,16,0,288,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=31s
+KT032,K,32,00:32,31,로비 회전 주행,3,86,132,16,0,301,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=32s
+KT033,K,33,00:33,32,로비 회전 주행,3,98,132,16,0,313,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=33s
+KT034,K,34,00:34,33,로비 회전 주행,3,110,132,16,0,325,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=34s
+KT035,K,35,00:35,34,로비 회전 주행,3,123,132,16,0,338,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=35s
+KT036,K,36,00:36,35,1구간 주행·점프,4,3,152,18,0,350,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=36s
+KT037,K,37,00:37,36,1구간 주행·점프,4,10,152,18,0,357,7,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=37s
+KT038,K,38,00:38,37,1구간 주행·점프,4,14,152,18,0,361,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=38s
+KT039,K,39,00:39,38,1구간 주행·점프,4,18,152,18,0,365,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=39s
+KT040,K,40,00:40,39,1구간 주행·점프,4,23,152,18,0,370,5,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=40s
+KT041,K,41,00:41,40,1구간 주행·점프,4,27,152,18,0,374,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=41s
+KT042,K,42,00:42,41,1구간 주행·점프,4,31,152,18,0,378,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s
+KT043,K,43,00:43,42,1구간 주행·점프,4,35,152,18,0,382,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=43s
+KT044,K,44,00:44,43,1구간 주행·점프,4,39,152,18,0,386,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=44s
+KT045,K,45,00:45,44,1구간 주행·점프,4,44,152,18,0,391,5,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=45s
+KT046,K,46,00:46,45,1구간 주행·점프,4,48,152,18,0,395,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=46s
+KT047,K,47,00:47,46,1구간 주행·점프,4,52,152,18,0,399,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=47s
+KT048,K,48,00:48,47,1구간 주행·점프,4,56,152,18,0,403,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=48s
+KT049,K,49,00:49,48,분기·방향 전환,4,60,152,18,0,407,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=49s
+KT050,K,50,00:50,49,분기·방향 전환,4,65,152,18,0,412,5,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=50s
+KT051,K,51,00:51,50,분기·방향 전환,4,67,152,18,0,414,2,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=51s
+KT052,K,52,00:52,51,분기·방향 전환,4,67,152,18,0,414,0,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=52s
+KT053,K,53,00:53,52,분기·방향 전환,4,71,152,18,0,418,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=53s
+KT054,K,54,00:54,53,구간 옆 훈련대,4,76,152,18,0,423,5,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=54s
+KT055,K,55,00:55,54,구간 옆 훈련대,4,88,152,18,0,435,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=55s
+KT056,K,56,00:56,55,구간 옆 훈련대,4,100,152,18,0,447,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=56s
+KT057,K,57,00:57,56,구간 옆 훈련대,4,113,152,18,0,460,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=57s
+KT058,K,58,00:58,57,구간 옆 훈련대,4,125,152,18,0,472,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=58s
+KT059,K,59,00:59,58,구간 옆 훈련대,4,138,152,18,0,485,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=59s
+KT060,K,60,01:00,59,구간 옆 훈련대,4,151,152,18,0,498,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=60s
+KT061,K,61,01:01,60,구간 옆 훈련대,5,11,175,20,0,510,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=61s
+KT062,K,62,01:02,61,구간 옆 훈련대,5,24,175,20,0,523,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=62s
+KT063,K,63,01:03,62,구간 옆 훈련대,5,37,175,20,0,536,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=63s
+KT064,K,64,01:04,63,구간 옆 훈련대,5,49,175,20,0,548,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=64s
+KT065,K,65,01:05,64,구간 옆 훈련대,5,62,175,20,0,561,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=65s
+KT066,K,66,01:06,65,구간 옆 훈련대,5,75,175,20,0,574,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=66s
+KT067,K,67,01:07,66,구간 옆 훈련대,5,88,175,20,0,587,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=67s
+KT068,K,68,01:08,67,구간 옆 훈련대,5,100,175,20,0,599,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=68s
+KT069,K,69,01:09,68,구간 옆 훈련대,5,113,175,20,0,612,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=69s
+KT070,K,70,01:10,69,구간 옆 훈련대,5,126,175,20,0,625,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=70s
+KT071,K,71,01:11,70,구간 옆 훈련대,5,138,175,20,0,637,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=71s
+KT072,K,72,01:12,71,구간 옆 훈련대,5,151,175,20,0,650,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=72s
+KT073,K,73,01:13,72,구간 옆 훈련대,5,164,175,20,0,663,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=73s
+KT074,K,74,01:14,73,구간 옆 훈련대,6,1,201,22,0,675,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=74s
+KT075,K,75,01:15,74,구간 옆 훈련대,6,14,201,22,0,688,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=75s
+KT076,K,76,01:16,75,구간 옆 훈련대,6,27,201,22,0,701,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=76s
+KT077,K,77,01:17,76,구간 옆 훈련대,6,40,201,22,0,714,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=77s
+KT078,K,78,01:18,77,구간 옆 훈련대,6,53,201,22,0,727,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=78s
+KT079,K,79,01:19,78,구간 옆 훈련대,6,66,201,22,0,740,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=79s
+KT080,K,80,01:20,79,구간 옆 훈련대,6,79,201,22,0,753,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=80s
+KT081,K,81,01:21,80,구간 옆 훈련대,6,92,201,22,0,766,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=81s
+KT082,K,82,01:22,81,구간 옆 훈련대,6,105,201,22,0,779,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=82s
+KT083,K,83,01:23,82,구간 옆 훈련대,6,118,201,22,0,792,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=83s
+KT084,K,84,01:24,83,구간 옆 훈련대,6,131,201,22,0,805,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=84s
+KT085,K,85,01:25,84,구간 옆 훈련대,6,143,201,22,0,817,12,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=85s
+KT086,K,86,01:26,85,구간 옆 훈련대,6,156,201,22,0,830,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=86s
+KT087,K,87,01:27,86,구간 옆 훈련대,6,169,201,22,0,843,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=87s
+KT088,K,88,01:28,87,구간 옆 훈련대,6,182,201,22,0,856,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=88s
+KT089,K,89,01:29,88,구간 옆 훈련대,6,195,201,22,0,869,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=89s
+KT090,K,90,01:30,89,구간 옆 훈련대,7,7,231,24,0,882,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=90s
+KT091,K,91,01:31,90,구간 옆 훈련대,7,20,231,24,0,895,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=91s
+KT092,K,92,01:32,91,구간 옆 훈련대,7,33,231,24,0,908,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=92s
+KT093,K,93,01:33,92,구간 옆 훈련대,7,46,231,24,0,921,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=93s
+KT094,K,94,01:34,93,구간 옆 훈련대,7,59,231,24,0,934,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=94s
+KT095,K,95,01:35,94,구간 옆 훈련대,7,72,231,24,0,947,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=95s
+KT096,K,96,01:36,95,구간 옆 훈련대,7,85,231,24,0,960,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=96s
+KT097,K,97,01:37,96,구간 옆 훈련대,7,99,231,24,0,974,14,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=97s
+KT098,K,98,01:38,97,구간 옆 훈련대,7,112,231,24,0,987,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=98s
+KT099,K,99,01:39,98,구간 옆 훈련대,7,125,231,24,0,1000,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=99s
+KT100,K,100,01:40,99,구간 옆 훈련대,7,138,231,24,0,1013,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=100s
+KT101,K,101,01:41,100,구간 옆 훈련대,7,151,231,24,0,1026,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=101s
+KT102,K,102,01:42,101,구간 옆 훈련대,7,164,231,24,0,1039,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=102s
+KT103,K,103,01:43,102,구간 옆 훈련대,7,177,231,24,0,1052,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=103s
+KT104,K,104,01:44,103,구간 옆 훈련대,7,190,231,24,0,1065,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=104s
+KT105,K,105,01:45,104,구간 옆 훈련대,7,203,231,24,0,1078,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=105s
+KT106,K,106,01:46,105,구간 옆 훈련대,7,216,231,24,0,1091,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=106s
+KT107,K,107,01:47,106,구간 옆 훈련대,7,230,231,24,0,1105,14,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=107s
+KT108,K,108,01:48,107,구간 옆 훈련대,8,12,266,26,0,1118,13,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=108s
+KT109,K,109,01:49,108,복도 진입·주행,8,21,266,26,0,1127,9,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=109s
+KT110,K,110,01:50,109,복도 진입·주행,8,24,266,26,0,1130,3,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=110s
+KT111,K,111,01:51,110,복도 진입·주행,8,26,266,26,0,1132,2,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=111s
+KT112,K,112,01:52,111,복도 진입·주행,8,27,266,26,0,1133,1,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=112s
+KT113,K,113,01:53,112,복도 진입·주행,8,32,266,26,0,1138,5,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=113s
+KT114,K,114,01:54,113,복도 진입·주행,8,37,266,26,0,1143,5,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=114s
+KT115,K,115,01:55,114,복도 진입·주행,8,41,266,26,0,1147,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=115s
+KT116,K,116,01:56,115,복도 진입·주행,8,46,266,26,0,1152,5,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=116s
+KT117,K,117,01:57,116,복도 진입·주행,8,50,266,26,0,1156,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=117s
+KT118,K,118,01:58,117,복도 진입·주행,8,54,266,26,0,1160,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=118s
+KT119,K,119,01:59,118,복도 진입·주행,8,59,266,26,0,1165,5,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=119s
+KT120,K,120,02:00,119,복도 진입·주행,8,63,266,26,0,1169,4,[영상 관찰] 게이지·Current / [계산] 누계·차이,편집 속도 미상. K 01초가 첫 선명한 로비 표본,https://www.youtube.com/watch?v=3txzMPLzyQ8&t=120s
+MT023,M,23,00:23,0,훈련·메뉴,38,40,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+MT024,M,24,00:24,1,훈련·메뉴,38,72,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+MT025,M,25,00:25,2,훈련·메뉴,38,,17.61K,86,5,,,[미확인] 창에 가린 분자,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+MT026,M,26,00:26,3,훈련·메뉴,38,136,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+MT027,M,27,00:27,4,훈련·메뉴,38,168,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+MT028,M,28,00:28,5,훈련·메뉴,38,200,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+MT029,M,29,00:29,6,훈련·메뉴,38,232,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+MT030,M,30,00:30,7,훈련·메뉴,38,260,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=30s
+MT031,M,31,00:31,8,연속 주행,38,300,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+MT032,M,32,00:32,9,연속 주행,38,332,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+MT033,M,33,00:33,10,연속 주행,38,360,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+MT034,M,34,00:34,11,연속 주행,38,392,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+MT035,M,35,00:35,12,연속 주행,38,424,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+MT036,M,36,00:36,13,연속 주행,38,456,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+MT037,M,37,00:37,14,연속 주행,38,488,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=37s
+MT038,M,38,00:38,15,연속 주행,38,520,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=38s
+MT039,M,39,00:39,16,연속 주행,38,552,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=39s
+MT040,M,40,00:40,17,연속 주행,38,584,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=40s
+MT041,M,41,00:41,18,연속 주행,38,612,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+MT042,M,42,00:42,19,연속 주행,38,644,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+MT043,M,43,00:43,20,연속 주행,38,676,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+MT044,M,44,00:44,21,연속 주행,38,708,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=44s
+MT045,M,45,00:45,22,연속 주행,38,740,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=45s
+MT046,M,46,00:46,23,연속 주행,38,768,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=46s
+MT047,M,47,00:47,24,연속 주행,38,796,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=47s
+MT048,M,48,00:48,25,연속 주행,38,804,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=48s
+MT049,M,49,00:49,26,연속 주행,38,836,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=49s
+MT050,M,50,00:50,27,연속 주행,38,868,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=50s
+MT051,M,51,00:51,28,연속 주행,38,896,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=51s
+MT052,M,52,00:52,29,연속 주행,38,904,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=52s
+MT053,M,53,00:53,30,연속 주행,38,908,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=53s
+MT054,M,54,00:54,31,연속 주행,38,912,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=54s
+MT055,M,55,00:55,32,연속 주행,38,936,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=55s
+MT056,M,56,00:56,33,연속 주행,38,968,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=56s
+MT057,M,57,00:57,34,연속 주행,38,996,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=57s
+MT058,M,58,00:58,35,연속 주행,38,1.02K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=58s
+MT059,M,59,00:59,36,연속 주행,38,1.04K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=59s
+MT060,M,60,01:00,37,연속 주행,38,1.08K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=60s
+MT061,M,61,01:01,38,연속 주행,38,1.1K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=61s
+MT062,M,62,01:02,39,연속 주행,38,1.13K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=62s
+MT063,M,63,01:03,40,연속 주행,38,1.14K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=63s
+MT064,M,64,01:04,41,연속 주행,38,1.14K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=64s
+MT065,M,65,01:05,42,연속 주행,38,1.16K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=65s
+MT066,M,66,01:06,43,연속 주행,38,1.18K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=66s
+MT067,M,67,01:07,44,연속 주행,38,1.2K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=67s
+MT068,M,68,01:08,45,연속 주행,38,1.22K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=68s
+MT069,M,69,01:09,46,연속 주행,38,1.25K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=69s
+MT070,M,70,01:10,47,연속 주행,38,1.28K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=70s
+MT071,M,71,01:11,48,연속 주행,38,1.31K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=71s
+MT072,M,72,01:12,49,연속 주행,38,1.34K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=72s
+MT073,M,73,01:13,50,정산대로 이동,38,1.36K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=73s
+MT074,M,74,01:14,51,정산대로 이동,38,1.36K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=74s
+MT075,M,75,01:15,52,정산대로 이동,38,1.36K,17.61K,86,5,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=75s
+MT076,M,76,01:16,53,허브 귀환,38,1.37K,17.61K,86,155,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=76s
+MT077,M,77,01:17,54,허브 귀환,38,1.37K,17.61K,86,155,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=77s
+MT078,M,78,01:18,55,패드와 재출발,38,1.52K,17.61K,86,155,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=78s
+MT079,M,79,01:19,56,패드와 재출발,38,1.87K,17.61K,86,155,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=79s
+MT080,M,80,01:20,57,패드와 재출발,38,2.22K,17.61K,86,155,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+MT081,M,81,01:21,58,패드와 재출발,38,2.57K,17.61K,86,155,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+MT082,M,82,01:22,59,패드와 재출발,38,2.97K,17.61K,86,155,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+MT083,M,83,01:23,60,패드와 재출발,38,3.37K,17.61K,86,155,,,[영상 관찰] 화면값,14:27:19~14:28:19 화면 시계. K 축약치 미보간,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s

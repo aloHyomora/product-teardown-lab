@@ -1,0 +1,56 @@
+ID,시점,지표,값,단위,범위와 해석,검증 상태,출처 URL
+MF01,2026-12-31 12:23:31 KST,Place ID,95082159892680,식별자,공개 시작 장소,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF02,2026-12-31 12:23:31 KST,Universe ID,9584852943,식별자,집계 단위,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF03,2026-12-31 12:23:31 KST,제작자 ID,1074557114,그룹,SecretVerse Studio,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF04,2026-12-31 12:23:31 KST,공식 제목,게임명 +1 Speed Keyboard Escape | Candy & Chocolate,표기,날짜별 앞 표기 변경은 MT 참조,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF05,2026-12-31 12:23:31 KST,생성,2026-01-18T17:49:45.993Z,UTC,2026-01-19 02:49:45 KST,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF06,2026-12-31 12:23:31 KST,최근 갱신,2026-12-29T18:46:30.847Z,UTC,2026-12-30 03:46:30 KST,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF07,2026-12-31 12:23:31 KST,현재 동접,10875,명,한 시점의 응답값,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF08,2026-12-31 12:23:31 KST,누적 방문,6851920094,회,순이용자와 구분,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF09,2026-12-31 12:23:31 KST,즐겨찾기,7438919,건,누적 표시,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF10,2026-12-31 12:23:31 KST,서버 정원,22,명,공식 API maxPlayers,공식 자료,https://games.roblox.com/v1/games?universeIds=9584852943
+MF11,2026-12-31 12:24:51 KST,좋아요,10163099,건,Roblox 투표,공식 자료,https://games.roblox.com/v1/games/votes?universeIds=9584852943
+MF12,2026-12-31 12:24:51 KST,싫어요,354070,건,Roblox 투표,공식 자료,https://games.roblox.com/v1/games/votes?universeIds=9584852943
+MF13,2026-12-31 12:24:51 KST,긍정 투표 비중,96.63341,%,좋아요를 찬반 투표 합계로 나눔. 표본 대표성 미확인,계산,https://games.roblox.com/v1/games/votes?universeIds=9584852943
+MF14,2026-12-31 KST,제작사 표기 출시일,2026-01-18,출처 날짜,실제 일반 이용자 최초 접속 시각은 미확인,공식 자료,https://secretverse-studio.com/games/speed-keyboard-escape
+MF15,2026-07-18 원문 날짜,역대 최고 동접,7263327,명,Rolimon’s 별도 최고 집계. 조회 2026-12-31 KST,외부 통계,https://www.rolimons.com/game/95082159892680
+MF16,2026-12-31 12:23 KST,30일 최고 동접,368683,명,별도 최고 집계. 시간별 표본과 빈도 다름,외부 통계,https://www.rolimons.com/game/95082159892680
+MF17,2026-12-27 04:30 KST,7일 최고 동접,250644,명,별도 집계와 10분 원표본 일치,외부 통계,https://www.rolimons.com/game/95082159892680
+MF18,2026-07-18 원문 날짜,Roblox Replay 최고 동접 순위,3,위,700만 명 이상. 12월 15일 공개된 차트의 세 번째 행,공식 자료,https://cms-media.roblox.com/assets/b2c6dd25-0c2d-4d1b-9dd8-6aea1a515c8a.webp
+MF19,2026-12-15 공개,Roblox Replay 총 플레이시간 순위,10,위,공개 당시 차트 마지막 행. 단일 세션 길이와 구분,공식 자료,https://cms-media.roblox.com/assets/1b97688f-a42a-4787-8555-da0c3ba5b9f5.webp
+MF20,2026-07-25 공연 원문 날짜,스튜디오 공연 최댓값 표기,8.5,백만 명,7월 18일 동접 집계와 충돌. 집계 범위가 불명확해 최고치로 채택하지 않음,공식 자료,https://secretverse-studio.com/
+MF21,2026-10-16~11-06 원문 날짜,영화 협업 수집물,6,종,The Cat in the Hat. 실제 보유·효과는 미확인,공식 자료,https://secretverse-studio.com/
+MF22,2026-12-31 KST,플레이 클립 공유 연동,Medal,제휴,제작사가 계정 연동과 영상 공유 보상을 소개. 이용 빈도는 미확인,공식 자료,https://secretverse-studio.com/
+MF23,2026-09-12 공식 발표,Roblox Innovation Awards,파티·캐주얼,부문 수상,플랫폼 수상작과 제작사 소개를 대조. 수상이 유입을 늘렸는지 미확인,공식 자료,https://about.roblox.com/newsroom/2026/09/2026-roblox-innovation-awards
+MF24,2026-12-31 12:23 KST,최근 비정시 표본,11316,명,12월 31일 11:30 KST 한 건은 정시 평균에서 제외,외부 통계,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+MF25,2026-12-31 12:23 KST,사이트 요약 수치,17316,명,29일 기준 표시. 30일 계산과 구별,외부 통계,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+MF26,2026-12-31 12:23 KST,전주 대비,-10.63062,%,MS05÷MS04−1에 100을 곱함,계산,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+MF27,2026-12-31 12:23 KST,24시간 등록 창의 주간 감소분 비중,61.73922,%,시간별 두 주 차이 합계 중 12월 20일과 27일 기준 24개 시점 차이 합의 비중. 인과 아님,계산,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+MF28,2026-12-31 12:23 KST,최고 12표본이 전체 동접 합계에서 차지하는 비중,13.30112,%,12개 모두 일요일 03~05시. 이용자 수 또는 방문 비중과 구분,계산,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+MF29,2026-12-31 12:23 KST,보조 통계 전주 대비,-9.53487,%,MS08÷MS07−1에 100을 곱함,계산,https://www.rolimons.com/game/95082159892680
+MF30,2026-12-31 12:24 KST,12월 제목 앞 표기 변경 감지,29,건,"Bloxdex 변경 기록에 나온 범위, 모든 실제 변경 횟수와 다를 수 있음",외부 통계,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate/updates
+MF31,2026-12-31 12:24 KST,공식 일정 대조,10,건,API가 반환한 10건 전부가 Bloxdex와 초 단위까지 일치. 전체 이력으로 해석 금지,공식 자료,https://apis.roblox.com/virtual-events/v1/universes/9584852943/virtual-events?limit=100
+MF32,2026-12-31 12:24 KST,Bloxdex 일정 목록,30,건,"예정 1건 포함, 동시 등록과 중복명 존재",외부 통계,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate/events
+MF33,2026-10-16 보도,빌드 공개 순서,1월 초기판 → 3월 정식판,보도 시점,BFM Tech 취재. 3월 정확한 일자는 미확인. MF05·MF14의 1월 기록과 구분,외부 보도 · 운영 책임자 취재,https://www.bfmtv.com/tech/gaming/jeu-developpe-en-quelques-mois-millions-de-dollars-a-la-cle-comment-le-studio-secret-verse-compte-faire-de-roblox-un-tremplin-pour-rivaliser-avec-ubisoft_AV-202610160147.html
+MF34,2026-10-16 보도,방송 확산 경로,Twitch·TikTok 시청자 후원 → 게임 내 효과,보도,광고를 쓰지 않았다는 기사 서술이 있으나 집행 장부·채널 기여율은 미확인,외부 보도 · 운영 책임자 취재,https://www.bfmtv.com/tech/gaming/jeu-developpe-en-quelques-mois-millions-de-dollars-a-la-cle-comment-le-studio-secret-verse-compte-faire-de-roblox-un-tremplin-pour-rivaliser-avec-ubisoft_AV-202610160147.html
+MF35,2026-10-16 보도,행사 빈도,매주,취재 당시,참여자 유지가 과제였다는 인터뷰. 실제 공개 일정은 중복·결측 존재,외부 보도 · 운영 책임자 취재,https://www.bfmtv.com/tech/gaming/jeu-developpe-en-quelques-mois-millions-de-dollars-a-la-cle-comment-le-studio-secret-verse-compte-faire-de-roblox-un-tremplin-pour-rivaliser-avec-ubisoft_AV-202610160147.html
+MF36,2026-12-31 KST,동일 ID 행사 일정 교차 대조,39,건,"AbuseTime 39개 중 Bloxdex 30개가 시작·종료 분 단위까지 일치. 38개 경과·1개 예정, 등록 기준",외부 통계,https://abusetime.dev/games/1-speed-keyboard-escape-candy-chocolate
+MF37,2026-03-07 00:00 KST,업데이트 3의 공개 내용,새 구간·기존 구간 조정·판매 콘텐츠·체크포인트,기록,MA01. 체크포인트 적용 조건 및 후속 변경 미확인,외부 통계,https://abusetime.dev/games/1-speed-keyboard-escape-candy-chocolate/archive?page=4
+MF38,2026-07-12 03:00 KST,스피드런 행사 예고,자동 속도·서버 경험치 배율·일일 훈련대,기록,ME08. 일반 달리기에서 언제나 같은 규칙인지 미확인,외부 통계,https://abusetime.dev/games/1-speed-keyboard-escape-candy-chocolate/archive?page=2
+MF39,2026-07-26 03:00 KST,공연 한정 품목 예고,전용 월드·아이템·훈련대 외형,기록,ME10. 공연 등록 기간과 실제 상연 시간 구분,외부 통계,https://abusetime.dev/games/1-speed-keyboard-escape-candy-chocolate/archive?page=2
+MF40,2026-07-28 보도,공연 피크 보도값,6355764,명,MF20 스튜디오와 충돌. 집계 주기·범위 불명으로 대표값 채택 보류,외부 보도,https://allthings.how/1-speed-keyboard-escape-how-to-watch-the-bbno-concert-in-roblox/
+MF41,2026-04-15 21:00 KST,누적 1억 첫 초과 표본,100462094,회,"MR0137~MR0138, 직전 표본 2026-04-15 15:00 KST 이후 6시간 내",계산,https://www.rolimons.com/game/95082159892680
+MF42,2026-05-27 15:00 KST,누적 5억 첫 초과 표본,503209448,회,"MR0303~MR0304, 직전 표본 2026-05-27 09:00 KST 이후 6시간 내",계산,https://www.rolimons.com/game/95082159892680
+MF43,2026-06-12 15:00 KST,누적 10억 첫 초과 표본,1002668662,회,"MR0365~MR0366, 직전 표본 2026-06-12 09:00 KST 이후 6시간 내",계산,https://www.rolimons.com/game/95082159892680
+MF44,2026-06-30 15:00 KST,누적 20억 첫 초과 표본,2005920270,회,"MR0437~MR0438, 직전 표본 2026-06-30 09:00 KST 이후 6시간 내",계산,https://www.rolimons.com/game/95082159892680
+MF45,2026-07-16 15:00 KST,누적 30억 첫 초과 표본,3006098996,회,"MR0501~MR0502, 직전 표본 2026-07-16 09:00 KST 이후 6시간 내",계산,https://www.rolimons.com/game/95082159892680
+MF46,2026-08-01 03:00 KST,누적 40억 첫 초과 표본,4003285371,회,"MR0563~MR0564, 직전 표본 2026-07-31 21:00 KST 이후 6시간 내",계산,https://www.rolimons.com/game/95082159892680
+MF47,2026-08-21 21:00 KST,누적 50억 첫 초과 표본,5000171542,회,"MR0646~MR0647, 직전 표본 2026-08-21 15:00 KST 이후 6시간 내",계산,https://www.rolimons.com/game/95082159892680
+MF48,2026-09-21 21:00 KST,누적 60억 첫 초과 표본,6000088983,회,"MR0770~MR0771, 직전 표본 2026-09-21 15:00 KST 이후 6시간 내",계산,https://www.rolimons.com/game/95082159892680
+MF49,2026-10-19 03:00 KST,누적 65억 첫 초과 표본,6503932552,회,"MR0879~MR0880, 직전 표본 2026-10-18 21:00 KST 이후 6시간 내",계산,https://www.rolimons.com/game/95082159892680
+MF50,2026-12-27 05:00~05:10 KST,10분 동안 동접 변화,-67.22766,%,MR2005→MR2006 두 시각 총량 변화. 행사 종료나 이탈률을 뜻하지 않음,계산,https://www.rolimons.com/game/95082159892680
+MF51,2026-12-01~31 KST,평일 같은 시각 대비 공식 세 차례 평균,13.30793,배,MW05 기준시명÷MS16 평균명. 행사 예정 일요일과 평일 04시 비교. 요일 효과 포함,계산,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+MF52,2026-12-20·27 04시 KST,공식 시작 시각 두 주 차이,0.56236,%,MW04÷MW03 기준시명. 시각 표기와 선후 수십 초 다를 수 있음,계산,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+MF53,2026-12-20·27 06시~이튿날 03시 KST,시작 2~23시간 뒤 평균 두 주 차이,-34.09424,%,MW04÷MW03의 2~23h 평균. 같은 이용자를 추적하지 않음,계산,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+MF54,2026-12-20·27 04시~이튿날 03시 KST,24시간 등록 창 평균 두 주 차이,-23.89375,%,MW04÷MW03의 0~23h 평균. 실제 행사 지속시간 미확인,계산,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate
+MF55,2026-12-17~31 KST,24시간 등록 창 바깥 평균 두 주 차이,-5.60772,%,MS15O÷MS14O의 평균 144개씩. 행사가 없는 대조군으로 볼 수 없음,계산,https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate

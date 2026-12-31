@@ -1,0 +1,502 @@
+ID,구간,영상,상황,재생초,관측수,저역 최대 dB,중역 최대 dB,고역 최대 dB,문턱 이상,검증 상태,출처 URL
+SN0001,AV01,Q,분홍·갈색 키 주행,3.0,9,-38,-33,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0002,AV01,Q,분홍·갈색 키 주행,3.1,9,-37,-30,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0003,AV01,Q,분홍·갈색 키 주행,3.2,9,-37,-28,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0004,AV01,Q,분홍·갈색 키 주행,3.3,9,-50,-41,-70,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0005,AV01,Q,분홍·갈색 키 주행,3.4,9,-42,-29,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0006,AV01,Q,분홍·갈색 키 주행,3.5,9,-43,-32,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0007,AV01,Q,분홍·갈색 키 주행,3.6,9,-39,-33,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0008,AV01,Q,분홍·갈색 키 주행,3.7,10,-42,-34,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0009,AV01,Q,분홍·갈색 키 주행,3.8,9,-35,-32,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0010,AV01,Q,분홍·갈색 키 주행,3.9,9,-38,-32,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=3s
+SN0011,AV01,Q,분홍·갈색 키 주행,4.0,9,-42,-35,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0012,AV01,Q,분홍·갈색 키 주행,4.1,9,-52,-45,-68,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0013,AV01,Q,분홍·갈색 키 주행,4.2,9,-41,-29,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0014,AV01,Q,분홍·갈색 키 주행,4.3,9,-36,-28,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0015,AV01,Q,분홍·갈색 키 주행,4.4,9,-40,-36,-67,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0016,AV01,Q,분홍·갈색 키 주행,4.5,9,-48,-36,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0017,AV01,Q,분홍·갈색 키 주행,4.6,9,-48,-33,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0018,AV01,Q,분홍·갈색 키 주행,4.7,9,-42,-33,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0019,AV01,Q,분홍·갈색 키 주행,4.8,9,-36,-28,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0020,AV01,Q,분홍·갈색 키 주행,4.9,9,-39,-32,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=4s
+SN0021,AV01,Q,분홍·갈색 키 주행,5.0,9,-37,-33,-60,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0022,AV01,Q,분홍·갈색 키 주행,5.1,9,-45,-32,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0023,AV01,Q,분홍·갈색 키 주행,5.2,9,-36,-28,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0024,AV01,Q,분홍·갈색 키 주행,5.3,9,-36,-33,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0025,AV01,Q,분홍·갈색 키 주행,5.4,9,-43,-36,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0026,AV01,Q,분홍·갈색 키 주행,5.5,9,-38,-32,-57,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0027,AV01,Q,분홍·갈색 키 주행,5.6,9,-42,-31,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0028,AV01,Q,분홍·갈색 키 주행,5.7,9,-46,-30,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0029,AV01,Q,분홍·갈색 키 주행,5.8,9,-36,-28,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0030,AV01,Q,분홍·갈색 키 주행,5.9,9,-42,-34,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=5s
+SN0031,AV01,Q,분홍·갈색 키 주행,6.0,9,-46,-37,-53,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0032,AV01,Q,분홍·갈색 키 주행,6.1,9,-44,-38,-78,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0033,AV01,Q,분홍·갈색 키 주행,6.2,9,-55,-37,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0034,AV01,Q,분홍·갈색 키 주행,6.3,9,-49,-45,-85,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0035,AV01,Q,분홍·갈색 키 주행,6.4,9,-50,-35,-53,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0036,AV01,Q,분홍·갈색 키 주행,6.5,9,-41,-30,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0037,AV01,Q,분홍·갈색 키 주행,6.6,9,-38,-26,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0038,AV01,Q,분홍·갈색 키 주행,6.7,9,-35,-27,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0039,AV01,Q,분홍·갈색 키 주행,6.8,9,-48,-35,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0040,AV01,Q,분홍·갈색 키 주행,6.9,9,-36,-32,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=6s
+SN0041,AV02,Q,경사 정지,11.5,9,-77,-70,-99,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=11s
+SN0042,AV02,Q,경사 정지,11.6,10,-105,-107,-110,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=11s
+SN0043,AV02,Q,경사 정지,11.7,9,-78,-84,-92,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=11s
+SN0044,AV02,Q,경사 정지,11.8,9,-97,-106,-113,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=11s
+SN0045,AV02,Q,경사 정지,11.9,9,-126,-120,-120,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=11s
+SN0046,AV02,Q,경사 정지,12.0,9,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0047,AV02,Q,경사 정지,12.1,9,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0048,AV02,Q,경사 정지,12.2,9,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0049,AV02,Q,경사 정지,12.3,9,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0050,AV02,Q,경사 정지,12.4,9,-140,-139,-139,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0051,AV02,Q,경사 정지,12.5,9,-109,-111,-117,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0052,AV02,Q,경사 정지,12.6,9,-125,-118,-119,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0053,AV02,Q,경사 정지,12.7,9,-110,-111,-117,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0054,AV02,Q,경사 정지,12.8,9,-72,-85,-94,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0055,AV02,Q,경사 정지,12.9,9,-101,-108,-112,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=12s
+SN0056,AV03,Q,경사 정지 2,16.0,9,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0057,AV03,Q,경사 정지 2,16.1,9,-140,-139,-139,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0058,AV03,Q,경사 정지 2,16.2,9,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0059,AV03,Q,경사 정지 2,16.3,8,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0060,AV03,Q,경사 정지 2,16.4,9,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0061,AV03,Q,경사 정지 2,16.5,9,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0062,AV03,Q,경사 정지 2,16.6,10,-140,-139,-139,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0063,AV03,Q,경사 정지 2,16.7,8,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0064,AV03,Q,경사 정지 2,16.8,9,-139,-137,-135,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0065,AV03,Q,경사 정지 2,16.9,9,-118,-114,-116,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=16s
+SN0066,AV03,Q,경사 정지 2,17.0,9,-127,-121,-124,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=17s
+SN0067,AV03,Q,경사 정지 2,17.1,9,-140,-139,-139,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=17s
+SN0068,AV03,Q,경사 정지 2,17.2,9,-70,-72,-82,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=17s
+SN0069,AV03,Q,경사 정지 2,17.3,9,-73,-79,-90,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=17s
+SN0070,AV03,Q,경사 정지 2,17.4,9,-103,-101,-105,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=17s
+SN0071,AV03,Q,경사 정지 2,17.5,9,-82,-84,-98,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=17s
+SN0072,AV03,Q,경사 정지 2,17.6,9,-68,-74,-93,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=17s
+SN0073,AV04,Q,경사 재출발,18.0,9,-85,-94,-106,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0074,AV04,Q,경사 재출발,18.1,9,-100,-103,-104,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0075,AV04,Q,경사 재출발,18.2,9,-60,-62,-71,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0076,AV04,Q,경사 재출발,18.3,8,-74,-81,-89,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0077,AV04,Q,경사 재출발,18.4,9,-45,-30,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0078,AV04,Q,경사 재출발,18.5,9,-48,-32,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0079,AV04,Q,경사 재출발,18.6,9,-40,-30,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0080,AV04,Q,경사 재출발,18.7,8,-38,-30,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0081,AV04,Q,경사 재출발,18.8,9,-39,-30,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0082,AV04,Q,경사 재출발,18.9,9,-37,-29,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=18s
+SN0083,AV04,Q,경사 재출발,19.0,10,-37,-30,-63,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0084,AV04,Q,경사 재출발,19.1,8,-72,-70,-92,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0085,AV04,Q,경사 재출발,19.2,9,-57,-64,-68,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0086,AV04,Q,경사 재출발,19.3,9,-53,-57,-66,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0087,AV04,Q,경사 재출발,19.4,9,-87,-92,-98,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0088,AV04,Q,경사 재출발,19.5,9,-60,-68,-78,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0089,AV04,Q,경사 재출발,19.6,9,-62,-62,-72,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0090,AV04,Q,경사 재출발,19.7,9,-57,-65,-77,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0091,AV04,Q,경사 재출발,19.8,9,-90,-84,-87,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0092,AV04,Q,경사 재출발,19.9,9,-57,-62,-76,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=csFRqb9vF34&t=19s
+SN0093,AV05,X,출발대 대기,0.1,9,-84,-95,-110,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s
+SN0094,AV05,X,출발대 대기,0.2,9,-108,-116,-120,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s
+SN0095,AV05,X,출발대 대기,0.3,9,-127,-123,-127,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s
+SN0096,AV05,X,출발대 대기,0.4,9,-49,-32,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s
+SN0097,AV05,X,출발대 대기,0.5,9,-57,-51,-84,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s
+SN0098,AV05,X,출발대 대기,0.6,9,-76,-72,-102,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s
+SN0099,AV05,X,출발대 대기,0.7,9,-78,-85,-96,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s
+SN0100,AV05,X,출발대 대기,0.8,9,-94,-100,-108,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s
+SN0101,AV05,X,출발대 대기,0.9,9,-124,-118,-119,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s
+SN0102,AV06,X,첫 주행,1.5,9,-72,-56,-74,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=1s
+SN0103,AV06,X,첫 주행,1.6,9,-85,-70,-83,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=1s
+SN0104,AV06,X,첫 주행,1.7,9,-60,-55,-71,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=1s
+SN0105,AV06,X,첫 주행,1.8,9,-66,-58,-75,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=1s
+SN0106,AV06,X,첫 주행,1.9,9,-73,-61,-79,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=1s
+SN0107,AV06,X,첫 주행,2.0,9,-135,-140,-140,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0108,AV06,X,첫 주행,2.1,9,-140,-140,-140,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0109,AV06,X,첫 주행,2.2,9,-87,-69,-83,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0110,AV06,X,첫 주행,2.3,9,-73,-59,-72,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0111,AV06,X,첫 주행,2.4,9,-66,-59,-76,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0112,AV06,X,첫 주행,2.5,9,-63,-57,-72,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0113,AV06,X,첫 주행,2.6,9,-41,-32,-65,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0114,AV06,X,첫 주행,2.7,9,-50,-44,-85,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0115,AV06,X,첫 주행,2.8,9,-56,-41,-56,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0116,AV06,X,첫 주행,2.9,9,-44,-39,-60,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=2s
+SN0117,AV06,X,첫 주행,3.0,9,-46,-34,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0118,AV06,X,첫 주행,3.1,9,-46,-32,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0119,AV06,X,첫 주행,3.2,9,-49,-33,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0120,AV06,X,첫 주행,3.3,9,-45,-29,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0121,AV06,X,첫 주행,3.4,9,-45,-41,-66,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0122,AV06,X,첫 주행,3.5,9,-53,-49,-70,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0123,AV06,X,첫 주행,3.6,9,-54,-41,-53,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0124,AV06,X,첫 주행,3.7,9,-49,-43,-83,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0125,AV06,X,첫 주행,3.8,9,-51,-34,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0126,AV06,X,첫 주행,3.9,9,-39,-36,-62,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=3s
+SN0127,AV06,X,첫 주행,4.0,9,-64,-60,-96,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=4s
+SN0128,AV06,X,첫 주행,4.1,9,-64,-46,-59,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=4s
+SN0129,AV06,X,첫 주행,4.2,9,-49,-33,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=4s
+SN0130,AV06,X,첫 주행,4.3,9,-54,-37,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=4s
+SN0131,AV06,X,첫 주행,4.4,9,-38,-34,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=4s
+SN0132,AV07,X,낙하 전후,14.0,9,-47,-31,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0133,AV07,X,낙하 전후,14.1,9,-62,-53,-73,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0134,AV07,X,낙하 전후,14.2,9,-55,-40,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0135,AV07,X,낙하 전후,14.3,9,-46,-30,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0136,AV07,X,낙하 전후,14.4,9,-52,-36,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0137,AV07,X,낙하 전후,14.5,9,-56,-41,-53,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0138,AV07,X,낙하 전후,14.6,9,-49,-33,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0139,AV07,X,낙하 전후,14.7,9,-71,-61,-83,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0140,AV07,X,낙하 전후,14.8,8,-110,-140,-140,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0141,AV07,X,낙하 전후,14.9,9,-125,-140,-140,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s
+SN0142,AV07,X,낙하 전후,15.0,9,-78,-86,-101,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0143,AV07,X,낙하 전후,15.1,9,-76,-91,-105,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0144,AV07,X,낙하 전후,15.2,9,-80,-89,-108,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0145,AV07,X,낙하 전후,15.3,9,-87,-109,-118,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0146,AV07,X,낙하 전후,15.4,9,-139,-140,-140,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0147,AV07,X,낙하 전후,15.5,9,-140,-140,-140,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0148,AV07,X,낙하 전후,15.6,9,-140,-140,-140,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0149,AV07,X,낙하 전후,15.7,9,-140,-140,-140,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0150,AV07,X,낙하 전후,15.8,9,-113,-119,-125,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0151,AV07,X,낙하 전후,15.9,9,-92,-93,-102,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=bZ-DekfE44U&t=15s
+SN0152,AV08,M,고정 훈련·메뉴,23.0,9,-40,-43,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0153,AV08,M,고정 훈련·메뉴,23.1,9,-38,-43,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0154,AV08,M,고정 훈련·메뉴,23.2,9,-17,-35,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0155,AV08,M,고정 훈련·메뉴,23.3,9,-37,-50,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0156,AV08,M,고정 훈련·메뉴,23.4,9,-40,-49,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0157,AV08,M,고정 훈련·메뉴,23.5,8,-43,-49,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0158,AV08,M,고정 훈련·메뉴,23.6,10,-42,-50,-53,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0159,AV08,M,고정 훈련·메뉴,23.7,9,-34,-46,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0160,AV08,M,고정 훈련·메뉴,23.8,8,-34,-44,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0161,AV08,M,고정 훈련·메뉴,23.9,9,-40,-48,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s
+SN0162,AV08,M,고정 훈련·메뉴,24.0,9,-40,-32,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0163,AV08,M,고정 훈련·메뉴,24.1,8,-43,-46,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0164,AV08,M,고정 훈련·메뉴,24.2,9,-20,-39,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0165,AV08,M,고정 훈련·메뉴,24.3,9,-31,-48,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0166,AV08,M,고정 훈련·메뉴,24.4,9,-41,-50,-60,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0167,AV08,M,고정 훈련·메뉴,24.5,9,-45,-34,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0168,AV08,M,고정 훈련·메뉴,24.6,9,-45,-43,-53,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0169,AV08,M,고정 훈련·메뉴,24.7,9,-44,-48,-53,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0170,AV08,M,고정 훈련·메뉴,24.8,9,-34,-34,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0171,AV08,M,고정 훈련·메뉴,24.9,8,-39,-45,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=24s
+SN0172,AV08,M,고정 훈련·메뉴,25.0,9,-41,-47,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0173,AV08,M,고정 훈련·메뉴,25.1,9,-17,-48,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0174,AV08,M,고정 훈련·메뉴,25.2,10,-35,-52,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0175,AV08,M,고정 훈련·메뉴,25.3,9,-40,-52,-62,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0176,AV08,M,고정 훈련·메뉴,25.4,9,-35,-51,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0177,AV08,M,고정 훈련·메뉴,25.5,9,-44,-50,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0178,AV08,M,고정 훈련·메뉴,25.6,9,-43,-50,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0179,AV08,M,고정 훈련·메뉴,25.7,8,-43,-48,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0180,AV08,M,고정 훈련·메뉴,25.8,9,-42,-31,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0181,AV08,M,고정 훈련·메뉴,25.9,9,-36,-40,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=25s
+SN0182,AV08,M,고정 훈련·메뉴,26.0,9,-37,-44,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0183,AV08,M,고정 훈련·메뉴,26.1,9,-40,-46,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0184,AV08,M,고정 훈련·메뉴,26.2,9,-42,-28,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0185,AV08,M,고정 훈련·메뉴,26.3,9,-42,-39,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0186,AV08,M,고정 훈련·메뉴,26.4,10,-19,-47,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0187,AV08,M,고정 훈련·메뉴,26.5,9,-32,-50,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0188,AV08,M,고정 훈련·메뉴,26.6,9,-40,-48,-60,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0189,AV08,M,고정 훈련·메뉴,26.7,9,-44,-33,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0190,AV08,M,고정 훈련·메뉴,26.8,9,-43,-42,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0191,AV08,M,고정 훈련·메뉴,26.9,9,-40,-25,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=26s
+SN0192,AV08,M,고정 훈련·메뉴,27.0,10,-33,-43,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0193,AV08,M,고정 훈련·메뉴,27.1,9,-37,-47,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0194,AV08,M,고정 훈련·메뉴,27.2,9,-42,-49,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0195,AV08,M,고정 훈련·메뉴,27.3,9,-41,-30,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0196,AV08,M,고정 훈련·메뉴,27.4,9,-41,-40,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0197,AV08,M,고정 훈련·메뉴,27.5,9,-41,-48,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0198,AV08,M,고정 훈련·메뉴,27.6,10,-32,-48,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0199,AV08,M,고정 훈련·메뉴,27.7,8,-19,-49,-59,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0200,AV08,M,고정 훈련·메뉴,27.8,9,-26,-49,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0201,AV08,M,고정 훈련·메뉴,27.9,9,-43,-36,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=27s
+SN0202,AV08,M,고정 훈련·메뉴,28.0,9,-45,-49,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0203,AV08,M,고정 훈련·메뉴,28.1,9,-34,-45,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0204,AV08,M,고정 훈련·메뉴,28.2,9,-38,-48,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0205,AV08,M,고정 훈련·메뉴,28.3,9,-42,-49,-56,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0206,AV08,M,고정 훈련·메뉴,28.4,10,-43,-48,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0207,AV08,M,고정 훈련·메뉴,28.5,8,-43,-49,-56,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0208,AV08,M,고정 훈련·메뉴,28.6,9,-32,-48,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0209,AV08,M,고정 훈련·메뉴,28.7,9,-34,-24,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0210,AV08,M,고정 훈련·메뉴,28.8,9,-40,-42,-59,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0211,AV08,M,고정 훈련·메뉴,28.9,9,-41,-46,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=28s
+SN0212,AV08,M,고정 훈련·메뉴,29.0,9,-43,-48,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0213,AV08,M,고정 훈련·메뉴,29.1,9,-41,-50,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0214,AV08,M,고정 훈련·메뉴,29.2,9,-31,-43,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0215,AV08,M,고정 훈련·메뉴,29.3,9,-36,-44,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0216,AV08,M,고정 훈련·메뉴,29.4,9,-40,-46,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0217,AV08,M,고정 훈련·메뉴,29.5,9,-38,-45,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0218,AV08,M,고정 훈련·메뉴,29.6,9,-17,-39,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0219,AV08,M,고정 훈련·메뉴,29.7,9,-35,-45,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0220,AV08,M,고정 훈련·메뉴,29.8,9,-38,-50,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0221,AV08,M,고정 훈련·메뉴,29.9,9,-44,-48,-57,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=29s
+SN0222,AV09,M,코스 첫 통과,31.0,9,-39,-47,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0223,AV09,M,코스 첫 통과,31.1,10,-39,-44,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0224,AV09,M,코스 첫 통과,31.2,9,-41,-45,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0225,AV09,M,코스 첫 통과,31.3,9,-40,-26,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0226,AV09,M,코스 첫 통과,31.4,9,-31,-24,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0227,AV09,M,코스 첫 통과,31.5,9,-32,-26,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0228,AV09,M,코스 첫 통과,31.6,9,-35,-25,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0229,AV09,M,코스 첫 통과,31.7,9,-28,-23,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0230,AV09,M,코스 첫 통과,31.8,9,-33,-25,-38,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0231,AV09,M,코스 첫 통과,31.9,9,-28,-22,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=31s
+SN0232,AV09,M,코스 첫 통과,32.0,9,-32,-26,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0233,AV09,M,코스 첫 통과,32.1,9,-31,-23,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0234,AV09,M,코스 첫 통과,32.2,9,-37,-25,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0235,AV09,M,코스 첫 통과,32.3,9,-34,-24,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0236,AV09,M,코스 첫 통과,32.4,9,-37,-24,-38,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0237,AV09,M,코스 첫 통과,32.5,9,-27,-23,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0238,AV09,M,코스 첫 통과,32.6,9,-30,-26,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0239,AV09,M,코스 첫 통과,32.7,9,-34,-26,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0240,AV09,M,코스 첫 통과,32.8,9,-30,-26,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0241,AV09,M,코스 첫 통과,32.9,9,-34,-28,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s
+SN0242,AV09,M,코스 첫 통과,33.0,9,-34,-24,-38,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0243,AV09,M,코스 첫 통과,33.1,10,-38,-27,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0244,AV09,M,코스 첫 통과,33.2,9,-33,-28,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0245,AV09,M,코스 첫 통과,33.3,8,-37,-31,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0246,AV09,M,코스 첫 통과,33.4,9,-40,-26,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0247,AV09,M,코스 첫 통과,33.5,10,-34,-24,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0248,AV09,M,코스 첫 통과,33.6,9,-34,-25,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0249,AV09,M,코스 첫 통과,33.7,9,-34,-27,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0250,AV09,M,코스 첫 통과,33.8,8,-36,-28,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0251,AV09,M,코스 첫 통과,33.9,10,-37,-29,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=33s
+SN0252,AV09,M,코스 첫 통과,34.0,9,-32,-26,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0253,AV09,M,코스 첫 통과,34.1,9,-33,-31,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0254,AV09,M,코스 첫 통과,34.2,9,-32,-24,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0255,AV09,M,코스 첫 통과,34.3,9,-37,-25,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0256,AV09,M,코스 첫 통과,34.4,9,-35,-22,-35,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0257,AV09,M,코스 첫 통과,34.5,9,-31,-23,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0258,AV09,M,코스 첫 통과,34.6,9,-28,-24,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0259,AV09,M,코스 첫 통과,34.7,10,-31,-25,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0260,AV09,M,코스 첫 통과,34.8,9,-32,-25,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0261,AV09,M,코스 첫 통과,34.9,9,-36,-29,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=34s
+SN0262,AV09,M,코스 첫 통과,35.0,9,-35,-28,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0263,AV09,M,코스 첫 통과,35.1,10,-33,-26,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0264,AV09,M,코스 첫 통과,35.2,9,-31,-26,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0265,AV09,M,코스 첫 통과,35.3,9,-32,-26,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0266,AV09,M,코스 첫 통과,35.4,9,-31,-25,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0267,AV09,M,코스 첫 통과,35.5,9,-33,-25,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0268,AV09,M,코스 첫 통과,35.6,10,-35,-28,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0269,AV09,M,코스 첫 통과,35.7,8,-35,-25,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0270,AV09,M,코스 첫 통과,35.8,9,-32,-23,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0271,AV09,M,코스 첫 통과,35.9,9,-42,-25,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=35s
+SN0272,AV09,M,코스 첫 통과,36.0,9,-34,-25,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0273,AV09,M,코스 첫 통과,36.1,9,-32,-25,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0274,AV09,M,코스 첫 통과,36.2,9,-34,-25,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0275,AV09,M,코스 첫 통과,36.3,9,-34,-25,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0276,AV09,M,코스 첫 통과,36.4,9,-38,-28,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0277,AV09,M,코스 첫 통과,36.5,8,-34,-23,-36,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0278,AV09,M,코스 첫 통과,36.6,9,-37,-29,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0279,AV09,M,코스 첫 통과,36.7,9,-33,-24,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0280,AV09,M,코스 첫 통과,36.8,9,-30,-24,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0281,AV09,M,코스 첫 통과,36.9,9,-33,-23,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=36s
+SN0282,AV10,M,구멍·다리 점프,41.0,9,-29,-25,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0283,AV10,M,구멍·다리 점프,41.1,8,-40,-28,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0284,AV10,M,구멍·다리 점프,41.2,9,-35,-25,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0285,AV10,M,구멍·다리 점프,41.3,9,-42,-39,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0286,AV10,M,구멍·다리 점프,41.4,10,-48,-50,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0287,AV10,M,구멍·다리 점프,41.5,9,-44,-49,-56,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0288,AV10,M,구멍·다리 점프,41.6,9,-38,-26,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0289,AV10,M,구멍·다리 점프,41.7,9,-34,-26,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0290,AV10,M,구멍·다리 점프,41.8,9,-32,-25,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0291,AV10,M,구멍·다리 점프,41.9,9,-34,-24,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=41s
+SN0292,AV10,M,구멍·다리 점프,42.0,10,-32,-26,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0293,AV10,M,구멍·다리 점프,42.1,9,-45,-49,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0294,AV10,M,구멍·다리 점프,42.2,9,-45,-52,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0295,AV10,M,구멍·다리 점프,42.3,9,-36,-46,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0296,AV10,M,구멍·다리 점프,42.4,10,-39,-24,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0297,AV10,M,구멍·다리 점프,42.5,9,-33,-29,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0298,AV10,M,구멍·다리 점프,42.6,9,-31,-24,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0299,AV10,M,구멍·다리 점프,42.7,9,-37,-30,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0300,AV10,M,구멍·다리 점프,42.8,9,-35,-39,-53,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0301,AV10,M,구멍·다리 점프,42.9,9,-41,-51,-62,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=42s
+SN0302,AV10,M,구멍·다리 점프,43.0,9,-42,-50,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0303,AV10,M,구멍·다리 점프,43.1,9,-45,-49,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0304,AV10,M,구멍·다리 점프,43.2,9,-42,-28,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0305,AV10,M,구멍·다리 점프,43.3,9,-41,-28,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0306,AV10,M,구멍·다리 점프,43.4,9,-32,-26,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0307,AV10,M,구멍·다리 점프,43.5,9,-34,-29,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0308,AV10,M,구멍·다리 점프,43.6,9,-40,-36,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0309,AV10,M,구멍·다리 점프,43.7,9,-40,-46,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0310,AV10,M,구멍·다리 점프,43.8,9,-39,-31,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0311,AV10,M,구멍·다리 점프,43.9,9,-30,-26,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=43s
+SN0312,AV11,M,코스 재통과,80.0,9,-31,-24,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0313,AV11,M,코스 재통과,80.1,9,-34,-30,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0314,AV11,M,코스 재통과,80.2,9,-36,-32,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0315,AV11,M,코스 재통과,80.3,9,-37,-26,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0316,AV11,M,코스 재통과,80.4,8,-37,-29,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0317,AV11,M,코스 재통과,80.5,8,-34,-28,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0318,AV11,M,코스 재통과,80.6,9,-35,-24,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0319,AV11,M,코스 재통과,80.7,8,-34,-23,-38,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0320,AV11,M,코스 재통과,80.8,9,-28,-23,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0321,AV11,M,코스 재통과,80.9,8,-41,-36,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=80s
+SN0322,AV11,M,코스 재통과,81.0,9,-32,-23,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0323,AV11,M,코스 재통과,81.1,8,-37,-30,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0324,AV11,M,코스 재통과,81.2,9,-36,-24,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0325,AV11,M,코스 재통과,81.3,8,-37,-24,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0326,AV11,M,코스 재통과,81.4,9,-37,-31,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0327,AV11,M,코스 재통과,81.5,8,-36,-24,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0328,AV11,M,코스 재통과,81.6,9,-33,-25,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0329,AV11,M,코스 재통과,81.7,9,-32,-27,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0330,AV11,M,코스 재통과,81.8,9,-33,-24,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0331,AV11,M,코스 재통과,81.9,8,-34,-29,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=81s
+SN0332,AV11,M,코스 재통과,82.0,8,-37,-36,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0333,AV11,M,코스 재통과,82.1,9,-34,-27,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0334,AV11,M,코스 재통과,82.2,9,-33,-32,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0335,AV11,M,코스 재통과,82.3,8,-37,-28,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0336,AV11,M,코스 재통과,82.4,9,-33,-26,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0337,AV11,M,코스 재통과,82.5,8,-32,-27,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0338,AV11,M,코스 재통과,82.6,9,-40,-34,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0339,AV11,M,코스 재통과,82.7,8,-43,-28,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0340,AV11,M,코스 재통과,82.8,8,-34,-29,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0341,AV11,M,코스 재통과,82.9,9,-36,-32,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=82s
+SN0342,AV11,M,코스 재통과,83.0,9,-37,-27,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0343,AV11,M,코스 재통과,83.1,9,-31,-24,-38,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0344,AV11,M,코스 재통과,83.2,8,-32,-25,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0345,AV11,M,코스 재통과,83.3,9,-35,-32,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0346,AV11,M,코스 재통과,83.4,9,-30,-23,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0347,AV11,M,코스 재통과,83.5,8,-32,-27,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0348,AV11,M,코스 재통과,83.6,8,-40,-25,-38,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0349,AV11,M,코스 재통과,83.7,9,-31,-25,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0350,AV11,M,코스 재통과,83.8,8,-35,-29,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0351,AV11,M,코스 재통과,83.9,8,-35,-26,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=83s
+SN0352,AV11,M,코스 재통과,84.0,9,-29,-22,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0353,AV11,M,코스 재통과,84.1,8,-43,-33,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0354,AV11,M,코스 재통과,84.2,9,-34,-23,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0355,AV11,M,코스 재통과,84.3,8,-30,-24,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0356,AV11,M,코스 재통과,84.4,9,-37,-25,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0357,AV11,M,코스 재통과,84.5,8,-33,-24,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0358,AV11,M,코스 재통과,84.6,9,-39,-28,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0359,AV11,M,코스 재통과,84.7,8,-34,-32,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0360,AV11,M,코스 재통과,84.8,9,-30,-24,-41,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0361,AV11,M,코스 재통과,84.9,9,-37,-30,-44,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=84s
+SN0362,AV11,M,코스 재통과,85.0,8,-43,-31,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0363,AV11,M,코스 재통과,85.1,8,-40,-31,-46,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0364,AV11,M,코스 재통과,85.2,9,-34,-27,-40,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0365,AV11,M,코스 재통과,85.3,9,-31,-29,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0366,AV11,M,코스 재통과,85.4,9,-35,-32,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0367,AV11,M,코스 재통과,85.5,9,-35,-25,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0368,AV11,M,코스 재통과,85.6,9,-32,-24,-39,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0369,AV11,M,코스 재통과,85.7,9,-31,-26,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0370,AV11,M,코스 재통과,85.8,9,-36,-30,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0371,AV11,M,코스 재통과,85.9,8,-38,-33,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=85s
+SN0372,AV12,M,장비 선택,88.0,8,-33,-46,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0373,AV12,M,장비 선택,88.1,9,-35,-51,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0374,AV12,M,장비 선택,88.2,8,-39,-53,-61,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0375,AV12,M,장비 선택,88.3,9,-46,-39,-52,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0376,AV12,M,장비 선택,88.4,8,-38,-29,-43,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0377,AV12,M,장비 선택,88.5,8,-31,-45,-62,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0378,AV12,M,장비 선택,88.6,9,-32,-57,-81,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0379,AV12,M,장비 선택,88.7,8,-45,-48,-57,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0380,AV12,M,장비 선택,88.8,9,-44,-47,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0381,AV12,M,장비 선택,88.9,9,-30,-40,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=88s
+SN0382,AV12,M,장비 선택,89.0,8,-30,-45,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0383,AV12,M,장비 선택,89.1,9,-33,-50,-60,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0384,AV12,M,장비 선택,89.2,8,-45,-48,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0385,AV12,M,장비 선택,89.3,9,-18,-42,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0386,AV12,M,장비 선택,89.4,8,-35,-47,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0387,AV12,M,장비 선택,89.5,8,-36,-55,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0388,AV12,M,장비 선택,89.6,9,-38,-53,-60,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0389,AV12,M,장비 선택,89.7,8,-40,-47,-57,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0390,AV12,M,장비 선택,89.8,9,-41,-43,-49,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0391,AV12,M,장비 선택,89.9,8,-35,-44,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=89s
+SN0392,AV12,M,장비 선택,90.0,9,-35,-52,-51,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0393,AV12,M,장비 선택,90.1,8,-45,-49,-56,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0394,AV12,M,장비 선택,90.2,9,-46,-45,-56,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0395,AV12,M,장비 선택,90.3,8,-32,-46,-48,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0396,AV12,M,장비 선택,90.4,8,-32,-51,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0397,AV12,M,장비 선택,90.5,9,-32,-25,-38,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0398,AV12,M,장비 선택,90.6,8,-38,-44,-50,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0399,AV12,M,장비 선택,90.7,9,-36,-26,-42,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0400,AV12,M,장비 선택,90.8,8,-32,-42,-45,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0401,AV12,M,장비 선택,90.9,9,-30,-38,-47,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=90s
+SN0402,AV13,N,첫 허브,4.0,8,-58,-82,-85,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0403,AV13,N,첫 허브,4.1,9,-57,-73,-89,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0404,AV13,N,첫 허브,4.2,9,-58,-75,-93,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0405,AV13,N,첫 허브,4.3,9,-55,-84,-94,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0406,AV13,N,첫 허브,4.4,9,-60,-65,-76,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0407,AV13,N,첫 허브,4.5,9,-59,-71,-86,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0408,AV13,N,첫 허브,4.6,9,-64,-75,-92,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0409,AV13,N,첫 허브,4.7,9,-58,-46,-62,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0410,AV13,N,첫 허브,4.8,9,-48,-45,-62,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0411,AV13,N,첫 허브,4.9,9,-56,-46,-80,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=4s
+SN0412,AV13,N,첫 허브,5.0,9,-47,-39,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0413,AV13,N,첫 허브,5.1,9,-47,-59,-67,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0414,AV13,N,첫 허브,5.2,9,-51,-37,-56,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0415,AV13,N,첫 허브,5.3,9,-59,-61,-84,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0416,AV13,N,첫 허브,5.4,9,-47,-39,-59,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0417,AV13,N,첫 허브,5.5,9,-47,-37,-56,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0418,AV13,N,첫 허브,5.6,9,-48,-40,-60,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0419,AV13,N,첫 허브,5.7,9,-59,-57,-80,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0420,AV13,N,첫 허브,5.8,9,-54,-42,-57,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0421,AV13,N,첫 허브,5.9,8,-51,-46,-76,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=5s
+SN0422,AV13,N,첫 허브,6.0,9,-55,-40,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0423,AV13,N,첫 허브,6.1,10,-48,-40,-77,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0424,AV13,N,첫 허브,6.2,8,-50,-46,-90,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0425,AV13,N,첫 허브,6.3,9,-54,-38,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0426,AV13,N,첫 허브,6.4,9,-57,-59,-94,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0427,AV13,N,첫 허브,6.5,9,-57,-79,-91,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0428,AV13,N,첫 허브,6.6,9,-49,-76,-87,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0429,AV13,N,첫 허브,6.7,9,-46,-78,-89,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0430,AV13,N,첫 허브,6.8,9,-58,-78,-92,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0431,AV13,N,첫 허브,6.9,9,-59,-81,-94,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=6s
+SN0432,AV13,N,첫 허브,7.0,10,-58,-62,-75,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0433,AV13,N,첫 허브,7.1,8,-54,-60,-76,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0434,AV13,N,첫 허브,7.2,9,-58,-62,-88,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0435,AV13,N,첫 허브,7.3,9,-59,-79,-93,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0436,AV13,N,첫 허브,7.4,9,-53,-44,-56,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0437,AV13,N,첫 허브,7.5,9,-56,-68,-82,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0438,AV13,N,첫 허브,7.6,9,-57,-62,-91,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0439,AV13,N,첫 허브,7.7,9,-57,-81,-92,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0440,AV13,N,첫 허브,7.8,9,-61,-81,-83,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0441,AV13,N,첫 허브,7.9,9,-61,-84,-93,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=7s
+SN0442,AV14,N,눈밭 진행,29.0,9,-55,-46,-80,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0443,AV14,N,눈밭 진행,29.1,9,-61,-46,-64,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0444,AV14,N,눈밭 진행,29.2,9,-55,-46,-81,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0445,AV14,N,눈밭 진행,29.3,9,-61,-46,-63,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0446,AV14,N,눈밭 진행,29.4,9,-58,-53,-67,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0447,AV14,N,눈밭 진행,29.5,9,-64,-47,-63,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0448,AV14,N,눈밭 진행,29.6,9,-78,-69,-92,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0449,AV14,N,눈밭 진행,29.7,9,-60,-73,-84,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0450,AV14,N,눈밭 진행,29.8,9,-67,-84,-94,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0451,AV14,N,눈밭 진행,29.9,9,-60,-66,-103,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=29s
+SN0452,AV14,N,눈밭 진행,30.0,9,-64,-72,-106,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0453,AV14,N,눈밭 진행,30.1,9,-61,-66,-79,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0454,AV14,N,눈밭 진행,30.2,9,-65,-76,-105,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0455,AV14,N,눈밭 진행,30.3,9,-70,-79,-97,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0456,AV14,N,눈밭 진행,30.4,9,-64,-70,-87,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0457,AV14,N,눈밭 진행,30.5,9,-66,-71,-97,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0458,AV14,N,눈밭 진행,30.6,9,-65,-80,-88,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0459,AV14,N,눈밭 진행,30.7,9,-62,-65,-69,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0460,AV14,N,눈밭 진행,30.8,9,-64,-73,-87,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0461,AV14,N,눈밭 진행,30.9,9,-67,-82,-95,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=30s
+SN0462,AV14,N,눈밭 진행,31.0,9,-70,-82,-92,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0463,AV14,N,눈밭 진행,31.1,9,-59,-66,-80,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0464,AV14,N,눈밭 진행,31.2,9,-74,-86,-98,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0465,AV14,N,눈밭 진행,31.3,9,-75,-88,-102,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0466,AV14,N,눈밭 진행,31.4,9,-60,-68,-81,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0467,AV14,N,눈밭 진행,31.5,9,-62,-74,-85,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0468,AV14,N,눈밭 진행,31.6,9,-64,-74,-92,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0469,AV14,N,눈밭 진행,31.7,9,-65,-71,-89,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0470,AV14,N,눈밭 진행,31.8,9,-62,-71,-91,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0471,AV14,N,눈밭 진행,31.9,9,-61,-76,-95,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=31s
+SN0472,AV14,N,눈밭 진행,32.0,9,-66,-78,-101,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0473,AV14,N,눈밭 진행,32.1,9,-58,-66,-75,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0474,AV14,N,눈밭 진행,32.2,9,-46,-51,-61,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0475,AV14,N,눈밭 진행,32.3,9,-43,-54,-57,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0476,AV14,N,눈밭 진행,32.4,9,-46,-52,-58,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0477,AV14,N,눈밭 진행,32.5,9,-43,-52,-57,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0478,AV14,N,눈밭 진행,32.6,9,-43,-54,-55,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0479,AV14,N,눈밭 진행,32.7,9,-43,-56,-56,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0480,AV14,N,눈밭 진행,32.8,9,-42,-56,-54,1,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0481,AV14,N,눈밭 진행,32.9,9,-45,-60,-58,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=32s
+SN0482,AV14,N,눈밭 진행,33.0,9,-46,-60,-58,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0483,AV14,N,눈밭 진행,33.1,9,-48,-65,-62,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0484,AV14,N,눈밭 진행,33.2,9,-49,-67,-65,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0485,AV14,N,눈밭 진행,33.3,9,-53,-68,-67,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0486,AV14,N,눈밭 진행,33.4,9,-57,-66,-67,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0487,AV14,N,눈밭 진행,33.5,9,-58,-71,-73,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0488,AV14,N,눈밭 진행,33.6,9,-59,-77,-77,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0489,AV14,N,눈밭 진행,33.7,9,-58,-67,-77,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0490,AV14,N,눈밭 진행,33.8,9,-60,-76,-78,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0491,AV14,N,눈밭 진행,33.9,9,-63,-77,-82,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=33s
+SN0492,AV14,N,눈밭 진행,34.0,9,-64,-82,-79,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
+SN0493,AV14,N,눈밭 진행,34.1,9,-57,-67,-79,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
+SN0494,AV14,N,눈밭 진행,34.2,9,-65,-75,-86,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
+SN0495,AV14,N,눈밭 진행,34.3,9,-66,-88,-90,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
+SN0496,AV14,N,눈밭 진행,34.4,9,-58,-72,-85,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
+SN0497,AV14,N,눈밭 진행,34.5,9,-61,-76,-89,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
+SN0498,AV14,N,눈밭 진행,34.6,9,-65,-80,-94,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
+SN0499,AV14,N,눈밭 진행,34.7,9,-64,-81,-98,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
+SN0500,AV14,N,눈밭 진행,34.8,9,-60,-62,-67,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
+SN0501,AV14,N,눈밭 진행,34.9,9,-60,-77,-96,0,[계산] 브라우저 재생 신호 요약,https://www.youtube.com/watch?v=DON5E0Bkfmw&t=34s
