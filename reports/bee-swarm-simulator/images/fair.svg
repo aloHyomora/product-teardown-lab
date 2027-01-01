@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 634" width="800" height="634" role="img" font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif"><title>두 계정이 같은 의뢰를 마쳤을 때의 누적 티켓</title><rect width="800" height="634" rx="24" fill="#f2f7f5"/>
+<text x="32" y="58" font-size="36" font-weight="800" fill="#163d39" text-anchor="start">같은 벌을 살 수 있어도 티켓 차이는 남는다</text>
+<text x="33" y="106" font-size="27" font-weight="600" fill="#41615c" text-anchor="start">네 NPC의 주요 의뢰 121개를 완료한 두 계정</text>
+<rect x="32" y="138" width="174" height="105" rx="6" fill="#dcece6"/>
+<text x="119" y="177" font-size="26" font-weight="600" fill="#406860" text-anchor="middle">검은곰</text>
+<text x="119" y="222" font-size="34" font-weight="800" fill="#14594d" text-anchor="middle">205장</text>
+<rect x="219" y="138" width="174" height="105" rx="6" fill="#dcece6"/>
+<text x="306" y="177" font-size="26" font-weight="600" fill="#406860" text-anchor="middle">엄마곰</text>
+<text x="306" y="222" font-size="34" font-weight="800" fill="#14594d" text-anchor="middle">65장</text>
+<rect x="406" y="138" width="174" height="105" rx="6" fill="#dcece6"/>
+<text x="493" y="177" font-size="26" font-weight="600" fill="#406860" text-anchor="middle">판다곰</text>
+<text x="493" y="222" font-size="34" font-weight="800" fill="#14594d" text-anchor="middle">120장</text>
+<rect x="593" y="138" width="174" height="105" rx="6" fill="#dcece6"/>
+<text x="680" y="177" font-size="26" font-weight="600" fill="#406860" text-anchor="middle">Onett</text>
+<text x="680" y="222" font-size="34" font-weight="800" fill="#14594d" text-anchor="middle">120장</text>
+<text x="32" y="299" font-size="31" font-weight="800" fill="#163d39" text-anchor="start">누적 획득량</text>
+<rect x="461" y="278" width="24" height="24" rx="6" fill="#20806e"/>
+<text x="495" y="300" font-size="26" font-weight="600" fill="#163d39" text-anchor="start">의뢰 보상</text>
+<rect x="636" y="278" width="24" height="24" rx="6" fill="#f0ab39"/>
+<text x="670" y="300" font-size="26" font-weight="600" fill="#163d39" text-anchor="start">구매분</text>
+<text x="32" y="373" font-size="27" font-weight="600" fill="#163d39" text-anchor="start">무과금</text>
+<rect x="177" y="334" width="284" height="60" rx="6" fill="#20806e"/>
+<text x="319" y="375" font-size="30" font-weight="700" fill="white" text-anchor="middle">510장</text>
+<text x="32" y="463" font-size="27" font-weight="600" fill="#163d39" text-anchor="start">510장 구매</text>
+<rect x="177" y="424" width="284" height="60" rx="6" fill="#20806e"/>
+<text x="319" y="465" font-size="30" font-weight="700" fill="white" text-anchor="middle">510장</text>
+<rect x="465" y="424" width="284" height="60" rx="6" fill="#f0ab39"/>
+<text x="607" y="465" font-size="30" font-weight="700" fill="#563415" text-anchor="middle">+510장</text>
+<rect x="177" y="491" width="278" height="3" rx="6" fill="#405c56"/>
+<text x="177" y="530" font-size="26" font-weight="600" fill="#163d39" text-anchor="start">Tabby Bee 1마리  ·  500장</text>
+<text x="32" y="584" font-size="26" font-weight="600" fill="#365d55" text-anchor="start">획득량 합계 510장과 1,020장  ·  다른 수입과 소비 제외</text>
+<text x="32" y="617" font-size="24" font-weight="500" fill="#436760" text-anchor="start">먼저 산 시점과 의뢰를 끝낸 시점의 차이는 반영하지 않음</text>
+</svg>

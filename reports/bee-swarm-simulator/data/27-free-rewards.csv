@@ -1,0 +1,15 @@
+ID,항목,계산이나_영상위치,결과,단위,조건과_한계,상태,조사일UTC,출처,본문
+REWARD01,검은곰 75개,39 × 5 + 10,205,티켓,40회 10장·36~75회 중 그 외 5장,추정·계산,2027-01-01,https://bssmeta.org/database/npcs/black-bear https://www.bsswiki.org/wiki/Main_Quests,report.html#확정-보상이-만드는-선택지
+REWARD02,엄마곰 14개,1 + 1 + 2 + 2 + 3 + 3 + 4 + 4 + 5 + 6 + 7 + 8 + 9 + 10,65,티켓,14회 Star Treat 별도,추정·계산,2027-01-01,https://bssmeta.org/database/npcs/mother-bear https://www.bsswiki.org/wiki/Main_Quests,report.html#확정-보상이-만드는-선택지
+REWARD03,판다곰 27개,1 + 1 + 1 + 1 + 1 + 6 + 7 + 8 + 9 + 10 + 11 + 12 + 13 + 14 + 25,120,티켓,개미 15회 포함·드라이브 제외·Star Treat 별도,추정·계산,2027-01-01,https://bssmeta.org/database/npcs/panda-bear https://www.bsswiki.org/wiki/Main_Quests,report.html#확정-보상이-만드는-선택지
+REWARD04,Onett 5개,10 + 15 + 20 + 25 + 50,120,티켓,Star Journey 5회·Star Treat 별도,추정·계산,2027-01-01,https://bssmeta.org/database/npcs/onett https://www.bsswiki.org/wiki/Main_Quests,report.html#확정-보상이-만드는-선택지
+REWARD05,해당 주요 의뢰 수,75+14+27+5,121,건,모든 NPC의 전체 수와 구분,추정·계산,2027-01-01,https://www.bsswiki.org/wiki/Main_Quests,report.html#확정-보상이-만드는-선택지
+REWARD06,무과금 누적 획득량 예시,205+65+120+120,510,티켓,초기 0장·다른 수입 및 지출 제외,추정·계산,2027-01-01,https://www.bsswiki.org/wiki/Main_Quests,report.html#확정-보상이-만드는-선택지
+REWARD07,구매자 누적 획득량 예시,510+510,1020,티켓,동일 의뢰 완료·1700 Robux 상품 1회,추정·계산,2027-01-01,https://www.bsswiki.org/wiki/Main_Quests https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100,report.html#확정-보상이-만드는-선택지
+REWARD08,Tabby 구매 후 무과금 잔액,510−500,10,티켓,Crimson과 Cobalt 각 250장 대안,추정·계산,2027-01-01,https://www.bsswiki.org/wiki/Ticket_Tent,report.html#확정-보상이-만드는-선택지
+REWARD09,확정 Star Treat 개수,1+1+1,3,개,엄마곰·판다곰·Onett·네 NPC 범위 외 공급 제외,추정·계산,2027-01-01,https://www.bsswiki.org/wiki/Star_Treat https://www.bsswiki.org/wiki/Main_Quests,report.html#확정-보상이-만드는-선택지
+REWARD10,최상급 별 부적 종류 조건,37+3,40,Gifted 종류,세 보상 미사용·미발견 종류의 일반 상태 벌 세 마리 필요·꿀 별도,추정·계산,2027-01-01,https://www.bsswiki.org/wiki/Star_Treat https://www.bsswiki.org/wiki/Star_Amulet,report.html#확정-보상이-만드는-선택지
+REWARD11,유성 보상 내역,01분 29초 우하단,350373,꿀,해당 표시 금액·고정치 아님,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=uP8ZBhHvJoQ&t=89s,report.html#앞선-유저가-내-벌집을-키워-주는-순간
+REWARD12,다른 시점 유성 알림,01분 50초 우하단,1679556,꿀,여러 건이 합산됐을 수 있음,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=uP8ZBhHvJoQ&t=110s,report.html#앞선-유저가-내-벌집을-키워-주는-순간
+REWARD13,Hoops의 수익 진술과 30번째 빈칸,35000000 ÷ 37085938 × 100,94.4,%,여러 번 참여·다른 수입 섞임·실제 기여율 미상,추정·계산,2027-01-01,https://www.youtube.com/watch?v=uP8ZBhHvJoQ&t=493s https://www.youtube.com/watch?v=uP8ZBhHvJoQ&t=508s https://www.bsswiki.org/wiki/Hive,report.html#앞선-유저가-내-벌집을-키워-주는-순간
+REWARD14,유성 전후 잔고 증가,2512478 − 2162005,350473,꿀,01분 20~29초·유성 알림보다 100 많음·기타 수입 섞임,추정·계산,2027-01-01,https://www.youtube.com/watch?v=uP8ZBhHvJoQ&t=80s https://www.youtube.com/watch?v=uP8ZBhHvJoQ&t=89s,report.html#앞선-유저가-내-벌집을-키워-주는-순간
