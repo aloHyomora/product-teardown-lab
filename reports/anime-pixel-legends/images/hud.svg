@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" role="img" aria-labelledby="t">
+<title id="t">무한 모드의 전투 정보와 메뉴 배치 개념도</title>
+<rect width="900" height="392" rx="16" fill="#f0f2fb"/>
+<g font-family="Pretendard,Apple SD Gothic Neo,sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+<path fill="#252b52" d="M22 22h188v66H22zM230 22h440v66H230zM690 22h188v66H690z"/>
+<g fill="#fff"><text x="116" y="63">레벨 · 경험치</text><text x="450" y="63">현재 / 최고 웨이브 · 다음 보스</text><text x="784" y="63">보유 재화</text></g>
+<path fill="#d9def4" d="M22 109h188v256H22zM690 109h188v256H690z"/>
+<g fill="#252b52"><text x="116" y="158">PLAY</text><text x="116" y="194">모드 이동</text><text x="116" y="264">HEROES</text><text x="116" y="300">편성 변경</text>
+<text x="450" y="135">일시정지　배속　자동</text>
+<text x="784" y="201">플레이어</text><text x="784" y="238">전투 통계</text>
+<text x="450" y="262" font-size="27">아군　→　←　적군</text>
+<text x="450" y="340">출전 영웅 카드 4장</text></g>
+<rect x="230" y="158" width="440" height="56" rx="6" fill="#4e48aa"/><text x="450" y="194" fill="white">기술명 · 대상 범위</text>
+<path d="M220 294h460" stroke="#b0b6d5" stroke-width="2"/>
+</g></svg>
