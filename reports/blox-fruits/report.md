@@ -1,0 +1,149 @@
+# Blox Fruits
+
+도적 다섯 명을 잡는 동안 캐릭터와 무기가 따로 자란다. 그렇게 키운 기술은 다음 섬에 가는 방법을 바꾸고, 첫 바다에 남겨 둔 비밀은 고레벨 유저를 다시 불러들인다.
+
+> **핵심 인사이트 · 첫 섬의 가치는 나중에 돌아와서 다른 행동을 할 수 있느냐에 달려 있다.** [해석] 초보자는 배를 사러 부두로 뛰어간다. 숙련자는 포털로 섬을 건너뛰고, 사냥할 때 지나쳤던 풍차에 올라 밧줄을 자른다.
+
+- **먼저 만들 것** · 한 섬에서 적을 쓰러뜨리고 새 이동 기술을 얻은 뒤, 그 기술로 전에 보였던 장소를 다시 찾게 한다.
+- **비교 실험할 것** · 첫 임무 정산 때 다음 기술 이름만 보여 주는 경우와, 그 기술로 갈 수 있는 장소까지 보여 주는 경우의 실제 사용률을 비교한다.
+- **보류할 것** · 무작위 보스 출현을 최종 성장 조건으로 삼는 결정. 기다리다가 떠나는 사람과 다른 목표로 옮겨 가는 사람을 먼저 구분한다.
+
+[Gamer Robot Inc · 공식 게임](https://www.roblox.com/games/2753915549/Blox-Fruits) · Place 2753915549 · Universe 994732206 · 2027년 1월 1일 한국 시각
+[영상 기록](explorer.html#csv-6) · [시스템](explorer.html#csv-7) · [성장 계산](explorer.html#csv-8) · [상품](explorer.html#csv-9) · [근거 색인](explorer.html#csv-10)
+
+## 첫 의뢰가 끝나기 전에 받는 보상
+
+[관찰] [시작 섬 가이드](https://bloxfruits.puffermeme.com.tw/en/guide_leveling_area_starter_island.php)에 따르면 해적은 풍차 옆에서 도적, 해군은 훈련병을 상대한다. 둘 다 5명이다. 아래는 해적 쪽의 **마그넷 열매와 2배 효과를 이미 갖춘 계정**이다. 낮은 캐릭터 레벨만 보고 첫 접속자의 평균 경험으로 읽으면 성장 속도를 과대평가한다.
+
+|영상 위치|왼쪽 의뢰와 잔액|캐릭터 / 마그넷 숙련|화면에서 달라진 것|
+|---|---|---|---|
+|[00:38](https://www.youtube.com/watch?v=XfceckQtIrA&t=38s)|0/5 · 100|1 / 1|의뢰 보상 350과 300 EXP가 보인다. Z는 켜져 있고 나머지 기술은 어둡다.|
+|[00:40](https://www.youtube.com/watch?v=XfceckQtIrA&t=40s)|2/5 · 187|2 / 3|화면 상단에 수입, 숙련 상승, 경험치, 레벨 상승이 겹쳐 뜬다. 앞에는 다음 적이 있다.|
+|[00:54](https://www.youtube.com/watch?v=XfceckQtIrA&t=54s)|4/5 · 268|4 / 5|파편이 흩어지고 다음 도적이 다가온다. 아직 의뢰가 남아 있다.|
+|[01:01~01:02](https://www.youtube.com/watch?v=XfceckQtIrA&t=61s)|의뢰창 사라짐 · 1,442|11 / 가려짐|부두의 초록 원으로 들어가자 배 선택지가 열린다.|
+|[01:05](https://www.youtube.com/watch?v=XfceckQtIrA&t=65s)|구매 알림 300|상점 대화|무료 보트와 더 비싼 배를 두고 Sloop를 산다.|
+
+[관찰] 처음 네 명 사이에 잔액은 **168** 늘었다. 의뢰 완료금 350은 아직 받을 수 없는 시점이다. 이후 268에서 1,442로 넘어갈 때 영상이 잘려 **1,174 전부를 한 번의 보상으로 볼 수 없다.** 왼쪽의 경험치 2배 잔여 시간도 00:38과 00:40 사이에 약 20초 줄어든다. 영상 길이로 분당 수입을 계산하지 않았다.
+
+[![도적 2명 처치 시점의 의뢰, 캐릭터, 마그넷 숙련 패널 배치 도식](images/hud.svg)](images/hud.svg)
+
+*화면 재구성도 · [Meteoric 00:40](https://www.youtube.com/watch?v=XfceckQtIrA&t=40s). 좌측은 목표와 내 상태, 상단은 방금 얻은 결과, 우측은 선택한 도구다. 원본의 커다란 SUB 표시는 영상 편집 요소로 분리했다.*
+
+[해석] 공격 직후 숫자가 사라져도 다음 적과 남은 수량은 보인다. 반면 숙련도 3에서 다음 기술까지의 거리는 길다. 첫 화면에서 멋진 연출을 보여 준 뒤에도 같은 공격만 오래 하게 된다면 초반 이탈을 막기 어렵다. [다른 플레이의 01:07](https://www.youtube.com/watch?v=xIvY3JHbQfc&t=67s)에는 레벨 14 원숭이 위로 신규 퀘스트 40개를 언급하는 운영 공지가 뜬다. 화면을 크게 덮지만 플레이어 개인에게 주어진 임무는 아니다.
+
+## 다음 섬을 고르는 기준
+
+[![시작 섬, 정글, 해적 마을에서 사냥과 탐색이 갈리는 경로](images/route.svg)](images/route.svg)
+
+*동선도 · 실제 축척과 방위는 생략했다. [첫 바다 진행표](https://bloxfruitsninja.com/guides/first-sea-leveling-route/)와 [섬별 과제 목록](https://progameguides.com/roblox/all-40-blox-fruits-island-secrets-quests-puzzles-locations/)을 겹쳐 그렸다. 노란색은 일반 의뢰, 청록색은 재방문 가능한 과제다.*
+
+[관찰] [정글 가이드](https://bloxfruits.puffermeme.com.tw/en/guide_leveling_area_jungle.php)는 임무 수락 레벨과 실제 적 레벨을 따로 표시한다. 보상은 개별 처치분을 뺀 의뢰 한 건 기준이다.
+
+|수락 레벨|목표|돈(Beli)|경험치(EXP)|시간을 쓰는 곳|
+|---|---|---:|---:|---|
+|10|레벨 14 원숭이 6마리|800|2,300|큰 섬에서 표적 모으기|
+|15|레벨 20 고릴라 8마리|1,200|4,500|작은 섬까지 이동하고 다시 모으기|
+|20|레벨 25 고릴라 킹 1마리|2,000|9,500|일반 보스가 살아 있는지 확인하기|
+
+[추정] 원숭이 의뢰를 60초에 끝내는 유저라면 고릴라 의뢰는 **약 117초** 안에 끝내야 경험치 효율이 높다. 60 × 4,500 ÷ 2,300 = 117.39초다. 120초가 걸리면 분당 2,250 EXP로 이전보다 50 낮다. 이동, 경쟁, 재등장 대기, 재수락을 모두 포함한 가정이다. 실제 60초가 걸렸다는 뜻은 아니다.
+
+[관찰] 수락 중 다른 의뢰로 바꾸면 앞선 진척을 포기한다. 이후 [레벨 700](https://bloxfruitsninja.com/guides/first-sea-leveling-route/)에는 감옥의 군 탐정에게 열쇠를 받고 얼어붙은 마을에서 Ice Admiral을 쓰러뜨린 뒤 조사를 마치고 Middle Town 선장에게 간다. [레벨 1,500](https://bffr.fr/wiki/en/iles/third-sea/)에는 콜로세움 의뢰와 Don Swan, King Red Head가 연결하는 rip_indra 전투를 거쳐 세 번째 바다로 향한다. 레벨만 채운 유저에게는 다음 NPC를 알려 주는 편이 경험치 보너스보다 유용할 수 있다.
+
+## 풍차가 다시 돌 때
+
+[관찰] [ItzVexo 00:20](https://www.youtube.com/watch?v=NvQmaoUwCeE&t=20s)에서 플레이어가 건물 벽을 타고 오른다. [00:39](https://www.youtube.com/watch?v=NvQmaoUwCeE&t=39s)에 상단에 1/5부터 4/5까지 절단 알림이 쌓인다. [00:48](https://www.youtube.com/watch?v=NvQmaoUwCeE&t=48s)에는 5/5와 재가동 문구가 뜨고 멀리서 회전하는 날개가 보인다. 아래 두 사진은 각각 다른 계정에서 같은 과제를 수행한 사례다.
+
+[![해적 마을 풍차에서 밧줄 하나를 끊어 상단에 1/5가 뜬 장면](images/bf-windmill.jpg)](images/bf-windmill.jpg)
+
+*[All Things How · Gamer Robot Inc](https://allthings.how/blox-fruits-how-to-solve-the-pirate-village-windmill-secret-in-sea-1/) · 왼쪽은 레벨 113, 오른쪽은 Dark Blade 숙련 73이다. 한 번 성공하면 무엇을 네 번 더 해야 하는지 알 수 있다.*
+
+[![밧줄 5개 절단과 풍차 작동 문구, 왼쪽 별 표식이 동시에 보이는 장면](images/bf-windmill5.jpg)](images/bf-windmill5.jpg)
+
+*[Pro Game Guides](https://progameguides.com/roblox/all-40-blox-fruits-island-secrets-quests-puzzles-locations/) · 레벨 2,683, True Triple Katana 숙련 600. 왼쪽의 별은 22m로 표시된다. 이 별이 어느 NPC를 가리키는지는 화면만으로 특정하기 어렵다.*
+
+> **핵심 인사이트 · 퍼즐이 끝나는 순간과 보상을 받는 순간을 따로 측정해야 한다.** [해석] 회전하는 풍차는 성공 장면을 다른 사람에게 보여 주기 좋다. 하지만 공략상 부두 NPC에게 다시 가야 한다. 날개를 보고 떠난 사람은 해결에 성공해도 수령 통계에는 빠질 수 있다.
+
+[관찰] 정글에서도 비슷한 틈이 있다. [집라인은 나무 밑 갈고리를 주워 연결](https://progameguides.com/roblox/all-40-blox-fruits-island-secrets-quests-puzzles-locations/)하고, 모자 과제는 떨어진 물건을 직접 줍는다. [Ashira RBX 02:21](https://www.youtube.com/watch?v=0J2YJi0eyVQ&t=141s)에는 레벨 1,676과 노란 물음표가 붙은 Adventurer가 보인다. [02:36](https://www.youtube.com/watch?v=0J2YJi0eyVQ&t=156s)에는 오히려 1,672다. 편집 순서로 보상 차감이나 레벨 하락을 추론할 수 없다.
+
+[![정글 나무 근처에서 E키로 모자를 주우라는 별도 입력 안내가 뜬다](images/bf-hat.jpg)](images/bf-hat.jpg)
+
+*[Pro Game Guides · 정글 모자](https://progameguides.com/roblox/all-40-blox-fruits-island-secrets-quests-puzzles-locations/) · 화면의 Pick up이 수집 단계다. 이 키 표기는 PC 사례다.*
+
+[확인] [공식 최고 레벨은 3,000](https://www.roblox.com/games/2753915549/Blox-Fruits)이다. [관찰] [9월 개편 기사](https://beebom.com/blox-fruits-update-30-patch-notes/)와 [12월 30일 비밀 레벨 자료](https://bffr.fr/wiki/en/mecaniques/secret-levels/)를 대조하면 일반 성장 상한은 2,800이며, 첫 바다의 비밀 한 개당 개인 상한이 5씩 늘어난다. 39개면 2,995, 40개면 3,000이다. 일찍 해결한 유저는 같은 과제를 다시 할 이유가 줄어든다. 남은 한 개가 시간 제한 보스라면 마지막 5레벨은 전투력보다 접속 일정에 좌우될 수 있다.
+
+## 숙련도와 영구 소유의 차이
+
+[관찰] [제작사 그룹 FAQ 전재본](https://www.rolimons.com/group/4372130)에 따르면 적을 마무리한 도구가 숙련도를 얻는다. 강한 무기로 체력을 깎고 훈련하려는 무기로 마지막 일격을 가할 이유가 생긴다. 새 도구는 숙련 1에서 시작하고 전에 쓰던 도구로 돌아오면 그 도구의 숙련이 복원된다.
+
+[관찰] [열매 상점 안내](https://robloxguidebase.com/games/blox-fruits/guides/fruit-spawns-and-dealer-stock/)에 따르면 일반 상점에서 게임 머니로 산 열매는 즉시 기존 능력을 대체한다. 기존 열매가 비영구라면 능력을 다시 확보해야 한다. 숙련 기록이 남는다는 설명만으로는 이 비용을 예상하기 어렵다.
+
+|선택하는 순간|무료로 진행하는 경로|유료 선택과 표시 가격(Robux)|달라지는 것|
+|---|---|---|---|
+|[부두에서 배 선택](https://www.youtube.com/watch?v=XfceckQtIrA&t=62s)|Dinghy 무료, Sloop 300 또는 Brigade 1,000 Beli|Fast Boats 영상 349 / [목록 350](https://www.rolimons.com/gamepass/6525589)|고속선 이용 권한. 영상에서 실제 고른 것은 Sloop다.|
+|[빛 열매 장착](https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php)|재고가 있을 때 650,000 Beli|영구 Light 1,100|다른 열매를 써 본 뒤 다시 장착할 선택권|
+|[장비 기술 해금](https://www.rolimons.com/gamepass/6240746)|해당 장비로 적 마무리|2x Mastery 450|도구 숙련 획득량. 캐릭터 경험치와 구분한다.|
+|[구매 자금 마련](https://www.rolimons.com/gamepass/6028662)|의뢰와 처치 수입|2x Money 450|해당 수입 증가. 레이드 조각에는 적용하지 않았다.|
+|[자연 생성 열매 탐색](https://www.rolimons.com/gamepass/6738811)|직접 탐색|Fruit Notifier 2,700|생성과 거리 안내. 선점은 보장되지 않는다.|
+
+[추정] 잔고 0에서 [카타나 가격 1,000](https://bloxfruits.puffermeme.com.tw/en/guide_sword_katana.php)을 시작 의뢰 정액으로만 모으면 기본 3회, 2배 수입이면 2회다. 실제로는 처치 수입도 있다. 영상의 4/5 잔액 268에서 Sloop까지 부족한 돈은 이미 32뿐이다. **2배 패스가 첫 구매까지 걸리는 시간을 정확히 절반으로 줄인다고 계산하면 틀린다.**
+
+[미확인] 배는 상점 노출과 게임 머니 결제를 영상에서 봤다. 다른 상품은 공개 목록과 가이드 가격이다. 영상과 목록의 1 Robux 차이는 원인을 확인하지 못했다. 지역별 결제창, 구매 전환율과 매출은 조사 범위 밖이다.
+
+## 빛 열매 각성에 필요한 반복
+
+[관찰] [Light](https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php)는 숙련 1에서 빔을 쏘고 10에서 직선 비행을 배운다. 이후 비행을 각성하면 공중에서 방향을 바꿀 수 있다. 부두에서 배를 고르던 유저가 섬 사이를 직접 날고, 나중에는 항로까지 조정한다. 공격력을 올리지 않아도 익숙한 이동 구간에서 성장 효과를 확인할 수 있는 사례다.
+
+[관찰] [일반 레이드 규칙](https://bloxfruits.puffermeme.com.tw/en/guide_raids.php)상 두 번째 바다에 도달하면 참가할 수 있고 직접 열려면 레벨 1,100이 필요하다. 개설자는 일반 칩을 100,000 Beli에 사거나 실물 열매를 낸다. 돈으로 재구매할 때는 2시간을 기다린다. 최대 4명이 다섯 섬을 돌며 마지막 보스를 잡는다. 사망하면 조각을 얻지 못하고, 살아서 제한 시간이 지나면 진행에 따라 일부를 받는다. 다시 열려면 개설자가 칩을 준비해야 한다.
+
+|Light 각성 순서|이번 비용(Fragments)|누적 비용|매회 1,000씩 모은 경우 누적 최소 성공 횟수|
+|---|---:|---:|---:|
+|Z 빔|500|500|1|
+|F 비행|2,000|2,500|3|
+|X|3,000|5,500|6|
+|C|4,000|9,500|10|
+|V|5,000|14,500|15|
+
+[추정] [기술별 비용](https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php)과 [성공 보상 상한](https://bloxfruits.puffermeme.com.tw/en/guide_raids.php)을 합쳤다. 해당 열매를 들고 맞는 레이드에서 한 번에 기술 하나를 각성한다. 미리 조각을 충분히 모았다면 5회로 가능하지만, **잔고 0에서 성공 보상만 모으면 5승을 해도 9,500이 부족하다.** 매번 최대 보상을 받아야 15승, 매번 500이라면 29승이다. 추가 수입과 지출, 칩 값은 제외했다.
+
+[해석] 처음 두 기술에만 집중하면 최대 보상 기준 3승에 비행이 바뀐다. 전부 끝낼 때까지 필요한 횟수만 보여 주는 것보다 다음 기술의 효과와 부족한 조각을 보여 주는 편이 파티를 한 번 더 꾸릴 이유를 설명하기 쉽다.
+
+## 같은 섬에 돌아오는 네 가지 이유
+
+**1. 비밀 보스를 찾아온다.** [관찰] [일반 고릴라 킹과 각성 개체](https://progameguides.com/roblox/all-40-blox-fruits-island-secrets-quests-puzzles-locations/)의 완료 조건은 다르다. 각성 기회는 서버별로 매시 한 후보에게 주어진다는 가이드가 있다. Middle Town의 Secrets Master에게 다음 대상을 묻고 해당 섬으로 가서 퍼즐을 풀어야 한다. [5분 제한](https://bffr.fr/wiki/en/mecaniques/awakened-bosses/)은 퍼즐에 해당한다. 전투 소요 시간은 미확인이다.
+
+[![Secrets Master 대화창 오른쪽 세 번째에 다음 보스를 묻는 선택지가 보인다](images/bf-secrets.jpg)](images/bf-secrets.jpg)
+
+*[All Things How · 정글 공략](https://allthings.how/blox-fruits-how-to-complete-all-3-jungle-island-secrets/) · 세 번째 응답으로 다음 보스를 조회한다. 예고 시작은 [10분 전](https://allthings.how/blox-fruits-how-to-find-awakened-boss-spawns/)과 [30분 전](https://bffr.fr/wiki/en/mecaniques/awakened-bosses/)으로 갈린다. 같은 서버에서 두 번 연속 예고와 출현을 기록하기 전에는 어느 값도 타이머 설계 기준으로 쓰지 않는다.*
+
+**2. 한정 재화를 모은다.** [관찰] [2026년 9월 마그넷 행사](https://allthings.how/blox-fruits-how-to-get-nearly-800-magnet-tokens-in-one-first-sea-run/)에서는 정각부터 10분간 표시된 적을 찾아 토큰을 모아 500개로 뽑기에 썼다. [GamerNom 02:28](https://www.youtube.com/watch?v=bqAEyBK4oDo&t=148s)에 토큰 30개 획득 표시와 포털이 겹친다. [02:30](https://www.youtube.com/watch?v=bqAEyBK4oDo&t=150s)에는 Underwater City의 적이 보인다. 당시 레벨은 2,909다. 편집된 2초를 실제 이동 시간으로 쓰지 않았다.
+
+[![마그마 마을 일반 병사와 자성을 띤 병사, 오른쪽 포털 숙련 507](images/bf-portal.jpg)](images/bf-portal.jpg)
+
+*[All Things How · 9월 마그넷 행사](https://allthings.how/blox-fruits-how-to-get-nearly-800-magnet-tokens-in-one-first-sea-run/) · 별도 스틸의 레벨은 2,846이다. 오른쪽 World Warp는 숙련 200에서 열린다. 고레벨 이동 수단이 있는 계정의 토큰 획득량을 보트 이용자에게 그대로 적용할 수 없다.*
+
+**3. 선물과 재고를 확인한다.** [확인] [공식 휴일 행사](https://www.roblox.com/events/4853346041021465234)는 2026년 12월 30일 14시부터 2027년 1월 4일 14시까지 한국 시각 기준 4시간마다 무료 열매를 안내한다. 나침반으로 북극에 이동한다. [앞선 회차 공략](https://progameguides.com/roblox/how-to-get-free-fruits-in-blox-fruits/)에서는 중앙 타이머가 0이 되면 상자를 고른다. 12월 25~27일 1시간, 27~30일 2시간이라는 설명은 그 회차에 한정했다. 최종 회차의 수령 가능 시간과 수령 후 사냥 복귀는 미확인이다.
+
+[확인] [상시 자연 생성은 1시간마다, 소멸까지 20분, 상인 재입고는 4시간마다](https://www.roblox.com/games/2753915549/Blox-Fruits)다. [King Legacy](https://www.roblox.com/games/4520749081/King-Legacy)는 1~2시간마다 생성되고 15분 뒤 사라진다. Blox Fruits가 찾을 시간을 5분 더 주지만 선점 경쟁과 이동 능력을 모르면 실제 획득률은 비교할 수 없다. [9월 개편 후 뽑기 NPC](https://allthings.how/blox-fruits-sea-1-new-gacha-fruit-location-in-middletown/)는 Middle Town 분수 근처다. 뽑기와 정가 판매의 재고를 구분해야 한다.
+
+**4. 다른 사람과 기록을 겨룬다.** [관찰] [서버 목록](https://bffr.fr/wiki/en/updates/updates-31/)은 레벨과 진영별 현상금 또는 명예를 보여 준다. [개인 기록](https://bffr.fr/wiki/en/mecaniques/bounty-and-honor-system/)은 일반 적 25만, 보스 250만을 넘어 더 올리려면 PvP가 필요하다. [해적 크루 순위](https://bffr.fr/wiki/en/mecaniques/crew/)는 구성원 현상금의 합을 비교한다. 친구 전용 순위와 순위 보상에 따른 복귀 효과는 미확인이다. [해석] 한 명이 칩을 준비해 함께 조각을 얻는 레이드와, 개인 성과가 팀 합계에 더해지는 크루는 참여 동기가 다르다.
+
+## 개발 우선순위와 반례
+
+[관찰] [Rolimon’s 조회본](https://www.rolimons.com/game/2753915549)은 누적 방문 약 668억 회, 추천율 92.39%, 역대 최대 동시접속 2,781,531명(2024년 12월 31일)을 기록한다. 방문에는 재방문이 포함되며 최고 동접은 2026년 개편보다 앞선다. 이 수치에서 개편의 성과나 잔존율을 읽을 수는 없다.
+
+[관찰] 소수의 공개 글에는 [비밀을 스스로 찾는 재미와 혼자 해결하기 어렵다는 불만](https://www.reddit.com/r/bloxfruits/comments/1w88rf4), [무작위 이벤트를 기다리는 문제](https://www.reddit.com/r/bloxfruits/comments/1wjw65l), [부계정에서 느낀 적 재등장 대기](https://www.reddit.com/r/bloxfruits/comments/1x7m4tr/first_sea_grinding/)가 함께 나타난다. 검색 색인에서 확인한 사례이며 의견의 비중은 알 수 없다.
+
+|순서와 가설|비교 방법|주 지표|결론을 바꿀 반례|
+|---|---|---|---|
+|1 · 기술이 새 길을 열면 한 번 더 움직인다|신규 계정별로 기술명만 표시하거나 도달할 장소도 함께 제시|첫 의뢰 시작자 중 같은 세션에서 기술로 해당 장소에 도착한 비율|도착만 늘고 두 번째 임무 수락과 다음 날 재방문이 줄면 안내를 줄인다.|
+|2 · 성공 후 복귀 안내가 수령 누락을 줄인다|5/5 직후 기존 표시와 부두 NPC 방향을 강조한 표시 비교|첫 5/5 완료자 중 2분 안에 수령한 비율|다른 비밀 탐색이 감소하면 즉시 안내 대신 지연 안내를 시험한다.|
+|3 · 기다릴 때 다른 활동을 주면 이탈이 줄어든다|서버별로 보스 예고만 제공하거나 주변의 즉시 과제도 제안|예고 조회자 중 5분 안에 다른 목표를 시작한 비율|정각 보스 참여가 감소하거나 방치 시간만 늘면 보류한다.|
+
+[해석] 첫 버전에는 **한 섬, 두 가지 마무리 수단, 이동 기술 한 개, 다시 찾을 장소 한 곳**이면 충분하다. 접속 → 수락 → 마무리 도구 → 기술 해금 → 기술 사용 → 도착 → 수령을 계정별 첫 발생 순서로 남긴다. 해금 후 도착이 적으면 이동 조작을, 도착 후 수령이 적으면 보상 안내를 고친다. 이동 수단과 기기, 2배 효과, 동행 여부를 구분하고 재방문은 다음 날 실제 조작이 있는 계정으로 센다. 실험 기간과 표본은 기준 전환율을 측정한 뒤 정한다.
+
+## Reference
+
+- [공식 게임](https://www.roblox.com/games/2753915549/Blox-Fruits) · [개발사 공지](https://www.roblox.com/events/4853346041021465234) · [공개 통계와 패스](https://www.rolimons.com/game/2753915549) · [자료별 출처와 본문 이동](explorer.html#csv-10)
+- [확인]은 공식 자료, [관찰]은 영상·스틸·가이드·공개 통계와 유저 사례, [추정]은 조건부 계산, [해석]은 설계 판단, [미확인]은 증거가 부족한 항목이다. 실험 수치는 제안이다.
+- [Meteoric](https://www.youtube.com/watch?v=XfceckQtIrA&t=38s) · [Veyar](https://www.youtube.com/watch?v=xIvY3JHbQfc&t=67s) · [ItzVexo](https://www.youtube.com/watch?v=NvQmaoUwCeE&t=39s) · [Ashira RBX](https://www.youtube.com/watch?v=0J2YJi0eyVQ&t=141s) · [GamerNom](https://www.youtube.com/watch?v=bqAEyBK4oDo&t=148s)의 해당 구간을 직접 재생해 판독했다. 타임코드는 영상 시작 기준이며 완주 시간은 재지 않았다.
+- 개편기 영상과 연말 자료를 구분했다. 실제 플레이 화면 5장은 출처를 붙인 기사 스틸이며 배치도와 동선도는 재구성했다. 직접 플레이, 무편집 신규 계정과 협동 파티의 전 과정, 모바일 입력, 원본 효과음과 편집음의 구분, 내부 지표는 확인하지 못했다.
