@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" height="412" font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif"><rect width="760" height="412" rx="24" fill="#102637"/>
+<text x="32" y="52" font-weight="700" font-size="31" text-anchor="start" fill="#fff">도감에서 받은 속도만큼 줄어드는 훈련</text>
+<text x="32" y="91" font-weight="400" font-size="21" text-anchor="start" fill="#b8d2e1">호수 표지 900 기준  ·  기본 훈련 +2/걸음  ·  조건부 계산</text>
+<text x="32" y="154" font-weight="700" font-size="22" text-anchor="start" fill="#fff">받은 보상 없음</text>
+<rect x="247" y="131" width="365" height="27" rx="10" fill="#294658"/>
+<rect x="247" y="131" width="365.0" height="27" rx="4" fill="#91caff"/>
+<text x="721" y="154" font-weight="700" font-size="23" text-anchor="end" fill="#fff">450걸음</text>
+<text x="32" y="233" font-weight="700" font-size="22" text-anchor="start" fill="#fff">닭 첫 등록  +420</text>
+<rect x="247" y="210" width="365" height="27" rx="10" fill="#294658"/>
+<rect x="247" y="210" width="194.66666666666666" height="27" rx="4" fill="#ffc482"/>
+<text x="721" y="233" font-weight="700" font-size="23" text-anchor="end" fill="#fff">240걸음</text>
+<text x="32" y="312" font-weight="700" font-size="22" text-anchor="start" fill="#fff">닭과 개  +880</text>
+<rect x="247" y="289" width="365" height="27" rx="10" fill="#294658"/>
+<rect x="247" y="289" width="8.11111111111111" height="27" rx="4" fill="#85ebc3"/>
+<text x="721" y="312" font-weight="700" font-size="23" text-anchor="end" fill="#fff">10걸음</text>
+<text x="32" y="377" font-weight="400" font-size="21" text-anchor="start" fill="#b8d2e1">속도 0에서 시작  ·  이동과 부화 시간, 선물, 추가 배수 제외</text>
+</svg>

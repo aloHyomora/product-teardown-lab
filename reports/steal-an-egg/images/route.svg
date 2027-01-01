@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 485" width="760" height="485" font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif"><rect width="760" height="485" rx="24" fill="#102637"/>
+<text x="32" y="52" font-weight="700" font-size="31" text-anchor="start" fill="#fff">같은 길에서 달라지는 목표</text>
+<text x="32" y="91" font-weight="400" font-size="21" text-anchor="start" fill="#b8d2e1">동선 재구성  ·  이동 방향과 선택을 표시한 개념도</text>
+<rect x="32" y="180" width="166" height="92" rx="10" fill="#8de0c7"/>
+<text x="115" y="217" font-weight="700" font-size="27" text-anchor="middle" fill="#102637">기지</text>
+<text x="115" y="250" font-weight="500" font-size="21" text-anchor="middle" fill="#102637">훈련과 부화</text>
+<rect x="208" y="180" width="166" height="92" rx="10" fill="#c3eeba"/>
+<text x="291" y="217" font-weight="700" font-size="27" text-anchor="middle" fill="#102637">숲</text>
+<text x="291" y="250" font-weight="500" font-size="21" text-anchor="middle" fill="#102637">닭</text>
+<rect x="384" y="180" width="166" height="92" rx="10" fill="#98d4ff"/>
+<text x="467" y="217" font-weight="700" font-size="27" text-anchor="middle" fill="#102637">호수</text>
+<text x="467" y="250" font-weight="500" font-size="21" text-anchor="middle" fill="#102637">백조</text>
+<rect x="560" y="180" width="166" height="92" rx="10" fill="#ffcf80"/>
+<text x="643" y="217" font-weight="700" font-size="27" text-anchor="middle" fill="#102637">사막</text>
+<text x="643" y="250" font-weight="500" font-size="21" text-anchor="middle" fill="#102637">전갈</text>
+<text x="34" y="141" font-weight="700" font-size="23" text-anchor="start" fill="#8de0c7">갈 때   ·   얼마나 멀리 갈까</text>
+<path d="M39 158 H720 m-13 -9 l13 9 l-13 9" fill="none" stroke="#8de0c7" stroke-width="5"/>
+<text x="34" y="324" font-weight="700" font-size="23" text-anchor="start" fill="#ffb283">올 때   ·   이 무게로 안전선까지 갈 수 있을까</text>
+<path d="M720 341 H39 m13 -9 l-13 9 l13 9" fill="none" stroke="#ffb283" stroke-width="5"/>
+<path d="M203 162 V282" stroke="#fff" stroke-dasharray="4 5" stroke-width="3"/>
+<rect x="30" y="370" width="700" height="85" rx="10" fill="#1c394d"/>
+<text x="48" y="405" font-weight="700" font-size="23" text-anchor="start" fill="#92e2ca">귀환 성공   →   우리에 배치   →   부화 대기 중 훈련</text>
+<text x="48" y="437" font-weight="700" font-size="23" text-anchor="start" fill="#ffbf98">운반 실패   →   가벼운 알 선택 또는 훈련 후 재도전</text>
+</svg>
