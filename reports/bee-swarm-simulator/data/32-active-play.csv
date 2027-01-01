@@ -1,0 +1,21 @@
+ID,대상,확인점,한계,상태,기준일UTC,출처,본문
+LIVE01,Onett 공식 대담,24분42초~25분20초·유저 최적화 방식에 대응,개별 매크로 허가나 제작 지침 아님,확인·공식 영상,2027-01-01,https://www.youtube.com/watch?v=YgyfcMfxQcI&t=1482s,report.html#매크로와-수동-플레이의-성장-속도
+LIVE02,Roblox 2026년 12월 공지,플레이 자동화를 약관 위반 사례로 명시,기존 규정 재안내,확인·공식 공지,2027-01-01,https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773,report.html#매크로와-수동-플레이의-성장-속도
+LIVE03,제3자 앱 정책,특정 방치형 경험 예외 가능,BSS 예외 승인 미확인,확인·공식 규정,2027-01-01,https://en.help.roblox.com/hc/en-us/articles/37924211313044-Creator-Third-Party-App-Policy,report.html#매크로와-수동-플레이의-성장-속도
+LIVE04,판다곰 의뢰,7시간 야간 자동화 뒤 은알 의뢰 조건 충족,자동화 전체 시간 미상,관찰,2027-01-01,https://www.youtube.com/watch?v=Tn5VndwMmiI&t=483s,report.html#자리를-비운-뒤-가장-중요한-첫-선택
+LIVE05,24시간 통과,두 번째 6시간 구간과 10억 꿀 배지,처음 두 구간 13시간·잔여 전부가 조작은 아님,관찰,2027-01-01,https://www.youtube.com/watch?v=Tn5VndwMmiI&t=687s,report.html#자리를-비운-뒤-가장-중요한-첫-선택
+LIVE06,35마리 직전,벌 재편·해바라기밭 강화·의뢰 병행,여러 조건 겹침,관찰,2027-01-01,https://www.youtube.com/watch?v=Tn5VndwMmiI&t=752s,report.html#자리를-비운-뒤-가장-중요한-첫-선택
+LIVE07,누적 45시간 40분,배지 1일 21시간 40분·잔고 1192409322,편집 경과 11시간과 별도,관찰,2027-01-01,https://www.youtube.com/watch?v=Tn5VndwMmiI&t=939s,report.html#25마리에서-40번째-칸까지
+LIVE08,40번째 빈칸,1255424982 − 360858270 = 894566712,순간 구매 시각 동시 확인 불가,관찰,2027-01-01,https://www.youtube.com/watch?v=Tn5VndwMmiI&t=984s https://www.youtube.com/watch?v=Tn5VndwMmiI&t=985s,report.html#25마리에서-40번째-칸까지
+LIVE09,터널곰 대기,30분10초·비효율적인 접속 피하려 종료,시간 제한 도전의 목적,관찰,2027-01-01,https://www.youtube.com/watch?v=Tn5VndwMmiI&t=1810s,report.html#자리를-비운-뒤-가장-중요한-첫-선택
+LIVE10,표적 3개,Precision 중첩당 2%p·10중첩,조작 판단·자동화 불가 근거 아님,관찰,2027-01-01,https://www.bsswiki.org/wiki/Buffs_and_Debuffs,report.html#밭에서-몇-초마다-바뀌는-판단
+LIVE11,Sunflower Beams,180초간 흰 원에서 채집·붉은 광선 회피,2026년 12월 신규 규칙,관찰,2027-01-01,https://www.bsswiki.org/wiki/Sunflower_Beams,report.html#밭에서-몇-초마다-바뀌는-판단
+LIVE12,개미 도전,채집과 적 처리 속도 조절·기존 부적 유지 가능,다시 도전할 입장권 필요,관찰,2027-01-01,https://bssmeta.org/database/activities/ant-challenge,report.html#짧은-도전이-다음-세션으로-이어지는-과정
+LIVE13,로보 베어,첫 세 마리와 코그 사용처 선택,매회 선택·자동화 가능 여부 미확인,관찰,2027-01-01,https://www.bsswiki.org/wiki/Robo_Bear_Challenge,report.html#짧은-도전이-다음-세션으로-이어지는-과정
+LIVE14,오프라인 교환권,일부 제작·화분·하우스 최대 24시간 진행,외부 자동화와 별개,관찰,2027-01-01,https://bssmeta.org/database/items/offline-voucher,report.html#자리를-비운-뒤-가장-중요한-첫-선택
+LIVE15,부스트의 재미,재료 준비를 줄여 좋아하는 부스트에 집중,개인 사례,관찰,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/19e4u1y,report.html#장시간-접속이-실제-복귀를-가릴-때
+LIVE16,자동화 뒤 의욕 감소,Gummy Mask 이후 거의 중단,간헐적 방문·영구 이탈은 미상,관찰,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1h3jq0n,report.html#장시간-접속이-실제-복귀를-가릴-때
+LIVE17,의뢰의 재미,다른 콘텐츠를 들으며 직접 수행,복귀 유저 자기보고,관찰,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1v5y934,report.html#장시간-접속이-실제-복귀를-가릴-때
+LIVE18,직접 달성의 가치,14레벨 모바일·Gummyballer 보유,지출과 도움 미상,관찰,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1ygyba3,report.html#장시간-접속이-실제-복귀를-가릴-때
+LIVE19,긴 접속과 휴식,50일 누적에 약 1년 반,게임 피로와 일정·편집 복합,관찰,2027-01-01,https://www.youtube.com/watch?v=ClpJGsi9fmk&t=2124s,report.html#장시간-접속이-실제-복귀를-가릴-때
+LIVE20,개미 도전 수동 전환,진행이 멈춰 직접 플레이,실제 손실 미확인,관찰,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1n0hx03,report.html#짧은-도전이-다음-세션으로-이어지는-과정

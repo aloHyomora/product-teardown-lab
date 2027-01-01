@@ -1,0 +1,13 @@
+ID,직접조작_시간,자동_시간,일일접속_시간,하루수입_억꿀,접속시간당_억꿀,수동대비_하루배수,꿀만_충족일,재료포함_완성일,전제,상태,기준일UTC,출처,본문
+DAY1A0,1,0,1,70,70.0,1.0,20,20,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY1A2,1,2,3,170,56.67,2.43,9,9,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY1A4,1,4,5,270,54.0,3.86,6,7,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY1A8,1,8,9,470,52.22,6.71,3,7,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY2A0,2,0,2,140,70.0,1.0,10,10,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY2A2,2,2,4,240,60.0,1.71,6,7,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY2A4,2,4,6,340,56.67,2.43,5,7,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY2A8,2,8,10,540,54.0,3.86,3,7,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY3A0,3,0,3,210,70.0,1.0,7,7,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY3A2,3,2,5,310,62.0,1.48,5,7,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY3A4,3,4,7,410,58.57,1.95,4,7,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면
+DAY3A8,3,8,11,610,55.45,2.9,3,7,MR01 수동 70억·자동 50억 시간당 고정·누락과 소모 무시·필요 꿀 1400억 및 재료 7일째,추정·시나리오,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#하루-두-시간-직접-플레이한다면

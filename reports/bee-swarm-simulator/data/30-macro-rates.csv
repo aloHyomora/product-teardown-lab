@@ -1,0 +1,7 @@
+ID,게시일,조건,자동_억꿀매시간,수동_억꿀매시간,한계,상태,확인일UTC,출처,본문
+MR01,2025-12-04,12레벨·코코넛 가방·꽃잎 벨트,50,70,수동도 시간당으로 해석·중복 글 한 건으로 집계·부스트 미상,관찰·자기보고·과금 미상,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pe9xru,report.html#한-시간의-효율과-하루-총량
+MR02,2025-07-30,청색·단순 반복,3000,6000,같은 부스트·수동은 두 배라는 진술 환산·전문 자동화 전체로 확대 불가,관찰·자기보고·과금 미상,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1mcvo60,report.html#한-시간의-효율과-하루-총량
+MR03,2025-09-04,적색 11~12레벨,25~45,100~120,수동은 부스트 없음·자동 쪽 강화 미상,관찰·자기보고·과금 미상,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1n83dpi,report.html#한-시간의-효율과-하루-총량
+MR04,2025-09-04,청색 13레벨·조작 방식 미상,,,별도 댓글·평소 200억과 최대 1300억은 강화 조건 차이,관찰·자기보고·과금 미상,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1n83dpi,report.html#한-시간의-효율과-하루-총량
+MR05,2025-12-30,50마리·레벨 13~14,100~130,,수동이 높다고만 설명·측정값 미상,관찰·자기보고·과금 미상,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1pzm8ip,report.html#한-시간의-효율과-하루-총량
+MR06,2023-01-20,18레벨 소나무밭,5000,,자동 도중에도 청색 밭 강화 적용·무부스트와 구분,관찰·자기보고·과금 미상,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/10fci87,report.html#한-시간의-효율과-하루-총량
