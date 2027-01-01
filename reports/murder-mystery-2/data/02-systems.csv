@@ -1,0 +1,16 @@
+ID,구분,규칙과 단서,다음 행동 또는 해석,검증,자료 ID,출처,조사일 KST,본문
+P01,합류,진행 중이면 로비에서 관전한다. 판 사이에는 원하는 맵의 투표판을 밟는다.,처음 온 사람은 관전 중에도 상대가 총을 꺼내는 순간을 볼 수 있다.,[관찰],S07 S08,https://mm2wiki.org/wiki/lobby/ https://mm2wiki.org/wiki/spectate/,2027-01-01,report.html#시민에게-기회가-돌아오는-과정
+P02,배정,"역할을 확인하고 이동한다. 12인 만석에서는 시민 10명, 보안관과 살인자 각 1명이다.",10/12는 자리 비중이다. 개별 이용자의 다음 추첨 확률은 알 수 없다.,[관찰],S02 S06,https://www.zing.co.uk/industry-resources/roblox/experience/66654135-murder-mystery-2/ https://bloxodes.com/articles/murder-mystery-2-level-up-fast,2027-01-01,report.html#시민에게-기회가-돌아오는-과정
+P03,첫 보상,시민은 살아 있는 동안 상단 생존 XP가 오르고 이동하면서 코인을 줍는다.,숨으면 노출을 줄인다. 움직이면 재화와 목격 기회가 늘어난다.,[관찰],S06 S15,https://bloxodes.com/articles/murder-mystery-2-level-up-fast https://www.youtube.com/watch?v=h8pX125w5_8&t=1351s,2027-01-01,report.html#시민에게-기회가-돌아오는-과정
+P04,첫 노출,살인자가 칼을 쓰면 목격자가 생긴다. 보안관은 다른 시민이 사선에서 벗어날 때까지 기다릴 수 있다.,빗나가면 장전하는 동안 취약하다. 시민을 맞히면 사수와 피격자가 함께 탈락한다.,[관찰],S10,https://bloxed.gg/games/murder-mystery-2/guides/murder-mystery-2-roles-guide,2027-01-01,report.html#시민에게-기회가-돌아오는-과정
+P05,총 낙하,보안관이 탈락하면 시민은 총을 줍거나 시간을 끈다. 새 소지자가 쓰러져 총이 다시 떨어지면 또 다른 시민도 시도할 수 있다.,회수와 명중은 별개다. 새 소지자에게도 오인 사격의 비용이 있다.,[관찰],S05 S10,https://mm2wiki.org/wiki/hero/ https://bloxed.gg/games/murder-mystery-2/guides/murder-mystery-2-roles-guide,2027-01-01,report.html#시민에게-기회가-돌아오는-과정
+P06,결말,살인자를 맞히거나 제한 시간 3분을 버티면 시민 측이 이길 수 있다. 살인자는 그 전에 모두 제거해야 한다.,총만 지키면 멀리 숨은 시민을 찾을 시간이 줄어든다.,[관찰],S09,https://mm2wiki.org/wiki/innocent/,2027-01-01,report.html#시민에게-기회가-돌아오는-과정
+P07,재진입,"탈락자는 관전하고, 판이 끝나면 정산에서 승리한 인물과 보상을 본다. 로비에서 다음 맵을 고른다.",일찍 죽은 사람이 누구를 관전했고 투표까지 남았는지가 이탈을 가르는 후보 지표다.,[관찰],S08 S20,https://mm2wiki.org/wiki/spectate/ https://www.youtube.com/watch?v=h8pX125w5_8&t=1452s,2027-01-01,report.html#시민에게-기회가-돌아오는-과정
+P08,Mansion 2,긴 순환 복도와 층간 통로,우회 각도를 바꾼다,[관찰],S27,https://rblxguide.com/games/murder-mystery-2/maps/mansion-2,2027-01-01,report.html#시야와-조작
+P09,Police Station,방과 복도 사이 환기구,추격자도 사용한다,[관찰],S28,https://rblxguide.com/games/murder-mystery-2/maps/police-station,2027-01-01,report.html#시야와-조작
+P10,권총,클릭 또는 탭,장전 중 엄폐가 필요하다,[관찰],S10 S30,https://bloxed.gg/games/murder-mystery-2/guides/murder-mystery-2-roles-guide https://mm2wiki.org/wiki/weapons/,2027-01-01,report.html#시야와-조작
+P11,칼,근접 또는 투척,PC E 및 모바일 Throw,[관찰],S10 S31,https://bloxed.gg/games/murder-mystery-2/guides/murder-mystery-2-roles-guide https://robloxden.com/guides/throw-knives-in-mm2,2027-01-01,report.html#시야와-조작
+P12,Ninja,처치음 억제,소리만으로 추리하기 어렵다,[관찰],S32,https://rblxguide.com/games/murder-mystery-2/updates/mm2-powers-guide,2027-01-01,report.html#시야와-조작
+P13,Fake Gun,가짜 총,무장을 믿기 어렵다,[관찰],S32,https://rblxguide.com/games/murder-mystery-2/updates/mm2-powers-guide,2027-01-01,report.html#시야와-조작
+P14,역할 카드,중앙 시민과 8% 표기,고정 확률 근거 아님,[관찰],S03,https://now.gg/blog/game-guides/murder-mystery-2-tips-and-tricks-en.html,2027-01-01,report.html#murder-mystery-2
+P15,승리 띠,권총 두 자루와 색상,승리자 판정은 정산 확인,[관찰],S22 S29,https://shapes.inc/fandom/murder-mystery-2/maps https://now.gg/blog/game-guides/murder-mystery-2-mastering-tips-en.html,2027-01-01,report.html#시야와-조작

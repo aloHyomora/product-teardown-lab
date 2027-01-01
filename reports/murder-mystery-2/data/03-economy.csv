@@ -1,0 +1,15 @@
+ID,항목,수치,단위,조건,산식 또는 한계,검증,자료 ID,출처,조사일 KST,본문
+E01,빠른 역전,1350,XP,60초에 회수한 총으로 살인자 제압,(60 × 5 + 600) × 1.5,[추정],S06 S20 S34,https://bloxodes.com/articles/murder-mystery-2-level-up-fast https://www.youtube.com/watch?v=h8pX125w5_8&t=1452s https://mm2wiki.org/wiki/xp/,2027-01-01,report.html#마지막-코인과-영웅-보너스
+E02,시간 만료,1350,XP,"180초 생존, 39/40개",(180 × 5 + 0) × 1.5,[추정],S06,https://bloxodes.com/articles/murder-mystery-2-level-up-fast,2027-01-01,report.html#마지막-코인과-영웅-보너스
+E03,가방 완성,2700,XP,"180초 생존, 40/40개",(180 × 5 + 900) × 1.5,[추정],S06,https://bloxodes.com/articles/murder-mystery-2-level-up-fast,2027-01-01,report.html#마지막-코인과-영웅-보너스
+E04,Elite 사례,4050,XP,"180초 생존, 50/50개",(180 × 5 + 900) × 1.5 × 1.5,[관찰],S06,https://bloxodes.com/articles/murder-mystery-2-level-up-fast,2027-01-01,report.html#마지막-코인과-영웅-보너스
+E05,일반 상자,1000,코인,또는 다이아 100개,40·50·20개씩 모으면 각각 25 · 20 · 50판,[추정],S35,https://rblxguide.com/games/murder-mystery-2/updates/coins-gems-keys-guide,2027-01-01,report.html#다음-판에-남는-것
+E06,Ninja,1000,코인,또는 다이아 100개,40·50·20개씩 모으면 각각 25 · 20 · 50판,[추정],S32,https://rblxguide.com/games/murder-mystery-2/updates/mm2-powers-guide,2027-01-01,report.html#다음-판에-남는-것
+E07,Haste,3000,코인,또는 다이아 400개,40·50·20개씩 모으면 각각 75 · 60 · 150판,[추정],S32,https://rblxguide.com/games/murder-mystery-2/updates/mm2-powers-guide,2027-01-01,report.html#다음-판에-남는-것
+E08,Ghost,6000,코인,또는 다이아 800개,40·50·20개씩 모으면 각각 150 · 120 · 300판,[추정],S32,https://rblxguide.com/games/murder-mystery-2/updates/mm2-powers-guide,2027-01-01,report.html#다음-판에-남는-것
+E09,보안관,3270,XP,Elite 4명 구조,(900 + 320 × 4) × 1.5,[관찰],S06,https://bloxodes.com/articles/murder-mystery-2-level-up-fast,2027-01-01,report.html#마지막-코인과-영웅-보너스
+E10,보안관,3460,XP,8명 구조,900 + 320 × 8,[추정],S06,https://bloxodes.com/articles/murder-mystery-2-level-up-fast,2027-01-01,report.html#마지막-코인과-영웅-보너스
+E11,보안관,1540,XP,2명 구조,900 + 320 × 2,[추정],S06,https://bloxodes.com/articles/murder-mystery-2-level-up-fast,2027-01-01,report.html#마지막-코인과-영웅-보너스
+E12,살인자,700,XP,시민 한 명 제거,배율 전,[관찰],S06,https://bloxodes.com/articles/murder-mystery-2-level-up-fast,2027-01-01,report.html#마지막-코인과-영웅-보너스
+E13,거래 안내,10,레벨,2024 화면,현행 해금 조건 재검증 필요,[관찰],S03,https://now.gg/blog/game-guides/murder-mystery-2-tips-and-tricks-en.html,2027-01-01,report.html#murder-mystery-2
+E14,Prestige,100,레벨,선택 전환,레벨 1 복귀 · 장비와 코인 보존,[관찰],S06 S36,https://bloxodes.com/articles/murder-mystery-2-level-up-fast https://www.mmodude.com/leveling-guides/murder-mystery-2-leveling-and-prestige-guide/,2027-01-01,report.html#다음-판에-남는-것

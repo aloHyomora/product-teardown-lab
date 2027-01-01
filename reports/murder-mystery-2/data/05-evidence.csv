@@ -1,0 +1,14 @@
+ID,시장 또는 실험,관찰 또는 지표,관찰 조건 또는 한계,검증,자료 ID,출처,조사일 KST,본문
+M01,동시접속,약 196800명,2026-12-25 06 UTC,[관찰],S02,https://www.zing.co.uk/industry-resources/roblox/experience/66654135-murder-mystery-2/,2027-01-01,report.html#반복과-이탈을-가르는-조건
+M02,누적 방문,약 331억 회,2026-12-25 06 UTC,[관찰],S02,https://www.zing.co.uk/industry-resources/roblox/experience/66654135-murder-mystery-2/,2027-01-01,report.html#반복과-이탈을-가르는-조건
+M03,긍정 평가,90.8%,2026-12-25 06 UTC,[관찰],S02,https://www.zing.co.uk/industry-resources/roblox/experience/66654135-murder-mystery-2/,2027-01-01,report.html#반복과-이탈을-가르는-조건
+M04,최고 동시접속,2240579명,2026-10-25,[관찰],S46,https://www.rolimons.com/game/142823291,2027-01-01,report.html#반복과-이탈을-가르는-조건
+M05,캠핑,접근 차단과 추격의 구별,게시물 1건,[관찰],S47,https://www.reddit.com/r/MurderMystery2/comments/1hzawp5,2027-01-01,report.html#반복과-이탈을-가르는-조건
+M06,버티기,캠핑 시 수집 가능,게시물 1건,[관찰],S48,https://www.reddit.com/r/MurderMystery2/comments/1vo3mp1,2027-01-01,report.html#반복과-이탈을-가르는-조건
+M07,담합 의심,숨어서 만료까지 생존,게시물 1건,[관찰],S49,https://www.reddit.com/r/MurderMystery2/comments/1kxmpho,2027-01-01,report.html#반복과-이탈을-가르는-조건
+C01,Among Us,임무를 나눠 끝내거나 회의에서 다른 사람을 설득해 추방한다.,모두에게 공동 진척이 필요할 때 참고한다. Toy Rush가 이 방향에 가깝다.,[해석],S50,https://www.innersloth.com/games/among-us/,2027-01-01,report.html#반복과-이탈을-가르는-조건
+C02,Murderers & Sheriffs Duels,"1대1부터 4대4까지, 네 라운드를 먼저 이기는 쪽이 승리한다.",처음부터 교전을 원하는 사람에게 무장 전 대기 시간이 어떤 비용인지 비교한다.,[해석],S51,https://www.roblox.com/games/91479234935369/Murderers-Sheriffs-Duels,2027-01-01,report.html#반복과-이탈을-가르는-조건
+C03,Murder Mystery 2,목격한 정보를 가진 사람과 총을 가진 사람이 다를 수 있다.,"시민이 총 없이도 단서를 모으고, 총이 떨어지면 직접 결판을 내게 한다.",[해석],S01 S10,https://www.roblox.com/games/142823291/Murder-Mystery-2 https://bloxed.gg/games/murder-mystery-2/guides/murder-mystery-2-roles-guide,2027-01-01,report.html#반복과-이탈을-가르는-조건
+T01,접근 · 한 방향에서 보이는 입구 두 개와 사선이 갈리는 입구 두 개,낙하 후 10초 내 첫 회수 판 비율,"회수자 중 3초 내 탈락 비율, 살인자 승률",[추정],S10 S27,https://bloxed.gg/games/murder-mystery-2/guides/murder-mystery-2-roles-guide https://rblxguide.com/games/murder-mystery-2/maps/mansion-2,2027-01-01,report.html#개발-순서와-검증-지표
+T02,보상 · 40개에 900 XP 일괄 지급과 20·40개에 각 450 XP 지급,일반 가방 35–39개 시민 중 낙하 후 10초 내 접근한 비율,"평균 지급 XP, 시민 승률, 수집 포기율",[추정],S06 S20,https://bloxodes.com/articles/murder-mystery-2-level-up-fast https://www.youtube.com/watch?v=h8pX125w5_8&t=1452s,2027-01-01,report.html#개발-순서와-검증-지표
+T03,반복 · 관전만 제공할 때와 탈락 사유를 짧게 보여 줄 때,첫 두 판이 시민인 신규 이용자 중 세 번째 판을 시작한 비율,"첫 탈락부터 퇴장까지의 시간, 관전 중 역할 정보 유출",[추정],S07 S08,https://mm2wiki.org/wiki/lobby/ https://mm2wiki.org/wiki/spectate/,2027-01-01,report.html#개발-순서와-검증-지표
