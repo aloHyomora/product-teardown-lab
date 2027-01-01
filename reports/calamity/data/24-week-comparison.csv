@@ -1,0 +1,25 @@
+ID,게임,상황,다음 행동과 조건,해석 한계,상태,근거,조사일 UTC,본문
+WD01,CALAMITY,12월 28일 최초 입장,1월 4일이 D7 · 1월 1일 현재 D4,유료 선행 이용자 제외,[추정],https://robloxcalamity.wiki/release-date/,2027-01-01,report.html#일주일의-기준
+WD02,CALAMITY,UPDATE 1,1월 2일 22시 30분~6일 22시 33분 UTC 예정,실적이나 적용 시점 미상,[확인],https://www.roblox.com/events/1121955702464709392,2027-01-01,report.html#일주일의-기준
+WD03,CALAMITY,마키 이외의 제작,암시장 또는 길드 기지 제작,희귀 드롭 보정 미상,[확인],https://trello.com/c/XZmtG5rQ,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+WD04,CALAMITY,나오야,Frozen Frame 1개와 35%로 하나 추가,재승 예외 미상,[확인],https://trello.com/c/LtFErfIm,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+WD05,CALAMITY,토우지,숫돌 4개로 검 또는 부적,빠른 재승 감액은 단일 매체,[관찰],https://bloxinformer.com/wikis/calamity/toji-fushiguro-boss/,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+WD06,CALAMITY,Ton Room,최대 4인 · 어느 파동에서도 쿠쿠루 강철 가능,중도 이탈의 정산 불명,[관찰],https://allthings.how/calamity-roblox-split-soul-katana/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WD07,CALAMITY,십종영법술,원록 6초 간격 회복 · 두꺼비로 동료 구출,해당 기술과 강화 필요,[확인],https://trello.com/c/B6GhpDir,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WD08,CALAMITY,친구 특전,근거리 파티원과 자신 피해량 8% 증가,인원별 중첩 불명,[확인],https://trello.com/c/8vxVS8l2,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WD09,CALAMITY,징계 구덩이,전멸까지 5파마다 강적,자동 저장 미상,[확인],https://trello.com/c/3ce6m8Mn,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WD10,CALAMITY,저주 창고,파티 전멸 또는 보관품 전량 탈취 시 종료,유한형이라는 공략과 충돌,[확인],https://trello.com/c/ZhL5pUsi,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WD11,CALAMITY,결투,규모별 독립 순위와 자동 충원,사전 파티와 충원 구분,[관찰],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WD12,CALAMITY,길드 시설,공략상 대장간 20만 엔,공동 비용 및 완공 실측 미검증,[관찰],https://bloxherald.com/wiki/calamity/map-guilds-and-ranked,2027-01-01,report.html#친구-하나가-먼저-끝냈을-때
+WD13,CALAMITY,거래 입장,암시장 방문과 Curse 10 거래 허용 구분,양측 제한 판정 시점 불명,[관찰],https://allthings.how/calamity-roblox-how-to-trade/,2027-01-01,report.html#거래가-끝난-뒤
+WD14,CALAMITY,거래 승인,가방 또는 보관함 · 최대 12종과 엔,상한은 공략 · 체결가는 별도,[관찰],https://bloxinformer.com/wikis/calamity/black-market-trading/,2027-01-01,report.html#거래가-끝난-뒤
+WD15,CALAMITY,손가락,첫 격파 1개 보장 · 이후 1~3% 가정,계정과 슬롯 기준 불명,[확인],https://trello.com/c/n0Gx5HIl,2027-01-01,report.html#거래가-끝난-뒤
+WD16,CALAMITY,기술 목표,어주자 외 그릇 4·7·11·15·18개,다음 기술과 20개 수집 구분,[관찰],https://cixgaming.com/articles/roblox-calamity-meguna-build/,2027-01-01,report.html#거래가-끝난-뒤
+WD17,Jujutsu Infinite,거래 허브,하루 20건 · 5분 간격 · 특정 등급 레벨 300,모든 품목에 적용 금지,[확인],https://trello.com/c/a3xlhCzF,2027-01-01,report.html#친구-하나가-먼저-끝냈을-때
+WD18,Jujutsu Infinite,NPC 교환,3시간마다 제안 8개 교체,특정 물품 등장 보장 없음,[확인],https://trello.com/c/unBA3Pke,2027-01-01,report.html#친구-하나가-먼저-끝냈을-때
+WD19,Jujutsu Infinite,영역 조각,NPC에 간혹 등장하는 Unique,다른 장비용 열쇠와 구분,[확인],https://trello.com/c/J7xfOJVc,2027-01-01,report.html#친구-하나가-먼저-끝냈을-때
+WD20,Jujutsu Infinite,조사 임무,최대 4명과 장비용 열쇠,전원 득템 보장 불명,[확인],https://trello.com/c/UldSK8Cu,2027-01-01,report.html#친구-하나가-먼저-끝냈을-때
+WD21,Deepwoken,길드 기지,공동 시설과 NPC,최신 비용 미상,[관찰],https://deepwokenbuilders.com/deepwoken-guilds-guide/,2027-01-01,report.html#친구-하나가-먼저-끝냈을-때
+WD22,Deepwoken,길드원 의견,방 확장의 비용 부담,커뮤니티 사례,[관찰],https://www.reddit.com/r/deepwoken/comments/1tlmx23,2027-01-01,report.html#친구-하나가-먼저-끝냈을-때
+WD23,Jujutsu Shenanigans,주간 도전,단일 각성 10킬 또는 영역 생존 25회 예시,동료 이전 근거 없음,[확인],https://trello.com/c/VVG1zuCY,2027-01-01,report.html#친구-하나가-먼저-끝냈을-때
+WD24,Roblox,신규 D7,최초 플레이 날짜에서 7일 뒤 재방문,7일 내 한 번 이상과 구분,[확인],https://create.roblox.com/docs/production/analytics/retention,2027-01-01,report.html#일주일-뒤의-검증

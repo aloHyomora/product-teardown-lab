@@ -1,0 +1,27 @@
+ID,사례,입력,단위 또는 조건,계산값,결과 단위,전제,상태,근거,조사일 UTC,본문
+MK001,마키 검 직접 획득,1,유효 승리,1.0,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK005,마키 검 직접 획득,5,유효 승리,4.900995,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK010,마키 검 직접 획득,10,유효 승리,9.561792,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK020,마키 검 직접 획득,20,유효 승리,18.209306,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK030,마키 검 직접 획득,30,유효 승리,26.029963,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK050,마키 검 직접 획득,50,유효 승리,39.499393,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK068,마키 검 직접 획득,68,유효 승리,49.511411,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK069,마키 검 직접 획득,69,유효 승리,50.016297,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK100,마키 검 직접 획득,100,유효 승리,63.396766,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK150,마키 검 직접 획득,150,유효 승리,77.854821,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK200,마키 검 직접 획득,200,유효 승리,86.602033,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+MK300,마키 검 직접 획득,300,유효 승리,95.095911,누적 %,매번 독립 1% · 거래와 제작 제외,[추정],https://trello.com/c/4rnEbmCS,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+GO1,고죠 조각 3→4,1,정규 보상,100,달성 %,보드상 기본값,[추정],https://trello.com/c/2FWzzq3t,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+GO2,고죠 조각 3→4,1,30분 이내 재승,25,달성 %,공략 한 매체만의 가정,[추정],https://bloxinformer.com/wikis/calamity/satoru-gojo-boss/,2027-01-01,report.html#칼-한-자루를-얻는-세-경로
+DU1-10,1대1 브론즈 승리 900엔,10,총 분,90.0,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU1-11,1대1 브론즈 승리 900엔,11,총 분,81.818,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU1-12,1대1 브론즈 승리 900엔,12,총 분,75.0,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU1-15,1대1 브론즈 승리 900엔,15,총 분,60.0,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU2-10,2대2 브론즈 승리 990엔,10,총 분,99.0,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU2-11,2대2 브론즈 승리 990엔,11,총 분,90.0,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU2-12,2대2 브론즈 승리 990엔,12,총 분,82.5,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU2-15,2대2 브론즈 승리 990엔,15,총 분,66.0,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU3-10,3대3 브론즈 승리 1080엔,10,총 분,108.0,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU3-11,3대3 브론즈 승리 1080엔,11,총 분,98.182,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU3-12,3대3 브론즈 승리 1080엔,12,총 분,90.0,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+DU3-15,3대3 브론즈 승리 1080엔,15,총 분,72.0,엔/분,매칭과 대기 포함 가상 시간 · 감액 및 보너스 제외 · 승리 1회,[추정],https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#장비를-갖춘-뒤의-파티

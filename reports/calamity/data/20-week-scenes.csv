@@ -1,0 +1,21 @@
+ID,채널,게시일 UTC,시각 약 분초,영상 초,화면,한계,상태,영상,조사일 UTC,본문
+WU115,Pumskipper,2026-12-28,01:55,115,거래 요청을 보냈다는 문구와 E Trade,114.98초 반올림 · 요청 단계,[관찰] 편집 영상,https://www.youtube.com/watch?v=YxFgrzB98WU&t=115s,2027-01-01,report.html#거래가-끝난-뒤
+WU116,Pumskipper,2026-12-28,01:56,116,본인 READY와 상대 CONFIRMED 및 가방과 보관함,기존 U116에서 상대 제안 손가락 확인 · 한쪽 승인,[관찰] 편집 영상,https://www.youtube.com/watch?v=YxFgrzB98WU&t=116s,2027-01-01,report.html#거래가-끝난-뒤
+WU118,Pumskipper,2026-12-28,01:58,118,117.92초 본인 READY와 상대 CONFIRMED,동시 승인 전,[관찰] 편집 영상,https://www.youtube.com/watch?v=YxFgrzB98WU&t=118s,2027-01-01,report.html#거래가-끝난-뒤
+WU119,Pumskipper,2026-12-28,01:59,119,양쪽 모두 CONFIRMED,119.15초 · 가방 잔액은 보이지 않음,[관찰] 편집 영상,https://www.youtube.com/watch?v=YxFgrzB98WU&t=119s,2027-01-01,report.html#거래가-끝난-뒤
+WU120,Pumskipper,2026-12-28,02:00,120,거래창이 닫히고 Done 및 상대 앞 Trade 표시,120.25초 · 수령 수량 및 섭취 미검증,[관찰] 편집 영상,https://www.youtube.com/watch?v=YxFgrzB98WU&t=120s,2027-01-01,report.html#거래가-끝난-뒤
+WU125,Pumskipper,2026-12-28,02:05,125,게임 화면에서 외부 편집 영상으로 바뀜,거래 전후 가방 연속 대조 불가,[관찰] 편집 영상,https://www.youtube.com/watch?v=YxFgrzB98WU&t=125s,2027-01-01,report.html#거래가-끝난-뒤
+WS339,Scuby,2026-12-30,05:39,339,실버 II 청팀 3라운드 5분 35초 · 두 칸 점등,결투 등급과 오픈월드 등급 구분,[관찰] 편집 영상,https://www.youtube.com/watch?v=1ygZ6zfWb3k&t=339s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WS369,Scuby,2026-12-30,06:09,369,같은 3라운드 5분 05초 · 여러 캐릭터 교전,인원과 사전 초대 여부 미확인,[관찰] 편집 영상,https://www.youtube.com/watch?v=1ygZ6zfWb3k&t=369s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WS384,Scuby,2026-12-30,06:24,384,3라운드 4분 50초 · 화면을 가로지르는 공격,기술별 기여도 미상,[관찰] 편집 영상,https://www.youtube.com/watch?v=1ygZ6zfWb3k&t=384s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WS394,Scuby,2026-12-30,06:34,394,3라운드 4분 40초에 인벤토리와 코어 설명 노출,승리 원인 미상,[관찰] 편집 영상,https://www.youtube.com/watch?v=1ygZ6zfWb3k&t=394s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WS399,Scuby,2026-12-30,06:39,399,청팀 세 칸과 ROUND WON · 3라운드 승리,결산 보상과 점수 증감 미상,[관찰] 편집 영상,https://www.youtube.com/watch?v=1ygZ6zfWb3k&t=399s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WS404,Scuby,2026-12-30,06:44,404,캐릭터를 정면에서 비추는 편집 장면,로비 복귀 시간으로 쓰지 않음,[관찰] 편집 영상,https://www.youtube.com/watch?v=1ygZ6zfWb3k&t=404s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WR67,RealManis,2026-12-30,01:07,67,쵸소 이름과 보스 체력 막대,제목의 손가락 20개는 제작자 주장,[관찰] 편집 영상,https://www.youtube.com/watch?v=6EAazdGRHps&t=67s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WR202,RealManis,2026-12-30,03:22,202,히구루마 보스 막대와 재판 대사,전투 사이 편집,[관찰] 편집 영상,https://www.youtube.com/watch?v=6EAazdGRHps&t=202s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WR337,RealManis,2026-12-30,05:37,337,336.68초 옷코츠 유타 보스 막대,같은 슬롯 지속 여부 미확인,[관찰] 편집 영상,https://www.youtube.com/watch?v=6EAazdGRHps&t=337s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WR471,RealManis,2026-12-30,07:51,471,메구미 격파 화면과 Back in 5:00,보상 회복이나 다른 보스 재등장 시간으로 일반화 불가,[관찰] 편집 영상,https://www.youtube.com/watch?v=6EAazdGRHps&t=471s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WR606,RealManis,2026-12-30,10:06,606,고죠 보스 체력 막대 노출,첫 입장 시점 미상,[관찰] 편집 영상,https://www.youtube.com/watch?v=6EAazdGRHps&t=606s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WR626,RealManis,2026-12-30,10:26,626,고죠 체력 막대가 짧아짐,누가 피해를 줬는지 미상,[관찰] 편집 영상,https://www.youtube.com/watch?v=6EAazdGRHps&t=626s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WR641,RealManis,2026-12-30,10:41,641,격파 문구와 JUJUTSU TECH +3,조각 수와 정규 보상 여부 미상,[관찰] 편집 영상,https://www.youtube.com/watch?v=6EAazdGRHps&t=641s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
+WR646,RealManis,2026-12-30,10:46,646,캐릭터가 달리는 화면 · Curse 60 MAX,첫 접속 이후 일수와 실제 조작 복귀 시점 미상,[관찰] 편집 영상,https://www.youtube.com/watch?v=6EAazdGRHps&t=646s,2027-01-01,report.html#장비를-갖춘-뒤의-파티
