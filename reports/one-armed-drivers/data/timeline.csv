@@ -1,0 +1,344 @@
+﻿ID,영상,시각,거리(m),단계,현금($),연료(%),화면 판독,관찰 조건,한계,재생 초,정시 표본,이미지,출처 URL,조사일 UTC,검증 상태,본문
+A0042,A,00:42,68,출발,0,,가드레일을 향해 선 차 안에서 손이 가속 페달 위에 있다.,초반 단독·후반 협동 편집,앞부분이 편집된 첫 플레이 영상이다. 0m 출발 시각은 모른다.,42.64266,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=42s,2027-01-01,[관찰],report.html#controls
+A0092,A,01:32,165,밤길,0,,야간에 한 손이 핸들 테두리 쪽을 향하고 유리 너머로 먼지가 보인다.,초반 단독·후반 협동 편집,,92.39243,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=92s,2027-01-01,[관찰],report.html#controls
+A0138,A,02:18,635,차내 장애물,0,,오른쪽 바닥에 회전초가 있고 바퀴 경고가 여러 개 켜진다.,초반 단독·후반 협동 편집,손상 원인을 회전초로 단정할 수 없다.,138.588645,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=138s,2027-01-01,[관찰],report.html#controls
+A0192,A,03:12,1561,역주행,0,55,거리 바로 밑에 되돌아가라는 화살표가 뜬다. 좌우에 회전초가 남아 있다.,초반 단독·후반 협동 편집,거리 산정 공식은 미확인.,192.907272,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=192s,2027-01-01,[관찰],report.html#damage
+A0279,A,04:39,1666,수리,0,30,좌우에 하차 표시가 뜬다. 계기판 아래 양쪽 바퀴 경고의 색이 다르다.,초반 단독·후반 협동 편집,,279.715544,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=279s,2027-01-01,[관찰],report.html#damage
+A0285,A,04:45,1666,수리,0,,열린 운전석 문 위에 차가 움직여 다시 탔다는 안내가 나온다.,초반 단독·후반 협동 편집,하차 시도가 항상 성공하는 것은 아니다.,285.807353,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=285s,2027-01-01,[관찰],report.html#damage
+A0288,A,04:48,1666,수리,0,,차량 측면으로 전환되고 입장 버튼과 뒷바퀴 쪽에 흰 손이 보인다.,초반 단독·후반 협동 편집,,288.853257,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=288s,2027-01-01,[관찰],report.html#damage
+A0295,A,04:55,1666,수리,0,,반대편 앞바퀴의 남은 횟수가 2로 표시된다.,초반 단독·후반 협동 편집,수리 전후의 촬영 컷 연결은 미검증.,295.960367,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=295s,2027-01-01,[관찰],report.html#damage
+A0302,A,05:02,1666,복귀,0,30,차 안 시점에서 다시 페달에 손이 닿아 있다.,초반 단독·후반 협동 편집,,302.052176,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=302s,2027-01-01,[관찰],report.html#damage
+A0308,A,05:08,1760,복귀,0,26,어두운 도로에서 다시 핸들을 잡는다. 거리 숫자가 커졌다.,초반 단독·후반 협동 편집,실제 수리에 걸린 초로 환산하지 않는다.,308.143984,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=308s,2027-01-01,[관찰],report.html#damage
+A0358,A,05:58,2166,주유소,0,12,주유기 옆에 차가 서 있다. 연료가 부족하지만 지갑은 비었다.,초반 단독·후반 협동 편집,이 장면에선 주유 성공을 확인할 수 없다.,358.909056,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=358s,2027-01-01,[관찰],report.html#cash
+A0395,A,06:35,2174,주행,0,,페달을 누르는 손이 보이고 여전히 잔액이 없다.,초반 단독·후반 협동 편집,,395.967558,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=395s,2027-01-01,[관찰],report.html#controls
+A0405,A,06:45,2199,지폐,0,6,큰 지폐를 쥔 손과 오른쪽 보관 위치가 보인다. 우측 위는 아직 $0이다.,초반 단독·후반 협동 편집,,405.105271,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=405s,2027-01-01,[관찰],report.html#cash
+A0406,A,06:46,2199,지폐,1,6,녹색 +$1과 함께 지갑 잔액도 $1로 바뀌었다.,초반 단독·후반 협동 편집,같은 거리에서 입금 피드백이 나온다.,406.120573,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=406s,2027-01-01,[관찰],report.html#cash
+A0418,A,06:58,2199,수리,1,,붉은 앞바퀴의 남은 횟수가 9로 표시된다.,초반 단독·후반 협동 편집,,418.30419,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=418s,2027-01-01,[관찰],report.html#damage
+A0420,A,07:00,2199,수리,1,,같은 쪽 앞바퀴 표시가 노란색 3으로 바뀌었다.,초반 단독·후반 협동 편집,영상의 2초 간격을 표준 타격 시간으로 환산할 수 없다.,420.842443,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=420s,2027-01-01,[관찰],report.html#damage
+A0425,A,07:05,2199,수리,1,,어두운 차량 바깥 화면에서 손이 보인다.,초반 단독·후반 협동 편집,,425.918951,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=425s,2027-01-01,[관찰],report.html#damage
+A0427,A,07:07,659,동승,1,,편집 후 거리가 작아지고 차 안에 여러 손이 보인다. 노란 손은 까마귀를 잡고 있다.,여러 손·편집 구간,"2,199m 장면과 다른 구간이다. 현금 이월 증거가 아니다.",427.949553,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=427s,2027-01-01,[관찰],report.html#crew
+A0429,A,07:09,671,동승,1,,파란 손이 까마귀를 잡고 다른 색의 손들은 운전석과 창문 쪽에 있다.,여러 손·편집 구간,자발적 역할 분담과 방해를 구분할 수 없다.,429.980156,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=429s,2027-01-01,[관찰],report.html#crew
+A0456,A,07:36,795,동승,1,,"흰 손은 조향 쪽, 파란 손은 페달 쪽, 노란 손은 유리 앞이다. 네 색의 손이 동시에 보인다.",여러 손·편집 구간,,456.885644,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=456s,2027-01-01,[관찰],report.html#crew
+A0461,A,07:41,991,동승,1,,새가 여러 마리 앞을 가리고 노란 손이 새를 붙든다.,여러 손·편집 구간,,461.962151,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=461s,2027-01-01,[관찰],report.html#crew
+A0469,A,07:49,1134,지형,,,사막 진입 문구가 겹친다. 우상단에 제작자가 넣은 듯한 문장이 보인다.,여러 손·편집 구간,편집 자막의 현금 숫자는 HUD 기록에 쓰지 않았다.,469.069261,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=469s,2027-01-01,[관찰],report.html#controls
+A0491,A,08:11,1727,주행,2,65,"협동 주행 중 1,727m가 표시된다.",여러 손·편집 구간,다음 상점까지의 과정은 영상에서 생략된다.,491.405893,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=491s,2027-01-01,[관찰],report.html#controls
+A0496,A,08:16,0,재출발,0,,"출발 전 상점에 티켓 6장, V6와 스파이크 바퀴 각 5장, 니트로와 제설판 잠금이 보인다.",여러 손·편집 구간,이전 주행이 어떻게 종료됐는지는 편집으로 생략됐다.,496.990051,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=496s,2027-01-01,[관찰],report.html#retry
+A0499,A,08:19,0,재출발,0,,"두 번째 상점 페이지에서 네 부품과 구매 생략 버튼, 1/3이 보인다.",여러 손·편집 구간,표시 분모와 실제 합의 규칙은 미확인.,499.020654,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=499s,2027-01-01,[관찰],report.html#retry
+A0502,A,08:22,13,동승,0,,페달 쪽에 여럿의 손이 모인 채 거리 수치가 오르기 시작한다.,여러 손·편집 구간,,502.066558,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=502s,2027-01-01,[관찰],report.html#crew
+A0527,A,08:47,609,동승,1,,야간에 커다랗게 보이는 흰 손이 시야 한가운데로 올라온다.,여러 손·편집 구간,원근과 효과를 구분할 수 없다. 별도 적으로 세지 않는다.,527.449093,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=527s,2027-01-01,[관찰],report.html#crew
+A0586,A,09:46,1654,동승,3,60,네 색의 손이 차 안에 있고 바퀴 경고와 짙은 먼지가 보인다.,여러 손·편집 구간,다음 장면에서 거리 표시가 뒤로 돌아간다.,586.336577,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=586s,2027-01-01,[관찰],report.html#crew
+A0593,A,09:53,1466,편집,2,,직전보다 작은 거리와 잔액이 다시 보인다. 제작자 장 구분상 반복 재생 구간이다.,여러 손·편집 구간,별도 주행이나 보상으로 집계하지 않는다.,593.443687,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=593s,2027-01-01,[관찰],report.html#controls
+A0599,A,09:59,1861,결산,,,"시속 83km로 해치백에 충돌. 내 최고 2,199m, 티켓 +2, 대기 2/4, 부활 45 Robux와 로비 복귀가 함께 보인다.",여러 손·편집 구간,결제창과 지급 후 잔액은 열지 않았다.,599.535496,,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=599s,2027-01-01,[관찰],report.html#retry
+B0003,B,00:03,0,첫 수리,0,100,휜 바퀴 때문에 문을 누르라는 안내와 노란 바퀴 표시가 나타난다.,일자 변속·단독 추정,영상은 이미 차 안에서 시작한다.,3.566098,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=3s,2027-01-01,[관찰],report.html#start
+B0005,B,00:05,0,첫 수리,0,,"차 밖으로 전환된다. 휜 앞바퀴에 4, 문에 탑승 버튼이 보인다.",일자 변속·단독 추정,,5.349148,,images/b0005.jpg,https://www.youtube.com/watch?v=ToEXiYLrpis&t=5s,2027-01-01,[관찰],report.html#start
+B0007,B,00:07,0,첫 수리,0,,손이 바퀴에 닿고 숫자가 3이 됐다.,일자 변속·단독 추정,,7.132197,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=7s,2027-01-01,[관찰],report.html#start
+B0009,B,00:09,0,첫 출발,0,100,시점이 운전석으로 돌아오고 가속 페달을 계속 누르라는 안내가 뜬다.,일자 변속·단독 추정,,9.806772,,images/b0009.jpg,https://www.youtube.com/watch?v=ToEXiYLrpis&t=9s,2027-01-01,[관찰],report.html#start
+B0011,B,00:11,0,첫 출발,0,100,손이 오른쪽 페달을 누른다.,일자 변속·단독 추정,,11.589821,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=11s,2027-01-01,[관찰],report.html#start
+B0013,B,00:13,5,첫 출발,0,100,거리가 5m로 바뀌고 손은 핸들 쪽으로 이동한다.,일자 변속·단독 추정,B0003부터 영상 시각 차이 10초. 접속부터 잰 값은 아니다.,13.372871,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=13s,2027-01-01,[관찰],report.html#start
+B0015,B,00:15,14,운전대,0,100,왼쪽 아래에 손과 회전 표시,일자 변속·단독 추정,안내가 보여도 실제 입력 궤적은 모름,15.15592,BT01,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=15s,2027-01-01,[관찰],report.html#controls
+B0046,B,00:46,272,차내 장애물,0,98,오른쪽에 회전초와 녹색 지폐가 들어와 있고 손은 페달 쪽을 향한다.,일자 변속·단독 추정,,46.359286,BT02,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=46s,2027-01-01,[관찰],report.html#controls
+B0071,B,01:11,503,지형,0,,농지 진입 문구와 오른쪽 주유소 간판이 보인다.,일자 변속·단독 추정,,71.321978,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=71s,2027-01-01,[관찰],report.html#controls
+B0076,B,01:16,552,주유소,0,95,주유기와 건물 사이로 진입한다.,일자 변속·단독 추정,,76.671127,BT03,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=76s,2027-01-01,[관찰],report.html#cash
+B0080,B,01:20,566,주유소,0,95,차가 서 있고 조수석 아래에 지폐가 남아 있다.,일자 변속·단독 추정,,80.237226,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=80s,2027-01-01,[관찰],report.html#cash
+B0101,B,01:41,566,주유소,0,,펌프는 한 장을 요구한다. 현금이 없으면 차로 날아든 지폐를 잡으라는 안내가 뜬다.,일자 변속·단독 추정,,101.633819,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=101s,2027-01-01,[관찰],report.html#cash
+B0105,B,01:45,566,주유,0,,현금 없이 노즐 쪽으로 손을 뻗으면 먼저 지불하라는 안내가 뜬다.,일자 변속·단독 추정,,105.199918,BT04,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=105s,2027-01-01,[관찰],report.html#cash
+B0114,B,01:54,566,지폐,0,93,시선과 손을 오른쪽 발밑의 지폐 쪽으로 내린다.,일자 변속·단독 추정,,114.115166,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=114s,2027-01-01,[관찰],report.html#cash
+B0115,B,01:55,566,지폐,0,93,오른쪽 바닥의 지폐를 들어 올린다.,일자 변속·단독 추정,,115.898215,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=115s,2027-01-01,[관찰],report.html#cash
+B0116,B,01:56,566,지폐,0,93,지폐를 쥐고 보관 위치로 옮긴다. 손에 돈이 있지만 오른쪽 위 잔액은 여전히 0이다.,일자 변속·단독 추정,,116.78974,,images/b0116.jpg,https://www.youtube.com/watch?v=ToEXiYLrpis&t=116s,2027-01-01,[관찰],report.html#cash
+B0117,B,01:57,566,지폐,1,93,상단 잔액이 1로 변한다.,일자 변속·단독 추정,,117.681265,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=117s,2027-01-01,[관찰],report.html#cash
+B0118,B,01:58,566,지폐,1,93,오른쪽에 더해진 금액과 $1이 보인다. 손은 다시 운전대로 향한다.,일자 변속·단독 추정,,118.572789,,images/b0118.jpg,https://www.youtube.com/watch?v=ToEXiYLrpis&t=118s,2027-01-01,[관찰],report.html#cash
+B0123,B,02:03,566,첫 주유소,1,93,손이 중앙 주차 브레이크에 위치. 두 문에 EXIT 표시,일자 변속·단독 추정,,123.921938,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=123s,2027-01-01,[관찰],report.html#cash
+B0127,B,02:07,566,후진,1,93,우측 하단에 후진 R이 표시된다.,일자 변속·단독 추정,같은 거리에서도 차가 움직일 수 있다.,127.488037,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=127s,2027-01-01,[관찰],report.html#controls
+B0132,B,02:12,566,전진,1,93,우측 하단 표시가 전진 D로 바뀌고 주유기와 거리가 생겼다.,일자 변속·단독 추정,,132.837185,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=132s,2027-01-01,[관찰],report.html#controls
+B0135,B,02:15,566,전진,1,93,거리 표시는 그대로지만 속도계는 7이다.,일자 변속·단독 추정,,135.511759,BT05,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=135s,2027-01-01,[관찰],report.html#controls
+B0139,B,02:19,566,주유,1,,주유기 슬롯에 지폐를 넣으라는 안내. 손 쪽 잔액과 상단 숫자가 갱신되는 시점이 다르다.,일자 변속·단독 추정,일관되게 상단 지갑을 기록했다.,139.077858,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=139s,2027-01-01,[관찰],report.html#cash
+B0140,B,02:20,566,주유,0,,결제 완료 뒤 노즐을 잡으라는 안내와 펌프 100% 표시가 떴다.,일자 변속·단독 추정,펌프에 보이는 숫자는 차량 연료 게이지가 아니다.,140.860908,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=140s,2027-01-01,[관찰],report.html#cash
+B0142,B,02:22,566,주유,0,93,노즐을 가져왔지만 연료가 튀고 차량 게이지는 아직 93%다.,일자 변속·단독 추정,,142.643957,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=142s,2027-01-01,[관찰],report.html#cash
+B0143,B,02:23,566,주유,0,95,톱니 모양 구멍 안으로 줄기가 향한다. 상단 충전 안내와 계기판의 표시가 잠시 다르다.,일자 변속·단독 추정,수치는 차의 계기판을 따른다.,143.535482,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=143s,2027-01-01,[관찰],report.html#cash
+B0144,B,02:24,566,주유,0,100,가득 찼다는 안내와 계기판 100%가 함께 보인다.,일자 변속·단독 추정,93에서 7%p 증가. 상한에 닿았다.,144.427007,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=144s,2027-01-01,[관찰],report.html#cash
+B0149,B,02:29,566,복귀,0,100,손은 오른쪽 페달에 닿고 속도 표시가 6으로 오른다.,일자 변속·단독 추정,,149.776155,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=149s,2027-01-01,[관찰],report.html#cash
+B0150,B,02:30,566,복귀,0,100,다시 정면을 본다. 손은 운전대에 있고 속도계에는 12가 나타난다.,일자 변속·단독 추정,,150.66768,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=150s,2027-01-01,[관찰],report.html#cash
+B0165,B,02:45,572,기타,0,99,유리 하단에 손과 앞유리를 닦으라는 안내,일자 변속·단독 추정,눈으로 분류하지 않음. 속도 숫자는 가려짐,165.8236,BT06,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=165s,2027-01-01,[관찰],report.html#controls
+B0169,B,02:49,572,정비소,0,99,주유소 건물 안쪽으로 진입한다.,일자 변속·단독 추정,,169.389699,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=169s,2027-01-01,[관찰],report.html#parts
+B0175,B,02:55,572,정비소,0,99,"첫 표본 정차 · 속도 0, 연료 99%, 주차 브레이크 표시.",일자 변속·단독 추정,첫 정비소 위치가 모든 판에서 같다는 근거는 없다.,175.630373,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=175s,2027-01-01,[관찰],report.html#parts
+B0176,B,02:56,572,정비소,0,,조명 미리보기와 $5 구매 버튼이 보인다.,일자 변속·단독 추정,잔액 $0. 미리보기만 확인.,176.521897,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=176s,2027-01-01,[관찰],report.html#parts
+B0178,B,02:58,572,정비소,0,,오프로드 바퀴의 가격은 $4다.,일자 변속·단독 추정,,178.304947,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=178s,2027-01-01,[관찰],report.html#parts
+B0179,B,02:59,572,정비소,0,,레이싱 슬릭의 가격은 $6이다.,일자 변속·단독 추정,,179.196472,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=179s,2027-01-01,[관찰],report.html#parts
+B0181,B,03:01,572,정비소,0,,차 뒤에 니트로가 보이지만 잠금과 로비에서 해금하라는 안내가 함께 뜬다.,일자 변속·단독 추정,외형이 바뀐 것만으로 장착됐다고 볼 수 없다.,181.871046,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=181s,2027-01-01,[관찰],report.html#parts
+B0184,B,03:04,572,복귀,0,,문과 페달이 보이는 실내 시점으로 복귀한다.,일자 변속·단독 추정,,184.54562,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=184s,2027-01-01,[관찰],report.html#parts
+B0196,B,03:16,572,페달,0,98,오른쪽 가속 페달 위 손과 아래 화살표,일자 변속·단독 추정,앞 표본과 거리가 같아도 속도계는 16,196.135442,BT07,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=196s,2027-01-01,[관찰],report.html#controls
+B0199,B,03:19,587,복귀,0,,도로에 복귀해 운전대를 잡는다.,일자 변속·단독 추정,,199.70154,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=199s,2027-01-01,[관찰],report.html#parts
+B0225,B,03:45,880,페달,0,94,오른쪽 가속 페달 위 손과 아래 화살표,일자 변속·단독 추정,,225.555758,BT08,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=225s,2027-01-01,[관찰],report.html#controls
+B0255,B,04:15,1241,운전대,0,89,아래에 손과 회전 표시,일자 변속·단독 추정,지폐가 보여도 잔액은 0,255.867599,BT09,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=255s,2027-01-01,[관찰],report.html#controls
+B0285,B,04:45,1712,수리,0,86,바퀴 경고 두 개와 양쪽 하차 문구가 뜬다. 조수석에는 여러 장이 쌓여 있다.,일자 변속·단독 추정,주행한 거리와 지갑 잔액은 일치하지 않는다.,285.287915,BT10,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=285s,2027-01-01,[관찰],report.html#damage
+B0315,B,05:15,1852,기타,0,84,펼친 손이 운전대 뒤에 겹치고 커서는 그 위에 위치,일자 변속·단독 추정,회전 표시가 없어 운전대 접촉은 불명확,315.599756,BT11,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=315s,2027-01-01,[관찰],report.html#controls
+B0345,B,05:45,2221,페달,0,82,오른쪽 가속 페달 위 손과 아래 화살표,일자 변속·단독 추정,,345.911597,BT12,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=345s,2027-01-01,[관찰],report.html#controls
+B0375,B,06:15,2667,차내 장애물,0,76,전방에 새 떼가 보이고 손은 핸들 위에 있다.,일자 변속·단독 추정,,375.331914,BT13,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=375s,2027-01-01,[관찰],report.html#controls
+B0405,B,06:45,3010,지형,0,70,터널을 지나며 눈이 있는 구간이 보인다.,일자 변속·단독 추정,,405.643755,BT14,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=405s,2027-01-01,[관찰],report.html#controls
+B0435,B,07:15,3307,눈길,0,61,유리에 일부만 길게 닦인 틈이 있고 손은 페달 쪽이다.,일자 변속·단독 추정,,435.955596,BT15,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=435s,2027-01-01,[관찰],report.html#controls
+B0465,B,07:45,3730,운전대,0,57,오른쪽 아래에 손과 회전 표시,일자 변속·단독 추정,,465.375912,BT16,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=465s,2027-01-01,[관찰],report.html#controls
+B0495,B,08:15,3825,눈길,0,56,손이 유리의 빈틈에 닿아 있다. 좌측은 바퀴 경고로 붉다.,일자 변속·단독 추정,,495.687753,BT17,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=495s,2027-01-01,[관찰],report.html#controls
+B0525,B,08:45,3844,운전대,0,54,위쪽에 손과 회전 표시,일자 변속·단독 추정,,525.999594,BT18,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=525s,2027-01-01,[관찰],report.html#controls
+B0555,B,09:15,4039,미확인,0,,어두운 차 밖 시점에 손이 보이지 않음,일자 변속·단독 추정,수리 중인지 불명확. 연료와 속도계가 보이지 않음,555.41991,BT19,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=555s,2027-01-01,[관찰],report.html#controls
+B0585,B,09:45,4175,주유소,0,52,눈이 가장자리에 남은 유리 너머로 두 번째 주유소와 표지판이 보인다.,일자 변속·단독 추정,,585.731751,BT20,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=585s,2027-01-01,[관찰],report.html#cash
+B0605,B,10:05,4326,주유소,0,,현금 없이 펌프에 다시 닿아 지폐를 잡으라는 안내가 나온다.,일자 변속·단독 추정,,605.345296,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=605s,2027-01-01,[관찰],report.html#cash
+B0608,B,10:08,4326,지폐,0,51,바닥에서 집은 지폐 한 장을 오른쪽 보관 위치로 이동한다.,일자 변속·단독 추정,,608.911394,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=608s,2027-01-01,[관찰],report.html#cash
+B0609,B,10:09,4326,지폐,1,51,첫 지폐를 넣은 직후 손에 다른 지폐가 들려 있다.,일자 변속·단독 추정,,609.802919,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=609s,2027-01-01,[관찰],report.html#cash
+B0610,B,10:10,4326,지폐,2,51,상단과 우측 지갑에 $2가 보인다. 바닥이 비었다.,일자 변속·단독 추정,,610.694444,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=610s,2027-01-01,[관찰],report.html#cash
+B0615,B,10:15,4326,지폐,2,51,"연료 51%와 현금 $2, 속도계 0이 보인다.",일자 변속·단독 추정,결제 직전에 다시 측정한다.,615.152068,BT21,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=615s,2027-01-01,[관찰],report.html#cash
+B0633,B,10:33,4326,주유,2,49,"다시 펌프를 바라본다. 게이지 49%, 지갑에 지폐 두 장이 있다.",일자 변속·단독 추정,,633.874087,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=633s,2027-01-01,[관찰],report.html#cash
+B0637,B,10:37,4326,주유,2,,펌프 슬롯 안내가 유지되며 우상단 잔액이 2다.,일자 변속·단독 추정,,637.440186,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=637s,2027-01-01,[관찰],report.html#cash
+B0638,B,10:38,4326,주유,1,,지폐 한 장을 넣고 결제 안내가 노즐 안내로 전환된다.,일자 변속·단독 추정,,638.331711,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=638s,2027-01-01,[관찰],report.html#cash
+B0639,B,10:39,4326,주유,1,49,결제했지만 노즐이 주입구에 닿기 전이라 49%다.,일자 변속·단독 추정,,639.223236,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=639s,2027-01-01,[관찰],report.html#cash
+B0641,B,10:41,4326,주유,1,59,노즐에서 주입구로 액체가 보이고 계기판이 오른다.,일자 변속·단독 추정,동일한 정수초에 여러 프레임이 잡혀 마지막 화면을 택했다.,641.006285,,images/b0641.jpg,https://www.youtube.com/watch?v=ToEXiYLrpis&t=641s,2027-01-01,[관찰],report.html#cash
+B0642,B,10:42,4326,주유,1,72,지폐를 더 넣으라는 문구와 차량 연료 72%가 보인다.,일자 변속·단독 추정,계기는 다음 화면까지 움직인다.,642.789334,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=642s,2027-01-01,[관찰],report.html#cash
+B0643,B,10:43,4326,주유,1,73,지불한 만큼 다 썼다는 문구가 보이고 게이지가 73%로 바뀐다.,일자 변속·단독 추정,,643.680859,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=643s,2027-01-01,[관찰],report.html#cash
+B0644,B,10:44,4326,두 번째 결제 전,1,,다시 펌프와 지폐 한 장이 보임,일자 변속·단독 추정,,644.572384,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=644s,2027-01-01,[관찰],report.html#cash
+B0645,B,10:45,4326,주유,1,,$1이 남았고 주유기에서 지폐를 다시 받는다.,일자 변속·단독 추정,,645.463909,BT22,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=645s,2027-01-01,[관찰],report.html#cash
+B0646,B,10:46,4326,주유,0,,두 번째 지폐 투입 뒤 상단 잔액이 0으로 바뀐다.,일자 변속·단독 추정,,646.355433,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=646s,2027-01-01,[관찰],report.html#cash
+B0647,B,10:47,4326,주유,0,,노즐을 집을 때 펌프에 100%라고 적힌 통이 다시 나온다.,일자 변속·단독 추정,,647.246958,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=647s,2027-01-01,[관찰],report.html#cash
+B0649,B,10:49,4326,주유,0,81,"배너에 84%, 차량 계기에 81%가 함께 보인다.",일자 변속·단독 추정,탱크 수치는 차량 계기로 읽는다.,649.030008,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=649s,2027-01-01,[관찰],report.html#cash
+B0650,B,10:50,4326,주유,0,96,추가 투입 안내가 보이고 차량 계기는 96%다.,일자 변속·단독 추정,,650.813057,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=650s,2027-01-01,[관찰],report.html#cash
+B0651,B,10:51,4326,주유,0,97,차량은 97%이고 현금이 없다는 안내가 뜬다.,일자 변속·단독 추정,49%에서 시작해 두 번 합해 48%p 상승했다.,651.704582,,images/b0651.jpg,https://www.youtube.com/watch?v=ToEXiYLrpis&t=651s,2027-01-01,[관찰],report.html#cash
+B0653,B,10:53,4326,차내 복귀,0,97,"오른쪽 가속 페달 위에 손, 계기판 97%",일자 변속·단독 추정,,653.487631,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=653s,2027-01-01,[관찰],report.html#cash
+B0655,B,10:55,4328,복귀,0,97,도로에 합류하며 손은 가속 페달에 있다.,일자 변속·단독 추정,,655.270681,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=655s,2027-01-01,[관찰],report.html#cash
+B0675,B,11:15,4623,지폐,1,93,주행 중 잔액이 다시 $1이다.,일자 변속·단독 추정,이 표본만으로 입금 경로는 판단하지 않는다.,675.77575,BT23,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=675s,2027-01-01,[관찰],report.html#cash
+B0705,B,11:45,4924,운전대,1,84,아래쪽에 손과 회전 표시,일자 변속·단독 추정,터널 그림자로 계기판 판독 신뢰도가 낮음,705.196066,BT24,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=705s,2027-01-01,[관찰],report.html#controls
+B0735,B,12:15,5217,운전대,2,77,오른쪽 아래에 손과 회전 표시,일자 변속·단독 추정,잔액이 늘어난 순간은 보이지 않음,735.507907,BT25,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=735s,2027-01-01,[관찰],report.html#controls
+B0765,B,12:45,5641,페달,2,75,오른쪽 가속 페달 위 손과 아래 화살표,일자 변속·단독 추정,,765.819748,BT26,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=765s,2027-01-01,[관찰],report.html#controls
+B0795,B,13:15,6118,운전대,2,71,오른쪽 아래에 손과 회전 표시,일자 변속·단독 추정,,795.240064,BT27,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=795s,2027-01-01,[관찰],report.html#controls
+B0825,B,13:45,6484,눈길,4,70,"눈에 가린 유리, 붉은 경고와 잔액 $4가 동시에 보인다.",일자 변속·단독 추정,,825.551905,BT28,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=825s,2027-01-01,[관찰],report.html#controls
+B0855,B,14:15,6618,운전대,4,68,오른쪽에 손과 회전 표시,일자 변속·단독 추정,,855.863746,BT29,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=855s,2027-01-01,[관찰],report.html#controls
+B0864,B,14:24,6729,주유소,4,67,세 번째 주유소로 접근하며 손을 제동 방향으로 옮긴다.,일자 변속·단독 추정,,864.778994,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=864s,2027-01-01,[관찰],report.html#cash
+B0868,B,14:28,6735,주유,4,,"주유기 $1, 잔액 $4다.",일자 변속·단독 추정,,868.345093,,images/b0868.jpg,https://www.youtube.com/watch?v=ToEXiYLrpis&t=868s,2027-01-01,[관찰],report.html#cash
+B0871,B,14:31,6735,주유,3,,노즐을 잡으라는 표시로 바뀌고 잔액은 $3이다.,일자 변속·단독 추정,,871.019667,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=871s,2027-01-01,[관찰],report.html#cash
+B0872,B,14:32,6735,주유,3,70,주변이 밝아지고 주유 안내 72%와 계기 70%가 보인다.,일자 변속·단독 추정,밝기 변화가 편집인지 환경 변화인지 미확인.,872.802716,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=872s,2027-01-01,[관찰],report.html#cash
+B0874,B,14:34,6735,주유,3,87,빨간 노즐로 주입하는 동안 왼쪽 아래에 벌이 나타난다.,일자 변속·단독 추정,,874.585766,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=874s,2027-01-01,[관찰],report.html#cash
+B0877,B,14:37,6735,차내 장애물,3,90,펌프 옆에서 벌집을 쥐고 오른쪽으로 옮긴다.,일자 변속·단독 추정,,877.26034,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=877s,2027-01-01,[관찰],report.html#controls
+B0879,B,14:39,6735,차내 장애물,3,90,운전대와 계기판 부근에 벌이 남아 있다.,일자 변속·단독 추정,,879.04339,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=879s,2027-01-01,[관찰],report.html#controls
+B0885,B,14:45,6735,기타,3,90,유리 하단에 손과 네 방향 커서·손 근처에 큰 벌,일자 변속·단독 추정,벌을 치우는지 유리를 닦는지 불명확,885.284063,BT30,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=885s,2027-01-01,[관찰],report.html#controls
+B0912,B,15:12,6747,정비소,3,,주유소 옆 건물 안으로 차가 들어간다.,일자 변속·단독 추정,,912.029805,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=912s,2027-01-01,[관찰],report.html#parts
+B0915,B,15:15,6747,정비소,3,88,"속도계 0, 양문 하차와 주차 브레이크 표시가 뜬다. 문을 눌러 부품을 보라는 안내를 읽을 수 있다.",일자 변속·단독 추정,,915.595904,BT31,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=915s,2027-01-01,[관찰],report.html#parts
+B0917,B,15:17,6747,차고 하차,3,,차 밖 시점에 문이 열려 보임,일자 변속·단독 추정,,917.378953,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=917s,2027-01-01,[관찰],report.html#parts
+B0918,B,15:18,6747,정비소,3,,"레이싱 슬릭 미리보기는 $6, 잔액은 $3이다.",일자 변속·단독 추정,,918.270478,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=918s,2027-01-01,[관찰],report.html#parts
+B0921,B,15:21,6747,정비소,3,,Spotlights · 램프로 선택을 바꾸면 금색 휠이 사라지고 기본 휠이 다시 보인다.,일자 변속·단독 추정,제품을 둘러보는 동안 잔액은 3달러다.,921.836577,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=921s,2027-01-01,[관찰],report.html#parts
+B0922,B,15:22,6747,정비소,3,,오프로드 바퀴 가격은 $4다. 젖은 길에서 접지력이 오르고 최고 속도와 연비는 떨어진다.,일자 변속·단독 추정,,922.728102,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=922s,2027-01-01,[관찰],report.html#parts
+B0923,B,15:23,6747,정비소,3,,"오프로드 바퀴에 잔액 부족 안내가 뜬다. 손 옆 버튼은 $4, 오른쪽은 $3이다.",일자 변속·단독 추정,"주유를 후회했는지, 원래 살 생각이었는지는 모른다.",923.619626,,images/b0923.jpg,https://www.youtube.com/watch?v=ToEXiYLrpis&t=923s,2027-01-01,[관찰],report.html#parts
+B0925,B,15:25,6747,정비소,3,,부품을 바꿔 니트로를 볼 때 직전의 부족 표시가 겹친다.,일자 변속·단독 추정,남은 알림을 니트로의 가격 오류로 세지 않는다.,925.402676,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=925s,2027-01-01,[관찰],report.html#parts
+B0926,B,15:26,6747,정비소,3,,니트로에는 로비에서 해금하라는 잠금 문구가 보인다.,일자 변속·단독 추정,잔액 부족과 다른 조건이다.,926.294201,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=926s,2027-01-01,[관찰],report.html#parts
+B0928,B,15:28,6747,차고 목록,3,,V6 가격 $4와 보유 $3. 설명상 가속 +20%·최고 속도 +8%·연료 사용량 +10%,일자 변속·단독 추정,,928.968775,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=928s,2027-01-01,[관찰],report.html#parts
+B0929,B,15:29,6747,정비소,3,,Windshield Wipers · 앞유리가 더러워지면 자동으로 닦는다. 최대 10초에 한 번으로 표기하며 맨 위는 직접 닦아야 한다.,일자 변속·단독 추정,미리보기 작동 화면에서 실제 닦는 주기는 측정할 수 없다.,929.8603,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=929s,2027-01-01,[관찰],report.html#parts
+B0930,B,15:30,6747,정비소,3,,앞유리 와이퍼를 미리 본다. 가격은 $4다.,일자 변속·단독 추정,구매 성공이 아니다.,930.751824,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=930s,2027-01-01,[관찰],report.html#parts
+B0931,B,15:31,6747,정비소,3,,와이퍼 자동 청소는 10초에 최대 한 번이며 위쪽을 직접 닦으라는 문구가 나온다.,일자 변속·단독 추정,고정 작동 주기 미확인.,931.643349,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=931s,2027-01-01,[관찰],report.html#parts
+B0934,B,15:34,6747,정비소,3,,"V8 · 가속 +45%, 최고 속도 +16%, 연료 사용량 +25%.",일자 변속·단독 추정,다음 칸의 잠긴 주황색 엔진과 구분한다. 로비의 Blown V8 수치는 적용하지 않았다.,934.317923,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=934s,2027-01-01,[관찰],report.html#parts
+B0936,B,15:36,6747,복귀,3,87,실내로 돌아왔다. 주행 거리는 그대로이며 잔액 변동이 없다.,일자 변속·단독 추정,,936.992497,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=936s,2027-01-01,[관찰],report.html#parts
+B0940,B,15:40,6747,차내 복귀,3,87,오른쪽 페달과 아래 화살표. 거리 6747m가 유지된 채 속도계 숫자는 13,일자 변속·단독 추정,,940.558596,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=940s,2027-01-01,[관찰],report.html#cash
+B0945,B,15:45,6747,복귀,3,86,같은 잔액으로 차가 주유소를 빠져나간다.,일자 변속·단독 추정,,945.907745,BT32,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=945s,2027-01-01,[관찰],report.html#parts
+B0975,B,16:15,6916,주행,4,83,거리가 더 늘어난 뒤 잔액이 $4가 된다.,일자 변속·단독 추정,이 영상에서는 정비소 안을 벗어난 뒤다.,975.328061,BT33,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=975s,2027-01-01,[관찰],report.html#controls
+B1005,B,16:45,7167,페달,5,73,오른쪽 가속 페달 위 손과 아래 화살표,일자 변속·단독 추정,터널 그림자로 계기판 판독 신뢰도가 낮음,1005.639902,BT34,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=1005s,2027-01-01,[관찰],report.html#controls
+B1035,B,17:15,7298,눈길,5,68,앞유리 대부분이 가려지고 화면 아래에 흰 손이 보인다.,일자 변속·단독 추정,,1035.951743,BT35,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=1035s,2027-01-01,[관찰],report.html#controls
+B1043,B,17:23,7314,눈길,5,,손으로 유리를 문지른 자리에 도로가 드러난다.,일자 변속·단독 추정,,1043.083941,,images/b1043.jpg,https://www.youtube.com/watch?v=ToEXiYLrpis&t=1043s,2027-01-01,[관찰],report.html#controls
+B1045,B,17:25,7343,눈길,5,65,손이 페달 쪽으로 내려온다. 일부 시야가 다시 제한된다.,일자 변속·단독 추정,,1045.758515,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=1045s,2027-01-01,[관찰],report.html#controls
+B1051,B,17:31,7415,눈길,5,64,터널에서 손을 운전대로 옮긴 상태다.,일자 변속·단독 추정,,1051.107664,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=1051s,2027-01-01,[관찰],report.html#controls
+B1065,B,17:45,7625,눈,6,63,유리 왼쪽 위 손과 네 방향 커서·중앙 시야 열림,일자 변속·단독 추정,닦는 횟수와 누른 시간은 알 수 없음,1065.372059,BT36,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=1065s,2027-01-01,[관찰],report.html#controls
+B1085,B,18:05,8023,눈길,6,,유리에 난 좁은 틈 뒤로 도로가 보인다.,일자 변속·단독 추정,,1085.877128,,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=1085s,2027-01-01,[관찰],report.html#controls
+B1095,B,18:15,8258,영상 끝,,61,협곡 진입 문구가 보이는 주행 위에 다른 영상 추천 카드가 겹친다.,일자 변속·단독 추정,게임의 결산이나 엔딩 장면으로 보지 않는다.,1095.683901,BT37,,https://www.youtube.com/watch?v=ToEXiYLrpis&t=1095s,2027-01-01,[관찰],report.html#controls
+C0006,C,00:06,,로비,,,"아바타 옆에 티켓 0장과 연료통·수리 망치 간판, 아래쪽에 플레이 버튼이 있다.",1인 수동 설정,,6.308056,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=6s,2027-01-01,[관찰],report.html#start
+C0012,C,00:12,,방 생성,,,자동 변속 추천과 인원 4가 보인다. 클러치를 포함한 수동은 두 명 이상이라는 설명이 붙어 있다.,1인 수동 설정,,12.616112,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=12s,2027-01-01,[관찰],report.html#start
+C0022,C,00:22,,방 생성,,,여러 아바타가 같은 방에 모이고 출발 전 카운트와 나가기 버튼이 보인다.,1인 수동 설정,이 인원이 뒤의 주행에 같이 탔다고 보지 않는다.,22.709002,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=22s,2027-01-01,[관찰],report.html#start
+C0026,C,00:26,,방 생성,,,"방 설정이 다시 열린다. 변속 방식 3종, 인원 4, 누가 들어올 수 있는지 선택하는 항목이 보인다.",1인 수동 설정,,26.493836,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=26s,2027-01-01,[관찰],report.html#start
+C0029,C,00:29,,방 생성,,,수동 변속과 1인을 선택한 화면이다. 페달 보조는 꺼져 있으며 키보드와 순위 제외 설명이 붙어 있다.,1인 수동 설정,,29.017058,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=29s,2027-01-01,[관찰],report.html#start
+C0032,C,00:32,,방 생성,,,수동 1인 설정에서 Foot Pedals가 켜져 있다. W 가속·S 제동과 순위표 제외 문구가 보인다.,1인 수동 설정,주행 중 실제 키 입력이나 서버의 순위 반영 결과까지 추적하지 못했다.,32.801892,,images/c0032.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=32s,2027-01-01,[관찰],report.html#start
+C0034,C,00:34,,방 생성,,,선택 뒤 1/1 표시가 보인다.,1인 수동 설정,이전 4/4 방과 구분한다.,34.063503,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=34s,2027-01-01,[관찰],report.html#start
+C0037,C,00:37,,로딩,,,포르투갈어 로딩 문구에 베타라는 표현이 보인다.,1인 수동 설정,공식 게임명은 ALPHA다. 버전 번호와 촬영일은 알 수 없다.,37.848337,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=37s,2027-01-01,[관찰],report.html#start
+C0044,C,00:44,0,첫 수리,0,100,기어가 H 모양인 차량에 바퀴가 휘었다며 문을 누르라는 설명이 나온다.,1인 수동 설정,,44.156393,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=44s,2027-01-01,[관찰],report.html#start
+C0055,C,00:55,0,첫 수리,0,,차 밖에서 손이 앞바퀴에 닿고 남은 횟수 3이 표시된다.,1인 수동 설정,,55.510894,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=55s,2027-01-01,[관찰],report.html#start
+C0060,C,01:00,0,첫 출발,0,100,다시 차 안에서 왼쪽 위로 1단을 넣으라는 지시가 뜬다.,1인 수동 설정,B의 가속 안내와 대조한다.,60.557339,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=60s,2027-01-01,[관찰],report.html#start
+C0065,C,01:05,0,변속,0,,손이 H자 기어에 닿고 우하단에 3단 표시가 보인다.,1인 수동 설정,,65.603784,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=65s,2027-01-01,[관찰],report.html#start
+C0070,C,01:10,3,첫 출발,0,,거리 3m에서 손이 핸들 쪽으로 돌아간다.,1인 수동 설정,,70.650229,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=70s,2027-01-01,[관찰],report.html#start
+C0103,C,01:43,241,지폐,0,,지폐가 앞유리를 지나간다. 상단 잔액은 여전히 0이다.,1인 수동 설정,,103.452122,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=103s,2027-01-01,[관찰],report.html#cash
+C0124,C,02:04,439,변속,0,,손은 변속 레버 위에 있다. 녹색 지폐가 차 안에 보인다.,1인 수동 설정,,124.899513,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=124s,2027-01-01,[관찰],report.html#controls
+C0147,C,02:27,612,도로 기계,0,,오른쪽 갓길 기계 앞에 파란색 점선 구역이 있다.,1인 수동 설정,,147.608515,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=147s,2027-01-01,[관찰],report.html#cash
+C0151,C,02:31,618,도로 기계,0,,버튼을 누르라는 안내와 돈·연료통 그림이 보인다.,1인 수동 설정,,151.393349,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=151s,2027-01-01,[관찰],report.html#cash
+C0153,C,02:33,618,도로 기계,0,,버튼 쪽에 손이 있고 그림이 바뀐다. 추첨 중이라는 문구가 보인다.,1인 수동 설정,,153.916572,,images/c0153.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=153s,2027-01-01,[관찰],report.html#cash
+C0156,C,02:36,618,도로 기계,0,,연료통 그림이 가운데에 오고 손잡이를 당겨 열라는 안내가 뜬다.,1인 수동 설정,,156.439794,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=156s,2027-01-01,[관찰],report.html#cash
+C0158,C,02:38,618,도로 기계,0,,덮개가 열리고 기계가 사용 불가 상태로 바뀐다.,1인 수동 설정,같은 기계의 재사용 시각은 확인하지 못했다.,158.963017,,images/c0158.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=158s,2027-01-01,[관찰],report.html#cash
+C0161,C,02:41,618,복귀,0,,손이 핸들에 돌아오고 조수석 쪽에 빨간 통이 보인다. 지갑은 그대로 0이다.,1인 수동 설정,지급 확률과 연료통의 용량은 미확인.,161.486239,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=161s,2027-01-01,[관찰],report.html#cash
+C0165,C,02:45,635,도로 기계,0,88,조수석 바닥에 지폐와 빨간 통이 있고 연료는 88%다.,1인 수동 설정,기계 그림만으로 즉시 탱크가 채워지는지 판단하지 않는다.,165.271073,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=165s,2027-01-01,[관찰],report.html#cash
+C0211,C,03:31,1142,차내 장애물,0,,야간에 까마귀가 조수석과 유리 근처까지 들어온다.,1인 수동 설정,,211.950689,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=211s,2027-01-01,[관찰],report.html#controls
+C0216,C,03:36,1218,차내 장애물,0,,까마귀가 운전대 앞을 차지하고 흰 손은 아래로 내려가 있다.,1인 수동 설정,,216.997134,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=216s,2027-01-01,[관찰],report.html#controls
+C0220,C,03:40,1289,사고,0,,핸들을 잡고 있고 우측에 가드레일이 보인다.,1인 수동 설정,시청자가 03:41을 웃음의 계기로 지목했다. 발화 내용은 댓글의 요약으로만 취급한다.,220.781968,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=220s,2027-01-01,[관찰],report.html#damage
+C0222,C,03:42,1313,사고,0,,가드레일이 정면을 가로지르고 손은 왼쪽 페달 쪽에 있다.,1인 수동 설정,,222.043579,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=222s,2027-01-01,[관찰],report.html#damage
+C0223,C,03:43,1320,사고,0,,먼지가 피어오르고 좌우에 붉은 바퀴 경고가 생긴다.,1인 수동 설정,즉시 결산하지 않는다.,223.30519,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=223s,2027-01-01,[관찰],report.html#damage
+C0228,C,03:48,,수리,0,80,"속도계 0. 문 양쪽에 하차 표시, 전방 왼쪽에 점선과 길가 경품 기계가 보인다.",1인 수동 설정,,228.351635,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=228s,2027-01-01,[관찰],report.html#damage
+C0235,C,03:55,1329,수리,0,,바깥으로 나와 앞바퀴의 남은 횟수가 2로 줄었다.,1인 수동 설정,,235.921303,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=235s,2027-01-01,[관찰],report.html#damage
+C0246,C,04:06,1329,복귀,0,78,"운전석에서 속도계 8, 손은 주차 브레이크 근처에 있다.",1인 수동 설정,,246.014193,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=246s,2027-01-01,[관찰],report.html#damage
+C0256,C,04:16,1334,복귀,0,78,"운전대를 잡고 거리가 1,334m로 늘었다. 이때 속도계는 0이다.",1인 수동 설정,,256.107082,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=256s,2027-01-01,[관찰],report.html#damage
+C0436,C,07:16,2085,정비소,2,,오프로드 바퀴 $4를 보며 잔액 $2와 부족 안내를 확인한다.,1인 수동 설정,,436.517491,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=436s,2027-01-01,[관찰],report.html#parts
+C0444,C,07:24,2085,지폐,2,56,차 안으로 돌아와 지폐가 놓인 쪽을 본다.,1인 수동 설정,,444.087158,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=444s,2027-01-01,[관찰],report.html#cash
+C0445,C,07:25,2085,지폐,3,56,실내로 돌아와 조수석 돈을 오른쪽으로 옮긴다. HUD는 $3이다.,1인 수동 설정,,445.348769,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=445s,2027-01-01,[관찰],report.html#cash
+C0446,C,07:26,2085,지폐,5,56,상단 현금이 $5가 되고 바닥에 빨간 연료통이 보인다.,1인 수동 설정,,446.610381,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=446s,2027-01-01,[관찰],report.html#cash
+C0447,C,07:27,2085,연료통,5,56,빨간 통을 대시보드 입으로 가져간다. 놓아 먹이라는 안내가 나타난다.,1인 수동 설정,이 통이 618m에서 얻은 바로 그 물건인지는 확인할 수 없다.,447.871992,,images/c0447.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=447s,2027-01-01,[관찰],report.html#cash
+C0448,C,07:28,2085,연료통,5,61,"같은 초 안에 연료통이 작아진다. 차량 계기는 56%, 61%, 73%로 변한다.",1인 수동 설정,중간의 07:28.389 표본값을 기록했다. 실제 연료 사용량은 미확인.,448.388656,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=448s,2027-01-01,[관찰],report.html#cash
+C0449,C,07:29,2085,지폐,5,83,톱니 모양 입 아래 붉은 조각이 남았다. 손 근처에 지폐가 있고 잔액은 $5다.,1인 수동 설정,,449.133603,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=449s,2027-01-01,[관찰],report.html#cash
+C0450,C,07:30,2085,지폐,6,85,붉은 조각이 사라진 뒤 연료계가 85%로 변하고 현금이 $6가 된다.,1인 수동 설정,,450.395214,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=450s,2027-01-01,[관찰],report.html#cash
+C0451,C,07:31,2085,지폐,7,85,입금 피드백과 함께 지갑은 $7로 바뀌었다.,1인 수동 설정,C0436과 같은 거리에서 총 $5 증가했다.,451.656826,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=451s,2027-01-01,[관찰],report.html#cash
+C0454,C,07:34,2085,정비소,7,,같은 오프로드 바퀴가 이번에는 구매 가능 상태다. 아직 장착 표시가 없다.,1인 수동 설정,,454.180048,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=454s,2027-01-01,[관찰],report.html#parts
+C0456,C,07:36,2085,정비소,7,,V6 $4가 선택된 전면을 본다. 가격과 미리보기만 확인된다.,1인 수동 설정,,456.703271,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=456s,2027-01-01,[관찰],report.html#parts
+C0468,C,07:48,2085,정비소,7,,스파이크 바퀴 가격은 $5다. 빙판 미끄럼 감소와 연료 소모 35% 증가가 적혀 있다.,1인 수동 설정,미리 본 부품의 설명이다.,468.057772,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=468s,2027-01-01,[관찰],report.html#parts
+C0470,C,07:50,2085,정비소,7,,레이싱 슬릭 $6가 선택돼 있지만 기본 바퀴에 체크가 남아 있다.,1인 수동 설정,,470.580994,,images/c0470.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=470s,2027-01-01,[관찰],report.html#parts
+C0473,C,07:53,2085,정비소,1,,레이싱 슬릭에 체크가 옮겨지고 현재 차량에 장착됐다는 표시와 $1이 보인다.,1인 수동 설정,$7에서 $1로 줄어 가격과 일치한다.,473.104217,,images/c0473.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=473s,2027-01-01,[관찰],report.html#parts
+C0476,C,07:56,2085,복귀,1,,문이 열려 있고 차에 금색과 붉은색의 바퀴가 달려 있다.,1인 수동 설정,,476.889051,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=476s,2027-01-01,[관찰],report.html#parts
+C0480,C,08:00,2085,복귀,1,84,차 안으로 돌아와 후진 표시가 뜬다.,1인 수동 설정,,480.673884,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=480s,2027-01-01,[관찰],report.html#parts
+C0488,C,08:08,2093,복귀,1,83,"경주용 타이어를 단 뒤 거리가 2,093m가 된다.",1인 수동 설정,,488.243552,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=488s,2027-01-01,[관찰],report.html#parts
+C0618,C,10:18,2821,도로 기계,2,,다른 거리에서 다시 길가 기계의 버튼 쪽으로 손을 뻗는다.,1인 수동 설정,한 구간의 두 표본으로 고정 배치 간격을 정할 수 없다.,618.18951,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=618s,2027-01-01,[관찰],report.html#cash
+C0661,C,11:01,2935,주유,3,87,노즐을 대시보드 주입구에 댄다.,1인 수동 설정,,661.084293,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=661s,2027-01-01,[관찰],report.html#cash
+C0825,C,13:45,4136,눈길,4,68,계기판 위 유리가 눈으로 가려진다.,1인 수동 설정,,825.093755,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=825s,2027-01-01,[관찰],report.html#controls
+C0867,C,14:27,4378,하차 제한,5,65,"앞유리에 눈이 낀 상태다. 속도 0, 양문 하차와 주차 브레이크 표시가 있어도 문이 막혔다는 안내가 보인다.",1인 수동 설정,무엇이 문을 막았는지는 알 수 없다.,867.988537,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=867s,2027-01-01,[관찰],report.html#damage
+C0942,C,15:42,4792,수리,6,,도로 옆에서 금색 테두리의 바퀴를 수리한다.,1인 수동 설정,,942.4236,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=942s,2027-01-01,[관찰],report.html#damage
+C0956,C,15:56,4796,정비소,6,,레이싱 슬릭에 체크가 남아 있고 현금은 $6이다.,1인 수동 설정,같은 영상의 이후 정비소다. 새 판 보존 여부는 다르다.,956.301324,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=956s,2027-01-01,[관찰],report.html#parts
+C0958,C,15:58,4796,정비소,6,,V6를 미리 본다. 잔액은 그대로다.,1인 수동 설정,다음에 산 부품은 와이퍼다.,958.824547,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=958s,2027-01-01,[관찰],report.html#parts
+C0960,C,16:00,4796,정비소,6,,와이퍼가 $4로 표시되고 구매 버튼이 보인다. 상단 유리는 직접 닦는다고 설명한다.,1인 수동 설정,,960.086158,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=960s,2027-01-01,[관찰],report.html#parts
+C0961,C,16:01,4796,정비소,2,,와이퍼 항목이 체크되고 현재 차량에 장착됐다는 문구와 $2가 보인다.,1인 수동 설정,장비 설명에 자동 닦기 간격 제한이 있다.,961.347769,,images/c0961.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=961s,2027-01-01,[관찰],report.html#parts
+C0966,C,16:06,4796,복귀,2,57,재탑승 뒤 유리 하단에 와이퍼가 보인다. 속도계는 0이다.,1인 수동 설정,,966.394214,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=966s,2027-01-01,[관찰],report.html#parts
+C0968,C,16:08,4796,복귀,2,57,차고 안 운전석에서 유리를 가로지르는 와이퍼 날을 볼 수 있다.,1인 수동 설정,,968.917437,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=968s,2027-01-01,[관찰],report.html#parts
+C1430,C,23:50,7800,눈길,4,,앞유리에 눈이 차오른다. 손은 기어 쪽에 있다.,1인 수동 설정,,1430.667153,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1430s,2027-01-01,[관찰],report.html#parts
+C1439,C,23:59,7849,눈길,5,65,유리 윗부분에 손 모양으로 시야가 열린다.,1인 수동 설정,,1439.498432,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1439s,2027-01-01,[관찰],report.html#parts
+C1440,C,24:00,7860,눈길,5,,"속도 31, 손이 유리를 떠나 운전대로 옮겨간다.",1인 수동 설정,,1440.760043,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1440s,2027-01-01,[관찰],report.html#parts
+C1443,C,24:03,7877,눈길,5,64,손이 아래로 내려갔고 시야 대부분이 다시 가려져 있다.,1인 수동 설정,,1443.283265,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1443s,2027-01-01,[관찰],report.html#parts
+C1445,C,24:05,7887,눈길,5,63,검은 와이퍼와 유리 위의 손이 동시에 보인다.,1인 수동 설정,자동 보조가 있어도 직접 닦는 장면이다. 개별 입력의 필요성까지 단정하지 않는다.,1445.806488,,images/c1445.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1445s,2027-01-01,[관찰],report.html#parts
+C1491,C,24:51,8413,눈길,,,상단의 잔설이 여전히 운전자의 시야 일부를 가린다.,1인 수동 설정,,1491.224493,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1491s,2027-01-01,[관찰],report.html#parts
+C1527,C,25:27,9127,사고,6,,빗길 앞에 밝은 차량이 있고 손은 핸들을 잡는다.,1인 수동 설정,,1527.811219,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1527s,2027-01-01,[관찰],report.html#retry
+C1531,C,25:31,9216,사고,6,36,앞차와 가까워졌다. 다른 차량과 우측 난간도 보인다.,1인 수동 설정,,1531.596052,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1531s,2027-01-01,[관찰],report.html#retry
+C1532,C,25:32,,사고,,,유리에 균열이 퍼지고 화면이 어두워진다. 붉은 제목이 나타나기 시작한다.,1인 수동 설정,,1532.857664,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1532s,2027-01-01,[관찰],report.html#retry
+C1534,C,25:34,,결산,,,거리 숫자가 올라가는 도중 부활과 로비 버튼이 구분된다.,1인 수동 설정,변하는 중간 거리와 버튼 가격을 최종값으로 쓰지 않는다.,1534.119275,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1534s,2027-01-01,[관찰],report.html#retry
+C1535,C,25:35,9239,결산,,,"신기록 9,239m 아래 흰색 +9티켓이 보인다.",1인 수동 설정,정산 중간 수치다. C1537에서 금색 +18로 바뀐다.,1535.380886,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1535s,2027-01-01,[관찰],report.html#retry
+C1537,C,25:37,9239,결산,,,"거리와 금색 +18티켓이 표시된다. 부활 24 Robux, 재시도 및 로비로 돌아가기 선택이 있다.",1인 수동 설정,직전 흰색 +9는 정산 중 지나간 값이다.,1537.904109,,images/c1537.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1537s,2027-01-01,[관찰],report.html#retry
+C1540,C,25:40,9239,결산,,,"시속 80km로 로드스터에 충돌. 신기록, +18티켓, 다시 도전, 부활 24 Robux, 로비가 보인다.",1인 수동 설정,API의 45와 달라서 분리해 기록한다. 실제 청구액은 미확인.,1540.427331,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1540s,2027-01-01,[관찰],report.html#retry
+C1550,C,25:50,9239,편집,,,결과 위에 추천 영상 두 개가 겹친다.,1인 수동 설정,게임 내부 보상이나 다음 판 선택 화면에서 제외한다.,1550.520221,,,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1550s,2027-01-01,[관찰],report.html#controls
+D0002,D,00:02,,로비,,,"주유소 건물 앞 로비, 왼쪽 티켓 25장과 상점·차·스킨, 아래 플레이 버튼이 보인다.",친구 전용 2인 수동,티켓의 유입 경로는 모른다.,2.412138,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=2s,2027-01-01,[관찰],report.html#start
+D0006,D,00:06,,로비,,,차량 선택 구역 옆에 연료통과 수리 망치를 각각 79 Robux로 안내하는 보드가 보인다.,친구 전용 2인 수동,간판을 실제 청구액으로 보지 않는다.,6.271559,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=6s,2027-01-01,[관찰],report.html#start
+D0009,D,00:09,,방 생성,,,"여러 차 앞에 0/4, 1/4와 방 정보가 겹쳐 있다.",친구 전용 2인 수동,,9.648553,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=9s,2027-01-01,[관찰],report.html#start
+D0013,D,00:13,,방 생성,,,친구 전용 수동 변속 방이 2/2가 되고 두 아바타가 보인다.,친구 전용 2인 수동,아바타 명칭은 수집하지 않았다.,13.507975,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=13s,2027-01-01,[관찰],report.html#start
+D0017,D,00:17,,로딩,,,"눈길 그림 위에 개인 최고 거리 7,490m를 넘으라는 문구가 보인다.",친구 전용 2인 수동,첫 판 튜토리얼로 분류할 수 없다.,17.367396,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=17s,2027-01-01,[관찰],report.html#start
+D0022,D,00:22,0,동승,0,,"H자 변속기, 흰색과 갈색 두 손이 실내에 함께 보인다.",친구 전용 2인 수동,각 손의 소유자는 특정하지 않는다.,22.674101,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=22s,2027-01-01,[관찰],report.html#crew
+D0046,D,00:46,241,도로 기계,,,"갓길 기계 앞에 두 손이 겹친다. 통과 지폐 그림, 손뼉을 치라는 안내가 보인다.",친구 전용 2인 수동,"손뼉의 성공과 효과, 기계 동시 사용 규칙 미확인.",46.313057,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=46s,2027-01-01,[관찰],report.html#cash
+D0075,D,01:15,1112,동승,,,"갈색 손은 운전대에, 흰 손은 오른쪽 페달에 있다. 조수석에 회전초가 있다. 속도계는 70이다.",친구 전용 2인 수동,,75.741146,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=75s,2027-01-01,[관찰],report.html#crew
+D0105,D,01:45,1167,동승,,,"트럭 옆에서 속도계는 0이다. 흰 손은 왼쪽 페달, 갈색 손은 운전대에 있다.",친구 전용 2인 수동,두 화면 사이 분담이 이어졌는지는 미확인.,105.651662,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=105s,2027-01-01,[관찰],report.html#crew
+D0134,D,02:14,1810,눈길,,,차 밖의 눈 사이로 앞을 보며 손 두 개가 운전대와 페달에 닿는다.,친구 전용 2인 수동,,134.597323,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=134s,2027-01-01,[관찰],report.html#controls
+D0167,D,02:47,2386,동승,,,야간 곡선에서 갈색 손은 조향하고 흰 손은 아래에 머문다.,친구 전용 2인 수동,,167.884833,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=167s,2027-01-01,[관찰],report.html#crew
+D0170,D,02:50,2480,지폐,3,,우측에 +$1이 떴다. 운전대와 페달에 서로 다른 손이 있다.,친구 전용 2인 수동,개인별 지갑 또는 공동 지갑 여부는 알 수 없다.,170.779399,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=170s,2027-01-01,[관찰],report.html#cash
+D0175,D,02:55,2599,변속,3,,운전대에서 떨어진 갈색 손이 변속 레버에 있다. 반대편에 차량이 다가온다.,친구 전용 2인 수동,,175.603676,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=175s,2027-01-01,[관찰],report.html#controls
+D0176,D,02:56,2624,사고,3,78,"노란 차가 정면에 보인다. 갈색 손은 운전대에, 흰 손은 아래에 있다.",친구 전용 2인 수동,,176.568532,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=176s,2027-01-01,[관찰],report.html#retry
+D0177,D,02:57,,사고,,,유리 전면으로 금이 번지고 차 안이 어두워진다.,친구 전용 2인 수동,편집 구간이 있어 반응시간으로 환산하지 않는다.,177.533387,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=177s,2027-01-01,[관찰],report.html#retry
+D0180,D,03:00,2630,결산,,,"스포츠카와 시속 89km로 충돌. 내 최고 7,490m, +2티켓, 재도전 0/2와 부활 45 Robux가 함께 보인다.",친구 전용 2인 수동,,180.910381,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=180s,2027-01-01,[관찰],report.html#retry
+D0181,D,03:01,2630,재도전,,,재도전 버튼의 숫자가 1/2로 바뀐다.,친구 전용 2인 수동,한 사람의 선택만으로 재시작되는지 알 수 없다.,181.875236,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=181s,2027-01-01,[관찰],report.html#retry
+D0185,D,03:05,2630,재시도,,,TRY AGAIN 1/2 위에 커서가 있다. 부활 버튼도 보인다.,친구 전용 2인 수동,2/2가 되는 순간과 재시도 조건 미확인.,185.734658,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=185s,2027-01-01,[관찰],report.html#retry
+D0186,D,03:06,,재도전,,,화면이 어두워지고 다음 장면으로 넘어간다.,친구 전용 2인 수동,,186.699513,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=186s,2027-01-01,[관찰],report.html#retry
+D0187,D,03:07,0,재출발,0,,출발 전 상점 잔액 22티켓. 조명과 와이퍼 등은 각각 5장이다.,친구 전용 2인 수동,로비의 25장에서 변한 원인은 영상이 생략됐다.,187.664368,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=187s,2027-01-01,[관찰],report.html#shop
+D0189,D,03:09,0,재출발,0,,조명에 현재 차량에 장착됐다는 표시가 붙는다. 잔액은 17장이다.,친구 전용 2인 수동,,189.594079,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=189s,2027-01-01,[관찰],report.html#shop
+D0190,D,03:10,0,재출발,0,,V6와 스파이크 바퀴의 가격이 각 5장이다. 니트로와 제설판은 잠겨 있다.,친구 전용 2인 수동,,190.558934,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=190s,2027-01-01,[관찰],report.html#shop
+D0191,D,03:11,0,재출발,0,,17장 남은 상태에서 손 모양 커서가 V6의 5장 버튼에 있다.,친구 전용 2인 수동,,191.52379,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=191s,2027-01-01,[관찰],report.html#shop
+D0192,D,03:12,0,재출발,0,,상점 왼쪽이 V8로 바뀌고 V8과 스파이크 바퀴가 각각 19 Robux로 바뀐다.,친구 전용 2인 수동,표시 중간 잔액 13장은 최종값이 아니다.,192.488645,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=192s,2027-01-01,[관찰],report.html#shop
+D0193,D,03:13,0,재출발,0,,잔액 12장. 다른 사람을 기다리는 1/2 표시와 19 Robux인 두 부품이 보인다.,친구 전용 2인 수동,22−5−5=12. 실제 유료 결제는 확인하지 않았다.,193.935928,,images/d0193.jpg,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=193s,2027-01-01,[관찰],report.html#shop
+D0196,D,03:16,0,복귀,0,100,운전석 시점이 돌아온다. 연료 100%에서 0m다.,친구 전용 2인 수동,,196.830494,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=196s,2027-01-01,[관찰],report.html#retry
+D0198,D,03:18,0,변속,0,,흰 손은 H자 기어를 잡고 갈색 손은 유리 쪽에 있다. 4단이 표시된다.,친구 전용 2인 수동,,198.760205,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=198s,2027-01-01,[관찰],report.html#retry
+D0201,D,03:21,5,복귀,0,,운전대와 페달에 손이 나뉜 상태로 5m가 된다.,친구 전용 2인 수동,사고 화면과 재주행 사이 재생 시각 차이는 서버 대기시간이 아니다.,201.654771,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=201s,2027-01-01,[관찰],report.html#retry
+D0295,D,04:55,1876,수리,,,야간 굽은 도로에서 바퀴 경고가 뜬 채 주행한다.,친구 전용 2인 수동,,295.728169,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=295s,2027-01-01,[관찰],report.html#damage
+D0297,D,04:57,1906,충돌 직전,3,85,"연료 85%, 잔액 3달러. 갈색 손이 핸들을, 이름표가 붙은 흰 손이 오른쪽 페달을 맡는다.",친구 전용 2인 수동,동승자 화면의 달러 잔액은 보이지 않는다.,297.65788,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=297s,2027-01-01,[관찰],report.html#retry
+D0299,D,04:59,,사고,,,앞유리에 균열이 생기고 사망 제목이 뜬다.,친구 전용 2인 수동,,299.105163,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=299s,2027-01-01,[관찰],report.html#retry
+D0301,D,05:01,1919,결산,,,"가드레일과 시속 71km로 충돌. +1티켓, 재도전 0/2, 부활 45 Robux다.",친구 전용 2인 수동,,301.034874,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=301s,2027-01-01,[관찰],report.html#retry
+D0306,D,05:06,,재도전,,,새 길을 만든다는 로딩 안내가 나타난다.,친구 전용 2인 수동,도로 생성 방식과 난수 규칙을 밝히는 근거는 아니다.,306.824006,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=306s,2027-01-01,[관찰],report.html#retry
+D0307,D,05:07,0,다시 출발,0,100,"새 도로를 만드는 문구 뒤 주차장으로 돌아온다. 거리 0m, 속도 0, 연료 100%, 지갑 0달러.",친구 전용 2인 수동,04:57에 3달러가 보였다. 새 판의 티켓 잔액은 상점에서 따로 확인한다.,307.788861,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=307s,2027-01-01,[관찰],report.html#retry
+D0308,D,05:08,0,재출발,0,,사막 표기 아래 잔액은 13장이고 V6 가격이 다시 티켓 5장이다.,친구 전용 2인 수동,직전 재출발 12장에 결과 1장을 더한 값과 일치한다.,308.753717,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=308s,2027-01-01,[관찰],report.html#shop
+D0310,D,05:10,0,재출발,0,,직전 주행의 조명이 다시 5티켓으로 보인다.,친구 전용 2인 수동,,310.683427,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=310s,2027-01-01,[관찰],report.html#shop
+D0311,D,05:11,0,재노출,0,,03:09에 장착된 조명이 5장으로 다시 노출된다. 오프로드 바퀴·경주용 타이어·와이퍼도 각각 5장이다.,친구 전용 2인 수동,커서가 조명에 있어도 잔액이 13장 그대로다. 두 번째 구매로 세지 않는다.,311.648283,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=311s,2027-01-01,[관찰],report.html#shop
+D0313,D,05:13,0,재출발,0,,"이 판의 차량에 V6가 올라갔다는 알림이 있고, 보이는 티켓 잔액은 13장이다.",친구 전용 2인 수동,두 사람 중 누가 얼마를 냈는지는 단정하지 않는다.,313.095566,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=313s,2027-01-01,[관찰],report.html#shop
+D0315,D,05:15,0,재출발,0,,V8 가격 10티켓과 잔액 13장이 보인다.,친구 전용 2인 수동,,315.025277,,images/d0315.jpg,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=315s,2027-01-01,[관찰],report.html#shop
+D0316,D,05:16,0,재출발,0,,"잔액 3장, 다음 엔진은 잠김, 스파이크 바퀴는 19 Robux다.",친구 전용 2인 수동,13−10=3. 개인별·차량별 구매 한도는 별도 검증해야 한다.,316.954987,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=316s,2027-01-01,[관찰],report.html#shop
+D0318,D,05:18,0,재출발,0,,열려 있는 출발 전 상점의 19 Robux 버튼 위에 커서가 보인다.,친구 전용 2인 수동,05:19에는 상점이 닫힌다. 결제 승인·유료 장착은 미확인.,318.884698,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=318s,2027-01-01,[관찰],report.html#shop
+D0345,D,05:45,752,동승,,,흰 손이 까마귀를 잡고 갈색 손은 운전대를 잡는다.,친구 전용 2인 수동,,345.900648,,images/d0345.jpg,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=345s,2027-01-01,[관찰],report.html#crew
+D0406,D,06:46,1898,동승,,,갈색 손이 기어를 잡고 N이 보인다. 흰 손은 오른쪽 페달에 있다.,친구 전용 2인 수동,,406.204109,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=406s,2027-01-01,[관찰],report.html#crew
+D0466,D,07:46,2436,눈길,,,유리 앞에 눈이 쌓이고 운전대와 페달에 두 손이 분리돼 있다.,친구 전용 2인 수동,,466.025141,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=466s,2027-01-01,[관찰],report.html#controls
+D0495,D,08:15,2973,동승,,,속도계 67. 흰 손이 유리의 눈을 닦는 동안 갈색 손은 운전대를 잡고 있다.,친구 전용 2인 수동,음성 합의를 거쳐 나눈 역할인지 알 수 없다.,495.935658,,images/d0495.jpg,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=495s,2027-01-01,[관찰],report.html#crew
+D0526,D,08:46,3226,동승,,,"갈색 손은 운전대, 흰 손은 다시 오른쪽 페달에 있다.",친구 전용 2인 수동,같은 색의 손이 눈을 닦고 가속하는 두 가지 역할을 맡는 표본이다.,526.328602,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=526s,2027-01-01,[관찰],report.html#crew
+D0576,D,09:36,4205,지형,,,밝은 협곡 도로에서 노면 표시가 운전석 앞에 펼쳐진다.,친구 전용 2인 수동,,576.018653,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=576s,2027-01-01,[관찰],report.html#controls
+D0584,D,09:44,4449,사고,,,차량이 기울고 비스듬한 가드레일 너머로 낭떠러지가 보인다.,친구 전용 2인 수동,,584.219924,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=584s,2027-01-01,[관찰],report.html#retry
+D0586,D,09:46,4480,사고,,,전면이 암벽으로 가득 찬다.,친구 전용 2인 수동,,586.149635,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=586s,2027-01-01,[관찰],report.html#retry
+D0590,D,09:50,4482,결산,,,"협곡 추락. 최고 7,490m, +4티켓과 재도전 0/2, 부활 45 Robux가 보인다.",친구 전용 2인 수동,거리 외 변수를 고정한 반복 실험은 아니다.,590.491484,,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=590s,2027-01-01,[관찰],report.html#retry
+E0006,E,00:06,0,첫 수리,0,100,휜 바퀴 때문에 문을 클릭하라는 안내와 노란 경고가 나온다.,일자 변속·단독 추정,,6.419789,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=6s,2027-01-01,[관찰],report.html#start
+E0012,E,00:12,0,첫 수리,0,,운전대에 손이 가고 문을 누르라는 문구가 계속 보인다.,일자 변속·단독 추정,,12.381021,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=12s,2027-01-01,[관찰],report.html#start
+E0024,E,00:24,15,변속,,,일자 변속기와 전진 D 표시가 보인다.,일자 변속·단독 추정,,24.303487,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=24s,2027-01-01,[관찰],report.html#controls
+E0111,E,01:51,1272,지폐,0,,야간에 지폐 한 장이 손과 보관 위치 사이에 보인다. 잔액은 0이다.,일자 변속·단독 추정,,111.429197,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=111s,2027-01-01,[관찰],report.html#cash
+E0192,E,03:12,1766,눈길,2,69,유리 가운데 눈이 닦인 가느다란 틈과 $2가 보인다.,일자 변속·단독 추정,,192.593673,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=192s,2027-01-01,[관찰],report.html#controls
+E0198,E,03:18,,사고,,,유리가 깨지고 사망 문구와 거리 애니메이션이 시작된다.,일자 변속·단독 추정,움직이는 거리 수치로 최종 기록을 판단하지 않는다.,198.554906,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=198s,2027-01-01,[관찰],report.html#damage
+E0199,E,03:19,1904,결산,,,"신기록 1,904m 표시와 흰색 +1티켓을 지나간다.",일자 변속·단독 추정,다음 표본까지 보상이 변한다.,199.472019,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=199s,2027-01-01,[관찰],report.html#retry
+E0200,E,03:20,1904,결산,,,"가드레일과 시속 97km로 충돌, 신기록과 +2티켓. 재도전 버튼에 커서가 있고 부활은 45 Robux다.",일자 변속·단독 추정,,200.389132,,images/e0200.jpg,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=200s,2027-01-01,[관찰],report.html#retry
+E0203,E,03:23,0,재출발,0,,"출발 전 상점. 잔액은 2장, V6와 스파이크 바퀴는 각 5장이고 생략 버튼에 커서가 올라가 있다.",일자 변속·단독 추정,3장이 모자란다. 유료 부활이나 할인 결제는 보이지 않는다.,203.599026,,images/e0203.jpg,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=203s,2027-01-01,[관찰],report.html#retry
+E0209,E,03:29,13,복귀,0,100,"운전대에 손이 있고 거리 13m, 연료 100%가 보인다.",일자 변속·단독 추정,E0200에서의 영상 시각 차이 9초에는 편집이 개입할 수 있다.,209.560259,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=209s,2027-01-01,[관찰],report.html#retry
+E0225,E,03:45,401,지폐,0,,녹색 지폐가 앞유리 근처에 날아든다.,일자 변속·단독 추정,,225.609732,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=225s,2027-01-01,[관찰],report.html#cash
+E0268,E,04:28,1094,날씨,,,비가 유리를 덮으니 손으로 닦으라는 안내가 뜬다.,일자 변속·단독 추정,주행 중 사건의 주기나 공식 공지와의 대응 관계는 모른다.,268.71403,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=268s,2027-01-01,[관찰],report.html#controls
+E0347,E,05:47,2308,지폐,3,74,지폐가 운전대를 가린다. 주차 브레이크 표시가 있지만 속도 5에서 오른쪽 문을 짚자 정차하라는 안내가 뜬다.,일자 변속·단독 추정,,347.585725,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=347s,2027-01-01,[관찰],report.html#cash
+E0363,E,06:03,2379,사고,4,72,노란 자동차가 정면에 있고 두 앞바퀴가 빨갛다. 속도계는 0이다.,일자 변속·단독 추정,,363.635198,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=363s,2027-01-01,[관찰],report.html#damage
+E0370,E,06:10,2379,변속,4,,후진 R로 바뀐다. 왼쪽 빨간 경고가 남아 있다.,일자 변속·단독 추정,이전 화면과의 사이에 오른쪽을 어떻게 처리했는지는 미확인.,370.513544,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=370s,2027-01-01,[관찰],report.html#controls
+E0377,E,06:17,2411,지형,4,,늪지대 진입이 표시될 때 왼쪽 경고가 이미 보인다.,일자 변속·단독 추정,,377.850446,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=377s,2027-01-01,[관찰],report.html#controls
+E0379,E,06:19,2443,수리,4,,도로 오른쪽 울타리 근처에서 기어 쪽에 손이 내려간다.,일자 변속·단독 추정,,379.684671,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=379s,2027-01-01,[관찰],report.html#damage
+E0381,E,06:21,2448,수리,4,,"실외 시점에서 앞바퀴 위 숫자 6, 창문 아래 탑승 버튼과 비 안내가 보인다.",일자 변속·단독 추정,,381.518896,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=381s,2027-01-01,[관찰],report.html#damage
+E0382,E,06:22,2448,수리,4,70,운전석으로 돌아오며 앞바퀴를 고쳤다는 안내가 뜬다.,일자 변속·단독 추정,,382.894566,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=382s,2027-01-01,[관찰],report.html#damage
+E0386,E,06:26,2489,복귀,4,,운전대를 잡고 속도 표시 41로 주행한다.,일자 변속·단독 추정,,386.563017,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=386s,2027-01-01,[관찰],report.html#damage
+E0389,E,06:29,2521,수리,4,,"양쪽에 붉은 앞바퀴 경고, 손은 제동 페달 위다. 속도 표시는 8이다.",일자 변속·단독 추정,,389.772911,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=389s,2027-01-01,[관찰],report.html#damage
+E0391,E,06:31,2521,역주행,4,,비가 오는 도로에서 진행 방향을 되돌리라는 표시가 뜬다.,일자 변속·단독 추정,,391.607137,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=391s,2027-01-01,[관찰],report.html#damage
+E0392,E,06:32,2521,수리,4,,차 왼쪽으로 하차해 앞바퀴를 두드리는 장면에 역주행 경고가 떠 있다.,일자 변속·단독 추정,,392.524249,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=392s,2027-01-01,[관찰],report.html#damage
+E0393,E,06:33,2521,수리,4,,앞바퀴 표시가 노란 3으로 줄어든다.,일자 변속·단독 추정,,393.899918,,images/e0393.jpg,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=393s,2027-01-01,[관찰],report.html#damage
+E0394,E,06:34,2521,수리,4,,바퀴 표시가 사라지고 탑승 쪽으로 손이 향한다.,일자 변속·단독 추정,,394.817031,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=394s,2027-01-01,[관찰],report.html#damage
+E0395,E,06:35,2521,수리,4,69,실내로 돌아오니 오른쪽 빨간 경고만 남았다. 속도계는 0이다.,일자 변속·단독 추정,,395.734144,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=395s,2027-01-01,[관찰],report.html#damage
+E0397,E,06:37,2521,수리,4,,반대편으로 시점이 바뀐다. 다른 앞바퀴 위 남은 수가 4다.,일자 변속·단독 추정,,397.568369,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=397s,2027-01-01,[관찰],report.html#damage
+E0399,E,06:39,2521,수리,4,,앞바퀴를 고쳐 다시 강한 충돌을 견딜 수 있다고 알려 준다.,일자 변속·단독 추정,모든 충돌의 생존 보장은 확인할 수 없다.,399.861151,,images/e0399.jpg,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=399s,2027-01-01,[관찰],report.html#damage
+E0404,E,06:44,2521,복귀,4,68,"실내 복귀, 후진 R이 나타난다. 양쪽 수리 전과 현금이 같다.",일자 변속·단독 추정,,404.905271,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=404s,2027-01-01,[관찰],report.html#damage
+E0510,E,08:30,4208,사고,7,44,속도 0에서 문을 짚으니 주차 브레이크를 당기라고 한다. 다음 큰 충돌은 치명적이니 두 앞바퀴를 고치라는 경고도 뜬다.,일자 변속·단독 추정,,510.831792,,images/e0510.jpg,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=510s,2027-01-01,[관찰],report.html#damage
+E0517,E,08:37,4212,수리,7,,왼쪽 뒷바퀴가 휘어 조향과 속도가 떨어진다는 안내가 뜬다.,일자 변속·단독 추정,앞바퀴 두 개를 고치라는 직전 경고와 별도다.,517.710137,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=517s,2027-01-01,[관찰],report.html#damage
+E0520,E,08:40,4212,수리,7,,차 한쪽에 앞바퀴 6과 뒷바퀴 4가 함께 보인다.,일자 변속·단독 추정,,520.002919,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=520s,2027-01-01,[관찰],report.html#damage
+E0522,E,08:42,4212,수리,7,,실내에 다시 들어왔을 때 우측 앞바퀴 표시가 여전히 빨갛다.,일자 변속·단독 추정,,522.754257,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=522s,2027-01-01,[관찰],report.html#damage
+E0525,E,08:45,4212,수리,7,,반대편으로 넘어가 앞바퀴에 손을 댄다.,일자 변속·단독 추정,,525.047039,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=525s,2027-01-01,[관찰],report.html#damage
+E0528,E,08:48,4213,복귀,7,43,운전석으로 돌아왔다. 다시 큰 충돌을 견딜 수 있다는 앞바퀴 수리 안내가 보인다.,일자 변속·단독 추정,뒤쪽 고장까지 복구됐는지는 이 안내만으로 알 수 없다.,528.71549,,images/e0528.jpg,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=528s,2027-01-01,[관찰],report.html#damage
+E0532,E,08:52,4267,사고,7,42,전조등 앞에 가드레일이 길을 막는다.,일자 변속·단독 추정,,532.842497,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=532s,2027-01-01,[관찰],report.html#damage
+E0534,E,08:54,,사고,,,어두워진 시야와 함께 사망 문구가 뜬다.,일자 변속·단독 추정,편집으로 중간 충돌이 빠졌는지 미확인.,534.676723,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=534s,2027-01-01,[관찰],report.html#damage
+E0540,E,09:00,4287,결산,,,"가드레일에 시속 75km로 충돌. 신기록 4,287m와 +8티켓, 재도전·부활 45 Robux·로비 선택이 보인다.",일자 변속·단독 추정,,540.637956,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=540s,2027-01-01,[관찰],report.html#retry
+E0555,E,09:15,,로비,,,"머리 위 최고 기록 4,287m, 왼쪽 티켓 10장과 오른쪽 보드가 보인다.",일자 변속·단독 추정,앞선 잔액 2+8과 일치한다. 재접속 후 장기 보존이나 순위 등재는 확인하지 않았다.,555.770316,,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=555s,2027-01-01,[관찰],report.html#goals
+F0004,F,00:04,,동승,,,"한 손은 운전대, 다른 손은 오른쪽 페달에 있다.",2인 편집 쇼츠,제작자 자막과 별개로 화면에서 손의 위치만 읽었다.,4.85826,,,https://www.youtube.com/watch?v=4k8OSvATKzs&t=4s,2027-01-01,[관찰],report.html#choice
+F0010,F,00:10,,지폐,,,앞유리 오른쪽에 녹색 지폐가 날아든다.,2인 편집 쇼츠,세로 영상이라 우측 상단 잔액은 잘려 있다.,10.244013,,,https://www.youtube.com/watch?v=4k8OSvATKzs&t=10s,2027-01-01,[관찰],report.html#choice
+F0022,F,00:22,,동승,,,녹색 지폐가 왼쪽에서 나타나고 흰 손은 운전대에 있다. 아래 다른 손이 페달에 보인다.,2인 편집 쇼츠,이전 구간과 이어지는 장면인지 알 수 없다.,22.502151,,,https://www.youtube.com/watch?v=4k8OSvATKzs&t=22s,2027-01-01,[관찰],report.html#choice
+F0023,F,00:23,,지폐,,,위쪽 손이 운전대를 떠나 지폐를 향해 펴진다. 다른 손은 페달에 남아 있다.,2인 편집 쇼츠,,23.405383,,,https://www.youtube.com/watch?v=4k8OSvATKzs&t=23s,2027-01-01,[관찰],report.html#choice
+F0024,F,00:24,,사고,,67,계기에 80과 67%가 보인다. 지폐와 손이 겹치고 빈 운전대 너머 눈이 튄다.,2인 편집 쇼츠,,24.37313,,,https://www.youtube.com/watch?v=4k8OSvATKzs&t=24s,2027-01-01,[관찰],report.html#choice
+F0025,F,00:25,,사고,,67,유리에 금이 가고 사망 표시가 뜬다.,2인 편집 쇼츠,지폐 때문이라는 인과나 실제 지갑 반영은 입증되지 않는다.,25.663461,,,https://www.youtube.com/watch?v=4k8OSvATKzs&t=25s,2027-01-01,[관찰],report.html#choice
+F0029,F,00:29,,편집,,,지폐가 다시 크게 보이고 유리 파편이 겹친다.,2인 편집 쇼츠,편집과 반복을 새 주행으로 합산하지 않는다.,29.211869,,,https://www.youtube.com/watch?v=4k8OSvATKzs&t=29s,2027-01-01,[관찰],report.html#choice
+G0006,G,00:06,,순위,,,"차량 대기열 옆 최고 거리 보드는 자동·수동·수동+클러치로 나뉜다. 앞 두 보드는 네 칸, 마지막은 세 칸으로 보인다.",로비·3인 방 설정,"게시 범위와 갱신 시점, 순위 보상 미확인.",6.267761,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=6s,2027-01-01,[관찰],report.html#goals
+G0008,G,00:08,,순위,,,자동 보드 탭은 SOLO·DUO·TRIO·SQUAD다. 솔로가 선택돼 있다. 아래쪽에 내 기록이 없다는 문구가 보인다.,로비·3인 방 설정,다른 탭의 실제 순위와 기록 증감은 확인하지 않았다.,8.357015,,images/g0008.jpg,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=8s,2027-01-01,[관찰],report.html#goals
+G0012,G,00:12,,방 생성,,,초록 차량 위 설정 중 1/4와 15가 보인다.,로비·3인 방 설정,고정 대기시간으로 쓰지 않는다.,12.535523,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=12s,2027-01-01,[관찰],report.html#start
+G0014,G,00:14,,방 생성,,,방을 설정하면서 1/3으로 바뀌었다.,로비·3인 방 설정,,14.624776,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=14s,2027-01-01,[관찰],report.html#start
+G0016,G,00:16,,방 생성,,,친구 전용 수동+클러치가 3/3이고 시계 옆 2가 보인다.,로비·3인 방 설정,,16.71403,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=16s,2027-01-01,[관찰],report.html#start
+G0020,G,00:20,,로딩,,,"최고 1,029m를 넘으라는 안내가 뜬다.",3인 수동+클러치,,20.892538,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=20s,2027-01-01,[관찰],report.html#goals
+G0033,G,00:33,0,첫 출발,0,100,"클러치를 누르고 1단에 넣으라는 안내가 뜬다. 페달 3개, H자 기어와 세 손이 보인다.",3인 수동+클러치,,33.428061,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=33s,2027-01-01,[관찰],report.html#start
+G0037,G,00:37,0,변속,0,,파란 손이 레버 쪽으로 내려오고 주차 브레이크를 풀라는 설명이 뜬다.,3인 수동+클러치,,37.606569,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=37s,2027-01-01,[관찰],report.html#start
+G0041,G,00:41,0,변속,0,,왼쪽 페달에 손이 있고 파란 손은 변속기에 닿는다. 클러치와 1단 안내가 다시 뜬다.,3인 수동+클러치,,41.785077,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=41s,2027-01-01,[관찰],report.html#start
+G0043,G,00:43,0,첫 출발,0,99,"가속 페달을 누르라는 안내가 나타난다. 1단이 표시되고 운전대, 기어, 왼쪽 클러치에 손이 나뉜다.",3인 수동+클러치,,43.87433,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=43s,2027-01-01,[관찰],report.html#start
+G0045,G,00:45,3,첫 출발,0,98,"H자 변속기와 운전대, 아래의 가속 페달에 세 손이 보이고 3m로 바뀐다.",3인 수동+클러치,,45.963584,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=45s,2027-01-01,[관찰],report.html#start
+G0056,G,00:56,61,동승,,,운전대를 잡은 손과 아래쪽의 두 손이 보인다. 옆에서 트럭이 지난다.,3인 수동+클러치,,56.409854,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=56s,2027-01-01,[관찰],report.html#crew
+G0367,G,06:07,1773,동승,,,"운전대와 기어, 가속 페달을 나눠 잡고 노란 바퀴 표시가 켜져 있다.",여러 판의 협동,,367.708678,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=367s,2027-01-01,[관찰],report.html#crew
+G0710,G,11:50,2182,동승,,,양쪽 문에 하차 표시가 있고 우측으로 일행이 내렸다는 안내가 뜬다.,여러 판의 협동,,710.346309,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=710s,2027-01-01,[관찰],report.html#crew
+G1040,G,17:20,1325,편집,,,H자 기어 아래 페달이 두 개다. 트럭과 지폐가 앞에 있고 왼쪽 앞바퀴 손상 안내가 뜬다.,여러 판의 협동,"2,182m 뒤 거리 감소. 초반 세 페달 주행과 분리한다.",1040.448418,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=1040s,2027-01-01,[관찰],report.html#crew
+G1560,G,26:00,131,동승,,,파란 손이 왼쪽에 있고 나머지 두 손이 기어와 발판에 보인다.,여러 판의 협동,,1560.672627,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=1560s,2027-01-01,[관찰],report.html#crew
+G1884,G,31:24,15,동승,,,운전대를 잡고 있는 손의 색이 바뀌고 거리도 더 짧아졌다.,여러 판의 협동,인원과 모드가 모든 주행에서 같은지는 모른다.,1884.506974,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=1884s,2027-01-01,[관찰],report.html#crew
+G2239,G,37:19,1708,동승,,,"눈이 덮인 길에서 세 손이 운전대, 기어, 아래 페달에 나뉜다.",3인 협동·후반 두 페달,,2239.680129,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2239s,2027-01-01,[관찰],report.html#crew
+G2479,G,41:19,2863,동승,,,비 내리는 밤길에 두 손이 조향과 가속을 맡고 파란 손은 손가락을 편다.,3인 협동·후반 두 페달,유료 제스처 상품 구매 증거로 보지 않는다.,2479.944322,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2479s,2027-01-01,[관찰],report.html#crew
+G2519,G,41:59,3090,연료 고갈,5,17,"속도 71, 우측 유리 위에 녹색 지폐가 떠 있다.",3인 협동·후반 두 페달,,2519.640145,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2519s,2027-01-01,[관찰],report.html#cash
+G2534,G,42:14,3363,연료 고갈,6,11,"눈길에서 속도 51, 잔액은 $6이나 연료계는 11%다.",3인 협동·후반 두 페달,,2534.264922,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2534s,2027-01-01,[관찰],report.html#cash
+G2548,G,42:28,3517,연료 고갈,6,5,"속도계 33. 오른쪽 아래에 QualifiedGames의 3,500 Meters 배지 획득 알림이 보인다.",3인 협동·후반 두 페달,표본 시점의 거리다. 정확한 지급 지연은 측정하지 않았다.,2548.889699,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2548s,2027-01-01,[관찰],report.html#goals
+G2553,G,42:33,3559,연료 고갈,6,3,"속도 16, 맞은편에서 트럭이 온다.",3인 협동·후반 두 페달,,2553.068207,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2553s,2027-01-01,[관찰],report.html#cash
+G2557,G,42:37,3580,연료 고갈,6,1,"속도 19, 손이 변속기와 페달 사이에 있다.",3인 협동·후반 두 페달,,2557.246715,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2557s,2027-01-01,[관찰],report.html#cash
+G2559,G,42:39,3591,연료 고갈,6,0,연료계가 −0%로 보이고 속도는 18이다. 연료가 떨어졌다는 경고가 나온다.,3인 협동·후반 두 페달,−0% 표기를 기록용 0으로 통일했다. 정밀 연료 잔량은 알 수 없다.,2559.335969,,images/g2559.jpg,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2559s,2027-01-01,[관찰],report.html#cash
+G2561,G,42:41,3595,연료 고갈,6,0,"두 페달과 H자 기어가 보인다. 속도 0, 굴러가기를 멈추면 끝난다는 안내와 문 옆 주차 브레이크 안내가 뜬다.",3인 협동·후반 두 페달,숫자는 −0% 표시를 0으로 기록했다.,2561.425223,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2561s,2027-01-01,[관찰],report.html#cash
+G2563,G,42:43,3595,하차,6,,정차한 차량 바깥에서 탑승 표시와 $6가 보인다.,3인 협동·후반 두 페달,,2563.514476,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2563s,2027-01-01,[관찰],report.html#cash
+G2565,G,42:45,,결산,,,연료 소진 제목과 정산 수치가 나타난다. 실외 화면에 탑승 글자도 남아 있다.,3인 협동·후반 두 페달,"집계 중 3,296m가 보인다. 최종 거리는 G2567에서 확인한다.",2565.60373,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2565s,2027-01-01,[관찰],report.html#retry
+G2567,G,42:47,3595,결산,,,"연료 소진으로 종료. 신기록 3,595m·금색 +6티켓·재도전 0/3·부활 45 Robux가 보인다.",3인 협동·후반 두 페달,,2567.692984,,images/g2567.jpg,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2567s,2027-01-01,[관찰],report.html#retry
+G2573,G,42:53,3595,결산,,,같은 결과와 금색 +6티켓이 유지된다.,3인 협동·후반 두 페달,이후 새 판 장면은 없다. 연료 소진 후 현금 이월 여부는 미확인.,2573.960746,,,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2573s,2027-01-01,[관찰],report.html#retry

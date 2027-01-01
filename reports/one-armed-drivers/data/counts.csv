@@ -1,0 +1,8 @@
+﻿ID,분할,첫 화면,끝 화면,합계,운전대,페달,돈,눈,정비,주유,기타,미확인,운전대와 페달 합계,운전대와 페달 비율(%),속도계 0,속도 판독 수,연료 판독 수,현금 판독 수,출처 URL,조사일 UTC,검증 상태,본문
+BC01,전체,00:15,18:15,37,12,13,0,2,1,2,5,2,25,67.6,4,33,34,36,https://www.youtube.com/watch?v=ToEXiYLrpis,2027-01-01,[관찰] 위치별 집계,report.html#controls
+BC02,앞 6분,00:15,05:45,12,4,4,0,0,1,1,2,0,8,66.7,1,10,11,12,https://www.youtube.com/watch?v=ToEXiYLrpis,2027-01-01,[관찰] 위치별 집계,report.html#controls
+BC03,중간 6분,06:15,11:45,12,4,5,0,1,0,1,0,1,9,75.0,1,10,10,12,https://www.youtube.com/watch?v=ToEXiYLrpis,2027-01-01,[관찰] 위치별 집계,report.html#controls
+BC04,끝 6분 19초,12:15,18:15,13,4,4,0,1,0,0,3,1,8,61.5,2,13,13,12,https://www.youtube.com/watch?v=ToEXiYLrpis,2027-01-01,[관찰] 위치별 집계,report.html#controls
+BC05,홀수,00:15,18:15,19,8,5,0,1,0,0,3,2,13,68.4,2,18,18,18,https://www.youtube.com/watch?v=ToEXiYLrpis,2027-01-01,[관찰] 위치별 집계,report.html#controls
+BC06,짝수,00:46,17:45,18,4,8,0,1,1,2,2,0,12,66.7,2,15,16,18,https://www.youtube.com/watch?v=ToEXiYLrpis,2027-01-01,[관찰] 위치별 집계,report.html#controls
+BC07,마지막 추천 카드 제외,00:15,17:45,36,12,13,0,2,1,2,5,1,25,69.4,4,32,33,36,https://www.youtube.com/watch?v=ToEXiYLrpis,2027-01-01,[관찰] 위치별 집계,report.html#controls

@@ -1,0 +1,14 @@
+﻿ID,항목,기록,단위,판독 범위,출처 URL,조회 UTC,검증 상태,본문
+FT01,공식 명칭,One Armed Drivers [ALPHA],표기,장르 Simulation · Vehicle Sim,https://www.roblox.com/games/118491569200856/One-Armed-Drivers,2027-01-01 11:19,[확인] 공식 페이지,report.html#reference
+FT02,개발 그룹,QualifiedGames,이름,"그룹 번호 33879112, 소유자 표시명 QualifiedBeing",https://groups.roblox.com/v1/groups/33879112,2027-01-01 11:20:14,[확인] 공식 API,report.html#reference
+FT03,시작 장소,118491569200856,Place ID,공개 게임 주소에 있는 장소,https://games.roblox.com/v1/games?universeIds=10785898290,2027-01-01 11:19:12,[확인] 공식 API,report.html#reference
+FT04,경험,10785898290,Universe ID,상품·배지·게임 통계를 연결하는 번호,https://apis.roblox.com/universes/v1/places/118491569200856/universe,2027-01-01 11:19,[확인] 공식 API,report.html#reference
+FT05,생성,2026-12-12T16:35:59.997Z,UTC,공개 출시일은 확인되지 않는다.,https://games.roblox.com/v1/games?universeIds=10785898290,2027-01-01 11:19:12,[확인] 공식 API,report.html#reference
+FT06,최근 수정,2026-12-31T19:11:31.053Z,UTC,서버별 실제 적용 시각은 별개다.,https://games.roblox.com/v1/games?universeIds=10785898290,2027-01-01 11:19:12,[확인] 공식 API,report.html#reference
+FT07,최대 인원,25,명/서버,차 한 대의 정원은 별도다.,https://games.roblox.com/v1/games?universeIds=10785898290,2027-01-01 11:19:12,[확인] 공식 API,report.html#reference
+FT08,동시 접속,30093,명,조회 순간의 인원이다.,https://games.roblox.com/v1/games?universeIds=10785898290,2027-01-01 11:19:12,[확인] 공식 API,report.html#market
+FT09,누적 방문,15878357,회,재방문을 포함할 수 있다. 고유 인원은 미확인이다.,https://games.roblox.com/v1/games?universeIds=10785898290,2027-01-01 11:19:12,[확인] 공식 API,report.html#market
+FT10,즐겨찾기,224184,건,복귀율로 해석할 수 없다.,https://games.roblox.com/v1/games?universeIds=10785898290,2027-01-01 11:19:12,[확인] 공식 API,report.html#market
+FT11,찬성,42699,표,평가에 참여한 계정의 표다.,https://games.roblox.com/v1/games/votes?universeIds=10785898290,2027-01-01 11:19,[확인] 공식 API,report.html#market
+FT12,반대,1882,표,평가에 참여한 계정의 표다.,https://games.roblox.com/v1/games/votes?universeIds=10785898290,2027-01-01 11:19,[확인] 공식 API,report.html#market
+FT13,찬성 비율,95.78,%,"42,699 ÷ 44,581 × 100. 전체 유저 만족도는 미확인이다.",https://games.roblox.com/v1/games/votes?universeIds=10785898290,2027-01-01 11:19,[확인] 공식 표 환산,report.html#market

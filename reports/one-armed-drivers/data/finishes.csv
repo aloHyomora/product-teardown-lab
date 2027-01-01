@@ -1,0 +1,9 @@
+﻿ID,영상,시각,거리(m),원인,충돌(km/h),기록,표시 티켓,글자색,완주한 km 수,티켓 ÷ 완주한 km 수,부활 표시(Robux),관찰 조건,대조,타임라인,이미지,출처 URL,조사일 UTC,검증 상태,본문
+FN01,A,09:59,1861,해치백,83,"기존 2,199m",2,금색,1,2,45,편집된 협동·대기 2/4,이전 최고보다 짧다. 신기록일 때만 금색이라는 설명과 맞지 않는다.,A0599,,https://www.youtube.com/watch?v=-zXf09vm5OA&t=599s,2027-01-01,[관찰] 최종 표시와 단순 비율,report.html#retry
+FN02,C,25:37,9239,로드스터,80,신기록,18,금색,9,2,24,1인 수동 설정,C1535에 흰색 +9. C1540에도 금색 +18이다.,C1537,images/c1537.jpg,https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1537s,2027-01-01,[관찰] 최종 표시와 단순 비율,report.html#retry
+FN03,D,03:00,2630,스포츠카,89,"기존 7,490m",2,흰색,2,1,45,2인 수동 방·재도전 0/2,D 03:05까지 +2가 보인다.,D0180,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=180s,2027-01-01,[관찰] 최종 표시와 단순 비율,report.html#retry
+FN04,D,05:01,1919,가드레일,71,"기존 7,490m",1,흰색,1,1,45,2인 협동·재도전 0/2,"D 05:04까지 +1, 다시 열린 상점의 13장이 직전 잔액 12장과 정산 1장의 합이다.",D0301,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=301s,2027-01-01,[관찰] 최종 표시와 단순 비율,report.html#retry
+FN05,D,09:50,4482,협곡 추락,,"기존 7,490m",4,흰색,4,1,45,2인 협동·재도전 0/2,D 09:53까지 +4다.,D0590,,https://www.youtube.com/watch?v=Arzx8kYWrU0&t=590s,2027-01-01,[관찰] 최종 표시와 단순 비율,report.html#retry
+FN06,E,03:20,1904,가드레일,97,신기록,2,금색,1,2,45,단독 추정·자동형,"E0199의 흰색 +1을 거쳐 +2, E0203 상점에 2장.",E0200,images/e0200.jpg,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=200s,2027-01-01,[관찰] 최종 표시와 단순 비율,report.html#retry
+FN07,E,09:00,4287,가드레일,75,신기록,8,금색,4,2,45,단독 추정·자동형,"E0555의 로비에 10장, 최고 기록 4,287m가 보인다.",E0540,,https://www.youtube.com/watch?v=OTQiv8nlXt0&t=540s,2027-01-01,[관찰] 최종 표시와 단순 비율,report.html#retry
+FN08,G,42:47,3595,연료 고갈,,신기록,6,금색,3,2,45,3인 협동·후반 두 페달,G2573까지 +6 유지. 남은 $6와 티켓의 전환 관계는 미확인.,G2567,images/g2567.jpg,https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2567s,2027-01-01,[관찰] 최종 표시와 단순 비율,report.html#retry

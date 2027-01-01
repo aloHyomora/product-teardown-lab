@@ -1,0 +1,8 @@
+﻿ID,영상,채널,관찰 조건,표시 길이,채택 장면 수,선정 이유,발행 UTC,한계,출처 URL,조사일 UTC,검증 상태,본문
+VD01,A,Brendan Plays,첫 도전·협동,10:25,30,"주유 실패, 바퀴 수리, 여러 손, 결산",,구간을 편집해 거리가 역행한다. 영상 페이지 표시일은 2026-12-29이다. 정확한 발행 시각과 UTC 날짜는 미확인이다.,https://www.youtube.com/watch?v=-zXf09vm5OA,2027-01-01,[관찰] 플레이어 장면,report.html#reference
+VD02,B,ItzVexo,단독 추정·일자 변속,18:19,114,"0~8,258m를 추적한 주행. 37개 정시 표본과 기계·정비소 확대 판독",2026-12-30T09:45:47Z,자동형 추정. 종료 정산은 보이지 않는다. 무편집 여부는 확인하지 못했다.,https://www.youtube.com/watch?v=ToEXiYLrpis,2027-01-01,[관찰] 플레이어 장면,report.html#reference
+VD03,C,GodenoTV,1인 수동 설정,25:55,73,"로비와 Foot Pedals, 경품, 연료통, 정비소 두 번과 최종 9,239m",2026-12-31T20:00:06Z,포르투갈어 화면. 영상 공개와 촬영 시점이 다를 수 있다.,https://www.youtube.com/watch?v=HDI4R7vLcLY,2027-01-01,[관찰] 플레이어 장면,report.html#reference
+VD04,D,Lutrius,2인 수동 방,09:54,50,"최고 기록 7,490m 보유, 역할 전환과 정산 세 번",2026-12-28T19:12:42Z,친구 전용 2/2. 편집과 티켓 차감 시차가 있다.,https://www.youtube.com/watch?v=Arzx8kYWrU0,2027-01-01,[관찰] 플레이어 장면,report.html#reference
+VD05,E,Jdrbxgamer,단독 추정·일자 변속,09:25,39,"수리 양측, 1,904m와 4,287m, 상점과 로비 잔액",2027-01-01T01:30:06Z,방 화면 미확인. 자막과 구독 유도 그림은 관찰에서 제외했다.,https://www.youtube.com/watch?v=OTQiv8nlXt0,2027-01-01,[관찰] 플레이어 장면,report.html#reference
+VD06,F,itsprobablyjonny,2인 쇼츠,00:32,7,운전대를 놓고 지폐를 잡는 장면과 시청자 질문,2026-12-31T13:00:12Z,"크게 자른 세로 영상. 자막과 실제 HUD, 반복 장면을 구분했다.",https://www.youtube.com/watch?v=4k8OSvATKzs,2027-01-01,[관찰] 플레이어 장면,report.html#reference
+VD07,G,holygrail,여러 판·3인 협동,42:56,30,"순위와 인원 탭, 클러치 3인 출발, 후반 두 페달 차량의 연료 고갈",2027-01-01T05:46:44Z,여러 주행과 모드가 섞였다. 하나의 42분 주행으로 보지 않았다.,https://www.youtube.com/watch?v=QHQq9xvEQ8Y,2027-01-01,[관찰] 플레이어 장면,report.html#reference

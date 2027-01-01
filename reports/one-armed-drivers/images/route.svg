@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+  <title id="title">언제 차를 세울까</title>
+  <desc id="desc">주행을 이어가거나 주유소와 정비소에 들르거나 도로 옆에 내려 바퀴를 수리한다. 충돌, 추락, 연료 고갈로 주행이 끝나면 기록을 보고 다시 도전한다. 출발 전 상점에서 부품을 고르거나 건너뛰고 재출발할 수 있다. 분기와 화살표는 실제 지도와 별개로 선택을 설명한다.</desc>
+  <style>
+    text{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;font-weight:700;letter-spacing:-.4px;font-size:24px;fill:#102e3c;text-anchor:middle}
+    .title{font-size:32px;font-weight:800;text-anchor:start}
+    .sub{font-size:20px;fill:#40636f;text-anchor:end}
+    .main{fill:#fff;font-size:27px;font-weight:800}
+    .note{fill:#c6e1e0;font-size:21px}
+    .step{font-size:26px;font-weight:800;fill:#006e65}
+    .optional{stroke:#12847b;stroke-width:10;stroke-linejoin:round;stroke-linecap:round;fill:none}
+    .drive{stroke:#102e3c;stroke-width:22;stroke-linecap:round;fill:none}
+    .again{stroke:#b15523;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;fill:none}
+  </style>
+  <rect width="960" height="620" rx="18" fill="#f0f5f4"/>
+  <text class="title" x="32" y="51">언제 차를 세울까</text>
+  <text class="sub" x="924" y="49">선택 동선도  ·  위치와 간격은 예시</text>
+  <path class="optional" d="M358 257V253Q358 227 328 227H276Q250 227 250 201V170Q250 144 278 144H685Q710 144 710 170V201Q710 227 684 227H633Q602 227 602 253V257"/>
+  <path class="optional" d="M358 340V345Q358 371 328 371H276Q250 371 250 397V430Q250 453 278 453H685Q710 453 710 430V397Q710 371 684 371H633Q602 371 602 345V340"/>
+  <path class="drive" d="M181 298H779"/>
+  <path d="M180 298H780" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-dasharray="12 14"/>
+  <g fill="#12847b">
+    <path d="M235 196L250 174L265 196Z"/>
+    <path d="M695 174L710 196L725 174Z"/>
+    <path d="M235 401L250 423L265 401Z"/>
+    <path d="M695 423L710 401L725 423Z"/>
+  </g>
+  <path class="again" d="M842 363V547Q842 571 818 571H142Q118 571 118 547V375"/>
+  <path d="M104 391L118 366L132 391Z" fill="#b15523"/>
+  <rect x="302" y="83" width="356" height="124" rx="17" fill="#d6ebe6" stroke="#a4cfc7" stroke-width="2"/>
+  <text class="step" x="480" y="119">주유소에 진입</text>
+  <text x="480" y="155">주유 $1 · 정비소 부품</text>
+  <text x="480" y="187">지갑에서 선택해 지출</text>
+  <rect x="302" y="392" width="356" height="124" rx="17" fill="#d6ebe6" stroke="#a4cfc7" stroke-width="2"/>
+  <text class="step" x="480" y="429">바퀴 수리</text>
+  <text x="480" y="464">정차 후 주차 브레이크</text>
+  <text x="480" y="496">하차 → 수리 → 다시 탑승</text>
+  <rect x="302" y="247" width="356" height="103" rx="17" fill="#102e3c"/>
+  <text class="main" x="480" y="291">주행</text>
+  <text class="note" x="480" y="325">조향 · 가속 · 장애물 회피</text>
+  <rect x="30" y="230" width="176" height="136" rx="17" fill="#102e3c"/>
+  <text class="main" x="118" y="288">출발</text>
+  <text class="note" x="118" y="323">운전석 진입</text>
+  <rect x="754" y="230" width="176" height="136" rx="17" fill="#102e3c"/>
+  <text class="main" x="842" y="272">주행 종료</text>
+  <text class="note" x="842" y="307">종료 원인과</text>
+  <text class="note" x="842" y="336">거리 확인</text>
+  <g stroke="#102e3c" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M275 278L295 298L275 318"/>
+    <path d="M727 278L747 298L727 318"/>
+  </g>
+  <rect x="188" y="543" width="584" height="55" rx="27" fill="#f7e5d6"/>
+  <text x="480" y="578" style="fill:#964015">다시 도전  ·  출발 전 상점에서 구매하거나 건너뛰기</text>
+</svg>

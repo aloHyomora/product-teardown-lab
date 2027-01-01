@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="622" viewBox="0 0 960 622" role="img" aria-labelledby="title desc">
+  <title id="title">한 손으로 번갈아 쓰는 운전석</title>
+  <desc id="desc">눈길 941미터 정차 장면을 바탕으로 재구성한 조작 위치도. 손으로 앞유리를 닦을 때는 운전대와 페달이 비어 있다. 속도는 0, 연료는 57퍼센트, 현금은 0달러이다.</desc>
+  <style>
+    text{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;font-weight:700;font-size:24px;letter-spacing:-.45px;fill:#fff;text-anchor:middle}
+    .h{font-size:32px;font-weight:800;fill:#102e3c;text-anchor:start}
+    .sub{font-size:20px;fill:#40636f;text-anchor:end}
+    .small{font-size:20px;fill:#bdd4d7}
+    .value{font-size:27px;font-weight:800}
+    .dark{fill:#102e3c}
+    .key{fill:#ffcf65}
+  </style>
+  <defs>
+    <clipPath id="glass">
+      <path d="M53 125H907L803 327H157Z"/>
+    </clipPath>
+  </defs>
+  <rect width="960" height="622" rx="18" fill="#f0f5f4"/>
+  <text class="h" x="32" y="50">한 손으로 번갈아 쓰는 운전석</text>
+  <text class="sub" x="927" y="48">조작 위치도  ·  눈길에 정차한 예</text>
+  <rect x="18" y="73" width="924" height="532" rx="15" fill="#102e3c"/>
+  <text class="value" x="480" y="110">941 m</text>
+  <text class="small" x="391" y="109">거리</text>
+  <text class="small" x="809" y="109">현금</text>
+  <text class="value" x="878" y="111">$0</text>
+  <g clip-path="url(#glass)">
+    <rect x="44" y="125" width="872" height="212" fill="#9abec7"/>
+    <path d="M34 225L188 113L343 221L421 153L486 221L609 160L652 201L802 108L938 229V334H34Z" fill="#698f9e"/>
+    <path d="M48 241L227 195L404 236L491 215L686 227L922 174V338H48Z" fill="#d5e6e9"/>
+    <path d="M447 215H496L826 350H100Z" fill="#4e697a"/>
+    <path d="M470 218L456 332 M474 218L465 332" stroke="#e8f2f1" stroke-width="4"/>
+    <path d="M484 215L672 335M460 215L252 335" stroke="#e8f2f1" stroke-width="4" stroke-dasharray="16 17"/>
+    <path d="M145 262L451 212M496 211L804 260" fill="none" stroke="#7594a6" stroke-width="9"/>
+    <path d="M145 258L451 211M496 211L804 256" fill="none" stroke="#f5f9fa" stroke-width="4"/>
+    <g transform="translate(353 180)">
+      <rect x="1" y="39" width="12" height="23" rx="4" fill="#193a4b"/>
+      <rect x="47" y="39" width="12" height="23" rx="4" fill="#193a4b"/>
+      <rect width="60" height="55" rx="6" fill="#305361"/>
+      <rect x="6" y="6" width="48" height="24" rx="3" fill="#a2c8ce"/>
+      <path d="M5 44H16M43 44H54" stroke="#ffcf65" stroke-width="7"/>
+    </g>
+    <g transform="translate(435 202) rotate(5)">
+      <path d="M32 23H120" stroke="#79533b" stroke-width="15" stroke-linecap="round"/>
+      <path d="M0 19L50 -8L42 4L83 -13L82 2L105 -8L105 42L81 31L86 47L40 29L50 44Z" fill="#276d62"/>
+      <path d="M0 19L50 -8L42 4L83 -13L82 2L105 -8L105 4L74 16L72 2L28 17L34 10Z" fill="#f9ffff"/>
+    </g>
+    <path fill="#eff7f8" d="M30 117H932V342H30ZM175 205Q151 266 259 276Q464 297 699 286Q783 276 783 215Q788 150 719 153L265 152Q202 154 175 205Z" fill-rule="evenodd"/>
+    <path d="M627 236Q691 208 751 220" stroke="#075d58" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 10" fill="none"/>
+    <path d="M734 206L755 220L732 230" stroke="#075d58" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(569 173) rotate(11 40 48)">
+      <path d="M19 88C14 80 -11 56 -4 47Q1 40 18 54L13 16Q13 4 26 8L32 38L30 5Q33 -5 43 2L45 36L49 7Q55 -2 62 7L58 43L68 21Q77 16 81 25L72 63Q70 77 60 89V100H23Z" fill="#ffcf65" stroke="#102e3c" stroke-width="4.5" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text class="dark" x="480" y="318">앞유리 닦기</text>
+  <path d="M156 343H804L866 488H94Z" fill="#1e4050"/>
+  <rect x="39" y="362" width="98" height="60" rx="9" fill="#2c5262"/>
+  <rect x="823" y="362" width="98" height="60" rx="9" fill="#2c5262"/>
+  <text x="88" y="400" style="font-size:21px">왼쪽 문</text>
+  <text x="872" y="400" style="font-size:21px">오른쪽 문</text>
+  <g transform="translate(258 412)" stroke="#b9d4d5" fill="none">
+    <circle r="61" stroke-width="11"/>
+    <path d="M-60 -7H60M0 0V60" stroke-width="11"/>
+    <circle r="18" fill="#163645" stroke-width="6"/>
+  </g>
+  <rect x="211" y="390" width="94" height="43" rx="8" fill="#102e3c"/>
+  <text x="258" y="420">운전대</text>
+  <g>
+    <rect x="367" y="359" width="105" height="89" rx="18" fill="#102e3c"/>
+    <rect x="480" y="359" width="105" height="89" rx="18" fill="#102e3c"/>
+    <text class="small" x="420" y="390">속도</text>
+    <text class="value" x="420" y="428">0</text>
+    <text class="small" x="532" y="390">연료</text>
+    <text class="value" x="532" y="428">57%</text>
+  </g>
+  <path d="M654 401H761" stroke="#6f99a6" stroke-width="4" stroke-linecap="round"/>
+  <rect x="155" y="507" width="95" height="67" rx="8" fill="#326173" stroke="#80b2bd" stroke-width="2"/>
+  <rect x="267" y="507" width="95" height="67" rx="8" fill="#326173" stroke="#80b2bd" stroke-width="2"/>
+  <text x="203" y="549">제동</text>
+  <text x="315" y="549">가속</text>
+  <g fill="none" stroke="#aac8cd" stroke-width="7" stroke-linecap="round">
+    <path d="M475 481V519"/>
+    <path d="M458 550H492V568H458Z"/>
+  </g>
+  <circle cx="475" cy="478" r="16" stroke="#aac8cd" stroke-width="4" fill="#102e3c"/>
+  <text x="545" y="494">기어</text>
+  <text x="622" y="567">주차 브레이크</text>
+  <text class="key" x="806" y="567">작동 중</text>
+</svg>

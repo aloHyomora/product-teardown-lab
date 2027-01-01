@@ -1,0 +1,7 @@
+﻿ID,영상 채널,URL,영상 공개 UTC,원댓글 수,조회 UTC,조건,표집,발췌 건수,검증 상태,본문
+US01,QualifiedBeing,https://www.youtube.com/watch?v=1ZwV5_fLtJQ,2026-12-22T10:51:58Z,16,2027-01-01 11:22:46,"댓글 기본 정렬 첫 응답, 원댓글만. 답글 제외. 영상별 분량이 다르고 전체·무작위 표본이 아님.",기본,5,[관찰] 공개 원댓글,report.html#market
+US02,GodenoTV,https://www.youtube.com/watch?v=HDI4R7vLcLY,2026-12-31T20:00:06Z,20,2027-01-01 11:22:46,"댓글 기본 정렬 첫 응답, 원댓글만. 답글 제외. 영상별 분량이 다르고 전체·무작위 표본이 아님.",기본,4,[관찰] 공개 원댓글,report.html#market
+US03,ItzVexo,https://www.youtube.com/watch?v=ToEXiYLrpis,2026-12-30T09:45:47Z,10,2027-01-01 11:22:47,"댓글 기본 정렬 첫 응답, 원댓글만. 답글 제외. 영상별 분량이 다르고 전체·무작위 표본이 아님.",기본,1,[관찰] 공개 원댓글,report.html#market
+US04,VendoPlus,https://www.youtube.com/watch?v=JNt61XOSq6k,2026-12-27T20:39:16Z,5,2027-01-01 11:23:48,"댓글 기본 정렬 첫 응답, 원댓글만. 답글 제외. 영상별 분량이 다르고 전체·무작위 표본이 아님.",기본,2,[관찰] 공개 원댓글,report.html#market
+US05,RBXSell,https://www.youtube.com/watch?v=oAWhReLuDBs,2026-12-26T11:00:15Z,10,2027-01-01 11:51~11:54,별도 표본이다. 기본 정렬 첫 응답의 원댓글이며 답글은 제외했다.,보충,2,[관찰] 공개 원댓글,report.html#market
+US06,itsprobablyjonny,https://www.youtube.com/watch?v=4k8OSvATKzs,2026-12-31T13:00:12Z,2,2027-01-01 11:51~11:54,별도 표본이다. 기본 정렬 첫 응답의 원댓글이며 답글은 제외했다.,보충,1,[관찰] 공개 원댓글,report.html#market
