@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="356" viewBox="0 0 800 356" role="img" aria-labelledby="t d">
+<title id="t">두 막대의 역할</title><desc id="d">놓으면 왼쪽, 누르면 오른쪽으로 움직인다. 물고기와 흰 막대가 겹치면 아래쪽 진행량이 찬다.</desc>
+<rect width="800" height="356" rx="18" fill="#102d40"/>
+<g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif" font-weight="700" font-size="25" fill="white" text-anchor="middle">
+<text x="146" y="64">← 놓기</text><text x="650" y="64">누르기 →</text><text x="436" y="64" fill="#7ee2fc">물고기</text>
+<rect x="60" y="109" width="680" height="52" rx="8" fill="#071824"/><rect x="280" y="109" width="240" height="52" rx="6" fill="#fff9eb"/><path d="M436 79V175" stroke="#26b6ef" stroke-width="11" stroke-linecap="round"/>
+<text x="400" y="207">흰 막대 안에 물고기를 유지한다</text>
+<rect x="124" y="247" width="552" height="15" rx="7" fill="#061622"/><rect x="124" y="247" width="356" height="15" rx="7" fill="#78e0c0"/>
+<text x="400" y="312" fill="#9ce5d6">아래 막대가 가득 차면 포획</text></g></svg>

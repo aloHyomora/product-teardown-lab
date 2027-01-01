@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="t d">
+<title id="t">소용돌이에서 갈라지는 두 행동</title><desc id="d">수면에서 이소나데를 노린 뒤 몸을 넣어 동굴로 이동한다. 도감과 열쇠를 갖추고 문지기와 대화한다.</desc>
+<defs><linearGradient id="deep" x2="0" y2="1"><stop stop-color="#155362"/><stop offset="1" stop-color="#071c33"/></linearGradient><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="#9ce5d6"/></marker></defs>
+<rect width="800" height="600" fill="url(#deep)" rx="20"/>
+<path d="M0 159Q100 142 200 159T400 159T600 159T800 159V600H0" fill="#07182c" opacity=".44"/>
+<g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif" fill="#f6f9ff" text-anchor="middle" font-weight="700">
+<text x="400" y="56" font-size="31">소용돌이 한 곳, 두 가지 행동</text>
+<g fill="none" stroke="#9ce5d6" stroke-width="4"><ellipse cx="396" cy="152" rx="100" ry="15"/><ellipse cx="396" cy="152" rx="67" ry="8"/><path d="M338 175Q208 177 208 223M460 175Q592 177 592 223" marker-end="url(#tip)"/><path d="M208 321V365H588V321M398 365V407" marker-end="url(#tip)"/></g>
+<path d="M96 129h145l-31 24h-98Z" fill="#ffca78"/><path d="M145 128V89h6v39M152 89l49 31h-49" fill="#fff3dc"/><path d="M208 129l65-50q90 5 118 72" fill="none" stroke="#fff3dc" stroke-width="3"/><circle cx="391" cy="145" r="7" fill="#ff826d"/>
+<text x="604" y="130" font-size="24" fill="#a8eade">Strange Whirlpool</text>
+<g font-size="29" fill="#ffcf81"><text x="208" y="261">찌를 던진다</text><text x="592" y="261">몸을 넣는다</text></g>
+<g font-size="24"><text x="208" y="302">수면에서 Isonade 낚시</text><text x="592" y="302">Vertigo에서 낚시와 통발</text></g>
+<rect x="98" y="418" width="604" height="78" rx="15" fill="#1b5261" stroke="#9ce5d6" stroke-width="2"/>
+<text x="400" y="467" font-size="28">도감 완성 + 열쇠 보유 + 문지기 대화</text>
+<text x="400" y="556" font-size="30" fill="#ffcf81">The Depths 진입</text>
+</g></svg>
