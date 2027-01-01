@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 510" width="860" height="510" role="img">
+<title>첫 바다를 지나는 두 경로</title>
+<rect width="860" height="510" rx="24" fill="#10293c"/>
+<g font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" text-anchor="middle" fill="#fff">
+<text x="430" y="52" font-size="31" font-weight="700">첫 바다를 지나는 두 경로</text><rect x="26" y="91" width="244" height="94" rx="14" fill="#193c52" stroke="#ffda84" stroke-width="2"/>
+<text x="148.0" y="128" fill="#ffda84" font-size="26" font-weight="700">시작 섬</text>
+<text x="148.0" y="164" font-size="23">도적 5명</text><rect x="308" y="91" width="244" height="94" rx="14" fill="#193c52" stroke="#ffda84" stroke-width="2"/>
+<text x="430.0" y="128" fill="#ffda84" font-size="26" font-weight="700">정글</text>
+<text x="430.0" y="164" font-size="23">Lv.10  원숭이</text><rect x="590" y="91" width="244" height="94" rx="14" fill="#193c52" stroke="#ffda84" stroke-width="2"/>
+<text x="712.0" y="128" fill="#ffda84" font-size="26" font-weight="700">해적 마을</text>
+<text x="712.0" y="164" font-size="23">Lv.30  해적</text><path d="M270 138h38m-10 -8 10 8 -10 8 M552 138h38m-10 -8 10 8 -10 8" fill="none" stroke="#b5cddd" stroke-width="3" stroke-linejoin="round"/><rect x="308" y="248" width="244" height="94" rx="14" fill="#193c52" stroke="#80ead8" stroke-width="2"/>
+<text x="430.0" y="285" fill="#80ead8" font-size="26" font-weight="700">집라인 수리</text>
+<text x="430.0" y="321" font-size="23">갈고리 찾기</text><rect x="590" y="248" width="244" height="94" rx="14" fill="#193c52" stroke="#80ead8" stroke-width="2"/>
+<text x="712.0" y="285" fill="#80ead8" font-size="26" font-weight="700">풍차 재가동</text>
+<text x="712.0" y="321" font-size="23">밧줄 5개 자르기</text><path d="M430 185v63m-8 -10 8 10 8 -10 M712 185v63m-8 -10 8 10 8 -10 M430 342v26h282v-26 M571 368v33m-8 -10 8 10 8 -10" fill="none" stroke="#b5cddd" stroke-width="3" stroke-linejoin="round"/><rect x="308" y="401" width="526" height="94" rx="14" fill="#193c52" stroke="#80ead8" stroke-width="2"/>
+<text x="571.0" y="438" fill="#80ead8" font-size="26" font-weight="700">비밀 과제 기록</text>
+<text x="571.0" y="474" font-size="23">완료 1개마다 개인 레벨 상한 +5</text><text x="148" y="286" font-size="25" fill="#80ead8">탐색 경로</text><text x="148" y="324" font-size="22">성장 후 재방문 가능</text></g></svg>
