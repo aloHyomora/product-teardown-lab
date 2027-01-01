@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="551" viewBox="0 0 800 551" role="img" aria-labelledby="tit des"><title id="tit">행사 후 세 번째 주까지 이어진 변화</title><desc id="des">두 행사의 직전 일요일부터 금요일 평균을 각각 100으로 놓고 비교했다.</desc><rect width="800" height="551" fill="#f4f8f7" rx="17"/><g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif">
+<text x="32" y="53" text-anchor="start" font-size="32" fill="#143339" font-weight="740">행사 후 세 번째 주까지 이어진 변화</text>
+<text x="32" y="93" text-anchor="start" font-size="23" fill="#445e64" font-weight="560">Jujutsu Infinite  ·  행사 직전 100  ·  일~금 23개 시점</text>
+<text x="120" y="427" text-anchor="middle" font-size="23" fill="#445e64" font-weight="610">직전</text>
+<path d="M120 153L120 390" stroke="#d7e2e0" stroke-width="1" fill="none"/>
+<text x="303" y="427" text-anchor="middle" font-size="23" fill="#445e64" font-weight="610">1주 뒤</text>
+<path d="M303 153L303 390" stroke="#d7e2e0" stroke-width="1" fill="none"/>
+<text x="486" y="427" text-anchor="middle" font-size="23" fill="#445e64" font-weight="610">2주 뒤</text>
+<path d="M486 153L486 390" stroke="#d7e2e0" stroke-width="1" fill="none"/>
+<text x="669" y="427" text-anchor="middle" font-size="23" fill="#445e64" font-weight="610">3주 뒤</text>
+<path d="M669 153L669 390" stroke="#d7e2e0" stroke-width="1" fill="none"/>
+<path d="M65 303L727 303" stroke="#445e64" stroke-width="1.5" fill="none"/>
+<text x="32" y="143" text-anchor="start" font-size="22" fill="#036c65" font-weight="690">3월 29일  레이드와 상한 확대</text>
+<circle cx="120" cy="303.0" r="7" fill="#036c65"/>
+<text x="120" y="286.0" text-anchor="middle" font-size="25" fill="#036c65" font-weight="740">100.0</text>
+<path d="M120 303.0L303 183.18" stroke="#036c65" stroke-width="4" fill="none"/>
+<circle cx="303" cy="183.18" r="7" fill="#036c65"/>
+<text x="303" y="166.18" text-anchor="middle" font-size="25" fill="#036c65" font-weight="740">219.8</text>
+<path d="M303 183.18L486 230.13" stroke="#036c65" stroke-width="4" fill="none"/>
+<circle cx="486" cy="230.13" r="7" fill="#036c65"/>
+<text x="486" y="213.13" text-anchor="middle" font-size="25" fill="#036c65" font-weight="740">172.9</text>
+<path d="M486 230.13L669 276.13" stroke="#036c65" stroke-width="4" fill="none"/>
+<circle cx="669" cy="276.13" r="7" fill="#036c65"/>
+<text x="669" y="259.13" text-anchor="middle" font-size="25" fill="#036c65" font-weight="740">126.9</text>
+<text x="402" y="143" text-anchor="start" font-size="22" fill="#a14b23" font-weight="690">5월 24일  랭크 초기화와 술식</text>
+<path d="M120 303.0L303 241.93" stroke="#a14b23" stroke-width="4" fill="none"/>
+<circle cx="303" cy="241.93" r="7" fill="#a14b23"/>
+<text x="303" y="278.93" text-anchor="middle" font-size="25" fill="#a14b23" font-weight="740">161.1</text>
+<path d="M303 241.93L486 288.87" stroke="#a14b23" stroke-width="4" fill="none"/>
+<circle cx="486" cy="288.87" r="7" fill="#a14b23"/>
+<text x="486" y="325.87" text-anchor="middle" font-size="25" fill="#a14b23" font-weight="740">114.1</text>
+<path d="M486 288.87L669 303.57" stroke="#a14b23" stroke-width="4" fill="none"/>
+<circle cx="669" cy="303.57" r="7" fill="#a14b23"/>
+<text x="669" y="340.57" text-anchor="middle" font-size="25" fill="#a14b23" font-weight="740">99.4</text>
+<path d="M32 457L768 457" stroke="#d7e2e0" stroke-width="1" fill="none"/>
+<text x="32" y="499" text-anchor="start" font-size="23" fill="#143339" font-weight="560">4월 5일에는 기존 술식에 기술 두 가지도 추가됐다.</text>
+<text x="32" y="531" text-anchor="start" font-size="23" fill="#445e64" font-weight="560">각 행사의 여러 변경이 함께 반영된 동접이다.</text>
+</g></svg>

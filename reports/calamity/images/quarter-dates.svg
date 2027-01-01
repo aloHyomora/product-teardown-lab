@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="485" viewBox="0 0 800 485" role="img" aria-labelledby="tit des"><title id="tit">같은 날짜에 돌아온 네 사람</title><desc id="des">2027년 3월 28일에 접속한 계정은 최초 플레이 날짜에 따라 다르게 분류한다.</desc><rect width="800" height="485" fill="#f4f8f7" rx="17"/><g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif">
+<text x="32" y="53" text-anchor="start" font-size="32" fill="#143339" font-weight="740">같은 날짜에 돌아온 네 사람</text>
+<text x="32" y="96" text-anchor="start" font-size="24" fill="#445e64" font-weight="560">첫 플레이부터 2027년 3월 28일까지  ·  UTC</text>
+<text x="34" y="158" text-anchor="start" font-size="27" fill="#143339" font-weight="680">12.28</text>
+<path d="M159 149L626 149" stroke="#d7e2e0" stroke-width="4" fill="none"/>
+<path d="M159.8 149L626 149" stroke="#036c65" stroke-width="11" fill="none"/>
+<circle cx="159.8" cy="149" r="9" fill="#036c65"/>
+<text x="747" y="158" text-anchor="end" font-size="28" fill="#036c65" font-weight="760">D90</text>
+<text x="34" y="228" text-anchor="start" font-size="27" fill="#143339" font-weight="680">02.26</text>
+<path d="M159 219L626 219" stroke="#d7e2e0" stroke-width="4" fill="none"/>
+<path d="M470.6 219L626 219" stroke="#a14b23" stroke-width="11" fill="none"/>
+<circle cx="470.6" cy="219" r="9" fill="#a14b23"/>
+<text x="747" y="228" text-anchor="end" font-size="28" fill="#a14b23" font-weight="760">D30</text>
+<text x="34" y="298" text-anchor="start" font-size="27" fill="#143339" font-weight="680">03.21</text>
+<path d="M159 289L626 289" stroke="#d7e2e0" stroke-width="4" fill="none"/>
+<path d="M589.74 289L626 289" stroke="#a14b23" stroke-width="11" fill="none"/>
+<circle cx="589.74" cy="289" r="9" fill="#a14b23"/>
+<text x="747" y="298" text-anchor="end" font-size="28" fill="#a14b23" font-weight="760">D7</text>
+<text x="34" y="368" text-anchor="start" font-size="27" fill="#143339" font-weight="680">03.27</text>
+<path d="M159 359L626 359" stroke="#d7e2e0" stroke-width="4" fill="none"/>
+<path d="M620.82 359L626 359" stroke="#a14b23" stroke-width="11" fill="none"/>
+<circle cx="620.82" cy="359" r="9" fill="#a14b23"/>
+<text x="747" y="368" text-anchor="end" font-size="28" fill="#a14b23" font-weight="760">D1</text>
+<path d="M32 402L768 402" stroke="#d7e2e0" stroke-width="1" fill="none"/>
+<text x="32" y="451" text-anchor="start" font-size="24" fill="#143339" font-weight="560">첫날 신규 D90의 분모에는 12월 28일 신규만 들어간다.</text>
+</g></svg>

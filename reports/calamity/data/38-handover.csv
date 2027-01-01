@@ -1,0 +1,22 @@
+ID,시점 또는 조건,상태와 근거,한계,출처,조사일 UTC,본문
+QS01,사전 접속,[확인] 계정에 연결되는 패스,시즌 자산 보존 규정 미기재,https://apis.roblox.com/game-passes/v1/game-passes/2130770337/product-info,2027-01-01,report.html#시즌이-바뀔-때-남는-것
+QS02,무료 개방,[관찰] 진행도 이월과 특성 100회 재추첨 안내,전 계정 수령 미확인,https://robloxcalamity.wiki/release-date/,2027-01-01,report.html#시즌이-바뀔-때-남는-것
+QS03,무료 개방,[관찰] 캐릭터 진행도와 엔 및 개방 슬롯 유지 설명,다음 시즌 보존 범위 미상,https://robloxcalamity.net/changelog,2027-01-01,report.html#시즌이-바뀔-때-남는-것
+QS04,랭크,[관찰] 두 달과 최상위 3명 칭호,시작일과 재배치 규칙 미상,https://bloxherald.com/wiki/calamity/map-guilds-and-ranked,2027-01-01,report.html#시즌이-바뀔-때-남는-것
+QS05,칭호,[관찰] 지난 시즌 상위 3명과 기부 상위 10명은 다른 칭호,시즌 종료 실지급 미확인,https://www.calamity.tools/jobs,2027-01-01,report.html#시즌이-바뀔-때-남는-것
+QS06,배치,[관찰] 평점 950과 배치 5경기,시즌마다 동일한지 미상,https://www.calamity.tools/ranked,2027-01-01,report.html#시즌이-바뀔-때-남는-것
+QS07,Sentra 12월 31일 08:45,[관찰] 60 MAX와 Gold I 1342→1349 · 다음 등급까지 51,결산 한 건 · 기존 08:42와 같은 경기,https://www.youtube.com/watch?v=uh7TWIxr7U8&t=525s,2027-01-01,report.html#시즌이-바뀔-때-남는-것
+QS08,캐릭터,[확인] 최대 4슬롯 · 초기화 뒤 Specials 유지,랭크 갱신과 별도,https://trello.com/c/yvCm9uT5,2027-01-01,report.html#시즌이-바뀔-때-남는-것
+QH01,캐릭터 생성,[확인] 영구 사망과 무한 생명,혼합 매칭 미기재,https://trello.com/c/RrvBBhkc,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH02,같은 서버,[관찰] 모드별 서버 분리 · 거래 10과 경쟁전 13,모드 혼합 예외 미확인,https://bloxwaypoint.com/calamity/,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH03,계정 창고,[확인] 40칸 공유 · 특급 물품 3급과 보스 유물 2급부터 인출,다른 계정과 은행 공유 근거 없음,https://trello.com/c/h3MWiNmm,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH04,4급과 특급,[확인] 체력 100과 240 · 투자 상한 50과 300,피해와 승률 차이 미상,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH05,초보 선택 특성,[확인] 상위 등급 처치 시 EXP 60% 추가,모든 캐릭터에 적용되지 않음,https://trello.com/c/sXzhJ27g,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH06,선배 선택 약점,[확인] 하위 등급 처치 시 EXP 3분의 1,공동 처치 인정 조건 미상,https://trello.com/c/ggepeUkK,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH07,동행,[확인] MY BEST FRIEND 2점 선택 시 파티원 근처에서 양쪽 피해량 8% 증가,중복 적용 미상,https://trello.com/c/8vxVS8l2,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH08,동행,[확인] 원록 완전 소환 시 6초마다 근처 파티 회복,빌드 조건 있음,https://trello.com/c/B6GhpDir,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH09,고죠,[확인] 대화 Curse 50 · 세트 수집 후 3500엔 안내,동행자별 입장과 보상 미확인,https://trello.com/c/2FWzzq3t,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH10,yelixo 12월 27일 01:24,[관찰] 가죽 35/20 · 체액 144/25 · 특급 조각과 매머드 판 각각 1/3,무료 개방 전 편집본 · 실제 소요 시간 미상,https://www.youtube.com/watch?v=ED8D1wH2b3s&t=84s,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH11,yelixo 12월 27일 01:39,[관찰] 저주 강철 0/9 · 도구 파편 7/3 · 그림자 조각 0/3 · 봉인 부적 27/8,앞 장면과 다른 제작식,https://www.youtube.com/watch?v=ED8D1wH2b3s&t=99s,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH12,Sentra 12월 28일 00:43,[관찰] 농구 코트에서 유니폼이 다른 두 명과 공,각자 레벨과 랭크 여부 미확인,https://www.youtube.com/watch?v=9RbSw0AFdLs&t=43s,2027-01-01,report.html#두-달-늦게-합류한-친구
+QH13,마키 경로,[관찰] Curse 40과 선행 조건 · 파티 동행,동행자 동일 지급 미확인,https://www.calamity.tools/quests/the-last-of-it,2027-01-01,report.html#두-달-늦게-합류한-친구
