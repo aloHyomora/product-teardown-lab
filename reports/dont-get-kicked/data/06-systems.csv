@@ -1,0 +1,26 @@
+ID,시스템,선행 조건,결과,검증,시각·기준,근거,출처,본문
+S01,좌석,교사에 가까운 자리,Chaos 보너스,[확인],공식 설명,R,https://www.roblox.com/games/117954458043621/Dont-Get-Kicked,report.html#자리와-시선
+S02,첫 무작위 전화 점수,뒤 ×1,83,[관찰],2026-12-30,C,https://allthings.how/dont-get-kicked-pranks/,report.html#자리와-시선
+S03,첫 무작위 전화 점수,가운데 ×2,165,[관찰],2026-12-30,C,https://allthings.how/dont-get-kicked-pranks/,report.html#자리와-시선
+S04,첫 무작위 전화 점수,앞 ×3,248,[관찰],2026-12-30,C,https://allthings.how/dont-get-kicked-pranks/,report.html#자리와-시선
+S05,감시,응시 11회,노랑 7회 · 0.3~1.2초,[관찰],150초 표본,B,https://allthings.how/how-to-not-get-caught-in-dont-get-kicked/,report.html#언제-멈출까
+S06,동물 소리,닫힌 눈에 시작,2회 적발,[관찰],소리 11회 표본,B,https://allthings.how/how-to-not-get-caught-in-dont-get-kicked/,report.html#언제-멈출까
+S07,지루함,약 1분 이상 무행동,잠듦 · E 연타,[관찰],가이드,B,https://allthings.how/how-to-not-get-caught-in-dont-get-kicked/,report.html#언제-멈출까
+S08,적발,89,$30 및 22점 보존,[관찰],2026-12-31,B,https://allthings.how/how-to-not-get-caught-in-dont-get-kicked/,report.html#퇴장과-정산
+S09,적발,342,$30 및 85점 보존,[관찰],2026-12-31,B,https://allthings.how/how-to-not-get-caught-in-dont-get-kicked/,report.html#퇴장과-정산
+S10,적발,1370,$68 및 342점 보존,[관찰],2026-12-31,B,https://allthings.how/how-to-not-get-caught-in-dont-get-kicked/,report.html#퇴장과-정산
+S11,재참가,두 번째 적발,대기 잔여 26초,[관찰],잔여 3:33,Ikick,https://static.allthings.how/wp-content/uploads/2026/12/dont-get-kicked-second-kick-back-in-26-seconds.webp,report.html#퇴장과-정산
+S12,고정 대기,10초와 30초 기록,같은 버전 재측정 필요,[미확인],공략 상충,G,https://cavecasualties.org/dont-get-kicked/,report.html#퇴장과-정산
+S13,코드,WELCOME 75 · KICKME 125 · CHRISTMAS 300,$500,[관찰],2026-12-30 UTC,E,https://allthings.how/dont-get-kicked-codes/,report.html#출석과-공동-행동
+S14,연속 출석,1일,$100,[관찰],잔여 19시간 54분,Idaily,https://cavecasualties.org/img/dont-get-kicked/shots/daily.jpg,report.html#출석과-공동-행동
+S15,연속 출석,2일,Student Protest,[관찰],잔여 19시간 54분,Idaily,https://cavecasualties.org/img/dont-get-kicked/shots/daily.jpg,report.html#출석과-공동-행동
+S16,연속 출석,3일,$200,[관찰],잔여 19시간 54분,Idaily,https://cavecasualties.org/img/dont-get-kicked/shots/daily.jpg,report.html#출석과-공동-행동
+S17,연속 출석,4일,$300,[관찰],잔여 19시간 54분,Idaily,https://cavecasualties.org/img/dont-get-kicked/shots/daily.jpg,report.html#출석과-공동-행동
+S18,연속 출석,5일,$400,[관찰],잔여 19시간 54분,Idaily,https://cavecasualties.org/img/dont-get-kicked/shots/daily.jpg,report.html#출석과-공동-행동
+S19,연속 출석,6일,$600,[관찰],잔여 19시간 54분,Idaily,https://cavecasualties.org/img/dont-get-kicked/shots/daily.jpg,report.html#출석과-공동-행동
+S20,연속 출석,7일,Lights Out,[관찰],잔여 19시간 54분,Idaily,https://cavecasualties.org/img/dont-get-kicked/shots/daily.jpg,report.html#출석과-공동-행동
+S21,시위,소환 3회 성공,각 975점 · 교사 이탈은 불확실,[관찰],앞자리 6회,C,https://allthings.how/dont-get-kicked-pranks/,report.html#출석과-공동-행동
+S22,완주,전화 1698 + 시위 1023 + 소리 93,2814점 · $281,[관찰],2026-12-31 10분,D,https://allthings.how/how-to-get-money-fast-in-dont-get-kicked/,report.html#출석과-공동-행동
+S23,책상 장식,첫 무료 이후 $1500,21종 · 최상위 0.5%,[관찰],가이드,F,https://allthings.how/dont-get-kicked-mystery-box-odds/,report.html#유료-상품과-후반
+S24,MOST WANTED,순위 경쟁,기간과 지급 미확인,[확인],공식 설명,R,https://www.roblox.com/games/117954458043621/Dont-Get-Kicked,report.html#시장과-경쟁작
+S25,Giant Hall,교사 둘 · 대강당 하나,보상·실제 정원 미확인,[관찰],2027-01-02~04 09시 KST 예정,A,https://allthings.how/dont-get-kicked-beginner-guide/,report.html#시장과-경쟁작
