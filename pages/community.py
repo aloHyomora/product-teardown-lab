@@ -8,6 +8,9 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import study
+
+samples = study.read()
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE/'reactions.csv'
 FIELDS = ['ID','경로','게임','날짜','날짜 기준','자료','근거','주제','반응','관찰','해석','검증 지표','원문']
@@ -54,12 +57,14 @@ def card(row, compare=False):
 
 
 def section(slug, rows):
-    dataset = CUSTOM[slug][1] if slug in CUSTOM else 'community'
+    dataset = CUSTOM[slug][1] if slug in CUSTOM else 'sample'
     return f'''<div class="voices"><h3 id="community">유저 반응과 행동 패턴</h3>
 <p class="voice-note">2027.01.02 기준 · 공개 사례를 요약했다. 관찰일은 자료를 확인한 날이다. 해석과 지표는 검증할 가설이며 전체 유저의 의견 분포는 알 수 없다.</p>
+{study.section(samples[slug])}
+<h4>기존 사례와 검증할 가설</h4>
 {''.join(card(r) for r in rows)}
 <div class="voice-links"><a href="explorer.html#{dataset}">자료 탐색기 →</a>
-<a href="../../community.html?game={slug}">이 게임 사례 모아보기</a>
+<a href="../../community.html?game={slug}&amp;pool=legacy#controls">기존 사례 모아보기</a>
 <a href="../../community.html">다른 게임과 비교 →</a></div></div>'''
 
 
@@ -71,13 +76,17 @@ def insert_once(page, target, replacement):
 
 def add_to_reader(path, slug, rows):
     page = path.read_text(encoding='utf-8')
+    css = '<link rel="stylesheet" href="../../community.css">'
     if slug == 'road-to-area-51':
         # Preserve the paginated 22nd chapter and its original comment analysis.
         slot = '<aside class="shell">'
         page = insert_once(page, slot, slot+'<a href="../../community.html?game=road-to-area-51">유저 반응 비교 ↗</a>')
+        page = insert_once(page,'</head>',css+'</head>')
+        pos = page.index('</h2>',page.index('id="c22"'))+5
+        block = study.section(samples[slug])
+        page = page[:pos]+'<div class="voices road-study">'+block+'</div>'+page[pos:]
     else:
         block = section(slug,rows)
-        css = '<link rel="stylesheet" href="../../community.css">'
         if slug == 'sve-audit':
             page = insert_once(page,'</style>','</style>'+css)
         else:
@@ -109,10 +118,23 @@ def dataset(rows):
 
 
 def publish(out, groups):
+    if groups.keys() != samples.keys():
+        raise ValueError('Community samples and case studies must cover the same games')
+    study.write(out,samples)
     records = []
     for slug, rows in groups.items():
         root = out/'reports'/slug
         add_to_reader(root/'report.html',slug,rows)
+        if slug in CUSTOM:
+            path = root/'explorer.html'
+            page = path.read_text(encoding='utf-8')
+            link = f'<a href="../../community.html?game={slug}#controls">개별 발언 {len(samples[slug])}건 ↗</a>'
+            if slug == 'road-to-area-51':
+                slot = '<div class="sidetail">'
+                page = insert_once(page,slot,slot+link+' ')
+            else:
+                page = insert_once(page,'</h1>','</h1>'+link)
+            path.write_text(page,encoding='utf-8')
         if slug == SNIPE:
             for name in ['integrated','followup','final']:
                 add_to_reader(root/(name+'.html'),slug,rows)
@@ -121,6 +143,7 @@ def publish(out, groups):
         shutil.copyfile(HERE/name, out/name)
     shutil.copyfile(SOURCE, out/'reactions.csv')
     template = (HERE/'community.html').read_text(encoding='utf-8')
-    cards = ''.join(card(r, True) for r in records)
+    cards = ''.join(study.sample_card(r, True) for rows in samples.values() for r in rows)
+    cards += ''.join(card(r, True) for r in records)
     (out/'community.html').write_text(template.replace('<!-- cases -->',cards),encoding='utf-8')
-    print(f'Community: {len(groups)} games, {len(records)} observations')
+    print(f'Community: {len(groups)} games, {len(records)} case notes, {sum(map(len,samples.values()))} utterances')

@@ -61,6 +61,7 @@ def frame(title, content, tools, script=''):
 def explorer(folder, title, tables, note):
     if folder in reactions:
         tables['community'] = community.dataset(reactions[folder])
+        tables['sample'] = community.study.dataset(community.samples[folder])
     data = json.dumps(tables, ensure_ascii=False, separators=(',',':')).replace('<', r'\u003c')
     content = f'''<main class="desk">
 <div class="label">데이터 탐색기</div><h1>{title}</h1><p class="note">{note}</p>
