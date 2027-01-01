@@ -1,0 +1,10 @@
+ID,성장 경로,기술,Curse 레벨,출력,개별 CP,선행 기술,2급 상한 150 부족분,준1급 상한 200 부족분,상태,출처,상한 근거,조사일 UTC,본문
+LATE01,어주자 공격,Dismantle,1,1,1,없음,0,0,[관찰] 공략값 · [추정] 기본 투자 한도 차이,https://allthings.how/calamity-roblox-shrine/,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#레벨과-등급이-엇갈리는-구간
+LATE02,어주자 공격,Web Dismantle,8,30,3,Dismantle,0,0,[관찰] 공략값 · [추정] 기본 투자 한도 차이,https://allthings.how/calamity-roblox-shrine/,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#레벨과-등급이-엇갈리는-구간
+LATE03,어주자 공격,Cleave,12,45,4,Dismantle,0,0,[관찰] 공략값 · [추정] 기본 투자 한도 차이,https://allthings.how/calamity-roblox-shrine/,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#레벨과-등급이-엇갈리는-구간
+LATE04,어주자 공격,Fuga,37,150,10,Web Dismantle 및 Cleave,0,0,[관찰] 공략값 · [추정] 기본 투자 한도 차이,https://allthings.how/calamity-roblox-shrine/,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#레벨과-등급이-엇갈리는-구간
+LATE05,어주자 공격,World-Cutting Slash,56,200,10,Fuga,50,0,[관찰] 공략값 · [추정] 기본 투자 한도 차이,https://allthings.how/calamity-roblox-shrine/,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#레벨과-등급이-엇갈리는-구간
+LATE06,영역 습득,Hollow Wicker Basket,4,10,2,없음,0,0,[관찰] 공략값 · [추정] 기본 투자 한도 차이,https://allthings.how/calamity-roblox-domain-expansion/,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#레벨과-등급이-엇갈리는-구간
+LATE07,영역 습득,Simple Domain,8,20,3,Hollow Wicker Basket,0,0,[관찰] 공략값 · [추정] 기본 투자 한도 차이,https://allthings.how/calamity-roblox-domain-expansion/,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#레벨과-등급이-엇갈리는-구간
+LATE08,영역 습득,Reversed Cursed Technique,18,70,5,없음,0,0,[관찰] 공략값 · [추정] 기본 투자 한도 차이,https://allthings.how/calamity-roblox-domain-expansion/,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#레벨과-등급이-엇갈리는-구간
+LATE09,영역 습득,Malevolent Shrine,45,170,12,Simple Domain 및 Reversed Cursed Technique,20,0,[관찰] 공략값 · [추정] 기본 투자 한도 차이,https://allthings.how/calamity-roblox-shrine/,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#레벨과-등급이-엇갈리는-구간

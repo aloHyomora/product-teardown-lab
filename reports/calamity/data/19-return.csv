@@ -1,0 +1,19 @@
+ID,게임,구분,다시 할 일,보상 또는 조건,보류할 해석,상태,근거,대조 자료,조사일 UTC,본문
+RZ01,CALAMITY,승급 직후,본부와 통화,2급 상한 150과 처형인 선택,반복 임무 완료 미확인,[관찰],https://www.youtube.com/watch?v=WviJPjP-jyw&t=5065s,https://www.youtube.com/watch?v=WviJPjP-jyw&t=5080s,2027-01-01,report.html#승급-직후의-선택
+RZ02,CALAMITY,재도전,특급 조건 달성,단독 3회 또는 목격자와 1회라는 대사,실제 입회 기준 미상,[관찰],https://www.youtube.com/watch?v=wJOcMgU-HjU&t=589s,https://cixgaming.com/articles/roblox-calamity-how-to-grade-up/,2027-01-01,report.html#승급-직후의-선택
+RZ03,CALAMITY,조각 제작,고죠에게 재도전,조각 4·끈 3·코어 2·15000엔으로 근거리 협동 부적,조각 4개만으로 제작 불가,[관찰],https://trello.com/c/2FWzzq3t,https://www.calamity.tools/items/infinity-charm,2027-01-01,report.html#다음-승리의-가치
+RZ04,CALAMITY,불씨 제작,오우기 재도전,불씨 4·끈 3·코어 2·15000엔으로 체력 조건부 부적,같은 특전과 중첩 불가,[관찰],https://trello.com/c/BtDbmOI0,https://www.calamity.tools/items/ember-charm,2027-01-01,report.html#다음-승리의-가치
+RZ05,CALAMITY,제작 선택,Kamutoke 제작,불씨 4·화산심 4·주강 14·특급 코어 2·60000엔,다른 재료와 수수료 필요,[관찰],https://www.calamity.tools/crafting,https://trello.com/c/H2ykOkpB,2027-01-01,report.html#다음-승리의-가치
+RZ06,CALAMITY,누적 해금,어주자 외 술식과 그릇 조합,섭취 4·7·11·15·18개에 기술 추가,기본 어주자 사용자에게 미적용,[관찰],https://cixgaming.com/articles/roblox-calamity-meguna-build/,https://www.youtube.com/watch?v=8lENt4YDzhg&t=445s,2027-01-01,report.html#다음-승리의-가치
+RZ07,CALAMITY,달력 보상,AFK Bath 입욕,15분당 250엔·시간대 보너스 각 하루 1회,퇴장하면 타이머 초기화 · 하루 경계 미확인,[관찰],https://allthings.how/calamity-roblox-afk-bath/,https://bloxodes.com/articles/calamity-rerolls,2027-01-01,report.html#다음-날의-재접속
+RZ08,CALAMITY,보존,배율 아이템 사용 재개,경험치·엔 2배 30분은 오프라인 때 시계 정지,재접속 일자 제한 미확인,[확인],https://trello.com/c/3CzOXmbT,https://trello.com/c/j7AZLsgu,2027-01-01,report.html#다음-날의-재접속
+RZ09,CALAMITY,슬롯,장비 꺼내 다시 육성,공용 은행 40칸 · 특급품 3급·보스 유물 2급부터 인출,아이템별 입금 및 소멸 시 보존 미확인,[확인],https://trello.com/c/h3MWiNmm,https://trello.com/c/yvCm9uT5,2027-01-01,report.html#다음-날의-재접속
+RZ10,CALAMITY,영구 사망,환생 뒤 성장,20레벨 이후 환생 · 이전 레벨당 EXP 1%,누적 방식 미확인,[확인],https://trello.com/c/RrvBBhkc,https://trello.com/c/yvCm9uT5,2027-01-01,report.html#다음-날의-재접속
+RZ11,CALAMITY,재방송,같은 채널 어주자 주제,UTC 12월 28일 종료 후 34시간 00분 51초 뒤 두 번째 송출,동일 슬롯·방송 밖 접속 미확인,[관찰],https://www.youtube.com/watch?v=F0EvgCOO7OU&t=7908s,https://www.youtube.com/watch?v=rUXJPwJTzho&t=375s,2027-01-01,report.html#다음-날의-재접속
+RZ12,Jujutsu Infinite,조각 제작,Finger Bearer 재격파,승리 시 상자 4개·조각 최소 1개 · Rotten Chains 조각 100개,패배 시 지급을 의미하지 않음,[확인],https://trello.com/c/YJGc1NCk,https://trello.com/c/TsDuiga2,2027-01-01,report.html#경쟁작의-복귀-조건
+RZ13,Jujutsu Infinite,달력 보상,로그인 보상 수령,하루 건너도 진도 유지,결석분 자동 지급 미확인,[확인],https://trello.com/c/rq3UwbVQ,https://trello.com/c/FiVO4EAm,2027-01-01,report.html#경쟁작의-복귀-조건
+RZ14,Jujutsu Infinite,달력 보상,일일 NPC와 교류전 과제,NPC 스핀·상자 · 교류전 일간과 주간,각각의 리셋 시각 미상,[확인],https://trello.com/c/FiVO4EAm,https://trello.com/c/DMEbifIx,2027-01-01,report.html#경쟁작의-복귀-조건
+RZ15,Jujutsu Shenanigans,달력 보상,업적 직접 수령,일간 15달러·주간 100달러 각 과제 기준,수량 및 현재 교체 시각 유보,[확인],https://trello.com/c/VVG1zuCY,https://games.gg/roblox/guides/how-to-get-money-in-jujutsu-shenanigans-for-a-free-emote/,2027-01-01,report.html#경쟁작의-복귀-조건
+RZ16,Jujutsu Shenanigans,재도전,각성 중 10킬,각성 중 사망하면 각성 초기화,모든 누적 과제 초기화를 의미하지 않음,[확인],https://trello.com/c/VVG1zuCY,https://trello.com/c/EcBC2mza,2027-01-01,report.html#경쟁작의-복귀-조건
+RZ17,Deepwoken,손실 복구,Power 상승 또는 다음 캐릭터,일반 첫 사망 후 생명 복구·소멸 전 기본 2개 선택 이전,품목 예외와 추가 비용·한도 미확인,[관찰],https://www.destructoid.com/what-happens-when-you-die-in-deepwoken/,https://www.roblox.com/games/4111023553/Deepwoken,2027-01-01,report.html#경쟁작의-복귀-조건
+RZ18,Roblox,신규 D1,첫 플레이 다음 날 같은 경험 재방문,신규 고유 이용자 기준 · 분석 날짜 UTC,직접 플레이·게임 내부 계정 통계 미확인,[확인],https://create.roblox.com/docs/production/analytics/retention,https://create.roblox.com/docs/cloud/guides/analytics/benchmarks,2027-01-01,report.html#복귀를-검증하는-실험

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 568" width="820" height="568" role="img" aria-labelledby="title desc">
+<title id="title">고죠를 두 번 이긴 뒤 다음 승리로 조각 4개를 채울 확률</title>
+<desc id="desc">승리마다 한 개와 독립적으로 35퍼센트 확률로 한 개 더 받는다고 가정한다. 두 번 승리 후 두 개 42.25%, 세 개 45.50%, 네 개 12.25%. 세 개를 가진 경우 다음 승리로 목표를 달성한다.</desc>
+<rect width="820" height="568" rx="14" fill="#f4f7f6"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#163331">
+<g font-weight="700"><text x="34" y="53" font-size="34">두 번 이겼다. 한 번 더 갈까?</text>
+<text x="35" y="94" font-size="22" font-weight="500">고죠 조각 0개로 시작 · 매 승 1개 확정 + 35% 확률로 1개 추가</text></g>
+<clipPath id="stack"><rect x="34" y="125" width="752" height="52" rx="7"/></clipPath>
+<g clip-path="url(#stack)"><rect x="34" y="125" width="317.72" height="52" fill="#355b83"/><rect x="351.72" y="125" width="342.16" height="52" fill="#126557"/><rect x="693.88" y="125" width="92.12" height="52" fill="#96461c"/></g>
+<g font-size="22" font-weight="700" fill="#fff" text-anchor="middle"><text x="193" y="159">42.25%</text><text x="523" y="159">45.50%</text><text x="740" y="159" font-size="19">12.25%</text></g>
+<g font-size="22" fill="#476360"><text x="35" y="225">2승 뒤 수량</text><text x="240" y="225">다음 승리로 4개를 채울 가능성</text></g>
+<rect x="25" y="315" width="770" height="75" rx="8" fill="#dcefe8"/>
+<g font-weight="700" font-size="28">
+<text x="35" y="283" fill="#355b83">2개</text><text x="240" y="283">35%</text><text x="383" y="283" font-size="24" font-weight="500">추가 지급까지 받아야 완성</text>
+<text x="35" y="361" fill="#126557">3개</text><text x="240" y="361" fill="#126557">100%</text><text x="383" y="361" font-size="24">다음 승리로 조각 확보</text>
+<text x="35" y="439" fill="#96461c">4개</text><text x="240" y="439">달성</text><text x="383" y="439" font-size="24" font-weight="500">다른 재료와 제작비 확인</text>
+</g>
+<g fill="#355b83"><circle cx="120" cy="274" r="10"/><circle cx="145" cy="274" r="10"/></g>
+<g fill="#126557"><circle cx="120" cy="352" r="10"/><circle cx="145" cy="352" r="10"/><circle cx="170" cy="352" r="10"/></g>
+<g fill="#96461c"><circle cx="120" cy="430" r="10"/><circle cx="145" cy="430" r="10"/><circle cx="170" cy="430" r="10"/><circle cx="195" cy="430" r="10"/></g>
+<path d="M34 476H786" stroke="#a3b9b2"/>
+<g font-size="21" fill="#385955"><text x="34" y="511">추가 지급은 매번 독립이라고 가정했다. 패배와 거래는 제외했다.</text><text x="34" y="543">위 막대는 보상 규칙으로 계산한 분포다. 실제 이용자와 재접속 비율은 미확인이다.</text></g>
+</g></svg>
