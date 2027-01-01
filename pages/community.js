@@ -54,7 +54,14 @@ form.addEventListener('input',e=>{
   update();
 });
 form.addEventListener('submit',e=>e.preventDefault());
-form.addEventListener('reset',()=>queueMicrotask(()=>{populate(); update();}));
+form.addEventListener('reset',e=>{
+  // Native reset may still be pending when a microtask runs.
+  e.preventDefault();
+  for (const field of form.querySelectorAll('select')) field.selectedIndex = 0;
+  byId('query').value = '';
+  populate();
+  update();
+});
 function restore() {
   const target = byId(location.hash.slice(1));
   const isVoice = target?.classList.contains('voice');
