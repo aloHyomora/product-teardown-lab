@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="555" viewBox="0 0 800 555" role="img" aria-labelledby="tit des"><title id="tit">임무를 30번 하면 얼마나 겹칠까</title><desc id="des">10일 동안 매일 세 번 수행. 이지치는 기본명 8개, 변형 27개다. 카게무라는 기본명 7개, 변형 9개다.</desc><rect width="800" height="555" fill="#f4f8f7" rx="17"/><g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif">
+<text x="32" y="53" text-anchor="start" font-size="32" fill="#143339" font-weight="740">임무를 30번 하면 얼마나 겹칠까</text>
+<text x="32" y="96" text-anchor="start" font-size="23" fill="#445e64" font-weight="560">활동일 10일 × 하루 3회  ·  한 의뢰인만 고르는 경우</text>
+<rect x="35" y="124" width="20" height="20" rx="6" fill="#036c65"/>
+<text x="67" y="142" text-anchor="start" font-size="22" fill="#036c65" font-weight="560">서로 다른 항목의 최대치</text>
+<rect x="412" y="124" width="20" height="20" rx="6" fill="#a14b23"/>
+<text x="444" y="142" text-anchor="start" font-size="22" fill="#a14b23" font-weight="560">다시 하는 횟수의 최솟값</text>
+<text x="34" y="198" text-anchor="start" font-size="25" fill="#143339" font-weight="730">이지치</text>
+<text x="35" y="238" text-anchor="start" font-size="22" fill="#445e64" font-weight="560">기본명</text>
+<rect x="156" y="213" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="172" y="213" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="188" y="213" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="204" y="213" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="220" y="213" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="236" y="213" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="252" y="213" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="268" y="213" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="284" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="300" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="316" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="332" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="348" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="364" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="380" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="396" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="412" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="428" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="444" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="460" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="476" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="492" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="508" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="524" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="540" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="556" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="572" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="588" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="604" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="620" y="213" width="13" height="31" rx="6" fill="#a14b23"/>
+<text x="659" y="238" text-anchor="start" font-size="23" fill="#143339" font-weight="700">8  /  22</text>
+<text x="35" y="284" text-anchor="start" font-size="22" fill="#445e64" font-weight="560">세부 임무</text>
+<rect x="156" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="172" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="188" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="204" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="220" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="236" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="252" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="268" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="284" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="300" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="316" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="332" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="348" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="364" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="380" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="396" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="412" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="428" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="444" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="460" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="476" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="492" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="508" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="524" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="540" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="556" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="572" y="259" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="588" y="259" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="604" y="259" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="620" y="259" width="13" height="31" rx="6" fill="#a14b23"/>
+<text x="659" y="284" text-anchor="start" font-size="23" fill="#143339" font-weight="700">27  /  3</text>
+<text x="34" y="343" text-anchor="start" font-size="25" fill="#143339" font-weight="730">카게무라</text>
+<text x="35" y="383" text-anchor="start" font-size="22" fill="#445e64" font-weight="560">기본명</text>
+<rect x="156" y="358" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="172" y="358" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="188" y="358" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="204" y="358" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="220" y="358" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="236" y="358" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="252" y="358" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="268" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="284" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="300" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="316" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="332" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="348" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="364" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="380" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="396" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="412" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="428" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="444" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="460" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="476" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="492" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="508" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="524" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="540" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="556" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="572" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="588" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="604" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="620" y="358" width="13" height="31" rx="6" fill="#a14b23"/>
+<text x="659" y="383" text-anchor="start" font-size="23" fill="#143339" font-weight="700">7  /  23</text>
+<text x="35" y="429" text-anchor="start" font-size="22" fill="#445e64" font-weight="560">세부 임무</text>
+<rect x="156" y="404" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="172" y="404" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="188" y="404" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="204" y="404" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="220" y="404" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="236" y="404" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="252" y="404" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="268" y="404" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="284" y="404" width="13" height="31" rx="6" fill="#036c65"/>
+<rect x="300" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="316" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="332" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="348" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="364" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="380" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="396" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="412" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="428" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="444" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="460" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="476" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="492" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="508" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="524" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="540" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="556" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="572" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="588" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="604" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<rect x="620" y="404" width="13" height="31" rx="6" fill="#a14b23"/>
+<text x="659" y="429" text-anchor="start" font-size="23" fill="#143339" font-weight="700">9  /  21</text>
+<path d="M32 460L765 460" stroke="#d7e2e0" stroke-width="1" fill="none"/>
+<text x="32" y="496" text-anchor="start" font-size="21" fill="#445e64" font-weight="560">예를 들어 같은 체육관의 호위와 회수는 기본명 하나, 임무 두 개다.</text>
+<text x="32" y="530" text-anchor="start" font-size="21" fill="#445e64" font-weight="560">공략 색인 기준  ·  실제 배정 확률이나 플레이 시간은 미상</text>
+</g></svg>
