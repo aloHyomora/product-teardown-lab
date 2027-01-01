@@ -1,0 +1,20 @@
+ID,항목,조건과 계산,값,단위,비고,상태,기준일KST,자료ID,재생시각,출처,본문
+G01,도적,5명,350,Beli,300 EXP,관찰,2027-01-01,R02,문서,https://bloxfruits.puffermeme.com.tw/en/guide_leveling_area_starter_island.php,report.html#첫-의뢰가-끝나기-전에-받는-보상
+G02,원숭이,6마리,800,Beli,2300 EXP,관찰,2027-01-01,R11,문서,https://bloxfruits.puffermeme.com.tw/en/guide_leveling_area_jungle.php,report.html#다음-섬을-고르는-기준
+G03,고릴라,8마리,1200,Beli,4500 EXP,관찰,2027-01-01,R11,문서,https://bloxfruits.puffermeme.com.tw/en/guide_leveling_area_jungle.php,report.html#다음-섬을-고르는-기준
+G04,고릴라 킹,1마리,2000,Beli,9500 EXP,관찰,2027-01-01,R11,문서,https://bloxfruits.puffermeme.com.tw/en/guide_leveling_area_jungle.php,report.html#다음-섬을-고르는-기준
+G05,고릴라 시간 경계,60 × 4500 ÷ 2300,117.39,초,원숭이 60초 가정,추정,2027-01-01,R11,문서,https://bloxfruits.puffermeme.com.tw/en/guide_leveling_area_jungle.php,report.html#다음-섬을-고르는-기준
+G06,도적 4명까지,268 − 100,168,Beli,퀘스트 정산 전,관찰,2027-01-01,R03 R05,00:38 00:54,https://www.youtube.com/watch?v=XfceckQtIrA&t=38s https://www.youtube.com/watch?v=XfceckQtIrA&t=54s,report.html#첫-의뢰가-끝나기-전에-받는-보상
+G07,Sloop 부족액,300 − 268,32,Beli,4/5 시점,추정,2027-01-01,R05 R23,00:54 01:02,https://www.youtube.com/watch?v=XfceckQtIrA&t=54s https://www.youtube.com/watch?v=XfceckQtIrA&t=62s,report.html#숙련도와-영구-소유의-차이
+G08,카타나,1000 ÷ 350 올림,3,회,잔고 0 정액만,추정,2027-01-01,R02 R29,문서 문서,https://bloxfruits.puffermeme.com.tw/en/guide_leveling_area_starter_island.php https://bloxfruits.puffermeme.com.tw/en/guide_sword_katana.php,report.html#숙련도와-영구-소유의-차이
+G09,카타나 2배,1000 ÷ 700 올림,2,회,잔고 0 정액만,추정,2027-01-01,R02 R27 R29,문서 문서 문서,https://bloxfruits.puffermeme.com.tw/en/guide_leveling_area_starter_island.php https://www.rolimons.com/gamepass/6028662 https://bloxfruits.puffermeme.com.tw/en/guide_sword_katana.php,report.html#숙련도와-영구-소유의-차이
+G10,비밀 39개,2800 + 39 × 5,2995,레벨,개인 상한,추정,2027-01-01,R20,문서,https://bffr.fr/wiki/en/mecaniques/secret-levels/,report.html#풍차가-다시-돌-때
+G11,비밀 40개,2800 + 40 × 5,3000,레벨,개인 상한,추정,2027-01-01,R20 R01,문서 문서,https://bffr.fr/wiki/en/mecaniques/secret-levels/ https://www.roblox.com/games/2753915549/Blox-Fruits,report.html#풍차가-다시-돌-때
+G12,일반 칩,현금 재구매 대기 2시간,100000,Beli,실물 열매 대체 가능,관찰,2027-01-01,R30,문서,https://bloxfruits.puffermeme.com.tw/en/guide_raids.php,report.html#빛-열매-각성에-필요한-반복
+G13,Light Z,누적 500 ÷ 1000 올림,1,승,이번 각성 500 Fragments · 초기 0 최대 보상만,추정,2027-01-01,R25 R30,문서 문서,https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php https://bloxfruits.puffermeme.com.tw/en/guide_raids.php,report.html#빛-열매-각성에-필요한-반복
+G14,Light F,누적 2500 ÷ 1000 올림,3,승,이번 각성 2000 Fragments · 초기 0 최대 보상만,추정,2027-01-01,R25 R30,문서 문서,https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php https://bloxfruits.puffermeme.com.tw/en/guide_raids.php,report.html#빛-열매-각성에-필요한-반복
+G15,Light X,누적 5500 ÷ 1000 올림,6,승,이번 각성 3000 Fragments · 초기 0 최대 보상만,추정,2027-01-01,R25 R30,문서 문서,https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php https://bloxfruits.puffermeme.com.tw/en/guide_raids.php,report.html#빛-열매-각성에-필요한-반복
+G16,Light C,누적 9500 ÷ 1000 올림,10,승,이번 각성 4000 Fragments · 초기 0 최대 보상만,추정,2027-01-01,R25 R30,문서 문서,https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php https://bloxfruits.puffermeme.com.tw/en/guide_raids.php,report.html#빛-열매-각성에-필요한-반복
+G17,Light V,누적 14500 ÷ 1000 올림,15,승,이번 각성 5000 Fragments · 초기 0 최대 보상만,추정,2027-01-01,R25 R30,문서 문서,https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php https://bloxfruits.puffermeme.com.tw/en/guide_raids.php,report.html#빛-열매-각성에-필요한-반복
+G18,Light 5승 부족액,14500 − 5000,9500,Fragments,초기 0 최대 보상만,추정,2027-01-01,R25 R30,문서 문서,https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php https://bloxfruits.puffermeme.com.tw/en/guide_raids.php,report.html#빛-열매-각성에-필요한-반복
+G19,Light 500씩,14500 ÷ 500,29,승,초기 0 성공당 500 가정,추정,2027-01-01,R25 R30,문서 문서,https://bloxfruits.puffermeme.com.tw/en/guide_fruit_light.php https://bloxfruits.puffermeme.com.tw/en/guide_raids.php,report.html#빛-열매-각성에-필요한-반복
