@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 344" width="720" height="344" role="img">
+<title>시작 가방으로 100과 250과 500을 각각 담으려면 1·2·3회가 필요하다</title>
+<style>text{font:600 24px system-ui,sans-serif;fill:#183f39;letter-spacing:-.5px}.sub{font-size:20px;font-weight:500}.tag{font-size:19px;font-weight:700;fill:#176859}.h{font-size:28px;font-weight:800}.light{fill:white}</style>
+<rect width="720" height="344" rx="18" fill="#f1f6f4"/>
+<text x="30" y="42" class="h" text-anchor="start">200칸 가방으로 보는 첫 세 의뢰</text>
+<text x="690" y="42" class="tag" text-anchor="end">꽃가루 단위</text>
+<text x="30" y="109" class="" text-anchor="start">해바라기</text>
+<rect x="164" y="80" rx="9" width="82.0" height="40" fill="#186854"/>
+<text x="683" y="109" class="" text-anchor="end">100</text>
+<text x="30" y="181" class="" text-anchor="start">민들레</text>
+<rect x="164" y="152" rx="9" width="164.0" height="40" fill="#186854"/>
+<rect x="334" y="152" rx="9" width="41.0" height="40" fill="#edae35"/>
+<text x="683" y="181" class="" text-anchor="end">250</text>
+<text x="30" y="253" class="" text-anchor="start">모든 밭</text>
+<rect x="164" y="224" rx="9" width="164.0" height="40" fill="#186854"/>
+<rect x="334" y="224" rx="9" width="164.0" height="40" fill="#edae35"/>
+<rect x="504" y="224" rx="9" width="82.0" height="40" fill="#a7c6ee"/>
+<text x="683" y="253" class="" text-anchor="end">500</text>
+<text x="30" y="316" class="sub" text-anchor="start">색이 바뀔 때마다 한 번 비워야 한다. Jar는 셋 모두 한 번에 담는다.</text>
+</svg>

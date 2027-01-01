@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img">
+<title>가방과 의뢰와 Bloom의 세 가지 진행 표시</title>
+<style>text{font:600 24px system-ui,sans-serif;fill:#183f39;letter-spacing:-.5px}.sub{font-size:20px;font-weight:500}.tag{font-size:19px;font-weight:700;fill:#176859}.h{font-size:28px;font-weight:800}.light{fill:white}</style>
+<rect width="720" height="420" rx="18" fill="#f1f6f4"/>
+<text x="28" y="42" class="h" text-anchor="start">꽃가루 32개를 모은 순간</text>
+<text x="692" y="42" class="tag" text-anchor="end">G4 화면 재구성</text>
+<rect x="26" y="66" rx="9" width="668" height="287" fill="#dbe9de"/>
+<rect x="166" y="82" rx="9" width="387" height="46" fill="#ffffff"/>
+<text x="360" y="113" class="" text-anchor="middle">꿀 200     |     가방 32 / 200</text>
+<rect x="45" y="152" rx="9" width="255" height="112" fill="white"/>
+<text x="65" y="185" class="sub" text-anchor="start">해바라기 의뢰</text>
+<rect x="65" y="202" rx="9" width="214" height="9" fill="#edddd1"/>
+<rect x="65" y="202" rx="9" width="68" height="9" fill="#198967"/>
+<text x="65" y="246" class="" text-anchor="start">32 / 100</text>
+<rect x="460" y="153" rx="9" width="206" height="83" fill="#fff4d2"/>
+<text x="563" y="185" class="sub" text-anchor="middle">Bloom  Lv.2</text>
+<text x="563" y="218" class="" text-anchor="middle">0 / 40</text>
+<rect x="254" y="281" rx="9" width="212" height="49" fill="#194c41"/>
+<text x="360" y="314" class="light" text-anchor="middle">등짐  32 / 200</text>
+<text x="30" y="392" class="sub" text-anchor="start">왼쪽은 의뢰, 상단과 등은 용량, 꽃 위는 그 주변에서 모은 양이다.</text>
+</svg>

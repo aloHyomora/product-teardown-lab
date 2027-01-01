@@ -1,0 +1,24 @@
+ID,시스템,조건과_결과,상태,기준일,출처,본문
+S01,Basic Bee,기본 채집·변환·전투. 전용 능력 없음,관찰,2027-01-01,https://www.bsswiki.org/wiki/Basic_Bee,report.html#첫-왕복
+S02,Bloom,20초 안에 주변 채집 후 꽃잎 회수. 해바라기 Lv2 기준 40,관찰,2027-01-01,https://www.bsswiki.org/wiki/Bloom,report.html#첫-구매
+S03,Jar,꿀 650으로 용량 750,관찰,2027-01-01,https://www.bsswiki.org/wiki/Bags,report.html#첫-구매
+S04,Haste,20초 이동속도 10% 증가·최대 10중첩,관찰,2027-01-01,https://www.bsswiki.org/wiki/Hasty_Bee,report.html#동선과-조작
+S05,Token Link,활성 능력 토큰 회수. 다른 Link 제외,관찰,2027-01-01,https://www.bsswiki.org/wiki/Shocked_Bee,report.html#동선과-조작
+S06,5벌 문,대나무·딸기·거미와 Panda Bear,관찰,2027-01-01,https://www.bsswiki.org/wiki/Basic_Bee_Gate,report.html#성장-비용
+S07,35벌 문,코코넛·Spirit Bear·Petal Shop,관찰,2027-01-01,https://www.bsswiki.org/wiki/Windy_Bee_Gate,report.html#성장-비용
+S08,Petal Wand,꿀 15억 및 Spirit Petal 1·Star Jelly 10·Glitter 25·Enzymes 75,관찰,2027-01-01,https://www.bsswiki.org/wiki/Petal_Wand,report.html#성장-비용
+S09,Royal Jelly,상점 꿀 25만 시작·1만씩 증가·100만 상한,관찰,2027-01-01,https://www.bsswiki.org/wiki/Royal_Jelly,report.html#성장-비용
+S10,Bond,벌과 적 레벨 차이가 일반 공격 명중에 영향,관찰,2027-01-01,https://www.bsswiki.org/wiki/Bond,report.html#성장-비용
+S11,Ant Challenge,20벌·입장권 1·최대 300초. 부적 교체 선택,관찰,2027-01-01,https://www.bsswiki.org/wiki/Ant_Challenge,report.html#위험과-협동
+S12,Puffshroom,매시 15·45분 자연 발생 및 화분 경로. 최초 버섯 타이머 5분,관찰,2027-01-01,https://www.bsswiki.org/wiki/Puffshroom,report.html#위험과-협동
+S13,Beesmas,Honey Wreath 시즌 의뢰. 상시 의뢰와 구분,관찰,2027-01-01,https://bssmeta.org/guides/beesmas,report.html#위험과-협동
+S14,Coconut Crab,레벨 12·체력 250000,관찰,2027-01-01,https://www.bsswiki.org/wiki/Mobs,report.html#위험과-협동
+S15,Stump Snail,체력 3000만·누적 공략 가능,관찰,2027-01-01,https://bssdirectory.com/bosses/stump-snail,report.html#위험과-협동
+S16,Basic Squad,지정 배열 Basic Bee 5·해당 벌 채집량 +20%,관찰,2027-01-01,https://www.bsswiki.org/wiki/Hive_Combos,report.html#벌집-조합
+S17,Emboldening Song,Melody가 용량 +25% 부여,관찰,2027-01-01,https://www.bsswiki.org/wiki/Hive_Combos,report.html#벌집-조합
+S18,Unexpected Surprise,치명타 확률 변이 조건·용량 +20%,관찰,2027-01-01,https://www.bsswiki.org/wiki/Hive_Combos,report.html#벌집-조합
+S19,Slot-Swapper,두 벌의 위치 교환·첫 5티켓·구매마다 +5·상한 100,관찰,2027-01-01,https://www.bsswiki.org/wiki/Slot-Swapper,report.html#벌집-조합
+S20,Supreme Star Amulet,Gifted 40종 발견 후 기본 추첨 100억 꿀,관찰,2027-01-01,https://www.bsswiki.org/wiki/Star_Amulet,report.html#벌집-조합
+S21,Pop Star,Boost 토큰 30개·45초·거품 연계,관찰,2027-01-01,https://www.bsswiki.org/wiki/Pop_Star,report.html#벌집-조합
+S22,Balloon,풍선 아래 채집·별도 저장과 벌집 변환,관찰,2027-01-01,https://www.bsswiki.org/wiki/Balloon,report.html#벌집-조합
+S23,Leaderboards,일간과 누적 꿀 순위판 구분,관찰,2027-01-01,https://www.bsswiki.org/wiki/Leaderboards,report.html#시장과-유저

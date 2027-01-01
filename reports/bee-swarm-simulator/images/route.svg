@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img">
+<title>의뢰 제출과 가방 전환이 다른 귀환 동기임</title>
+<style>text{font:600 24px system-ui,sans-serif;fill:#183f39;letter-spacing:-.5px}.sub{font-size:20px;font-weight:500}.tag{font-size:19px;font-weight:700;fill:#176859}.h{font-size:28px;font-weight:800}.light{fill:white}</style>
+<rect width="720" height="460" rx="18" fill="#f1f6f4"/>
+<text x="30" y="43" class="h" text-anchor="start">꽃밭에서 어디로 돌아갈까</text>
+<text x="690" y="43" class="tag" text-anchor="end">동선 개념도</text>
+<rect x="28" y="73" rx="9" width="664" height="71" fill="#175749"/>
+<text x="360" y="117" class="light" text-anchor="middle">꽃밭  ·  채집하며 의뢰와 가방을 함께 채운다</text>
+<text x="186" y="180" class="sub" text-anchor="middle">↓  의뢰 목표 달성</text>
+<rect x="29" y="202" rx="9" width="314" height="108" fill="#dbe7fc"/>
+<text x="186" y="239" class="h" text-anchor="middle">검은곰</text>
+<text x="186" y="278" class="sub" text-anchor="middle">완료 보상 수령</text>
+<text x="186" y="346" class="sub" text-anchor="middle">↓  다음 밭 결정</text>
+<text x="534" y="180" class="sub" text-anchor="middle">↓  가방 포화 또는 조기 귀환</text>
+<rect x="377" y="202" rx="9" width="314" height="108" fill="#ffdf92"/>
+<text x="534" y="239" class="h" text-anchor="middle">내 벌집</text>
+<text x="534" y="278" class="sub" text-anchor="middle">꽃가루를 꿀로 변환</text>
+<text x="534" y="346" class="sub" text-anchor="middle">↓  빈 가방 확보</text>
+<rect x="28" y="368" rx="9" width="664" height="66" fill="#d2ebe2"/>
+<text x="360" y="409" class="" text-anchor="middle">꿀 잔고  →  알 판매기 또는 장비점  →  다시 꽃밭</text>
+</svg>
