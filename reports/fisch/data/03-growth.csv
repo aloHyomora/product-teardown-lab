@@ -1,0 +1,17 @@
+ID,행동,수치,단위,선택과 한계,근거 URL,상태,조사일 KST,본문
+E01,기본 Flimsy Rod,0,C$,입장 지급,https://cohenembleton73-cloud.github.io/tidebook/rods/flimsy-rod.html,[관찰],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E02,숙련 시작,3,레벨,소급 미확인,https://cohenembleton73-cloud.github.io/tidebook/rods/flimsy-rod.html,[관찰],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E03,Flimsy로 20마리,2500,C$,유효 포획 수,https://cohenembleton73-cloud.github.io/tidebook/rods/flimsy-rod.html,[관찰],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E04,Flimsy 퍼펙트 포획 8회,5000,XP,캐스팅과 구분,https://cohenembleton73-cloud.github.io/tidebook/rods/flimsy-rod.html,[관찰],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E05,10마리 판매,20,Seaweed 개,장비 제한 문구 없음,https://cohenembleton73-cloud.github.io/tidebook/rods/flimsy-rod.html,[관찰],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E06,숙련 전체 완료,1,황금 스킨,1.47.0에서 숙련 추가,https://cohenembleton73-cloud.github.io/tidebook/rods/flimsy-rod.html,[관찰],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E07,Training Rod,300,C$,Control 0.20 · Luck −70% · 9kg,https://oofwiki.com/fisch/rods,[관찰],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E08,Carbon Rod,2000,C$,Control 0.05 · Luck +25% · 600kg,https://beebom.com/fisch-rod-tier-list/,[관찰],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E09,두 낚싯대 가격차,1700,C$,2000 − 300,https://oofwiki.com/fisch/rods,[추정],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E10,숙련 지급액에서 Carbon만 구매,500,C$,2500 − 2000 · 계정 잔액 아님,https://cohenembleton73-cloud.github.io/tidebook/rods/flimsy-rod.html,[추정],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E11,양쪽 구매 시 여유분,200,C$,2500 − 2000 − 300,https://oofwiki.com/fisch/rods,[추정],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E12,Carbon 유인 속도,+15 vs −10,%,표 사이 충돌,https://beebom.com/fisch-rod-tier-list/,[미확인],2027-01-01,report.html#장비를-바꿀지-더-연습할지
+E13,도감 완성,2000,C$,Vertigo Rock 찌 포함,https://cohenembleton73-cloud.github.io/tidebook/islands/vertigo.html,[관찰],2027-01-01,report.html#마지막-한-칸이-바꾸는-동선
+E14,도감 완성,2000,XP,06:10 표기와 대조,https://cohenembleton73-cloud.github.io/tidebook/islands/vertigo.html,[관찰],2027-01-01,report.html#마지막-한-칸이-바꾸는-동선
+E15,Crew 창설,50000,C$,가입은 별도,https://progameguides.com/roblox/fisch-crew-system-guide-crew-house-challenges-more/,[관찰],2027-01-01,report.html#혼자-쉬는-시간과-함께-경쟁하는-시간
+E16,감정료 400 가정 10회 할인액,1000,C$,400 × 10 × 0.25 · 순이익 아님,https://www.rolimons.com/gamepass/837341519,[추정],2027-01-01,report.html#돈을-쓰는-순간
