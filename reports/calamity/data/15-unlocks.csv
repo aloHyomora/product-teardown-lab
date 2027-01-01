@@ -1,0 +1,12 @@
+ID,술식,기술,필요 Curse,필요 Output,비용 CP,선행 기술,4급 상한 50 대비 부족,3급 상한 100 대비 부족,다음 행동 또는 제약,상태,공략,교차 출처,조사일 UTC,본문
+K01,십종영법술,옥견,1,1,1,없음,0,0,처음부터 조복된 예외,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-ten-shadows/,https://www.calamity.tools/techniques/ten-shadows,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K02,십종영법술,두꺼비,3,10,2,옥견,0,0,Curse 4라면 레벨 조건 충족,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-ten-shadows/,https://www.calamity.tools/techniques/ten-shadows,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K03,십종영법술,탈토,5,20,2,옥견,0,0,Curse 4에서 한 레벨 남음,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-ten-shadows/,https://www.calamity.tools/techniques/ten-shadows,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K04,십종영법술,누에,8,35,3,옥견,0,0,A1702에서 조복 전투,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-ten-shadows/,https://www.calamity.tools/techniques/ten-shadows,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K05,십종영법술,대사,12,55,4,옥견,5,0,A1800에서 의식 진행 · 출력과 레벨은 별개,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-ten-shadows/,https://www.calamity.tools/techniques/ten-shadows,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K06,십종영법술,관우,16,70,5,대사,20,0,대사에서 갈라지는 후속 선택,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-ten-shadows/,https://www.calamity.tools/techniques/ten-shadows,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K07,십종영법술,만상,20,90,6,대사,40,0,대사에서 갈라지는 후속 선택,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-ten-shadows/,https://www.calamity.tools/techniques/ten-shadows,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K08,십종영법술,원록,22,85,6,대사,35,0,대사에서 갈라지는 후속 선택,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-ten-shadows/,https://www.calamity.tools/techniques/ten-shadows,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K09,무하한,Blue,4,15,2,없음,0,0,같은 Curse 4에서도 다른 기술 선택,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-limitless/,https://www.calamity.tools/techniques/limitless,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K10,무하한,Teleport,10,35,3,Blue,0,0,4급 상한 내,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-limitless/,https://www.calamity.tools/techniques/limitless,2027-01-01,report.html#승급이-다음-전투가-되는-과정
+K11,무하한,Infinity,14,50,5,Blue,0,0,4급 상한과 같아 출력만 보면 승급 필요 없음,[관찰] 요구치 · [추정] 보정 없는 투자 한도 비교,https://allthings.how/calamity-roblox-limitless/,https://www.calamity.tools/techniques/limitless,2027-01-01,report.html#승급이-다음-전투가-되는-과정

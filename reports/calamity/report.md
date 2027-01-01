@@ -1,20 +1,128 @@
 # CALAMITY [RELEASE]
 
-무료 공개 전부터 3만 명이 함께 플레이했다. 공개 뒤에는 원하는 술식을 직접 골라 키우는 법이 공략 한 장에 담겼다.
+한 플레이어는 30분에 동료와 이동했고, 다른 플레이어는 승급 뒤 새 식신을 길들이다 쓰러졌다. 어느 순간에 다음 전투를 결심할까.
 
 ## 첫 결정
 
-> **핵심 인사이트 · 결론** [해석] 영상에서 본 조합을 만들어 첫 임무와 승급까지 키우는 경험을 먼저 만든다. 조합 공유를 실험하고, 희귀 특성 판매와 방치 보상 확대는 보류한다.
+> **핵심 인사이트 · 결론** [해석] 첫 임무에서 얻은 성장으로 무엇을 새로 해 볼 수 있는지부터 보여 준다. 귀환 직후 부족한 조건 하나를 알려 주는 안을 비교하고, 대기와 방치 보상을 늘리는 일은 보류한다.
 
-**초판에서 바꾼 판단** · 처음에는 귀환 후 다음 목표를 알려 주는 데 초점을 뒀다. 경쟁작도 주물 회수와 민간인 구조를 제공한다. 이번에는 **입장 전에 고른 조합을 본편에서 실제로 써 보고, 그 결과로 다음 선택을 하는 과정**까지 개발 범위를 넓혔다.
+**이번에 바꾼 판단** · 지난 분석에서는 원하는 술식을 고르는 경험을 우선했다. 이번에는 **고른 술식으로 다음에 무엇을 해 볼지 정하는 순간**을 먼저 검증한다. 출시일 생방송에서 [3급 승급](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=560s) 20초 뒤 [기술 트리](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=580s)를 열었고, 별도 솔로 영상에서는 [승급으로 높인 출력이 필요한 식신](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1800s)과 실제로 싸웠다.
+
+[첫 30분 비교](#첫-30분의-세-경로) · [승급과 기술](#승급이-다음-전투가-되는-과정) · [경쟁작의 반복 동기](#경쟁작은-언제-다시-싸우나) · [검증 방법](#체류를-판정하는-실험)
 
 | 흥행을 설명할 질문 | 가장 설득력 있는 답 | 근거의 범위 |
 | --- | --- | --- |
 | 왜 첫날부터 몰렸나 | 유료 사전 접속과 영상으로 수요가 쌓인 뒤 친구도 비용 없이 입장할 수 있게 됐다. | [공개일 고점은 사전 고점의 4.38배](#무료-개방과-확산). 신규 콘텐츠도 동시에 나왔다. |
-| 왜 대전 게임보다 많이 접속해 있었나 | 더 적은 방문으로 더 많은 접속 시간이 쌓였다. | [같은 16시간 분석](#동접과-방문의-차이). 실제 조작 시간과 방치 비중은 모른다. |
+| 왜 대전 게임보다 많이 접속해 있었나 | 방문당 접속량 추정치가 29.65분으로 Shenanigans의 2.21배다. 신규 유저의 첫 세션 길이는 미확인이다. | [같은 16시간 분석](#동접과-방문의-차이). 실제 조작 시간과 방치 비중은 모른다. |
 | 왜 이 게임을 골랐을까 | 좋아하는 술식으로 시작해 특전·결점을 바꾸며 자기 조합을 키울 수 있다. | [같은 기술의 획득 방식](#경쟁작을-고르는-이유)과 [영상의 조합표](https://www.youtube.com/watch?v=8oQYc3Lmx3s&t=475s)는 관찰했다. 선택 동기는 가설이다. |
 
 [Roblox 공식 게임](https://www.roblox.com/games/113191753203169/CALAMITY) · Sushi Deluxe Studios · 2027년 1월 1일 UTC · [비교 데이터](explorer.html#csv-23) · [플레이 장면](explorer.html#csv-14) · [조사 방법](#reference)
+
+## 첫 30분의 세 경로
+
+**무엇을 하고 있으면 30분이 지나갈까.** [관찰] 같은 십종영법술을 택해도 한 영상에서는 아직 파티를 맺고 이동할 때 다른 영상에서는 새 식신과 싸운다. 첫 임무를 어디까지 빨리 끝내는지만 보면 생성과 탐색에 쓴 시간을 놓친다.
+
+[![첫 플레이·솔로 공략·파티 방송의 영상상 첫 30분. 시각이 표시된 여섯 관찰 장면씩을 비교한다](images/thirty.svg)](images/thirty.svg)
+
+*읽는 법 · 왼쪽은 첫 플레이로 소개된 녹화, 가운데는 편집한 공략, 오른쪽은 육성 중인 파티의 방송이다. 같은 행도 시각이 다르다. [영상별 관찰 기록과 원본 열기](explorer.html#csv-27)*
+
+### N · 선택만 하다가도 시간이 간다
+
+[관찰] Crimson Kaido의 [00:35](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=35s)는 게임 소개 페이지다. [02:00](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=120s)에 빈 슬롯을 보고 [05:00](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=300s)에는 주술사를 선택한 채 주저사 설명을 읽을 수 있다. 결점 화면의 잔여 점수가 [10:00의 2점](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=600s)에서 [15:04의 0점](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=904s)으로 바뀐다. 화면에는 시청자 채팅과 사전 접속 선물 버튼이 있다. 12월 31일 게시됐지만 무료 공개판에서 녹화했는지는 알 수 없다.
+
+[관찰] [18:00](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=1080s)에는 빛을 향해 움직이고 [20:10](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=1210s)에는 오두막 안내를 받는다. [25:00](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=1500s)에는 일지에 The Leaf Thief가 등록되고 약초를 집을 수 있다. [30:00](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=1800s)에는 파티 명단 두 줄이 보인다. **빈 슬롯 화면부터 영상상 30분을 다시 세면** [32:00](https://www.youtube.com/watch?v=i-NGjDcmaKQ&t=1920s)에 배송품을 조사할지 지나칠지 고르는 대화가 나온다.
+
+[해석] 같은 메뉴를 오래 보는 사람도 친구와 조합을 맞출 수 있고, 결점의 비용을 이해하지 못해 망설일 수도 있다. 이 차이는 생성 시간만으로 판정하기 어렵다. 확정 후 첫 기술을 실제로 사용했는지, 써 보기도 전에 캐릭터를 지웠는지를 나눠 본다.
+
+### A · 한 번의 성공이 여러 개의 다음 목표를 만든다
+
+- **02:00~08:47 · 직접 고른 술식을 어디에 쓸까.** [진영 선택](https://www.youtube.com/watch?v=WviJPjP-jyw&t=120s), [흔적 찾기](https://www.youtube.com/watch?v=WviJPjP-jyw&t=303s), [첫 통계 화면](https://www.youtube.com/watch?v=WviJPjP-jyw&t=527s)이 이어진다. 4급, Curse 1, 기술에 쓸 5 CP다. 생성에 쓴 20점과 별개다.
+- **10:10~10:50 · 처치, 반출, 귀환마다 목적이 바뀐다.** [처치 직후 284엔 표시](https://www.youtube.com/watch?v=WviJPjP-jyw&t=610s)을 봐도 가방을 밖으로 가져가야 한다. [결산 S](https://www.youtube.com/watch?v=WviJPjP-jyw&t=620s)를 받아도 승급은 남아 있다. [귀환 후 추천](https://www.youtube.com/watch?v=WviJPjP-jyw&t=650s)이 뜨지만 캐릭터는 [다른 과제](https://www.youtube.com/watch?v=WviJPjP-jyw&t=660s)를 받는다.
+- **11:15~20:17 · 한 길로만 달리지 않는다.** [추천·도감·다른 과제](https://www.youtube.com/watch?v=WviJPjP-jyw&t=675s)가 겹친다. [창고 난도 선택](https://www.youtube.com/watch?v=WviJPjP-jyw&t=767s), [보고 지시](https://www.youtube.com/watch?v=WviJPjP-jyw&t=902s), [얼어붙은 호수](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1080s), [지하 수로](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1217s)가 보인다. 창고 입장이나 임무별 소요 시간은 컷 사이를 채워 추정하지 않았다.
+- **22:03~30:00 · 새로 키운 능력으로 시험할 대상이 바뀐다.** [3급 승급](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1323s) 뒤에 [출력 100](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1506s)을 확인하고 [누에](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1702s)와 [대사](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1800s)를 상대한다. [아래에서 실제 해금 조건을 대조한다.](#승급이-다음-전투가-되는-과정)
+
+### P · 실제 방송에서도 승급 다음에 투자를 검토했다
+
+[관찰] Iggnne의 생방송은 12월 28일 03:05 UTC에 시작했다. [01:40에 이미 파티와 기술이 있다.](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=100s) [05:00의 3급 심사 전화](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=300s) 뒤 [06:30](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=390s)과 [08:30](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=510s)에 같은 수로가 보인다. [09:01의 결산 S](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=541s) 뒤 [09:20](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=560s)에는 학교에서 전투 S, 750엔, 3급과 능력 상한 100이 표시된다.
+
+**이후 20초가 핵심이다.** [09:35](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=575s)에 능력치와 남은 투자점 96, [09:40](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=580s)에 기술 트리가 보인다. 메뉴를 확인한 행동까지 관찰했다. 어떤 기술을 샀는지는 확정하지 않았다.
+
+[해석] 다음 전투가 곧장 이어진다고 보면 빠뜨리는 시간이 있다. [15:00](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=900s)과 [25:00](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=1500s)에는 학교에 다른 캐릭터들과 모여 있다. [27:30](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=1650s)에는 The Undercity의 경로 화살표, [30:00](https://www.youtube.com/watch?v=F0EvgCOO7OU&t=1800s)에는 선로 위 전투가 보인다. 사이의 시간을 모두 대기나 협동으로 분류할 수 없다. [파티 방송 표본](explorer.html#csv-27?q=Iggnne)
+
+## 승급이 다음 전투가 되는 과정
+
+### 첫 결산에서 남은 목표의 거리가 서로 다르다
+
+[관찰] A의 첫 아파트 결산은 게임 안에서 53초로 기록됐다. [상세 점수](#첫-임무)와 [승급 일지](images/grade-3-checklist-journal.webp)를 나란히 읽으면 같은 성공에 세 가지 답이 나온다.
+
+[![일지 위쪽에는 3급에 필요한 네 조건, 아래쪽에는 제단 투자와 다음 기술 조건이 별개로 보인다](images/grade-3-checklist-journal.webp)](images/grade-3-checklist-journal.webp)
+
+*I12 · [All Things How의 주술사 일지](https://allthings.how/calamity-roblox-grades-rank-up/). 위에는 등급 경험치 690, 레벨 10, 추천 1건과 심사, 아래에는 제단에서 4 CP 쓰기와 레벨 2의 다음 기술이 보인다. 기술 과제는 승급 필수가 아니라는 설명이 있다. A와 다른 캐릭터다.*
+
+1. **지금 할 일** · 임무의 Grade EXP 표시 1,161은 첫 기준 690보다 471 높다. 그러나 Curse는 4로, 심사 기준 10까지 **6레벨**이 남는다. 귀환 직후 할 수 있는 일은 추천인을 찾거나 다른 과제로 레벨을 올리는 것이다.
+2. **한 레벨 더 할 이유** · 옥견을 먼저 배웠다면 두꺼비의 레벨 조건 3은 넘었다. 토끼로 몸을 가리는 탈토는 5라서 **한 레벨**만 더 필요하다. 각각 출력 10과 20, 기술 점수 2 CP가 별도로 든다. 다음 보상이 꼭 3급까지 기다려야 하는 것은 아니다.
+3. **승급까지 갈 이유** · 대사(Great Serpent)는 Curse 12, 출력 55, 옥견과 4 CP가 필요하다. [21:58](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1318s)에 이미 레벨 13이어도 [4급의 기본 투자 상한](https://trello.com/c/3F4dJzwX) 50으로는 **출력 5가 모자란다.** 이때는 같은 등급에서 레벨만 더 올려도 기본 투자 한도는 그대로다. 장비 보정의 인정 여부는 미확인이다.
+
+[![십종영법술의 기술 트리. 하단 옥견에서 오른쪽 두꺼비와 탈토, 가운데 누에, 왼쪽 대사로 가지가 갈라진다](images/shadows.webp)](images/shadows.webp)
+
+*I11 · [All Things How 기술 화면과 비용표](https://allthings.how/calamity-roblox-ten-shadows/) 및 [조건 대조](https://www.calamity.tools/techniques/ten-shadows). 아래 옥견에서 왼쪽으로 가면 대사가 나온다. 두꺼비, 탈토, 누에를 순서대로 모두 사야 하는 구조는 아니다. [기술 11종과 등급별 부족분](explorer.html#csv-28)*
+
+### 승급 보상을 실제로 어디에 썼나
+
+[관찰] [24:30](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1470s)에는 마허라의 채우지 못한 조건을 보고, [25:06](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1506s)에는 3급, 레벨 13, **실제 출력 100**, 투자점 20, 기술 점수 31 CP가 보인다. 새 등급 막대도 0/2,070이다. 이 사례는 초과 점수를 곧장 다음 칸에 더하는 계산과 맞지 않는다. 모든 구간의 이월 규칙은 여전히 확인이 필요하다.
+
+[관찰] [25:30](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1530s) 탈토 화면에는 레벨 5, 출력 20, 옥견, 2 CP가 모두 체크돼 있다. 잔액은 25 CP다. 앞선 화면보다 6 CP 적지만 이 차액 전부를 탈토에 썼다고 계산하면 틀린다. [25:45](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1545s) 낙화의 정은 출력과 점수가 충분해도 레벨 20에 못 미친다. 당장 가능한 선택과 나중에 돌아올 이유가 같은 화면에 남는다.
+
+[관찰] [28:22의 누에 조복](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1702s) 뒤 [30:00 대사 의식](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1800s)에서 HP가 1까지 떨어진다. [30:20](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1820s)에도 쓰러져 있다. [십종영법술 가이드](https://allthings.how/calamity-roblox-ten-shadows/)에 따르면 옥견 등 예외를 빼면 식신을 쓰려면 직접 이겨 길들여야 한다. 이 장면에서 재도전이나 조복 성공까지 확인되지는 않는다.
+
+[해석] **다음에 쓰고 싶은 기술이 곧 다음에 싸울 상대가 된다.** 승급을 끝낸 뒤에도 출력 배분, 기술 선택, 조복, 실제 임무에서의 사용이 남는다. 이 순서에서 마지막 사용까지 이어져야 성장의 가치를 판단할 수 있다.
+
+**반례** · [무하한의 Infinity](https://allthings.how/calamity-roblox-limitless/)는 Blue를 배운 뒤 레벨 14, 출력 50, 5 CP가 조건이다. 출력만 보면 4급 상한에 들어오고, 레벨 13이라면 한 레벨이 부족하다. 같은 안내를 모든 사람에게 보여 주면 이런 유저에게 당장 필요한 성장 경로를 놓친다.
+
+## 경쟁작은 언제 다시 싸우나
+
+[관찰] 같은 16시간의 방문당 접속량은 [CALAMITY 29.65분, Shenanigans 13.40분, Infinite 15.41분, Deepwoken 11.62분](#동접과-방문의-차이)이다. 출시 92~104시간으로 맞춰도 [두 RPG의 추정치는 29.19분과 19.06분](explorer.html#csv-25?q=92~104)이었다. 시간대와 표본 간격이 달라 실제 신규 이용자의 차이를 분 단위로 배분할 수는 없다.
+
+### Shenanigans · 지금 싸우던 상대가 다음 이유다
+
+[관찰] NoobEternally의 초기 버전 영상은 [01:00의 야외 난전](https://www.youtube.com/watch?v=7DxJsytKgdY&t=60s), [05:00의 건물 안](https://www.youtube.com/watch?v=7DxJsytKgdY&t=300s), [11:30의 야외 교전](https://www.youtube.com/watch?v=7DxJsytKgdY&t=690s)을 보여 준다. [현재 보드](https://trello.com/c/3xJTPJNo)에서는 인정 처치 한 번으로 5달러를 벌면 [회복을 돕는 소다](https://trello.com/c/EcBC2mza) 하나를 살 수 있다. 부활하면 회피 게이지가 차고, [처치 누적 업적](https://trello.com/c/VVG1zuCY)도 있다. 현재의 보상 규칙을 2024년 영상에 적용하지 않았다.
+
+[해석] 지금 상대에게 한 번 더 도전하고 싶다면 재교전이 빠른 쪽이 유리하다. 반대로 상대가 떠나면 복수의 이유가 사라진다. CALAMITY에서는 함께 싸우던 사람이 나가도 내게 남은 레벨과 추천, 새 식신이 있다. **파티원이나 직전 상대가 먼저 나간 뒤 혼자서도 다음 행동을 시작하는 비율**로 이 가설을 검증할 수 있다.
+
+### Infinite · 다음 임무도 있고, 기술 성장도 있다
+
+[관찰] Pyraxus의 출시 당시 영상에서 [08:00에 술식으로 제령](https://www.youtube.com/watch?v=-QafA-eT2eE&t=480s)하고 [09:20에 Clan Head와 대화](https://www.youtube.com/watch?v=-QafA-eT2eE&t=560s)한다. [10:00에는 거점 점령](https://www.youtube.com/watch?v=-QafA-eT2eE&t=600s)이 목표다. [15:09에는 이미 레벨 60](https://www.youtube.com/watch?v=-QafA-eT2eE&t=909s)이다. 편집 시각으로 성장 속도를 비교하면 안 되는 사례다.
+
+[확인] 현재 [일반 임무](https://trello.com/c/PWETep02)도 경험치, 돈, 숙련, 상자, 승급 재료를 함께 준다. [숙련과 돈으로 기술을 배우고](https://trello.com/c/264HDPqA) [이야기를 진행해 장비를 받는 승급](https://trello.com/c/QzcTUg6v)도 있다.
+
+[해석] 보상의 가짓수와 목표 전환만으로는 차이를 설명하기 어렵다. 십종영법술 사례에서 더 살펴볼 지점은 **기술을 배운 뒤 그 기술을 쓰기 위해 별도 전투에 도전하는가**다. 이 설명이 맞다면 같은 CALAMITY 안에서도 조복이 필요한 기술을 앞둔 사람에게서 다음 전투 진입이 늘어야 한다. 인기 술식을 고른 사람의 숙련도 차이가 있으므로 술식별 단순 평균만으로 결론을 내리지 않는다.
+
+### Deepwoken · 손실을 만회하는 것도 계속할 이유다
+
+[관찰] [일반 성장 경로](https://www.destructoid.com/ultimate-deepwoken-beginners-guide/)는 투자로 Power를 높여 새 특성을 고르게 한다. [지상에서 한 번 사망](https://www.destructoid.com/what-happens-when-you-die-in-deepwoken/)한 뒤 다음 Power를 달성해 생명을 복구할 수도 있다. 이 비교는 가이드 기준이다.
+
+[해석] 다음 성장 직전이면 잃은 것을 되찾으려고 더 할 수 있고, 다시 질 위험이 크면 멈출 수 있다. CALAMITY의 무한 생명도 초보자의 재시도 부담을 줄일 수 있지만 같은 긴장감을 보장하지 않는다. 실패 직전 남은 성장량과 실패 후 실제 재도전 여부를 함께 봐야 한다.
+
+## 체류를 판정하는 실험
+
+**29.65분으로 첫 30분의 잔존율을 알 수 있을까.** [확인] Roblox는 [평균 세션 길이와 신규 이용자의 첫 세션 잔존율](https://create.roblox.com/docs/production/analytics/engagement)을 따로 제공한다. 이번 수치는 전체 동접을 시간에 따라 합산해 방문 증가로 나눈 값이다. 해당 게임의 내부 지표는 공개되지 않았다.
+
+[추정] 가령 100회가 모두 29.65분인 경우와 90회가 5분, 10회가 251.5분인 경우는 합이 똑같이 2,965분이다. **20분 뒤에도 남은 비율은 각각 100%와 10%**다. 같은 평균으로 전혀 다른 첫 플레이가 가능하다. 이 예시는 실제 분포를 가정하지 않는다.
+
+### 시간을 늘리는 세 가지 원인을 따로 센다
+
+- **선택과 성장** · 첫 결산 뒤 기술을 검토하고 직접 투자하거나 임무·조복을 시작하는 시간이다. 구매, 장착, 현장 사용을 구분한다. 메뉴만 본 P580과 의식에 들어간 A1800은 다른 결과다.
+- **이동과 대기** · Millz 생방송의 [30:00 전화 대기](https://www.youtube.com/watch?v=so22XUgyvd8&t=1800s)에서 [30:10 차량 예고](https://www.youtube.com/watch?v=so22XUgyvd8&t=1810s)를 거쳐 [30:32 설원 현장](https://www.youtube.com/watch?v=so22XUgyvd8&t=1832s)으로 옮긴다. 이미 육성한 캐릭터다. 이 32초 전체를 강제 대기로 잡지 않는다. 수락, 이동 시작, 조작 복귀, 첫 목표 상호작용을 구분한다.
+- **방치 보상** · [AFK Bath 공략](https://allthings.how/calamity-roblox-afk-bath/)은 캐릭터로 플레이한 후 별도 메뉴에서 입욕하면 15분마다 250엔을 받는다고 설명한다. 입욕 30분의 기본 500엔을 첫 접속 30분의 보상으로 넣지 않는다. [같은 16시간 자료](explorer.html#csv-25?q=16시간)에서 Shenanigans가 전부 활동 중이라고 가정하면 CALAMITY의 평균 활동 동접이 같아지는 비활동 비중은 23.5%다. 방문 수를 고정하고 **방문당 활동 시간**이 같아지는 값은 1−13.40÷29.65로 약 54.8%다. 두 값 모두 실제 비활동률이 아니다.
+
+### 첫 실험은 귀환 직후 안내 한 줄이다
+
+[해석] 신규 계정을 최초 입장 때 무작위 배정한다. A는 현재 안내, B는 기존 일지의 기술 정보를 첫 귀환 때도 보여 주되, 선택한 술식에서 지금 노리는 기술 하나와 가장 가까운 미충족 조건만 제시한다. 목표는 바꿀 수 있다. 동일한 임무 보상, 이동 시간, 조작법을 유지한다. 예컨대 옥견을 배웠고 출력 20과 2 CP가 있는 레벨 4 캐릭터라면 “탈토까지 1레벨 · 다음 임무 찾기”를 제시한다. 4급에서 대사의 레벨과 점수를 갖췄다면 “현재 출력 한도 50 · 대사에 55 필요 · 3급 조건 보기”를 제시한다.
+
+- **주 지표** · 배정한 신규 계정 전체 중 최초 입장 30분 안에 첫 임무를 마치고 두 번째 임무에서 첫 목표와 상호작용한 비율. 생성 중 종료한 사람도 분모에 남긴다. 전화 수락만으로 성공 처리하지 않는다.
+- **어디서 갈렸나** · 최초 입장 후 5·10·15·20·25·30분에 생성, 훈련, 임무, 귀환·투자, 조복, 이동·대기, 방치, 종료를 구분한다. 같은 계정의 첫 세션과 재입장을 분리한다. 첫 귀환부터 10분 내 재출동도 따로 봐서 생성에 오래 걸린 사람의 다음 선택을 놓치지 않는다.
+- **잘못된 결론을 막는 지표** · 조복으로 향한 사람을 이탈로 해석하지 않도록 두 번째 임무 또는 첫 조복 진입률도 함께 본다. 30분 시점 활동 여부, 24시간 내 새 기술 사용, 다음 날 복귀, 초반 초기화를 확인한다. 파티 단위 안내가 섞이면 같은 파티를 함께 배정한다.
+- **판정** · 재출동과 새 기술 사용이 늘고 다음 날 복귀가 유지되면 안내를 채택할 근거가 생긴다. 총 접속만 늘고 대기와 생성 취소가 늘면 안내 확대를 중단한다. 귀환 전에 대부분 멈춘다면 [생성 화면 실험](#개발-검증)을 앞당긴다.
 
 ## 경쟁작을 고르는 이유
 
@@ -216,7 +324,7 @@ CALAMITY의 [아파트 결산](https://www.youtube.com/watch?v=WviJPjP-jyw&t=625
 
 ## 승급과 실패
 
-**Curse는 캐릭터 레벨, Grade는 투자 한도를 정하는 등급, S와 A는 수행 평가다.** [관찰] A620에서 Grade EXP가 1,161로 표시돼 첫 기준 690을 471만큼 넘지만, 귀환 시 Curse는 4다. 첫 심사에는 10이 필요하다. 남는 471이 다음 등급으로 이월되는지는 이 화면으로 확인할 수 없다.
+**Curse는 캐릭터 레벨, Grade는 투자 한도를 정하는 등급, S와 A는 수행 평가다.** [관찰] A620에서 Grade EXP가 1,161로 표시돼 첫 기준 690을 471만큼 넘지만, 귀환 시 Curse는 4다. 첫 심사에는 10이 필요하다. 이후 [3급 통계](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1506s)에서 0/2,070을 확인했다. 계산에서는 초과분 471을 이월하지 않았다.
 
 [![준1급 일지에서 등급 경험치만 체크된 상태](images/grade-up-journal-checklist.webp)](images/grade-up-journal-checklist.webp)
 
@@ -334,7 +442,7 @@ CALAMITY의 [아파트 결산](https://www.youtube.com/watch?v=WviJPjP-jyw&t=625
 
 ## 개발 검증
 
-### 제일 먼저 검증할 실험
+### 생성 과정에서 막힐 때의 후속 실험
 
 [해석] 같은 무하한 영상을 보고 온 신규 계정을 무작위로 세 그룹에 배정한다. A는 현재 생성 화면, B는 영상 속 가문·술식과 남는 예산을 미리 표시한 화면, C는 B에 짧은 흡인 연습을 더한 화면이다. 세 그룹 모두 선택을 바꿀 수 있고 시작 예산은 동일하다. B와 A의 차이는 조합 재현의 편의, C와 B의 차이는 사전 연습의 효과를 본다.
 
@@ -357,10 +465,13 @@ CALAMITY의 [아파트 결산](https://www.youtube.com/watch?v=WviJPjP-jyw&t=625
 
 ## Reference
 
+- **첫 30분 추가 조사** · 2027년 1월 1일 UTC [영상 6편의 관찰 시점 58개](data/14-first30.csv)와 [기술 11종 조건](data/15-unlocks.csv)을 기록했다. 영상 시작부터 30:00까지 54개, 시작점 보정과 이후 상황 확인용 4개다. A는 기존 타임라인과 일부 겹친다. 같은 장면을 독립 관측으로 합산하지 않았다.
+- **표본 범위** · [N](https://www.youtube.com/watch?v=i-NGjDcmaKQ)과 [A](https://www.youtube.com/watch?v=WviJPjP-jyw)는 생성부터 보이지만 편집과 녹화 버전이 불명확하다. 무료 개방 뒤 송출된 [P](https://www.youtube.com/watch?v=F0EvgCOO7OU)와 [M](https://www.youtube.com/watch?v=so22XUgyvd8)은 이미 육성 중이다. [J](https://www.youtube.com/watch?v=-QafA-eT2eE)와 [S](https://www.youtube.com/watch?v=7DxJsytKgdY)는 2024년 비교 장면이다. 순서와 상태를 판독했다. 현행 신규 계정의 첫 30분 전체를 관찰한 표본이나 경쟁작 간 인과 추정은 없다.
+
 - **흥행 비교 추가 조사** · [사전 접속과 무료 공개](data/08-peaks.csv) · [두 작품 정시 비교](data/09-hourly.csv) · [출시 경과 16쌍](data/10-launch.csv) · [동접과 누적 방문](data/11-traffic.csv) · [구간별 계산](data/12-windows.csv) · [공략·예고편 13편](data/13-creators.csv). 2027년 1월 1일 UTC에 조회했다. 각 차트는 동적으로 갱신되므로 당시 비교에 쓴 값과 시각을 별도로 남겼다. 연도별 시장 규모와 광고·추천 노출, 개인별 활동 시간을 통제하지 못했다. 경쟁작은 공개 규칙과 자료를 비교했으며 직접 플레이하지 않았다.
 - **영상의 시점** · 최초 분석의 플레이 영상 7편과 이번 13편에는 2편이 겹친다. 이번에는 공식 예고편의 [농구 장면](https://www.youtube.com/watch?v=WeY6X-fYtXE&t=333s)과 Yzews의 두 요약 장면을 추가로 판독했다. 개방 시각은 [커뮤니티 기록](https://robloxcalamity.wiki/release-date/)과 [추가 기록](https://calamityrobloxwiki.com/release-date)을 사용했다. 사전 공개 자료가 섞일 수 있어 모든 장면의 버전이 동일하다고 보지 않았다.
 
 - **대상과 시점** · [Sushi Deluxe Studios](https://www.roblox.com/communities/819859458/Sushi-Deluxe-Studios) · Place 113191753203169 · Universe 10771959469. [공식 링크 카드](https://trello.com/c/QYLOYA2Z)와 [게임 API](https://games.roblox.com/v1/games?universeIds=10771959469)를 대조했다. [별도 사전 접속 장소](https://trello.com/c/fGncYKqX)와 [12월 14일 가이드](https://www.youtube.com/watch?v=ivlGaZU4UDo)는 출시판 수치에서 제외했다.
 - **판독 범위** · 2027년 1월 1일 UTC까지 확인한 공개 자료다. [A 솔로](https://www.youtube.com/watch?v=WviJPjP-jyw), [B 주저사](https://www.youtube.com/watch?v=DjwTkcM_0Sc), [C 추천](https://www.youtube.com/watch?v=CkYXjlWcuZk), [D 탈락](https://www.youtube.com/watch?v=y24nhrz9BJU), [E 일지](https://www.youtube.com/watch?v=AhgWjrQh6SI), [F 특급 대사](https://www.youtube.com/watch?v=wJOcMgU-HjU), [G 레이드](https://www.youtube.com/watch?v=rtB7ggjtXsA) 7편의 26개 시점을 직접 판독했다. ID의 숫자는 원본 영상 시작 후 초다. 장면 표본이며 전편 연속 관찰, 동일 빌드 대조, 파티 동시 시점 검증은 하지 않았다.
 - **표기** · [확인] 공식 페이지·API·공개 보드의 기재 내용, [관찰] 플레이 영상·기사 화면·공략·이용자 발언, [추정] 가정에 따른 계산, [해석] 설계 판단, [미확인] 상충하거나 증거가 부족한 내용이다. 보드의 설명은 실서버 판정과 다를 수 있다. 직접 플레이·실결제·내부 로그 열람은 하지 않았다.
-- **원자료** · [장면](data/01-timeline.csv) · [시스템](data/02-systems.csv) · [등급](data/03-grades.csv) · [상품](data/04-products.csv) · [계산](data/05-economy.csv) · [시장](data/06-market.csv) · [사진 출처](data/07-images.csv). 실제 화면은 All Things How와 CIX Gaming의 공개 기사에서 인용했다. 동선과 HUD는 관찰을 바탕으로 재구성했고, 비교 그래프 두 장은 수집한 표본으로 그렸다. [데이터 탐색기](explorer.html)에서 각 행의 출처와 본문으로 이동할 수 있다.
+- **원자료** · [장면](data/01-timeline.csv) · [시스템](data/02-systems.csv) · [등급](data/03-grades.csv) · [상품](data/04-products.csv) · [계산](data/05-economy.csv) · [시장](data/06-market.csv) · [사진 출처](data/07-images.csv). 실제 화면은 All Things How와 CIX Gaming의 공개 기사에서 인용했다. 동선과 HUD는 관찰을 바탕으로 재구성했고, 첫 30분 도식과 비교 그래프 두 장은 수집한 표본으로 그렸다. [데이터 탐색기](explorer.html)에서 각 행의 출처와 본문으로 이동할 수 있다.

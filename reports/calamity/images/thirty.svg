@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="675" viewBox="0 0 820 675" role="img" aria-labelledby="title desc">
+<title id="title">영상 속 같은 30분, 서로 다른 도착점</title>
+<desc id="desc">시각별 관찰 장면. 첫 플레이는 생성과 과제 탐색, 솔로 공략은 승급 뒤 조복, 이미 육성 중인 파티 방송은 심사 뒤 지하 임무로 이어진다. 행의 간격은 경과 시간을 나타내지 않는다.</desc>
+<rect width="820" height="675" fill="#f4f7f6" rx="12"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#172f35">
+<text x="26" y="47" fill="#183139" font-size="34" font-weight="800" text-anchor="start">영상 속 같은 30분, 서로 다른 도착점</text>
+<text x="26" y="84" fill="#183139" font-size="21" font-weight="500" text-anchor="start">각 칸은 한 장면이다. 영상 시각으로 단계별 소요 시간을 잴 수 없다.</text>
+<rect x="20" y="108" width="253" height="540" rx="10" fill="white"/><rect x="20" y="108" width="253" height="82" rx="9" fill="#285888"/>
+<text x="146" y="143" fill="#fff" font-size="27" font-weight="800" text-anchor="middle">첫 플레이</text>
+<text x="146" y="172" fill="#fff" font-size="20" font-weight="500" text-anchor="middle">N  ·  사전 접속 표식</text>
+<text x="146" y="216" fill="#285888" font-size="20" font-weight="700" text-anchor="middle">02:00</text>
+<text x="146" y="245" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">빈 슬롯 확인</text>
+<path d="M34 266h225" stroke="#dae4e4"/>
+<text x="146" y="291" fill="#285888" font-size="20" font-weight="700" text-anchor="middle">10:00</text>
+<text x="146" y="320" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">결점 선택 · 2점 남음</text>
+<path d="M34 341h225" stroke="#dae4e4"/>
+<text x="146" y="366" fill="#285888" font-size="20" font-weight="700" text-anchor="middle">15:04</text>
+<text x="146" y="395" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">결점 선택 · 0점 남음</text>
+<path d="M34 416h225" stroke="#dae4e4"/>
+<text x="146" y="441" fill="#285888" font-size="20" font-weight="700" text-anchor="middle">20:10</text>
+<text x="146" y="470" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">훈련 중 대화</text>
+<path d="M34 491h225" stroke="#dae4e4"/>
+<text x="146" y="516" fill="#285888" font-size="20" font-weight="700" text-anchor="middle">25:00</text>
+<text x="146" y="545" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">부가 과제 등록</text>
+<path d="M34 566h225" stroke="#dae4e4"/>
+<text x="146" y="591" fill="#285888" font-size="20" font-weight="700" text-anchor="middle">30:00</text>
+<text x="146" y="620" fill="#285888" font-size="23" font-weight="700" text-anchor="middle">파티 명단과 이동</text>
+<rect x="283" y="108" width="253" height="540" rx="10" fill="white"/><rect x="283" y="108" width="253" height="82" rx="9" fill="#126359"/>
+<text x="409" y="143" fill="#fff" font-size="27" font-weight="800" text-anchor="middle">솔로 공략</text>
+<text x="409" y="172" fill="#fff" font-size="20" font-weight="500" text-anchor="middle">A  ·  편집 영상</text>
+<text x="409" y="216" fill="#126359" font-size="20" font-weight="700" text-anchor="middle">02:00</text>
+<text x="409" y="245" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">진영 선택</text>
+<path d="M297 266h225" stroke="#dae4e4"/>
+<text x="409" y="291" fill="#126359" font-size="20" font-weight="700" text-anchor="middle">10:20</text>
+<text x="409" y="320" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">임무 S · 레벨 4</text>
+<path d="M297 341h225" stroke="#dae4e4"/>
+<text x="409" y="366" fill="#126359" font-size="20" font-weight="700" text-anchor="middle">10:50</text>
+<text x="409" y="395" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">추천 안내</text>
+<path d="M297 416h225" stroke="#dae4e4"/>
+<text x="409" y="441" fill="#126359" font-size="20" font-weight="700" text-anchor="middle">22:03</text>
+<text x="409" y="470" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">3급 · 상한 100</text>
+<path d="M297 491h225" stroke="#dae4e4"/>
+<text x="409" y="516" fill="#126359" font-size="20" font-weight="700" text-anchor="middle">25:06</text>
+<text x="409" y="545" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">출력 100 확인</text>
+<path d="M297 566h225" stroke="#dae4e4"/>
+<text x="409" y="591" fill="#126359" font-size="20" font-weight="700" text-anchor="middle">30:00</text>
+<text x="409" y="620" fill="#126359" font-size="23" font-weight="700" text-anchor="middle">대사 조복 · HP 1</text>
+<rect x="546" y="108" width="253" height="540" rx="10" fill="white"/><rect x="546" y="108" width="253" height="82" rx="9" fill="#98421f"/>
+<text x="672" y="143" fill="#fff" font-size="27" font-weight="800" text-anchor="middle">파티 생방송</text>
+<text x="672" y="172" fill="#fff" font-size="20" font-weight="500" text-anchor="middle">P  ·  육성 도중 시작</text>
+<text x="672" y="216" fill="#98421f" font-size="20" font-weight="700" text-anchor="middle">01:40</text>
+<text x="672" y="245" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">이미 파티와 학교에</text>
+<path d="M560 266h225" stroke="#dae4e4"/>
+<text x="672" y="291" fill="#98421f" font-size="20" font-weight="700" text-anchor="middle">05:00</text>
+<text x="672" y="320" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">3급 심사 안내</text>
+<path d="M560 341h225" stroke="#dae4e4"/>
+<text x="672" y="366" fill="#98421f" font-size="20" font-weight="700" text-anchor="middle">09:20</text>
+<text x="672" y="395" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">승급 · 상한 100</text>
+<path d="M560 416h225" stroke="#dae4e4"/>
+<text x="672" y="441" fill="#98421f" font-size="20" font-weight="700" text-anchor="middle">09:40</text>
+<text x="672" y="470" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">기술 트리 확인</text>
+<path d="M560 491h225" stroke="#dae4e4"/>
+<text x="672" y="516" fill="#98421f" font-size="20" font-weight="700" text-anchor="middle">25:00</text>
+<text x="672" y="545" fill="#183139" font-size="23" font-weight="700" text-anchor="middle">학교 주변 집결</text>
+<path d="M560 566h225" stroke="#dae4e4"/>
+<text x="672" y="591" fill="#98421f" font-size="20" font-weight="700" text-anchor="middle">30:00</text>
+<text x="672" y="620" fill="#98421f" font-size="23" font-weight="700" text-anchor="middle">지하 선로 전투</text>
+</g></svg>
