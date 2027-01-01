@@ -1,0 +1,64 @@
+ID,게임,날짜_UTC,요일,구분,일평균동접_명,일최고동접_명,최고50만미만,검증,출처,조사일_KST,본문
+W01,99 Nights in the Forest,2026-12-11,Fri,평일,160620,225007,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W02,99 Nights in the Forest,2026-12-12,Sat,주말,300861,1525866,제외,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W03,99 Nights in the Forest,2026-12-13,Sun,주말,275947,320502,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W04,99 Nights in the Forest,2026-12-14,Mon,평일,156905,213630,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W05,99 Nights in the Forest,2026-12-15,Tue,평일,149313,204880,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W06,99 Nights in the Forest,2026-12-16,Wed,평일,152879,199598,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W07,99 Nights in the Forest,2026-12-17,Thu,평일,144782,197973,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W08,99 Nights in the Forest,2026-12-18,Fri,평일,165272,234933,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W09,99 Nights in the Forest,2026-12-19,Sat,주말,235209,986037,제외,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W10,99 Nights in the Forest,2026-12-20,Sun,주말,209848,247260,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W11,99 Nights in the Forest,2026-12-21,Mon,평일,172541,237529,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W12,99 Nights in the Forest,2026-12-22,Tue,평일,191853,589255,제외,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W13,99 Nights in the Forest,2026-12-23,Wed,평일,199588,261093,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W14,99 Nights in the Forest,2026-12-24,Thu,평일,182276,242048,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W15,99 Nights in the Forest,2026-12-25,Fri,평일,192184,253106,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W16,99 Nights in the Forest,2026-12-26,Sat,주말,258561,917589,제외,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W17,99 Nights in the Forest,2026-12-27,Sun,주말,237030,278251,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W18,99 Nights in the Forest,2026-12-28,Mon,평일,217996,276890,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W19,99 Nights in the Forest,2026-12-29,Tue,평일,217449,272461,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W20,99 Nights in the Forest,2026-12-30,Wed,평일,212162,265450,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W21,99 Nights in the Forest,2026-12-31,Thu,평일,199382,253299,포함,[관찰] PlayTime,https://playtimestats.com/game/99-nights-in-the-forest,2027-01-01,report.html#주말에-얼마나-몰렸나
+W22,Blox Fruits,2026-12-11,Fri,평일,299772,454043,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W23,Blox Fruits,2026-12-12,Sat,주말,360023,475491,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W24,Blox Fruits,2026-12-13,Sun,주말,352936,449243,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W25,Blox Fruits,2026-12-14,Mon,평일,262565,405654,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W26,Blox Fruits,2026-12-15,Tue,평일,247592,387590,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W27,Blox Fruits,2026-12-16,Wed,평일,253156,390343,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W28,Blox Fruits,2026-12-17,Thu,평일,258915,386931,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W29,Blox Fruits,2026-12-18,Fri,평일,287186,428161,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W30,Blox Fruits,2026-12-19,Sat,주말,340094,456398,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W31,Blox Fruits,2026-12-20,Sun,주말,352319,447727,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W32,Blox Fruits,2026-12-21,Mon,평일,337415,484219,포함,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W33,Blox Fruits,2026-12-22,Tue,평일,376807,525746,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W34,Blox Fruits,2026-12-23,Wed,평일,415606,580821,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W35,Blox Fruits,2026-12-24,Thu,평일,664508,1948545,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W36,Blox Fruits,2026-12-25,Fri,평일,893641,1819541,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W37,Blox Fruits,2026-12-26,Sat,주말,1016492,1980512,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W38,Blox Fruits,2026-12-27,Sun,주말,980553,1757041,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W39,Blox Fruits,2026-12-28,Mon,평일,902403,1720640,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W40,Blox Fruits,2026-12-29,Tue,평일,980575,1704802,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W41,Blox Fruits,2026-12-30,Wed,평일,917895,1406114,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W42,Blox Fruits,2026-12-31,Thu,평일,794091,1412566,제외,[관찰] PlayTime,https://playtimestats.com/game/blox-fruits,2027-01-01,report.html#주말에-얼마나-몰렸나
+W43,Adopt Me!,2026-12-11,Fri,평일,482282,796994,제외,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W44,Adopt Me!,2026-12-12,Sat,주말,524006,1387595,제외,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W45,Adopt Me!,2026-12-13,Sun,주말,531604,617477,제외,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W46,Adopt Me!,2026-12-14,Mon,평일,327407,458484,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W47,Adopt Me!,2026-12-15,Tue,평일,323227,408047,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W48,Adopt Me!,2026-12-16,Wed,평일,395630,504924,제외,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W49,Adopt Me!,2026-12-17,Thu,평일,406735,459441,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W50,Adopt Me!,2026-12-18,Fri,평일,390205,498725,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W51,Adopt Me!,2026-12-19,Sat,주말,351612,1010783,제외,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W52,Adopt Me!,2026-12-20,Sun,주말,241272,328978,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W53,Adopt Me!,2026-12-21,Mon,평일,203003,276970,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W54,Adopt Me!,2026-12-22,Tue,평일,191994,279878,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W55,Adopt Me!,2026-12-23,Wed,평일,219316,288152,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W56,Adopt Me!,2026-12-24,Thu,평일,267919,517374,제외,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W57,Adopt Me!,2026-12-25,Fri,평일,330823,1406589,제외,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W58,Adopt Me!,2026-12-26,Sat,주말,331699,412740,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W59,Adopt Me!,2026-12-27,Sun,주말,375843,435709,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W60,Adopt Me!,2026-12-28,Mon,평일,434106,491577,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W61,Adopt Me!,2026-12-29,Tue,평일,320901,427652,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W62,Adopt Me!,2026-12-30,Wed,평일,278832,313444,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나
+W63,Adopt Me!,2026-12-31,Thu,평일,241871,271307,포함,[관찰] PlayTime,https://playtimestats.com/game/adopt-me,2027-01-01,report.html#주말에-얼마나-몰렸나

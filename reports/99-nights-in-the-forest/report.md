@@ -1,16 +1,74 @@
 # 99 Nights in the Forest
 
-숲에 한 번 더 들어가면 앞으로 버틸 밤이 줄어든다. 기지에 남아 침대를 만든 사람과 동굴에서 아이를 구해 온 사람이 다음 아침에 같은 보상을 받는다.
+친구와 99일을 넘기고 나면 두 가지 기록이 남는다. 얼마나 오래 살아남았는지, 얼마나 빨리 99일에 도달했는지다. 같은 팀이 다음 주에 반대 방향의 기록을 노릴 수 있다.
+
+**[해석] 장기 인기의 가장 설득력 있는 이유는 실력이 다른 친구가 한 판을 함께 끝내고 다음 판의 목표까지 바꿀 수 있다는 점이다.** [Roblox의 2026년 결산](https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next)에서 총 플레이 시간 3위였으며, 함께 많이 플레이한 게임으로도 소개됐다. [인기 추이](#장기-인기의-근거) · [주말 효과](#주말에-얼마나-몰렸나) · [복귀와 이탈 사례](#다시-모이는-이유)
 
 | 결정 | 첫 버전에서 확인할 행동 |
 | --- | --- |
 | **먼저 만든다** | 한 팀이 불을 지키며 짧은 수집과 긴 구조 중 하나를 고른다. 귀환 뒤 다음 아침에 누가 며칠을 벌었는지 보여준다. |
-| **비교 실험한다** | 배율만 표시한 팀과 ‘이 구조에 성공하면 7밤 → 6밤’까지 본 팀이 실제로 다르게 움직이는지 본다. |
+| **비교 실험한다** | 첫 완주 후 같은 동료와 역할을 바꾸거나 기록을 단축할 수 있게 제안해 본다. 7일 안에 새 판을 함께 여는지 비교한다. |
 | **보류한다** | 장시간 순위 보상과 전멸 직후 결제 권유. 먼저 무료 구조 방법을 아는지, 다음 판에 같은 동료를 찾는지 확인한다. |
 
 > **핵심 인사이트 · 캠프가 안전해질수록 밖으로 나갈 이유가 약해진다.** 초반에는 구조로 줄일 밤이 많다. 후반에는 남은 밤이 그대로일 수도 있다. 그때부터는 구한 아이가 해 주는 일, 동료와 세운 약속, 기록이 중요해진다.
 
 [관찰] [협동 영상 1:11:10](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4270s)에는 아직 91일이다. [15초 뒤](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4285s) 침대 넷과 아이 넷이 ×9 옆에 뜨고 [1:11:30](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4290s)에는 100일이다. 99일을 목표로 삼아도 실제로 밤 99번을 견딜 필요는 없다. [남은 밤 계산표](data/03-nights.csv) · [장면별 근거](data/01-timeline.csv)
+
+## 장기 인기의 근거
+
+[해석] 첫 분석에서는 **한 판에서 왜 다시 숲으로 나가는가**를 설명했다. 침대 제작과 아이 구조가 앞으로 버틸 밤을 줄여 주기 때문이다. 이번에 추가한 질문은 **이미 99일을 넘긴 사람이 왜 다음 주에 다시 접속하는가**다. 날짜 배율의 직접적인 이득은 완주 직전부터 사라지므로 다른 설명이 필요하다.
+
+[확인] 2025년 6월 출시 후 [개발진이 소개한 2025년 최고 동접](https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940)은 약 1,400만 명이다. 이 한순간의 기록보다 긴 인기를 판단하기에 적합한 근거는 [2025년 4분기 주주 서한](https://www.sec.gov/Archives/edgar/data/1315098/000131509826000009/ex991-q42025shareholder.htm)에서 이용자와 플레이 시간이 큰 작품으로 꼽혔고, 이듬해 [12월 15일 공식 결산](https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next)에서도 총 플레이 시간이 Brookhaven RP와 Steal An Egg에 이어 세 번째였다는 사실이다. 결산은 연말 전에 발표됐다.
+
+**[관찰] 인기가 크게 식었던 구간도 있다.** MaxPower Gaming의 [7월 분석](https://www.maxpowergaming.co/post/roblox-top-games-july-26)과 [9월 표](https://www.maxpowergaming.co/post/roblox-s-top-games-in-september-2026-steal-an-egg-pulls-away-as-ride-a-pet-arrives)를 보면 2026년 평균 동접은 1월 55.7만 명 초과에서 5월 약 18.7만 명으로 하락했다. 6월 22.3만 명, 7월 24.3만 명으로 회복한 뒤 8월 19.9만 명, 9월 12.9만 명으로 다시 떨어졌다. 9월에도 이 집계의 8위였다.
+
+다른 집계인 PlayTime에서 [11월 1~29일](https://playtimestats.com/most-popular-roblox-games/2026-11) 평균은 162,226명, [12월 2~31일](https://playtimestats.com/most-popular-roblox-games/2026-12)은 192,821명으로 **18.9% 증가**했다. 같은 기간 DOORS는 41.1% 감소했고 Blox Fruits는 74.5% 증가했다. 99 Nights는 두 번 모두 집계 대상 중 6위였지만 대상은 139작에서 298작으로 늘었다. 11월 30일과 12월 1일은 수집 누락으로 제외됐다. 두 사이트를 이어 하나의 연속 추세로 계산하지 않았다. [월별 수치 14건](data/11-months.csv)
+
+## 주말에 얼마나 몰렸나
+
+![2026년 12월 11일부터 31일까지의 일평균 동접. 평일 18.1만 명, 주말 25.3만 명](images/weekends.svg)
+
+*일평균 동접을 하루씩 같은 비중으로 계산했다. 민트색은 평일, 주황색은 토·일요일이다. [PlayTime 일별 표](https://playtimestats.com/game/99-nights-in-the-forest) · [세 게임의 같은 21일, 총 63행](data/10-daily.csv)*
+
+[추정] 12월 11~31일 UTC 기준, 99 Nights는 평일 15일 평균 **181,013명**, 주말 6일 평균 **252,909명**이었다. 주말 증가율은 39.7%로 같은 날짜의 [Adopt Me!](https://playtimestats.com/game/adopt-me) 22.3%, [Blox Fruits](https://playtimestats.com/game/blox-fruits) 7.8%보다 높았다. 후자의 절대 동접은 더 크다. 각 게임의 운영 일정과 이용자 구성이 달라 협동 기능의 효과만 따로 계산할 수는 없다.
+
+**토요일의 순간 최고치가 결과를 전부 설명할까?** 12일에 가장 붐빈 순간은 152만 5,866명이었지만 그날 평균은 30만 861명이었다. 토요일을 모두 빼고 일요일 세 번만 봐도 평균 240,942명으로 평일보다 33.1% 높다. 또 하루 최고 동접이 50만 명 이상이었던 12·19·22·26일을 통째로 제외하면 남은 17일 평균은 190,951명이다. 급등일 밖에도 이용 규모가 상당하다. 50만 명은 비교를 위한 임의 기준이고 연말 방학, 행사 잔여 효과, 장시간 접속은 남는다.
+
+## 다시 모이는 이유
+
+### 1. 함께할 수 있는 일이 많고, 함께 확인하는 결과는 하나다
+
+[확인] [공동 개발자 Alec Kieft의 인터뷰](https://www.pcgamer.com/games/survival-crafting/with-a-peak-player-count-of-14-2-million-99-nights-in-the-forest-has-an-audience-other-multiplayer-games-would-kill-for-to-find-these-behemoth-playerbases-you-need-to-be-on-a-platform-like-roblox/)는 친구들이 긴 시간을 함께 낼 수 있는 주말에 어디까지 갈지 도전한다고 설명한다. 기사는 벌목과 기지 건설 중에는 대화할 여유도 있다고 짚었다.
+
+[관찰] [가족 플레이 사례](https://www.reddit.com/r/99nightsintheforest/comments/1vr6rb2/any_parents_got_here_because_of_their_kids/)에서는 부모가 Vampire를, 자녀가 Chef를 골라 일주일에 한두 번 함께했다. 한쪽은 원정에 나서고 다른 쪽은 탐험·건축·요리를 즐겼다. 앞서 판독한 [협동 영상 1:11:10](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4270s)에서는 캠프에 세 명이 나란히 섰다가 [15초 뒤](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4285s) 아이 넷과 침대 넷의 합산 결과를 맞는다. 서로 다른 표본이므로 영상 속 세 명의 역할은 알 수 없다.
+
+[해석] 팀에서 가장 잘 싸우는 사람을 따라다니지 않아도 기여할 자리가 있다. 낮에는 각자 좋아하는 일을 하고 밤에는 같은 장소에서 지난 원정 이야기를 나눈다. 성과가 각자의 장비에만 남았다면 요리와 건축을 좋아하는 사람이 전투를 좋아하는 친구와 매주 같은 판을 열 이유가 약해졌을 것이다.
+
+### 2. 완주자의 목표가 오래 버티기에서 빨리 끝내기로 바뀐다
+
+[관찰] [다시 접속하는 동기를 묻는 글](https://www.reddit.com/r/99nightsintheforest/comments/1rimmr1/motivation_to_play/)에서 한 이용자는 흥미가 줄어든 뒤에도 친구와 약 55분 기록을 냈고, 사 놓고 쓰지 않았던 직업을 키우면서 다시 재미를 느꼈다고 했다. 다른 댓글의 목표는 장기 생존 순위였다. [개인 기록판](#함께-남는-이유)에 두 기록이 함께 있는 이유를 짐작할 수 있다.
+
+[해석] 오래 살아남으려는 팀은 식량 생산과 방어에 투자한다. 반대로 최단 기록을 노리는 팀은 첫날부터 누가 고철을 모으고 누가 동굴에 갈지 나눈다. **같은 첫날의 선택이 달라지므로 숙련자가 처음부터 다시 할 이유가 생긴다.** 사슴은 첫 판에 기억하기 쉬운 얼굴을 주고, 재도전에서는 이전 판보다 잘할 수 있는 판단이 쌓인다.
+
+### 3. 본편 업데이트를 쉬어도 모일 날은 남겼다
+
+[관찰] [개발진 팟캐스트](https://www.youtube.com/watch?v=hohwBQGQO7c)의 [전사 36:22~37:02](https://www.listennotes.com/da/podcasts/made-on-roblox/they-built-99-nights-in-3-c37eYUZ89Qy/transcript/)에는 약 6주간 쉬는 동안에도 상승세를 보였다는 회고가 있다. 구체적인 지표나 상승 폭은 밝히지 않았다. [당시 공지 보관본](https://abusetime.dev/games/99-nights-in-the-forest/archive?page=2)에는 본편이 쉬는 동안에도 토요일 파티가 이어진다고 적혀 있다. 4월 25일~6월 13일은 공지 노출 기간이다. 녹음과 전사 시각, 회차별 실제 개최 여부는 대조하지 못했다.
+
+[해석] 이 사례는 매주 새 콘텐츠를 만들어야만 사람들이 온다는 설명을 약하게 만든다. 파티가 남아 있었으므로 운영을 전부 멈춰도 된다는 증거로 쓰기도 어렵다. [Creator Exchange의 업데이트 14건 요약](https://creatorexchange.io/roblox-game/7326934954/99-nights-in-the-forest)에서도 다음 주 평균이 증가한 경우는 6건이다. 선정 기준과 주별 원자료가 공개되지 않아 보조 근거로만 썼다.
+
+### 4. 새 콘텐츠가 익숙한 행동의 가치를 바꾼다
+
+- **구조** · [7월과 8월의 아이 업데이트](https://abusetime.dev/games/99-nights-in-the-forest/archive?page=2) 이후에는 [구한 아이를 돌보면 벌목·낚시·요리·고철 수집을 맡길 수 있다](https://allthings.how/99-nights-in-the-forest-what-the-kids-have-jobs-update-adds/). 같은 동굴을 찾아도 이제는 일손을 구하는 목적이 더해진다.
+- **다음 판 준비** · [4월 제물 가이드](https://allthings.how/99-nights-in-the-forest-offerings-guide-and-effects/)와 [별도 공략](https://progameguides.com/roblox/all-offerings-effects-in-99-nights-in-the-forest/)에서는 보유한 제물을 나중에 쓸 수 있고 파란 제물은 비가 올 때 불이 약해지는 속도를 늦춘다고 설명한다. 기지는 초기화돼도 다음 판의 조건을 바꿀 수 있다.
+- **계절 행사** · [12월 순록 구조 토론](https://www.reddit.com/r/99nightsintheforest/comments/1ykh7qr/fast_way_to_grind_candy_canes/)에서는 다시 나타날 순록을 위해 썰매와 음식, 순간이동 설비를 미리 배치하자는 전략이 나왔다. 이미 보유한 직업이 보상이라면 수집하지 않겠다는 의견도 있었다.
+
+### 무엇이 이 설명을 뒤집을까
+
+[관찰] [1,000일을 넘기고 지쳤다는 글](https://www.reddit.com/r/99nightsintheforest/comments/1tbcyj5/numbers_havent_moved/)과 [500일 이후에는 TV를 보며 식사·방어 위주로 조작했다는 사례](https://www.reddit.com/r/99nightsintheforest/comments/1vr6rb2/any_parents_got_here_because_of_their_kids/)도 있다. [유저 반응과 인터뷰 11건](data/12-return.csv)은 행동의 종류를 보여준다. 얼마나 흔한지는 알 수 없다.
+
+[해석] 이용 시간이 긴 이유에는 신규 유입, 긴 한 판, 낮은 집중도로 계속 켜 둔 시간, 같은 친구의 재방문이 모두 들어갈 수 있다. [Roblox 추천 문서](https://create.roblox.com/docs/discovery)는 의도적으로 친구와 함께한 일수를 신호로 설명하지만, 추천 경로로 처음 유입된 이용자의 행동과 다른 유입 경로를 구분한다. 이 게임의 실제 추천 기여도와 30일 잔존율은 미공개다.
+
+> **핵심 인사이트 · 개발팀이 먼저 검증할 질문은 ‘지난주에 같이 깬 친구와 이번 주에는 뭘 다르게 해 볼까’다.** 완주 화면에 기록만 보여 주는 팀과 역할 교대 또는 최단 기록 도전을 제안하는 팀을 무작위로 나눈다. 최초 완주 팀 중 두 명 이상이 다음 날부터 7일 안에 다른 판을 함께 시작한 비율을 비교한다. 기존 방 재접속과 파티 방은 뺀다. 전체 재도전율, 솔로 복귀율, 새 판의 역할 변경도 확인한다. 같은 팀 복귀가 늘지 않고 초보 유입과 판 길이만 늘었다면 이 설명의 우선순위를 낮춘다.
 
 ## 첫날의 선택
 
@@ -237,4 +295,4 @@
 - **[확인]** 공식 소개·개발진 발표. **[관찰]** 공개 영상·이미지·가이드·개인 사례. **[추정]** 명시한 조건의 계산. **[해석]** 설계 판단과 제안. **[미확인]** 현행 여부 또는 근거 부족.
 - **영상** [A Magib](https://www.youtube.com/watch?v=QU8-0vIdS_E&t=79s) · [B Pinnat](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=278s) · [C Turankh](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4285s) · [D 구조 가이드](https://www.youtube.com/watch?v=V4BMGT0Tukw&t=167s)는 화면 판독, [E lwz](https://www.youtube.com/watch?v=BYMWhGWUXJ8&t=8458s)는 설명란만 참고했다. 시간은 각 영상 시작 기준이다. 큰 편집 자막과 제작자 로고는 게임 HUD에서 제외했다.
 - **근거 범위** [개발진 인터뷰](https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940)와 [공식 수상 내역](https://about.roblox.com/newsroom/2026/09/2026-roblox-innovation-awards)은 해당 시점의 설명이다. 독립 공략은 당시 자료로 읽고, Reddit은 검색 색인의 글·댓글 표본으로만 사용했다. 전원 이탈 후 복구, 첫 동굴 잠금, 작업대 3 비용은 같은 버전에서 재검증할 항목이다.
-- **원자료** [타임라인](data/01-timeline.csv) · [제작](data/02-crafting.csv) · [남은 밤](data/03-nights.csv) · [시스템](data/04-systems.csv) · [다이아](data/05-diamonds.csv) · [상품](data/06-products.csv) · [시장](data/07-market.csv) · [공식 자료와 반응](data/08-evidence.csv) · [이미지 원본](data/09-images.csv). 실제 화면 7장과 개발 스케치 1장에 출처를 표시했다. 동선과 HUD 두 도식은 분석용으로 재구성했다.
+- **원자료** [타임라인](data/01-timeline.csv) · [제작](data/02-crafting.csv) · [남은 밤](data/03-nights.csv) · [시스템](data/04-systems.csv) · [다이아](data/05-diamonds.csv) · [상품](data/06-products.csv) · [시장](data/07-market.csv) · [공식 자료와 반응](data/08-evidence.csv) · [이미지 원본](data/09-images.csv). 추가 조사 자료는 [일별 동접](data/10-daily.csv) · [월간 비교](data/11-months.csv) · [재도전 사례](data/12-return.csv)다. 실제 화면 7장과 개발 스케치 1장에 출처를 표시했다. 동선과 HUD 두 도식은 분석용으로 재구성했다.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 445" role="img" aria-labelledby="t d">
+<title id="t">2026년 12월 11일부터 31일까지 99 Nights의 일평균 동시 접속자</title><desc id="d">평일 평균 약 18만 명, 주말 평균 약 25만 명. 12일이 가장 높고 17일이 가장 낮다.</desc>
+<rect width="760" height="445" rx="18" fill="#112e2d"/>
+<g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif" fill="#f6f7ee" font-size="22">
+<text x="30" y="45" font-weight="700" font-size="27">12월의 세 주말</text>
+<text x="726" y="45" text-anchor="end" font-size="20">일평균 동시 접속 · 만 명</text>
+<g font-size="23" font-weight="700"><text x="32" y="90" fill="#8ddac9">평일 18.1만</text><text x="224" y="90" fill="#ffcc79">주말 25.3만</text><text x="726" y="90" text-anchor="end">+39.7%</text></g>
+<path stroke="#40605c" d="M70 365H729"/><text x="54" y="372" text-anchor="end">0</text>
+<path stroke="#40605c" d="M70 295H729"/><text x="54" y="302" text-anchor="end">10</text>
+<path stroke="#40605c" d="M70 225H729"/><text x="54" y="232" text-anchor="end">20</text>
+<path stroke="#40605c" d="M70 155H729"/><text x="54" y="162" text-anchor="end">30</text>
+<rect x="75" y="252.57" width="23" height="112.43" rx="3" fill="#8ddac9"><title>12월 11일 · 160,620명</title></rect>
+<rect x="106" y="154.4" width="23" height="210.6" rx="3" fill="#ffcc79"><title>12월 12일 · 300,861명</title></rect>
+<text x="117" y="138.4" fill="#ffcc79" text-anchor="middle" font-weight="700">30.1</text>
+<text x="117" y="405" text-anchor="middle">12일</text>
+<rect x="137" y="171.84" width="23" height="193.16" rx="3" fill="#ffcc79"><title>12월 13일 · 275,947명</title></rect>
+<rect x="168" y="255.17000000000002" width="23" height="109.83" rx="3" fill="#8ddac9"><title>12월 14일 · 156,905명</title></rect>
+<rect x="199" y="260.48" width="23" height="104.52" rx="3" fill="#8ddac9"><title>12월 15일 · 149,313명</title></rect>
+<text x="210" y="405" text-anchor="middle">15일</text>
+<rect x="230" y="257.98" width="23" height="107.02" rx="3" fill="#8ddac9"><title>12월 16일 · 152,879명</title></rect>
+<rect x="261" y="263.65" width="23" height="101.35" rx="3" fill="#8ddac9"><title>12월 17일 · 144,782명</title></rect>
+<rect x="292" y="249.31" width="23" height="115.69" rx="3" fill="#8ddac9"><title>12월 18일 · 165,272명</title></rect>
+<rect x="323" y="200.35" width="23" height="164.65" rx="3" fill="#ffcc79"><title>12월 19일 · 235,209명</title></rect>
+<text x="334" y="184.35" fill="#ffcc79" text-anchor="middle" font-weight="700">23.5</text>
+<text x="334" y="405" text-anchor="middle">19일</text>
+<rect x="354" y="218.11" width="23" height="146.89" rx="3" fill="#ffcc79"><title>12월 20일 · 209,848명</title></rect>
+<rect x="385" y="244.22" width="23" height="120.78" rx="3" fill="#8ddac9"><title>12월 21일 · 172,541명</title></rect>
+<rect x="416" y="230.7" width="23" height="134.3" rx="3" fill="#8ddac9"><title>12월 22일 · 191,853명</title></rect>
+<text x="427" y="405" text-anchor="middle">22일</text>
+<rect x="447" y="225.29" width="23" height="139.71" rx="3" fill="#8ddac9"><title>12월 23일 · 199,588명</title></rect>
+<rect x="478" y="237.41" width="23" height="127.59" rx="3" fill="#8ddac9"><title>12월 24일 · 182,276명</title></rect>
+<rect x="509" y="230.47" width="23" height="134.53" rx="3" fill="#8ddac9"><title>12월 25일 · 192,184명</title></rect>
+<rect x="540" y="184.01" width="23" height="180.99" rx="3" fill="#ffcc79"><title>12월 26일 · 258,561명</title></rect>
+<text x="551" y="168.01" fill="#ffcc79" text-anchor="middle" font-weight="700">25.9</text>
+<text x="551" y="405" text-anchor="middle">26일</text>
+<rect x="571" y="199.08" width="23" height="165.92" rx="3" fill="#ffcc79"><title>12월 27일 · 237,030명</title></rect>
+<rect x="602" y="212.4" width="23" height="152.6" rx="3" fill="#8ddac9"><title>12월 28일 · 217,996명</title></rect>
+<rect x="633" y="212.79" width="23" height="152.21" rx="3" fill="#8ddac9"><title>12월 29일 · 217,449명</title></rect>
+<text x="644" y="405" text-anchor="middle">29일</text>
+<rect x="664" y="216.49" width="23" height="148.51" rx="3" fill="#8ddac9"><title>12월 30일 · 212,162명</title></rect>
+<rect x="695" y="225.43" width="23" height="139.57" rx="3" fill="#8ddac9"><title>12월 31일 · 199,382명</title></rect>
+<text x="706" y="405" text-anchor="middle">31일</text>
+</g></svg>
