@@ -1,16 +1,141 @@
 # Bee Swarm Simulator
 
-오래 쉬었다 돌아와도 예전에 키운 벌로 새 조합을 시험하고, 모아 둔 재료로 다음 장비를 완성할 수 있다.
+첫 가방을 바꾸면 왕복이 줄고, 25마리를 채우면 장비와 벌집 사이에서 예산을 짠다. 50칸을 다 채운 뒤에도 로보 베어 도전에 데려갈 첫 세 마리를 다시 고른다.
 
-> **핵심 인사이트 · 시즌은 돌아올 날짜를 주고, 남아 있는 벌집은 돌아와서 할 일을 준다.** [해석] 다음 주에도 플레이할 이유는 한 번의 채집으로 여러 목표가 함께 진전될 때 생긴다.
+> **핵심 인사이트 · 오래 붙잡는 힘은 막혔을 때도 오늘의 플레이가 내일 쓸 자산으로 남는 데 있다.** [해석] 반대로 애써 모은 알을 잘못 쓰거나 벌집을 바꾼 뒤 되돌리기 어렵다고 느낄 때는 같은 축적이 이탈 위험으로 바뀐다.
 
 |결정|먼저 확인할 것|
 |---|---|
-|**먼저 제작**|한 밭에서 의뢰·장비·영구 보너스를 함께 진전시키는 구조|
-|**비교 실험**|복귀 직후 예전에 모은 벌로 가능한 새 조합 하나를 안내하는 효과|
-|**보류**|연속 접속 보상 확대. 체류 시간과 다음 주 재방문을 따로 측정한다.|
+|**먼저 제작**|다음 문과 그 안에서 할 일을 함께 보여 준다. 은알로 다섯 마리를 채우면 새 밭에서 바로 의뢰를 시작할 수 있게 한다.|
+|**비교 실험**|희귀 알 부화 전에 제작 용도와 부족분을 보여 주면 후회가 줄고 새 벌 실험은 유지될까?|
+|**보류**|후반의 일괄 비용 인하. 재료 부족, 편성 실수, 기록 도전을 구분해 본다.|
 
-[공식 게임 · Onett](https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator) · 2027년 1월 1일 UTC · [시즌별 동접](explorer.html#csv-23) · [검은곰 의뢰 75건](explorer.html#csv-25) · [영상 52개 시점](explorer.html#csv-14)
+[공식 게임 · Onett](https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator) · 2027년 1월 1일 UTC · [10단계 탐색](explorer.html#csv-29) · [비용과 재료](explorer.html#csv-30) · [장면과 유저 사례](explorer.html#csv-31) · [장기 흥행 분석](#일곱-해의-흥행)
+
+## 초반에 다음 문이 보이는 이유
+
+[해석] 아래 열 단계는 **지금 무엇 때문에 다음 행동을 못 하는가**를 기준으로 나눴다. 문은 마릿수로 열리지만 장비·수집·도전은 동시에 진행된다. 35마리부터는 특히 순서가 바뀔 수 있다. 각각 다른 계정의 장면과 이용자 사례를 이은 분석으로, 같은 사람의 성장 일지나 평균 도달 시간은 아니다.
+
+[![꿀을 만드는 동안 화면 왼쪽에 흰 꽃과 여러 밭, 사냥과 레벨 과제가 함께 남아 있다](images/parallel.jpg)](images/parallel.jpg)
+
+*H490 · [xNose 08:10](https://www.youtube.com/watch?v=zIawb9FPv1w&t=490s). 왼쪽의 검은곰 55번째 의뢰와 갈색곰·북극곰 의뢰, 벌 8마리를 8레벨로 올리는 목표가 함께 보인다. 변환하는 동안 다음 밭과 간식을 줄 벌을 고를 수 있다. 35번째 칸을 구매하는 장면은 아니다.*
+
+[![처음 5마리를 모을 때부터 최종 도전까지, 진행을 결정하는 수치와 막혔을 때 가능한 행동](images/journey.svg)](images/journey.svg)
+
+*빠른 이동 · [첫 구매](#01-첫-가방과-다섯-마리) · [25마리](#05-정상에서의-첫-예산) · [35마리](#06-코코넛-크랩과-벌-레벨) · [별 부적](#08-첫-최상급-별-부적) · [색 선택](#09-세-가지-벌집) · [기록 도전](#10-마지막-칸-이후)*
+
+### 01 첫 가방과 다섯 마리
+
+**한 번 더 캐면 무엇이 편해질까?** [관찰] 검은곰은 해바라기 꽃가루 100개를 요구하고 꿀 200을 준다. 곧바로 민들레 250개를 시키는데 기본 가방은 200칸이다. [01:49 보상 알림과 다음 목표](https://www.youtube.com/watch?v=i3-eV6o48gM&t=109s)가 겹쳐 뜬다. 첫 보상을 받는 순간 다음 불편이 보인다.
+
+[추정] 꿀 1,000이 있다면 Jar에 650을 써서 다음 500개 의뢰를 세 가방에서 한 가방으로 줄이거나, 전액으로 첫 추가 알을 사서 다섯 마리 문에 한 걸음 다가간다. [여섯 번째 의뢰의 은알](https://www.bsswiki.org/wiki/Black_Bear)을 빈칸에 놓으면 첫 다섯 마리에 드는 상점 알값은 14,458에서 7,750으로 줄어든다. 다음 의뢰는 방금 열린 **대나무밭에서 4,000개**다. 보상이 다음 의뢰를 할 자격까지 보탠다. [첫 구매 화면과 계산](#첫-구매)
+
+### 02 다섯 마리와 첫 사냥
+
+**거미가 없으면 어디로 갈까?** [관찰] 5~9마리 구간에 [대나무·거미·딸기밭과 판다곰](https://www.bsswiki.org/wiki/Basic_Bee_Gate)이 열린다. 무당벌레 한 마리로 시작한 [판다곰 의뢰](https://www.bsswiki.org/wiki/Panda_Bear)는 4·6·8번째에 거미를 각각 1·5·10마리 요구한다. 8번째 보상에 은알이 있다.
+
+[추정] 거미밭 한 곳에서 [기본 30분 간격](https://bssmeta.org/guides/mobs?mob=Spider)으로만 잡으면 첫 처치와 16번째 사이에 15번의 간격, 합계 7시간 30분이 생긴다. 사이 의뢰가 제때 끝나고 별도 소환·단축이 없는 예다. **이 은알을 기다리지 않고도 10마리 문을 열 수 있다.** [해석] 사냥 사이에 검은곰 의뢰로 꿀을 모아 알을 먼저 살 수 있다. 같은 타이머도 다른 일을 아는 사람에게는 돌아올 약속이 되고, 판다곰만 따라온 사람에게는 막다른 길이 된다.
+
+### 03 열 마리와 장비 선택
+
+**가방이 먼저 차는가, 채우는 데 오래 걸리는가?** [관찰] 10마리 문 뒤 [Pro Shop](https://www.bsswiki.org/wiki/Pro_Shop)에서 꿀 5만으로 용량 25,000의 Mega-Jug를 살 수 있다. 무료 첫 알 뒤 상점 알만 9번 샀다면 다음 알은 80,506이다. 이미 자주 돌아오고 있다면 가방, 밭에서 손이 느리다면 채집 도구, 다음 문이 가깝다면 알을 비교하게 된다. [알 단가](https://www.bsswiki.org/wiki/Basic_Egg_Shop)
+
+[해석] 10~14마리에서 갈 곳이 보인다고 다 들어갈 수는 없다. [Dapper Bear](https://www.bsswiki.org/wiki/Dapper_Bear)에게 가려면 Hiking Boots와 Propeller Hat 또는 상위 장비가 필요하다. 두 장비의 꿀값만 470만이다. 반면 종이 화분은 꿀 25,000과 해바라기씨 하나로 심을 수 있다. 큰 장비를 사기 전에 수확할 밭을 정해 두는 작은 목표가 생긴다. 이 화분으로 입장 조건이 풀리지는 않는다.
+
+### 04 열다섯 마리부터 첫 도전까지
+
+**오늘 얻을 보상과 오래 키울 벌 중 무엇을 택할까?** [관찰] 15마리부터 [북극곰의 반복 의뢰](https://bssmeta.org/database/npcs/polar-bear)로 벌의 에너지를 늘릴 수 있다. 20마리에는 시작 상점 근처 [개미 도전](https://www.bsswiki.org/wiki/Ant_Challenge)으로 돌아가 점수와 부적을 노린다. 입장권이 10장 미만이면 2시간마다 무료 한 장을 받을 수 있다. 판다곰 13번째 의뢰는 수락할 때 한 장, 개미 10마리를 잡아 제출할 때 한 장을 준다. 실패가 두려운 첫 도전과 첫 재도전의 부담을 각각 낮춘다. [의뢰 조건](https://www.bsswiki.org/wiki/Panda_Bear)
+
+[추정] 23마리, 빈칸 두 개, 처음 모은 500티켓이라면 [Crimson과 Cobalt](https://www.bsswiki.org/wiki/Event_Bees)를 각 250에 사서 곧장 25마리를 채울 수 있다. Tabby 하나에 500을 쓰면 24마리에 머무는 대신 [최대 1,000회의 영구 강화](https://www.bsswiki.org/wiki/Tabby_Bee)를 더 일찍 쌓는다. [실제 구매 고민](https://www.reddit.com/r/BeeSwarmSimulator/comments/1x8fdwy/i_just_got_500_tickets_do_i_get_crimson_and/)에서도 이 둘이 맞선다. 글쓴이의 벌 수는 알 수 없다. 이때부터 오늘 한 번 더 플레이하는 가치가 어느 벌을 먼저 샀는지에 따라 달라진다.
+
+## 25마리와 35마리의 벽
+
+### 05 정상에서의 첫 예산
+
+**25마리를 채웠는데 왜 대포는 안 될까?** [관찰] [산 정상 문](https://www.bsswiki.org/wiki/Lion_Bee_Gate)은 보유한 벌 25마리, [빨간 대포](https://beeswarmsimulatorwiki.com/wiki/red-cannon/)는 누적 발견 25종을 본다. [26마리 유저의 질문](https://www.reddit.com/r/BeeSwarmSimulator/comments/1lyuv13)처럼 중복 벌로 문을 열면 대포가 안 될 수 있다. 반대로 교체하면 보유 수보다 발견 수가 많아진다.
+
+[![왼쪽 도감 위에 현재 5마리와 발견 6종이 각각 표시된다](images/discovery.jpg)](images/discovery.jpg)
+
+*C63 · [BubbaTV24 01:03](https://www.youtube.com/watch?v=qyfbaIMe9Ws&t=63s). 왼쪽 위 두 줄을 비교한다. 여기서 6종은 일반 도감이며 후반 별 부적의 Gifted 발견 수와도 다르다.*
+
+**25칸이 다 차면 알만 사던 습관도 끊긴다.** [추정] 26번째 빈칸은 300만, 28번째는 14,562,500으로 상한가 알 한 개보다 비싸다. 꿀 1억 5천만을 가진 같은 계정을 두 갈래로 계산했다. [칸과 알 누적표](explorer.html#csv-15) · [정상 상점](https://www.bsswiki.org/wiki/Mountain_Top_Shop)
+
+- **30마리로 간다.** 5칸에 86,455,730, 알 5개에 5천만을 쓰면 13,544,270이 남는다. 상점 알 단가가 이미 1천만이고 보상 알이 없다는 가정이다. 다음 구역이 목적일 때 유리하다.
+- **25마리에 머문다.** 전액으로 Porcelain Dipper를 사면 흰 꽃 채집이 강화되고 열 번째 휘두름마다 빛기둥이 생긴다. 가방이 먼저 찬다면 오히려 꿀 2억 5천만과 재료가 드는 Porcelain Port-O-Hive가 다음 목표다. 분당 수입을 모르는 상태에서 어느 쪽이 35마리에 빨리 닿을지는 결정할 수 없다.
+
+[해석] 막 25마리에 도달해 [갈퀴와 칸 사이에서 고민한 사람](https://www.reddit.com/r/BeeSwarmSimulator/comments/1r8ubnn)과 [칸 세 개를 먼저 샀다는 사람](https://www.reddit.com/r/BeeSwarmSimulator/comments/1rkb741)이 모두 있다. 가격표가 다음 행동을 정해 주던 시기가 끝난다. 대신 이전보다 같은 밭을 얼마나 빨리 끝내는지로 자기 선택을 평가할 수 있다.
+
+**30마리 문을 열어도 새 꽃밭은 없다.** [관찰] [정상 안쪽](https://www.bsswiki.org/wiki/Bear_Gate)에서 [Onett의 Star Journey](https://www.bsswiki.org/wiki/Onett)를 받는다. 첫 의뢰부터 민들레밭 250만과 거대 개미 10마리 등 예전 구역의 활동을 다시 요구한다. 다섯 번째에는 흰색·빨강·파랑 꽃가루를 각 10억씩 모으고 거미도 50마리 잡아야 한다. 다 마치면 원하는 벌을 Gifted로 바꾸는 Star Treat를 받는다.
+
+[해석] 처음에는 거미 한 마리가 은알로 가는 길이었다. 이제는 같은 거미가 후반 별 부적에 필요한 한 종류를 확실히 늘릴 기회가 된다. 30마리에서 이 의뢰를 먼저 받아 두면 35마리의 칸값을 모으는 사이에도 두 번째 목표를 진행할 수 있다. 35마리를 채우기 전에 다섯 의뢰를 전부 끝낼 필요는 없다.
+
+### 06 코코넛 크랩과 벌 레벨
+
+**35마리로 문을 열었다. 왜 코코넛밭에서 버티지 못할까?** [관찰] [35마리 문](https://www.bsswiki.org/wiki/Windy_Bee_Gate)은 고추밭과 코코넛밭, Spirit Bear를 연다. 검은곰 66번째 의뢰의 고추밭 꽃가루 1억 2천만을 진행할 수 있다. 반면 [코코넛 크랩](https://www.bsswiki.org/wiki/Coconut_Crab)은 12레벨에 체력 25만이며 밭을 벗어나면 체력이 초기화된다. [벌의 일반 공격](https://www.bsswiki.org/wiki/Bond)은 10·11·12레벨일 때 각각 25·50·100% 명중한다.
+
+[추정] 막 10레벨이 된 벌 한 마리를 12까지 올리는 유대치 320만을 기본 간식만으로 채우면 상한가 기준 꿀 32억이다. [낮은 레벨로도 회피해 잡았다는 경험담](https://www.reddit.com/r/BeeSwarmSimulator/comments/1dkc68d)이 있다. **지금 회피를 연습하거나, 공격을 맡는 벌부터 키우거나, 다른 밭의 의뢰를 먼저 끝낸다.** 한 번의 실패가 보스 체력은 되돌려도 벌 레벨과 의뢰 진행도는 남긴다.
+
+[해석] 첫 처치 뒤에도 [Coconut Canister](https://www.bsswiki.org/wiki/Coconut_Canister)의 꿀 250억과 제작 재료가 남는다. 청색 추출물만 이 가방에 150개, 다이아 마스크에 250개다. 250개를 모은 유저는 한쪽을 완성하면 다른 쪽에서 150개가 빈다. 보스 첫 승리가 장비 완성까지의 남은 일을 구체화한다.
+
+### 07 꽃잎과 희귀 알의 쓰임
+
+**첫 꽃잎을 지금 쓸까?** [관찰] [Spirit Bear](https://bssmeta.org/database/npcs/spirit-bear)는 10·20·30번째 의뢰마다 꽃잎을 하나씩 준다. 하나를 지팡이(꿀 15억)에 쓰면 당장 채집에 도움이 된다. 벨트(150억)를 택하면 접착제 100개 등 재료를 더 모아야 한다. 제단에 기부하면 이후 구름병을 바치며 Windy Bee를 노릴 수 있다. 획득은 확정되지 않는다. [지팡이부터 쓰는 조건](https://bssdirectory.com/guides/petals)과 [벨트를 우선하는 공략](https://bssmeta.org/guides/progression)은 가진 재료와 장기 목표가 다르다.
+
+**알도 이제 장비 재료다.** [추정] 검은곰 6·15번과 판다곰 8·12번의 은알 둘과 금알 둘을 25마리 전에 얻었다고 하자. 네 개를 다 부화하면 상점 알값 13,947,480, 금알 둘을 남기면 30,925,817이다. 차액 16,978,337을 아낀 대가로 나중에 [Honey Mask](https://www.bsswiki.org/wiki/Honey_Mask)의 금알 5개 중 2개를 다른 곳에서 구해야 한다. [금알 단가](https://www.bsswiki.org/wiki/Gold_Egg) · [상점 알 누적표](explorer.html#csv-15)
+
+[관찰] [다이아 알을 모두 쓴 뒤 재수급을 물은 유저](https://www.reddit.com/r/BeeSwarmSimulator/comments/1qg4vdq)도 있다. 검은곰 35번째 **의뢰**가 주는 알과 35**마리** 문은 서로 다른 조건이다. [Diamond Mask](https://www.bsswiki.org/wiki/Diamond_Mask)에는 다이아 알 5개가 필요하다. 부족한 다섯 개를 [전부 티켓으로 사면](https://www.bsswiki.org/wiki/Diamond_Egg) 2,000장, [Star Treat](https://www.bsswiki.org/wiki/Star_Treat) 두 개 값이다. 30마리 구역과 Dapper Bear 10번째 의뢰 등에서 구하면 부담이 준다.
+
+[해석] 첫 다섯 마리까지는 알을 바로 쓰는 행동에 보상을 주었다. 그 습관을 그대로 유지한 사람이 수십 개의 의뢰 뒤 손해를 발견할 수 있다. **저축을 선택할 기회가 있었는지**가 긴 제작 목표를 기대할지 후회할지를 가르는 지점이다.
+
+## 별 부적에서 엔드게임까지
+
+### 08 첫 최상급 별 부적
+
+**어제 교체한 벌이 왜 다시 필요할까?** [관찰] 별표가 붙는 특수 개체를 Gifted라 부른다. [별 부적](https://www.bsswiki.org/wiki/Star_Amulet) 등급은 지금까지 발견한 Gifted가 5·10·20·30·40종이 될 때마다 열린다. 최상급인 Supreme Star Amulet(SSA)의 조건은 40종 발견과 꿀 100억이다. 40칸에 같은 벌을 채워도 이 조건을 달성할 수 없다.
+
+- **도감을 채울 때** 처음 얻은 Gifted를 나중에 교체해도 발견 기록은 남는다. 예를 들어 39종을 발견했다면 Gifted로 발견한 적 없는 종류의 일반 개체에 Star Treat를 쓰는 방식으로 확실하게 한 종류를 더한다.
+- **별알을 쓸 때** [Star Egg](https://www.bsswiki.org/wiki/Star_Egg)는 현재 벌집에 없는 비이벤트 Gifted 중에서 뽑는다. 모두 보유한 경우에는 무작위 비이벤트 Gifted가 나온다. 한 번 얻고 뺀 벌이 다시 후보가 된다. 일반부터 전설까지 모든 비이벤트 Gifted를 현재 남겨 두고 미보유 신화종이 있다면 후보를 신화로 좁힐 수 있다. [실제로 두 조건을 혼동한 사례](https://www.reddit.com/r/BeeSwarmSimulator/comments/1q1xmk2)가 있다.
+- **부적을 뽑을 때** 기본 100억에는 패시브가 하나 이상, 5천억에는 두 개가 보장된다. 원하는 효과 조합과 능력치까지 지정할 수는 없다. 40종을 채우는 동안 확실했던 진척이 여기서부터는 운과 교체 판단에 달려 있다.
+
+[![상단 잔액 5,468,900과 재생성 부족 경고 아래에 기존 부적을 유지할지 교체할지 묻는다](images/replace.jpg)](images/replace.jpg)
+
+*I395 · xNose의 편집 영상. [06:11](https://www.youtube.com/watch?v=V6ZImXF6OjA&t=371s) 티켓 1,012장 → [06:13](https://www.youtube.com/watch?v=V6ZImXF6OjA&t=373s) 12장과 Star Treat → [06:24](https://www.youtube.com/watch?v=V6ZImXF6OjA&t=384s) Gifted Festive Bee → [06:26](https://www.youtube.com/watch?v=V6ZImXF6OjA&t=386s) 꿀 100억 안내 → [06:35](https://www.youtube.com/watch?v=V6ZImXF6OjA&t=395s) 유지·교체 선택. 해당 벌이 40번째였는지와 최종 선택은 단정하지 않았다.*
+
+[해석] 여기까지는 다양한 벌을 한 번씩 얻는 것이 성장이다. 이후에는 선호하는 능력을 자주 발동시키기 위해 같은 벌을 여러 칸에 넣을 이유가 생긴다. 초기의 중복 벌이 문을 열어 줬듯 이제는 의도적으로 중복을 만든다. [혼합 유지와 조기 청색 전환을 함께 제안한 토론](https://www.reddit.com/r/BeeSwarmSimulator/comments/1xlotig/what_to_focus_on_next/)도 있다. 검은곰의 [마지막 신화 알](#검은곰-75개-의뢰를-따라가면)을 아직 못 받았다면 빨강과 파랑 각 10억, 17개 밭별 5천만이 남을 수 있다. 주력 밭에서 버는 꿀이 늘어도 반대 색 수집에 오래 걸리면 신화 알은 오히려 늦어진다.
+
+### 09 세 가지 벌집
+
+**같은 꽃밭에서 무엇을 쫓아다니고 싶은가?** [관찰] [과학곰의 21·26·31번째 의뢰](https://www.bsswiki.org/wiki/Translator)에서 받는 번역기를 누구에게 먼저 주느냐에 따라 색별 장비 준비를 일찍 시작할 수 있다. 아래는 [편성 사례](https://bssmeta.org/guides/hive-builds)를 행동으로 풀어 본 것이다. 색은 중간에 바꿀 수 있고 도구를 사기 전에도 해당 방식을 시험할 수 있다.
+
+- **청색은 풍선을 채우고 비우는 주기를 맞춘다.** Tadpole의 거품을 터뜨리며 Pop Star를 키우고 Buoyant의 풍선을 채운다. 가방이 비어 보여도 풍선과 벌집에서 변환할 양이 쌓인다. [Tide Popper](https://www.bsswiki.org/wiki/Tide_Popper)는 Gifted Bucko 의뢰 250회와 꿀 2.5조, 청색 추출물 1,500개 등을 요구한다. 파도를 풍선 쪽으로 보내는 조작이 더해진다. 한 번 더 해 볼 이유는 [보조 벌 한 칸](#벌집-조합)을 바꿨을 때 변환까지 포함한 한 주기가 개선되는지다.
+- **적색은 짧은 강화 시간에 공격과 채집을 집중한다.** [고추밭 예시](https://bssmeta.org/guides/boosting-red)에서는 Precise 표적을 밟고 Scorching Star에 불꽃을 모은다. 가방이 먼저 차면 기회를 놓치므로 Star Saw용 침도 준비한다. [Dark Scythe](https://www.bsswiki.org/wiki/Dark_Scythe)는 Gifted Riley 의뢰 250회와 꿀 2.5조, 적색 추출물 1,500개 등이 필요하다. 장비를 산 후에도 같은 강화 시간에 표적을 더 정확히 밟아 개인 기록을 바꿀 수 있다.
+- **백색은 여러 효과를 같은 자리에 모은다.** [거미밭 예시](https://bssmeta.org/guides/boosting-white)에서는 끈끈이(Goo)를 유지하고 Vector의 삼각형과 정밀 표식을 겹친다. Gummy Star에 맞춰 공과 복제 토큰을 이용한다. [Gummyballer](https://www.bsswiki.org/wiki/Gummyballer)는 두 색의 의뢰 250회 조건이 없지만 꿀 10조, 접착제 1,500개, 껌 2,000개 등이 필요하다. 동료가 껌을 뿌려 줄 때는 합을 맞추는 일도 기록에 영향을 준다. 꿀값이 4배라고 획득 시간이 4배인지는 알 수 없다.
+
+[해석] [50마리 청색 벌집으로 백색을 고민한 수동 유저](https://www.reddit.com/r/BeeSwarmSimulator/comments/1qn9kzm/switch_from_50_bees_lvl_1516_blue_hive_to_white/)에게 재료 부족을 경고한 사람과 완성 전에도 백색이 재밌다는 사람이 함께 답했다. 반면 [Gifted 신화 벌을 교체한 뒤 중단했다는 사례](https://www.reddit.com/r/BeeSwarmSimulator/comments/1bq1lkz/why_do_people_never_quit/)도 있다. 과거의 투자 덕에 돌아와 새 조합을 시험할 수 있지만, 그 투자를 잃어야만 시험이 가능하면 복귀 동기가 약해진다. [도구별 전체 재료표](explorer.html#csv-30)
+
+### 10 마지막 칸 이후
+
+**다음 한 레벨 대신 무엇을 해 볼까?** [추정] [유대치 표](https://www.bsswiki.org/wiki/Bond)에 따라 간식 한 개를 꿀 1만·유대치 10으로 놓고 보정과 활동 수입을 제외했다. 한 마리의 19→20은 꿀 15조, 20→21은 475조다. 다음 한 단계가 약 31.7배다. 50마리 전부를 한 단계씩 올린다면 각각 750조와 2경 3,750조다. 20은 상한이 아니어도 다른 목표를 찾을 만한 변곡점이다.
+
+**벌집은 완성됐지만 이번 판은 세 마리로 시작한다.** [관찰] 수리 후 입장하는 [로보 베어 도전](https://bssmeta.org/database/activities/robo-bear-challenge)은 50마리 전에도 가능하다. 매 라운드 두 의뢰 중 하나를 골라 5분 안에 끝낸다. 첫 세 마리 이후 라운드마다 두 마리를 추가하며 아직 뽑지 않은 벌의 고유 보너스도 당장 쓸 수 없다. 도전 중 얻는 코그는 끝나면 사라진다.
+
+[![로보 베어 첫 라운드에서 흰색과 빨간색 각 2만 또는 흰색 5만 중 하나를 고르는 화면](images/round-one.jpg)](images/round-one.jpg)
+
+*J025 · T Blox [00:25](https://www.youtube.com/watch?v=mSNfVFXLg4w&t=25s). 양쪽 보상은 10코그로 같다. 총량은 왼쪽이 1만 적지만 두 색을 모아야 한다. [00:27](https://www.youtube.com/watch?v=mSNfVFXLg4w&t=27s) 벌 후보, [00:33](https://www.youtube.com/watch?v=mSNfVFXLg4w&t=33s) 선택된 세 마리와 강화 상점이 보인다. 큰 분홍 자막은 영상 편집이다.*
+
+- **기록을 노리는 날** 코그를 이번 판의 능력 강화에 써서 더 높은 라운드로 간다. 20라운드 완료로 Diamond Cog Amulet을 얻으면 [Digital Bee](https://www.bsswiki.org/wiki/Digital_Bee) 구입 자격이 열린다. 꿀 7,777,777과 네 종류 드라이브 각 5개가 추가로 든다. 25라운드 완료는 최상급 코그 부적이라는 별도 목표다.
+- **벌을 키우는 날** 중간에 코그를 드라이브로 바꾼다. Digital Bee를 그 도전에 뽑아 둔 상태에서 사용하면 종류별 500개, 총 2,000개까지 영구 강화가 쌓인다. [9라운드까지 강화 없이 가서 세 개를 산다는 사례](https://www.reddit.com/r/BeeSwarmSimulator/comments/1m66ani/drive_runs/)가 있다. [선택 조건을 몰라 누적 오류를 의심한 사례](https://www.reddit.com/r/BeeSwarmSimulator/comments/1l5nt1t/digital_bee_is_broken/)도 있다.
+
+[해석] **9라운드에서 끝난 두 판의 의미는 다르다.** 한 사람은 신기록에 실패했고 다른 사람은 예정한 재료를 샀다. 후자의 완주율을 높이려 보상을 뒤로 옮기면 짧게 돌아올 이유를 없앨 수 있다. 초반에 가방과 알을 놓고 고민하던 유저가 이제는 이번 판의 승리와 영구 강화 사이에서 고민한다.
+
+### 어디서 이탈했는지 구분하는 법
+
+[해석] 아래는 개발팀이 확인할 가설이다. [10단계별 관찰 항목](explorer.html#csv-29)에 각 조건을 처음 맞은 계정을 분모로 삼고, 같은 진행도에서 안내만 무작위로 달리한다. 재접속 후 실제 채집·의뢰·편성 행동을 별도로 본다.
+
+- **초반에 기다리기만 하는가.** 첫 거미 처치 후 다른 밭 의뢰를 한 번 보여 준다. 30분 안에 다른 의뢰를 진행한 비율과 다음 날 다시 사냥한 비율을 함께 본다. 같은 날 체류만 늘면 다음 날 동기라는 설명은 약하다.
+- **중반에 조건을 오해하는가.** 25마리 이상·발견 25종 미만의 첫 대포 접근에서 부족한 종류와 도감을 연결한다. 7일 내 신규 발견과 대포 사용이 늘어도 불필요한 젤리 소비나 교체 후 이탈이 늘면 안내를 바꾼다.
+- **후반에 실험 비용을 두려워하는가.** 첫 다이아 알의 제작 용도를 보여 준 뒤 7일 내 부화·비축·미접속을 나누고, 30일 내 첫 마스크 제작과 새 종류 발견을 함께 본다. 비축만 늘면 성장이 개선됐다고 볼 수 없다.
+- **엔드게임에서 실패했는가, 계획대로 끝냈는가.** 최고 라운드, 종료 전 드라이브 구매, 실제 영구 강화, 7일 내 재도전을 묶어 본다. 중간 종료 후 구매한 집단도 재도전이 낮다면 의도된 짧은 판이라는 가설을 재검토한다.
 
 ## 일곱 해의 흥행
 
@@ -418,6 +543,12 @@
 
 ## Reference
 
+**성장 경로 심층 분석 · 2027-01-01 추가.** 앞선 분석에서 35마리까지의 누적 비용을 계산했다. 이번에는 보상 알을 쓰는 시점과 남겨 둔 재료에 따라 같은 마릿수에서도 다음 행동이 달라짐을 검토했다. 10단계는 분석자의 구분이며 공식 단계명이나 모든 계정이 거치는 순서가 아니다.
+
+- **추가 영상** · [H xNose](https://www.youtube.com/watch?v=zIawb9FPv1w) · [I xNose](https://www.youtube.com/watch?v=V6ZImXF6OjA) · [J T Blox](https://www.youtube.com/watch?v=mSNfVFXLg4w). 2022·2025·2023년 편집본으로 순서와 조건을 비교했다. 화면 전환 사이를 실제 소요 시간으로 환산하지 않았다. [12월 조합 업데이트](https://bssmeta.org/updates) 전후로 색별 편성의 효율은 달라질 수 있다. 적색·백색 운영은 공략 예시이며 직접 수입을 비교하지 않았다.
+- **가격 검수** · Honey Mask 문서의 예전 금알 환산액은 제외하고 [금알 변경 이력](https://www.bsswiki.org/wiki/Gold_Egg)을 따랐다. 부적과 별알의 서로 다른 조건은 각 문서에서 대조했다. 일부 유저 사례는 원문 검색 색인에서 확인했다. 작성자가 올린 질문과 조언은 실제 구매나 장기 잔존을 보증하지 않는다.
+- **추가 원자료** · [단계별 목표와 검증 지표](data/16-stages.csv) · [선택 비용과 제작 조건](data/17-goals.csv) · [영상 시각과 유저 선택](data/18-evidence.csv)
+
 **리텐션 심층 분석 · 2027-01-01 추가.** 같은 게임의 기존 장면과 비용표를 다시 대조하고 2020~2026년 공개 기록과 75개 의뢰를 결합했다. 1차 분석의 첫 구매 가설은 한 세션의 설명으로 한정했다. 후속 분석에서는 시즌에 사람이 모이는 시기, 오래 접속할 유인, 복귀 후에도 남는 상시 목표를 구분했다.
 
 - **시계열** · [Rolimon’s](https://www.rolimons.com/game/1537690962) 2027년 1월 1일 12시 UTC까지의 공개 차트. 기간은 시작일 0시 이상, 종료일 0시 미만이다. 누적 방문은 양 끝 0시의 차이이며 경계가 없으면 공란이다. 6시간 간격 10,228개 예정 표본 중 74개 누락을 제외했다. 실제 기록된 2024년 7월 27일 06시의 0명 한 건은 유지했다. 관측 평균으로 접속량을 근사해 결측이 몰린 기간에는 편향이 가능하다. 연간 중앙값은 월평균이 아닌 시점별 동접에서 구했다. 2026년 12월 두 주는 표본 간격이 달라 정시만 추출해 별도로 검산했다.
@@ -427,6 +558,6 @@
 [공식 페이지](https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator) · Onett · Place 1537690962 · [Universe 601130232](https://apis.roblox.com/universes/v1/places/1537690962/universe) · 조사일 2027-01-01 UTC. [경험 API](https://games.roblox.com/v1/games?universeIds=601130232)의 갱신 시각은 이날 06:33 UTC다. 특정 기능 출시 시각이나 클라이언트 빌드 번호는 알 수 없다.
 
 - **[확인]** Roblox 공식 설명·API와 비교작 개발사 발표. **[관찰]** 아래 영상의 화면, 기사, 팬 문서, 커뮤니티 게시물. 팬 문서는 서로 같은 자료를 인용할 수 있다. **[추정]** 공개 수치에 조건을 둔 계산. **[해석]** 설계 판단과 실험 제안. **[미확인]** 직접 플레이·결제, 음향, 현재 모바일 조작, 내부 확률, 매출·잔존율, 개별 이용자의 이탈 원인. 최신 개발자 Discord 공지 원문은 확보하지 못했다.
-- **영상 표본**은 [A FWOG](https://www.youtube.com/watch?v=i3-eV6o48gM), [B VitaminSleepy](https://www.youtube.com/watch?v=D6CYJq2h24c), [C BubbaTV24](https://www.youtube.com/watch?v=qyfbaIMe9Ws), [D Decco BSS](https://www.youtube.com/watch?v=Dzh5jtGUp40), [F LusionBSS](https://www.youtube.com/watch?v=u2vtV3WgIiY), [G Banana](https://www.youtube.com/watch?v=ZdU-vYRKqps)다. 원본 시작을 00:00으로 놓고 장면을 선별 판독했다. 재생 시각은 초 미만을 버렸다. 초반 A·B·C와 버섯 F·G는 2026년 12월 조합 개편 전 자료다. D는 개편 뒤 해설이며 제작자의 시간당 수익 주장을 성과로 쓰지 않았다.
-- **교차 검증**은 게임 기획, 화면·동선·연출, 경제·상품, 시장·행동 담당의 자료를 모아 별도 QA에서 장면과 합계를 다시 확인하는 방식으로 진행했다. 가방 0과 정산 완료를 나눴고, 35마리 계산에 필요한 상점 알을 34개로 검산했다. 본문의 사진은 해설을 위한 장면 인용이고 도식과 그래프 여섯 장은 관찰을 재구성했다.
+- **기존 영상 표본**은 [A FWOG](https://www.youtube.com/watch?v=i3-eV6o48gM), [B VitaminSleepy](https://www.youtube.com/watch?v=D6CYJq2h24c), [C BubbaTV24](https://www.youtube.com/watch?v=qyfbaIMe9Ws), [D Decco BSS](https://www.youtube.com/watch?v=Dzh5jtGUp40), [F LusionBSS](https://www.youtube.com/watch?v=u2vtV3WgIiY), [G Banana](https://www.youtube.com/watch?v=ZdU-vYRKqps)다. 원본 시작을 00:00으로 놓고 장면을 선별 판독했다. 재생 시각은 초 미만을 버렸다. 초반 A·B·C와 버섯 F·G는 2026년 12월 조합 개편 전 자료다. D는 개편 뒤 해설이며 제작자의 시간당 수익 주장을 성과로 쓰지 않았다.
+- **교차 검증**은 게임 기획, 화면·동선·연출, 경제·상품, 시장·행동 담당의 자료를 모아 별도 QA에서 장면과 합계를 다시 확인하는 방식으로 진행했다. 가방 0과 정산 완료를 나눴고, 35마리 계산에 필요한 상점 알을 34개로 검산했다. 본문의 사진은 해설을 위한 장면 인용이고 도식과 그래프 일곱 장은 관찰을 재구성했다.
 - **원자료**는 [영상](data/01-timeline.csv) · [성장](data/02-growth.csv) · [상품](data/03-products.csv) · [공식 수치](data/04-roblox.csv) · [의뢰](data/05-quests.csv) · [시스템](data/06-systems.csv) · [장면별 출처](data/07-scenes.csv) · [유저 반응](data/08-reactions.csv)이다. [데이터 탐색기](explorer.html#all)에서 A109, H35, P01 등의 ID를 검색하면 해당 출처와 본문으로 이동할 수 있다.

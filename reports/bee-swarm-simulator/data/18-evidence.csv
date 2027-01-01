@@ -1,0 +1,24 @@
+ID,단계ID,영상시각_또는_토론일,관찰,한계,상태,조사일UTC,출처,본문
+EVA109,PATH01,01:49,검은곰 첫 보상과 다음 목표,추가 수입 제외,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=i3-eV6o48gM&t=109s,report.html#01-첫-가방과-다섯-마리
+EVC63,PATH05,01:03,현재 5마리와 발견 6종,일반 도감,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=qyfbaIMe9Ws&t=63s,report.html#05-정상에서의-첫-예산
+EVH490,PATH05,08:10,벌집에서 전환 중 과제 네 묶음,35칸 구매 시점 미확인,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=zIawb9FPv1w&t=490s,report.html#05-정상에서의-첫-예산
+EVI371,PATH08,06:11,티켓 1012장,편집본,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=V6ZImXF6OjA&t=371s,report.html#08-첫-최상급-별-부적
+EVI373,PATH08,06:13,12장과 Star Treat 한 개 획득 알림,편집본,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=V6ZImXF6OjA&t=373s,report.html#08-첫-최상급-별-부적
+EVI384,PATH08,06:24,Gifted Festive Bee 획득,40번째인지 미확인,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=V6ZImXF6OjA&t=384s,report.html#08-첫-최상급-별-부적
+EVI386,PATH08,06:26,SSA에 100억 지출 안내,Stick Bug 타이머와 구분,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=V6ZImXF6OjA&t=386s,report.html#08-첫-최상급-별-부적
+EVI395,PATH08,06:35,기존 부적 유지와 교체 버튼·잔고 5468900,선택 결과 미확인,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=V6ZImXF6OjA&t=395s,report.html#08-첫-최상급-별-부적
+EVJ025,PATH10,00:25,두 의뢰의 보상은 각각 10코그,분홍 자막은 편집,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=mSNfVFXLg4w&t=25s,report.html#10-마지막-칸-이후
+EVJ027,PATH10,00:27,벌 세 종류가 선택지로 제시됨,전부 자동 지급되지 않음,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=mSNfVFXLg4w&t=27s,report.html#10-마지막-칸-이후
+EVJ033,PATH10,00:33,편성 세 마리와 강화 상점,이후 코그 사용처와 구분,관찰·영상,2027-01-01,https://www.youtube.com/watch?v=mSNfVFXLg4w&t=33s,report.html#10-마지막-칸-이후
+EVU01,PATH04,2026-10-17,두 이벤트 벌 또는 Tabby,마릿수 미확인,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1x8fdwy/i_just_got_500_tickets_do_i_get_crimson_and/,report.html#04-열다섯-마리부터-첫-도전까지
+EVU02,PATH05,2025-07-13,26마리로 빨간 대포 이용 불가 질문,마릿수와 종류 혼동,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1lyuv13,report.html#05-정상에서의-첫-예산
+EVU03,PATH05,2026-02-19,정상 장비와 칸 사이의 고민,구매 결과 미확인,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1r8ubnn,report.html#05-정상에서의-첫-예산
+EVU04,PATH05,2026-03-04,칸 셋을 먼저 샀다는 답변,다른 유저의 댓글,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1rkb741,report.html#05-정상에서의-첫-예산
+EVU05,PATH06,2024-06-20,회피로 저레벨 보스 처치 경험,평균 시간 미확인,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1dkc68d,report.html#06-코코넛-크랩과-벌-레벨
+EVU06,PATH07,2026-01-18,다이아 알 사용 뒤 추가 확보 문의,시즌 경로 변경 가능,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1qg4vdq,report.html#07-꽃잎과-희귀-알의-쓰임
+EVU07,PATH08,2026-01-02,별알이 보는 편성 질문,누적 발견과 구분,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1q1xmk2,report.html#08-첫-최상급-별-부적
+EVU08,PATH08,2026-11-02~08,청색 전환 시점 이견,자동 플레이 언급,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1xlotig/what_to_focus_on_next/,report.html#08-첫-최상급-별-부적
+EVU09,PATH09,2026-01-26,청색 50마리 이용자 백색 전환 고민,전환 결과 미확인,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1qn9kzm/switch_from_50_bees_lvl_1516_blue_hive_to_white/,report.html#09-세-가지-벌집
+EVU10,PATH09,2024-03,교체 후 중단 사례,조합 개편 전,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1bq1lkz/why_do_people_never_quit/,report.html#09-세-가지-벌집
+EVU11,PATH10,2025-07-22,9라운드에서 드라이브 세 개 구매 사례,최적 전략 미확인,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1m66ani/drive_runs/,report.html#10-마지막-칸-이후
+EVU12,PATH10,2025-06-07,드라이브 사용과 누적 횟수 차이,버그 여부 미확인,관찰·커뮤니티,2027-01-01,https://www.reddit.com/r/BeeSwarmSimulator/comments/1l5nt1t/digital_bee_is_broken/,report.html#10-마지막-칸-이후

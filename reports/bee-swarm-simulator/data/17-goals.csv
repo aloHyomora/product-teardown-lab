@@ -1,0 +1,28 @@
+ID,단계ID,항목,꿀_추가비용,조건과_재료,비교와_가정,상태,조사일UTC,출처,본문
+COST01,PATH01,Jar,650,기본 용량 200→750,500개 수집 시 세 가방→한 가방. 보정 없음,추정,2027-01-01,https://www.bsswiki.org/wiki/Bags,report.html#01-첫-가방과-다섯-마리
+COST02,PATH01,5마리,7750,일반 알 3개와 첫 무료 알 및 은알 1개,보상 알이 없으면 14458,추정,2027-01-01,https://www.bsswiki.org/wiki/Basic_Egg_Shop https://www.bsswiki.org/wiki/Black_Bear,report.html#01-첫-가방과-다섯-마리
+COST03,PATH02,거미 16마리,,판다곰 4·6·8번,한 밭 15간격×30분. 추가 소환·단축 없음,추정,2027-01-01,https://www.bsswiki.org/wiki/Panda_Bear https://bssmeta.org/guides/mobs?mob=Spider,report.html#02-다섯-마리와-첫-사냥
+COST04,PATH03,Mega-Jug,50000,용량 25000,상점 알 10회차 80506과 비교,관찰,2027-01-01,https://www.bsswiki.org/wiki/Pro_Shop https://www.bsswiki.org/wiki/Basic_Egg_Shop,report.html#03-열-마리와-장비-선택
+COST05,PATH03,Hiking Boots와 Propeller Hat,4700000,Blueberry 50·Strawberry 50·Gumdrops 25·Pineapple 100·Moon Charm 5,각각 220만과 250만. 상위 장비도 가능,추정,2027-01-01,https://www.bsswiki.org/wiki/Pro_Shop https://www.bsswiki.org/wiki/Dapper_Bear,report.html#03-열-마리와-장비-선택
+COST06,PATH04,이벤트 벌,,500티켓,23마리와 빈칸 2개. Crimson과 Cobalt 또는 Tabby,추정,2027-01-01,https://www.bsswiki.org/wiki/Event_Bees https://www.bsswiki.org/wiki/Tabby_Bee,report.html#04-열다섯-마리부터-첫-도전까지
+COST07,PATH05,25→30마리,136455730,빈칸 5개 86455730과 기본 알 5개,알 개당 1000만. 1억 5천만 중 13544270 잔여,추정,2027-01-01,https://www.bsswiki.org/wiki/Hive https://www.bsswiki.org/wiki/Basic_Egg_Shop,report.html#05-정상에서의-첫-예산
+COST08,PATH05,25→35마리,792323540,빈칸 10개 692323540과 기본 알 10개,알 개당 1000만. 기존 25마리 비용 제외,추정,2027-01-01,https://www.bsswiki.org/wiki/Hive https://www.bsswiki.org/wiki/Basic_Egg_Shop,report.html#05-정상에서의-첫-예산
+COST09,PATH05,Porcelain Dipper,150000000,정상 상점,열 번째 휘두름의 추가 채집,관찰,2027-01-01,https://www.bsswiki.org/wiki/Mountain_Top_Shop,report.html#05-정상에서의-첫-예산
+COST10,PATH05,Porcelain Port-O-Hive,250000000,Glitter 3·Soft Wax 3·Moon Charm 10,가방이 먼저 차는 경우,관찰,2027-01-01,https://www.bsswiki.org/wiki/Mountain_Top_Shop,report.html#05-정상에서의-첫-예산
+COST11,PATH06,한 마리 10→12,3200000000,Bond 120만+200만,간식 32만 개. 개당 꿀 1만·유대치 10,추정,2027-01-01,https://www.bsswiki.org/wiki/Bond,report.html#06-코코넛-크랩과-벌-레벨
+COST12,PATH06,Coconut Canister,25000000000,Tropical Drink 150·Coconut 250·Red Extract 150·Blue Extract 150·Refreshing Vial 2,코코넛 크랩 처치 뒤 동굴,관찰,2027-01-01,https://www.bsswiki.org/wiki/Coconut_Canister,report.html#06-코코넛-크랩과-벌-레벨
+COST13,PATH07,Petal Wand,1500000000,Spirit Petal 1·Star Jelly 10·Glitter 25·Enzymes 75,꽃잎은 Spirit Bear 10·20·30번,관찰,2027-01-01,https://www.bsswiki.org/wiki/Petal_Wand https://bssmeta.org/database/npcs/spirit-bear,report.html#07-꽃잎과-희귀-알의-쓰임
+COST14,PATH07,Petal Belt,15000000000,Spirit Petal 1·Star Jelly 25·Glitter 50·Glue 100,제단 기부와 지팡이가 같은 꽃잎 사용,관찰,2027-01-01,https://www.bsswiki.org/wiki/Petal_Belt https://bssmeta.org/database/npcs/spirit-bear,report.html#07-꽃잎과-희귀-알의-쓰임
+COST15,PATH07,25마리 은알 둘,30925817,일반 알 22회와 무료 첫 알,금알 둘을 보존하는 경우. 의뢰 선완료 가정,추정,2027-01-01,https://www.bsswiki.org/wiki/Basic_Egg_Shop https://www.bsswiki.org/wiki/Panda_Bear https://www.bsswiki.org/wiki/Black_Bear,report.html#07-꽃잎과-희귀-알의-쓰임
+COST16,PATH07,25마리 은알 둘과 금알 둘,13947480,일반 알 20회와 무료 첫 알,금알을 쓸 때 16978337 절약. 의뢰 선완료 가정,추정,2027-01-01,https://www.bsswiki.org/wiki/Basic_Egg_Shop https://www.bsswiki.org/wiki/Panda_Bear https://www.bsswiki.org/wiki/Black_Bear,report.html#07-꽃잎과-희귀-알의-쓰임
+COST17,PATH07,Honey Mask,100000000,Treat 9999·Oil 50·Enzymes 25·Gold Egg 5,Ace Shop 접근 필요,관찰,2027-01-01,https://www.bsswiki.org/wiki/Honey_Mask,report.html#07-꽃잎과-희귀-알의-쓰임
+COST18,PATH07,Diamond Mask,5000000000,Blue Extract 250·Oil 150·Glitter 100·Diamond Egg 5·Comforting Vial 1,알 전부 구매 시 2000티켓,관찰·환산,2027-01-01,https://www.bsswiki.org/wiki/Diamond_Mask https://www.bsswiki.org/wiki/Diamond_Egg,report.html#07-꽃잎과-희귀-알의-쓰임
+COST19,PATH08,Supreme Star Amulet,10000000000,Gifted 40종 발견,패시브 최소 1개,관찰,2027-01-01,https://www.bsswiki.org/wiki/Star_Amulet,report.html#08-첫-최상급-별-부적
+COST20,PATH08,Supreme Star Amulet 두 효과,500000000000,Gifted 40종 발견,두 효과의 종류는 미지정,관찰,2027-01-01,https://www.bsswiki.org/wiki/Star_Amulet,report.html#08-첫-최상급-별-부적
+COST21,PATH09,Tide Popper,2500000000000,Blue Extract 1500·Stinger 150·Tropical Drink 150·Swirled Wax 75·Super Smoothie 50·Comforting Vial 3,Gifted Bucko 의뢰 250회,관찰,2027-01-01,https://www.bsswiki.org/wiki/Tide_Popper,report.html#09-세-가지-벌집
+COST22,PATH09,Dark Scythe,2500000000000,Red Extract 1500·Stinger 150·Hard Wax 100·Caustic Wax 50·Super Smoothie 50·Invigorating Vial 3,Gifted Riley 의뢰 250회,관찰,2027-01-01,https://www.bsswiki.org/wiki/Dark_Scythe,report.html#09-세-가지-벌집
+COST23,PATH09,Gummyballer,10000000000000,Glue 1500·Gumdrops 2000·Caustic Wax 50·Super Smoothie 50·Turpentine 5·Satisfying Vial 3,Gummy Bear 은신처 접근,관찰,2027-01-01,https://www.bsswiki.org/wiki/Gummyballer,report.html#09-세-가지-벌집
+COST24,PATH10,한 마리 19→20,15000000000000,추가 Bond 150억,간식 개당 꿀 1만·유대치 10. 보정 없음,추정,2027-01-01,https://www.bsswiki.org/wiki/Bond,report.html#10-마지막-칸-이후
+COST25,PATH10,한 마리 20→21,475000000000000,추가 Bond 4750억,간식 개당 꿀 1만·유대치 10. 보정 없음,추정,2027-01-01,https://www.bsswiki.org/wiki/Bond,report.html#10-마지막-칸-이후
+COST26,PATH10,Digital Bee,7777777,Red·Blue·White·Glitched Drive 각 5개,Diamond Cog Amulet 획득 이력. 이후 4종 각 500개까지 강화,관찰,2027-01-01,https://www.bsswiki.org/wiki/Digital_Bee,report.html#10-마지막-칸-이후
+COST27,PATH05,Star Journey 5,,흰색·빨강·파랑 각 10억과 거미 50마리 등,30마리 이후 Onett 마지막 의뢰. Star Treat 1개,관찰,2027-01-01,https://www.bsswiki.org/wiki/Onett https://www.bsswiki.org/wiki/Bear_Gate,report.html#05-정상에서의-첫-예산

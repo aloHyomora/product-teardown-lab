@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 780" width="810" height="780" font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif" role="img"><title>막힌 지점에서 다시 고르는 목표</title><rect width="810" height="780" rx="24" fill="#f2f6f4"/>
+<text x="34" y="53" font-size="35" fill="#173f3a" font-weight="800">성장을 결정하는 숫자가 바뀐다</text>
+<text x="36" y="103" font-size="24" fill="#173f3a" font-weight="600">구간</text>
+<text x="202" y="103" font-size="24" fill="#173f3a" font-weight="600">막히는 조건</text>
+<text x="476" y="103" font-size="24" fill="#173f3a" font-weight="600">다음 선택</text>
+<rect x="19" y="122" width="772" height="97" rx="13" fill="#fff"/><rect x="19" y="122" width="161" height="97" rx="13" fill="#ffdf83"/>
+<text x="35" y="179" font-size="28" fill="#173f3a" font-weight="800">첫 가방</text>
+<text x="202" y="161" font-size="26" fill="#173f3a" font-weight="600">용량 200</text>
+<text x="202" y="195" font-size="23" fill="#47665e" font-weight="500">목표량 250</text>
+<text x="477" y="179" font-size="27" fill="#173f3a" font-weight="600">왕복할까, 늘릴까</text>
+<path d="M427 170 h22 l-8 -8 m8 8 l-8 8" fill="none" stroke="#3c786b" stroke-width="3"/>
+<rect x="19" y="227" width="772" height="97" rx="13" fill="#fff"/><rect x="19" y="227" width="161" height="97" rx="13" fill="#ffdf83"/>
+<text x="35" y="284" font-size="28" fill="#173f3a" font-weight="800">25마리</text>
+<text x="202" y="266" font-size="26" fill="#173f3a" font-weight="600">기본 25칸 소진</text>
+<text x="202" y="300" font-size="23" fill="#47665e" font-weight="500">대포는 발견 25종</text>
+<text x="477" y="284" font-size="27" fill="#173f3a" font-weight="600">장비 · 새 칸 · 도감</text>
+<path d="M427 275 h22 l-8 -8 m8 8 l-8 8" fill="none" stroke="#3c786b" stroke-width="3"/>
+<rect x="19" y="332" width="772" height="97" rx="13" fill="#fff"/><rect x="19" y="332" width="161" height="97" rx="13" fill="#cce9e0"/>
+<text x="35" y="389" font-size="28" fill="#173f3a" font-weight="800">35마리</text>
+<text x="202" y="371" font-size="26" fill="#173f3a" font-weight="600">보스 레벨 12</text>
+<text x="202" y="405" font-size="23" fill="#47665e" font-weight="500">밭 이탈 시 초기화</text>
+<text x="477" y="389" font-size="27" fill="#173f3a" font-weight="600">회피 연습 · 벌 육성</text>
+<path d="M427 380 h22 l-8 -8 m8 8 l-8 8" fill="none" stroke="#3c786b" stroke-width="3"/>
+<rect x="19" y="437" width="772" height="97" rx="13" fill="#fff"/><rect x="19" y="437" width="161" height="97" rx="13" fill="#cce9e0"/>
+<text x="35" y="494" font-size="28" fill="#173f3a" font-weight="800">별 부적</text>
+<text x="202" y="476" font-size="26" fill="#173f3a" font-weight="600">Gifted 발견 40종</text>
+<text x="202" y="510" font-size="23" fill="#47665e" font-weight="500">첫 비용 100억</text>
+<text x="477" y="494" font-size="27" fill="#173f3a" font-weight="600">보존할 벌과 바꿀 벌</text>
+<path d="M427 485 h22 l-8 -8 m8 8 l-8 8" fill="none" stroke="#3c786b" stroke-width="3"/>
+<rect x="19" y="542" width="772" height="97" rx="13" fill="#fff"/><rect x="19" y="542" width="161" height="97" rx="13" fill="#dbdff7"/>
+<text x="35" y="599" font-size="28" fill="#173f3a" font-weight="800">색 특화</text>
+<text x="202" y="581" font-size="26" fill="#173f3a" font-weight="600">도구별 재료</text>
+<text x="202" y="615" font-size="23" fill="#47665e" font-weight="500">색마다 다른 조작</text>
+<text x="477" y="599" font-size="27" fill="#173f3a" font-weight="600">풍선 · 표적 · 표식</text>
+<path d="M427 590 h22 l-8 -8 m8 8 l-8 8" fill="none" stroke="#3c786b" stroke-width="3"/>
+<rect x="19" y="647" width="772" height="97" rx="13" fill="#fff"/><rect x="19" y="647" width="161" height="97" rx="13" fill="#dbdff7"/>
+<text x="35" y="704" font-size="28" fill="#173f3a" font-weight="800">기록 도전</text>
+<text x="202" y="686" font-size="26" fill="#173f3a" font-weight="600">첫 편성 3마리</text>
+<text x="202" y="720" font-size="23" fill="#47665e" font-weight="500">라운드당 5분</text>
+<text x="477" y="704" font-size="27" fill="#173f3a" font-weight="600">기록 · 영구 강화</text>
+<path d="M427 695 h22 l-8 -8 m8 8 l-8 8" fill="none" stroke="#3c786b" stroke-width="3"/>
+</svg>
