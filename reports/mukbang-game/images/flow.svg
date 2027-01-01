@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 525" width="860" height="525" role="img">
+<title>첫 착석부터 식사까지  /  동선과 조작 요약</title>
+<style>text{font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:24px;fill:#193831}.b{font-weight:700}.s{font-size:20px}</style>
+<rect width="860" height="525" rx="24" fill="#f6f4e9"/>
+<text x="34" y="50" class="b">첫 착석부터 식사까지  /  동선과 조작 요약</text>
+<rect x="34" y="80" width="170" height="94" fill="#d5e8df" rx="13"/>
+<text x="119" y="117" text-anchor="middle" class="b">거리</text>
+<text x="119" y="149" text-anchor="middle" class="s">식당 찾기</text>
+<text x="222" y="134" text-anchor="middle" class="b">→</text>
+<rect x="239" y="80" width="170" height="94" fill="#d5e8df" rx="13"/>
+<text x="324" y="117" text-anchor="middle" class="b">빈 의자</text>
+<text x="324" y="149" text-anchor="middle" class="s">앉기</text>
+<text x="427" y="134" text-anchor="middle" class="b">→</text>
+<rect x="444" y="80" width="170" height="94" fill="#d5e8df" rx="13"/>
+<text x="529" y="117" text-anchor="middle" class="b">태블릿</text>
+<text x="529" y="149" text-anchor="middle" class="s">주문 확정</text>
+<text x="632" y="134" text-anchor="middle" class="b">→</text>
+<rect x="649" y="80" width="170" height="94" fill="#ffd59c" rx="13"/>
+<text x="734" y="117" text-anchor="middle" class="b">식탁</text>
+<text x="734" y="149" text-anchor="middle" class="s">음식 놓기</text>
+<path d="M734 179v26H119v-24m-8 9 8-10 8 10" fill="none" stroke="#227565" stroke-width="3"/><text x="425" y="235" text-anchor="middle" class="s">자리나 배경을 바꿀 때</text>
+<rect x="34" y="263" width="425" height="235" fill="#fff" rx="13"/>
+<rect x="475" y="263" width="350" height="235" fill="#fff" rx="13"/>
+<text x="55" y="301" text-anchor="start" class="b">주문 화면</text>
+<text x="495" y="301" text-anchor="start" class="b">식사 화면</text>
+<rect x="54" y="322" width="65" height="67" fill="#ffe5b9" rx="13"/>
+<text x="86" y="362" text-anchor="middle" class="s">메뉴</text>
+<rect x="129" y="322" width="65" height="67" fill="#ffe5b9" rx="13"/>
+<text x="161" y="362" text-anchor="middle" class="s">메뉴</text>
+<rect x="204" y="322" width="65" height="67" fill="#ffe5b9" rx="13"/>
+<text x="236" y="362" text-anchor="middle" class="s">메뉴</text>
+<rect x="54" y="399" width="65" height="67" fill="#ffe5b9" rx="13"/>
+<text x="86" y="439" text-anchor="middle" class="s">메뉴</text>
+<rect x="129" y="399" width="65" height="67" fill="#ffe5b9" rx="13"/>
+<text x="161" y="439" text-anchor="middle" class="s">메뉴</text>
+<rect x="204" y="399" width="65" height="67" fill="#ffe5b9" rx="13"/>
+<text x="236" y="439" text-anchor="middle" class="s">메뉴</text>
+<rect x="287" y="322" width="151" height="86" fill="#e0eee8" rx="13"/>
+<text x="362" y="357" text-anchor="middle" class="s">주문 목록</text>
+<text x="362" y="389" text-anchor="middle" class="s">선택 취소 ×</text>
+<rect x="287" y="418" width="151" height="48" fill="#b9ec99" rx="13"/>
+<text x="362" y="450" text-anchor="middle" class="s">주문 확정</text>
+<text x="650" y="339" text-anchor="middle" class="b">Bites       Cash</text>
+<rect x="495" y="359" width="210" height="62" fill="#ffe5b9" rx="13"/>
+<text x="600" y="398" text-anchor="middle" class="s">아바타와 음식</text>
+<rect x="718" y="359" width="89" height="62" fill="#d5e8df" rx="13"/>
+<text x="762" y="398" text-anchor="middle" class="s">의자</text>
+<text x="650" y="461" text-anchor="middle" class="s">음식 슬롯   ·   카메라   ·   벨</text>
+</svg>
