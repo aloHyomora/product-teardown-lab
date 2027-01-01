@@ -1,0 +1,15 @@
+ID,상품,유형,Robux,게임 내 엔,조건과 효과,검증 상태,출처,비교 출처,조사일 UTC,본문
+P01,Private Server,패스 2127410442,100,—,서버 목록에서 본인·친구·파티 전용 서버 개설,[확인] Roblox API,https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full&pageSize=100,,2027-01-01,report.html#경제와-상품
+P02,Emotes,패스 2133665145,99,—,계정의 모든 슬롯에 춤·포즈·앉기 적용,[확인] Roblox API,https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full&pageSize=100,,2027-01-01,report.html#경제와-상품
+P03,Colored Black Flash,패스 2123562189,150,500000,흑섬 색을 주력 색으로 변경. 상점에서 켜기·끄기. 엔 경로의 적용 범위 미확인,[확인] Roblox API · 엔은 보드 표기,https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full&pageSize=100,https://trello.com/c/P4PZmsja,2027-01-01,report.html#경제와-상품
+P04,Early Access,패스 2130770337,판매 종료,—,조기 접근 종료. 현재 가격 null,[확인] Roblox API,https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full&pageSize=100,,2027-01-01,report.html#경제와-상품
+P05,Double EXP,게임 내 상점,75,250000,30분 동안 Curse EXP와 Grade EXP 2배. 오프라인 정지,[확인] 보드 표기 · 실결제 미검증,https://trello.com/c/3CzOXmbT,https://bloxinformer.com/wikis/calamity/store/,2027-01-01,report.html#경제와-상품
+P06,Double Yen,게임 내 상점,75,300000,30분 동안 엔 2배. 오프라인 정지,[확인] 보드 표기 · 실결제 미검증,https://trello.com/c/j7AZLsgu,https://bloxinformer.com/wikis/calamity/store/,2027-01-01,report.html#경제와-상품
+P07,Cursed Technique Reroll,게임 내 상점,150,—,현재와 다른 술식으로 변경. 기존 술식에 투자한 Curse Point 환급,[확인] 보드 표기 · 실결제 미검증,https://trello.com/c/EXWNhnQZ,https://bloxinformer.com/wikis/calamity/store/,2027-01-01,report.html#경제와-상품
+P08,Stat Reset,게임 내 상점,50,250000,배분한 능력치 포인트 회수,[확인] 보드 표기 · 실결제 미검증,https://trello.com/c/waxAdEqA,https://bloxinformer.com/wikis/calamity/store/,2027-01-01,report.html#경제와-상품
+P09,Skill Tree Reset,게임 내 상점,50,100000,스킬 트리에 투자한 Curse Point 회수,[확인] 보드 표기 · 실결제 미검증,https://trello.com/c/18wO4jrw,https://bloxinformer.com/wikis/calamity/store/,2027-01-01,report.html#경제와-상품
+P10,Cursed Energy Color Reroll,게임 내 상점,50,—,현재와 다른 주력 색으로 변경,[확인] 보드 표기 · 실결제 미검증,https://trello.com/c/lqWcZY7R,https://bloxinformer.com/wikis/calamity/store/,2027-01-01,report.html#경제와-상품
+P11,Special 1회,슬롯 선택 후 Special,50,—,회당 50 Robux. 이전 특성 유지 가능,[관찰] 12월 28일 기사 화면,https://beebom.com/calamity-specials-list/,https://bloxinformer.com/wikis/calamity/specials/,2027-01-01,report.html#경제와-상품
+P12,Special 3회,슬롯 선택 후 Special,150,—,회당 50 Robux. 이전 특성 유지 가능,[관찰] 12월 28일 기사 화면,https://beebom.com/calamity-specials-list/,https://bloxinformer.com/wikis/calamity/specials/,2027-01-01,report.html#경제와-상품
+P13,Special 5회,슬롯 선택 후 Special,250,—,회당 50 Robux. 이전 특성 유지 가능,[관찰] 12월 28일 기사 화면,https://beebom.com/calamity-specials-list/,https://bloxinformer.com/wikis/calamity/specials/,2027-01-01,report.html#경제와-상품
+P14,Special 10회,슬롯 선택 후 Special,500,—,회당 50 Robux. 이전 특성 유지 가능,[관찰] 12월 28일 기사 화면,https://beebom.com/calamity-specials-list/,https://bloxinformer.com/wikis/calamity/specials/,2027-01-01,report.html#경제와-상품

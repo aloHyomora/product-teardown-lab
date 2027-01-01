@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="472" viewBox="0 0 800 472" font-family="system-ui, sans-serif">
+<title>진영별 첫 목표와 다음 등급으로 가는 경로</title>
+<rect width="800" height="472" fill="#13292e"/>
+<g font-size="21" fill="#a1babe"><text x="30" y="45">거점</text><text x="290" y="45">다시 찾는 활동</text><text x="565" y="45">승급 행동</text></g>
+<g fill="none" stroke-width="3">
+<path stroke="#79dfc8" d="M40 100H745m-12-10 12 10-12 10M40 88v24"/>
+<path stroke="#ffc28b" d="M40 224H745m-12-10 12 10-12 10M40 212v24"/>
+<path stroke="#bfb4fa" d="M40 348H745m-12-10 12 10-12 10M40 336v24"/>
+</g>
+<g fill="#13292e" stroke-width="5"><g stroke="#79dfc8"><circle cx="292" cy="100" r="8"/><circle cx="567" cy="100" r="8"/></g><g stroke="#ffc28b"><circle cx="292" cy="224" r="8"/><circle cx="567" cy="224" r="8"/></g><g stroke="#bfb4fa"><circle cx="292" cy="348" r="8"/><circle cx="567" cy="348" r="8"/></g></g>
+<g font-size="26" font-weight="700" fill="#f5fbff">
+<text x="30" y="145" fill="#79dfc8">주술고</text><text x="285" y="145">전화 임무 · 장막</text><text x="560" y="145">추천과 심사</text>
+<text x="30" y="269" fill="#ffc28b">암시장</text><text x="285" y="269">강도 · 암살 · 추심</text><text x="560" y="269">카게무라 의뢰</text>
+<text x="30" y="393" fill="#bfb4fa">무소속</text><text x="285" y="393">장막 정화</text><text x="560" y="393">상위 저주 처치</text></g>
+<text x="30" y="443" font-size="19" fill="#c3d5da">개념도  /  주술사 일반 승급 기준 · 무소속 전환 경로는 미확인</text></svg>

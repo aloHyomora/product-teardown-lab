@@ -1,0 +1,27 @@
+ID,영상,시각 mm:ss,상황,화면,주의,상태,출처,조사일 UTC,본문
+A303,revolver agz,05:03,감지 훈련 2/7,"보라색 원과 흔적 6칸 체크, 1칸 남음",7개 훈련 중 두 번째,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=303s,2027-01-01,report.html#첫-임무
+A313,revolver agz,05:13,근접 조우,"흔적 칸이 사라지고 적과 방패 표시, 좌하단 전투 상태",입력 키는 미확인,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=313s,2027-01-01,report.html#첫-임무
+A527,revolver agz,08:47,제단 통계,"4급, Curse 1/60, 능력 상한 50, 십종영법술, Curse Point 5",현재 HP 101은 기본값과 다름,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=527s,2027-01-01,report.html#첫-임무
+A578,revolver agz,09:38,건물 입장,"실내 우편함과 입구, 상하 검은 띠",로딩 시간 미측정,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=578s,2027-01-01,report.html#첫-임무
+A600,revolver agz,10:00,주구 회수,"The Apartment Complex, B Grip, 민간인 보호, Curse 1",누른 시점 미확인,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=600s,2027-01-01,report.html#첫-임무
+A605,revolver agz,10:05,표적 제압,"실내 창가, 회수 목표가 아직 미완",처치와 운반을 분리,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=605s,2027-01-01,report.html#첫-임무
+A610,revolver agz,10:10,가방 운반,"+284엔과 장신구, Curse 2, 출구 방향, 주구 반출로 변경",임무 최종 보상 아님,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=610s,2027-01-01,report.html#첫-임무
+A620,revolver agz,10:20,요약,"S, EXP +1110, Grade EXP +1161, 명성 +8, Curse 4",표시량과 저장량 구분,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=620s,2027-01-01,report.html#첫-임무
+A625,revolver agz,10:25,상세,"1920/1920, 게임 내 0분53초, 귀환 8 표시",중복 합산 금지,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=625s,2027-01-01,report.html#첫-임무
+A630,revolver agz,10:30,복귀 예고,같은 상세 화면 귀환 3 표시,강제 대기 여부 불명,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=630s,2027-01-01,report.html#첫-임무
+A640,revolver agz,10:40,이동 연출,도시 배경의 차량 측면 장면,편집 여부 불명,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=640s,2027-01-01,report.html#첫-임무
+A650,revolver agz,10:50,학교 귀환,3급 Aoi에게 추천 요청과 별도 퀘스트가 노출,"Curse 4, 승급 전",[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=650s,2027-01-01,report.html#첫-임무
+A660,revolver agz,11:00,다른 과제,"Tomoe와 대화, Homework 수락, 감지 J 문구",의도한 우회인지 불명,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=660s,2027-01-01,report.html#첫-임무
+A1318,revolver agz,21:58,학교 재진입,"Curse 13, HP 101/101, 전리품 2개",사이에 다른 임무 있음,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=1318s,2027-01-01,report.html#승급과-실패
+A1323,revolver agz,22:03,승급,"전투 평가 A, Grade 3, 상한 100, HP 121/121, 다음 일 안내",잔액 차액을 승급 단가로 간주하지 않음,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=WviJPjP-jyw&t=1323s,2027-01-01,report.html#승급과-실패
+B172,Captinttb 주저사,02:52,암시장,"Kagemura와 대화, 주변 상점 거리 표시",주저사 경로,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=DjwTkcM_0Sc&t=172s,2027-01-01,report.html#동선과-화면
+B182,Captinttb 주저사,03:02,전화 선택,"여관, 학교, 2급 잠금, 주술사 사냥 목록",실제 수락과 구분,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=DjwTkcM_0Sc&t=182s,2027-01-01,report.html#동선과-화면
+B202,Captinttb 주저사,03:22,다른 목표,"퀘스트 일지의 거대 저주와 장막 보스, Locate",입장 주기 미상,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=DjwTkcM_0Sc&t=202s,2027-01-01,report.html#동선과-화면
+C172,RealManis,02:52,학생 추천,"4급 학생이 3급 추천 1/1, Curse 6",최저 등급 확정 불가,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=CkYXjlWcuZk&t=172s,2027-01-01,report.html#승급과-실패
+D1951,CarsonOnRBX,32:31,심사 임무,"2720/2750 S, 임무 완료",심사 합격과 분리,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=y24nhrz9BJU&t=1951s,2027-01-01,report.html#승급과-실패
+D1953,CarsonOnRBX,32:33,심사 탈락,"전투 S, 도주 판정, 재도전 예고",도주 조건 미확인,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=y24nhrz9BJU&t=1953s,2027-01-01,report.html#승급과-실패
+D1958,CarsonOnRBX,32:38,복귀,"교관과 인사 가능, 대화 표시",심사 재개 시각 불명,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=y24nhrz9BJU&t=1958s,2027-01-01,report.html#승급과-실패
+D1968,CarsonOnRBX,32:48,다른 현장,지하 구조 목표 완료 화면,편집을 포함해 대기시간 계산 불가,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=y24nhrz9BJU&t=1968s,2027-01-01,report.html#승급과-실패
+E145,Captinttb 주술사,02:25,준1급 일지,"4830/4830, Curse 25/30, 추천 0/1, 심사 미완",아래 기술 과제는 별도,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=AhgWjrQh6SI&t=145s,2027-01-01,report.html#승급과-실패
+F589,Rexon,09:49,특급 조건,특급 세 번 또는 파티 등 목격자와 한 번이라는 대사,인정 판정 미관측,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=wJOcMgU-HjU&t=589s,2027-01-01,report.html#레이드와-경쟁
+G460,Ruejix,07:40,10파 레이드,"42780엔, Curse EXP 40470, Grade EXP 0, 52킬, 손가락, 귀환 36",봉인 잔재 경험치 합산 금지,[관찰] 영상 직접 판독,https://www.youtube.com/watch?v=rtB7ggjtXsA&t=460s,2027-01-01,report.html#레이드와-경쟁

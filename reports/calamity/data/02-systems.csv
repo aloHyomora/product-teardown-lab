@@ -1,0 +1,29 @@
+ID,시스템,조건,결과와 연결,출처 항목,카드 활동일 UTC,상태,출처,조사일 UTC,본문
+S01,생성,기본 20점,결함을 더해 최대 30점. 특성·종족·색 무작위,Character Creation,2026-12-21,[확인] 보드 기재,https://trello.com/c/HIAt5Urb,2027-01-01,report.html#생성과-전투
+S02,경제형 특전,2점,처치 대상 등급별 60~700엔,WORKS FOR MONEY,2026-12-23,[확인] 보드 기재,https://trello.com/c/JnIW4APz,2027-01-01,report.html#생성과-전투
+S03,파티형 특전,2점,근처 파티원과 본인 피해량 +8%,MY BEST FRIEND,2026-12-23,[확인] 보드 기재,https://trello.com/c/8vxVS8l2,2027-01-01,report.html#생성과-전투
+S04,수입 차감,2점 추가 확보,엔 수입 25% 차감,OWES MEI MEI,2026-12-23,[확인] 보드 기재,https://trello.com/c/2FgC0Tfu,2027-01-01,report.html#생성과-전투
+S05,십종영법술,개 소환 유지,"주력 소모, 전투 불능 시 재소환 제한",Ten Shadows,2026-12-21,[확인] 보드 기재,https://trello.com/c/B6GhpDir,2027-01-01,report.html#생성과-전투
+S06,어주자,참격 강화,연격 또는 명중 전 궤적과 소리 은폐,Shrine,2026-12-21,[확인] 보드 기재,https://trello.com/c/GVWWcxIT,2027-01-01,report.html#생성과-전투
+S07,주술사,학교 전화와 장막,추천과 심사,Jujutsu Sorcerer,2026-12-16,[확인] 보드 기재,https://trello.com/c/jUm8rfW5,2027-01-01,report.html#동선과-화면
+S08,주저사,강도·암살·추심,"상위 용병 격퇴 설명, 표적 의뢰 사례 별도",Curse User,2026-12-16,[확인] 보드 기재,https://trello.com/c/PriJxTDE,2027-01-01,report.html#동선과-화면
+S09,무소속,전화 임무 불가,장막과 상위 저주,Freelance,2026-12-16,[확인] 보드 기재,https://trello.com/c/w0pMXZAe,2027-01-01,report.html#동선과-화면
+S10,등급,4급에서 특급,능력 상한 50에서 300,Grades,2026-12-16,[확인] 보드 기재,https://trello.com/c/3F4dJzwX,2027-01-01,report.html#승급과-실패
+S11,생명,생성 시 선택,무한 또는 3개. 영구 사망 모드에서 5레벨마다 1개 회복,Life Mode,2026-12-16,[확인] 보드 기재,https://trello.com/c/RrvBBhkc,2027-01-01,report.html#경제와-상품
+S12,슬롯,최대 4,특성 유지 및 은행 공유,Slots,2026-12-21,[확인] 보드 기재,https://trello.com/c/yvCm9uT5,2027-01-01,report.html#경제와-상품
+S13,은행,암시장·무기상,"40칸. 특급 아이템 3급, 보스 유물 2급 인출",Bank,2026-12-16,[확인] 보드 기재,https://trello.com/c/h3MWiNmm,2027-01-01,report.html#경제와-상품
+S14,육안,생명 모드 연동,"주력 절감률 40%, 영구 사망 60%",Six Eyes (0.25%),2026-12-16,[확인] 보드 기재,https://trello.com/c/xN5DKB7D,2027-01-01,report.html#경제와-상품
+S15,Finger Bearer,9파 후 10파,보스 등장,Finger Bearer Raid,2026-12-30,[확인] 보드 기재,https://trello.com/c/7QEKzcoN,2027-01-01,report.html#레이드와-경쟁
+S16,손가락,해당 보스 첫 승,1개 보장. 이후 표기 1~3%,Finger Bearer,2026-12-31,[확인] 보드 기재,https://trello.com/c/n0Gx5HIl,2027-01-01,report.html#레이드와-경쟁
+S17,그릇 특성,손가락 섭취,"기술 해금, 별도 보스 획득 조건",Sukuna's Vessel (0.25%),2026-12-23,[확인] 보드 기재,https://trello.com/c/KfxDHWqJ,2027-01-01,report.html#레이드와-경쟁
+S18,Ton Room,15파,"5파마다 강적, 마지막 Ogi",Ton Room Raid,2026-12-30,[확인] 보드 기재,https://trello.com/c/v0pTPkr4,2027-01-01,report.html#레이드와-경쟁
+S19,Ogi,처치,Courage Ember 1개와 추가 1개 확률 35%,Ogi Zen'in,2026-12-30,[확인] 보드 기재,https://trello.com/c/BtDbmOI0,2027-01-01,report.html#레이드와-경쟁
+S20,Star Religious Group,10파,5파마다 분신전,Star Religious Group Raid,2026-12-30,[확인] 보드 기재,https://trello.com/c/Fe18CKhy,2027-01-01,report.html#레이드와-경쟁
+S21,Disciplinary Pit,무한,전멸 시 종료,Disciplinary Pit Raid,2026-12-30,[확인] 보드 기재,https://trello.com/c/3ce6m8Mn,2027-01-01,report.html#레이드와-경쟁
+S22,Cursed Warehouse,무한,전멸 또는 보관물 모두 도난,Cursed Warehouse Raid,2026-12-30,[확인] 보드 기재,https://trello.com/c/ZhL5pUsi,2027-01-01,report.html#레이드와-경쟁
+S23,변경 기록,모바일·컨트롤러,임무창 및 파티 조정,Changelogs,2026-12-22,[확인] 보드 기재,https://trello.com/c/IMBQxCZl,2027-01-01,report.html#시장과-반응
+S24,Duels,슬롯의 Gamemodes,"1~3인 팀별 순위, 3선승",BloxInformer,미상,[관찰] 가이드,https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#레이드와-경쟁
+S25,Goodwill,슬롯의 Gamemodes,"10분 제령전, 기본 보상 40점 상한",BloxInformer,미상,[관찰] 가이드,https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#레이드와-경쟁
+S26,Trading,슬롯의 Gamemodes,아이템·무기·엔 교환,BloxInformer,미상,[관찰] 가이드,https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#레이드와-경쟁
+S27,Basketball,슬롯의 Gamemodes,인원별 랭크 경기,BloxInformer,미상,[관찰] 가이드,https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#레이드와-경쟁
+S28,AFK Bath,슬롯의 Gamemodes,체류에 따른 엔·재추첨,BloxInformer,미상,[관찰] 가이드,https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/,2027-01-01,report.html#레이드와-경쟁

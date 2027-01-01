@@ -1,0 +1,231 @@
+# CALAMITY [RELEASE]
+
+임무를 S로 끝내고도 승급 심사에서 떨어질 수 있다. 다음 판을 부르는 건 귀환 뒤에 보이는 목표다.
+
+## 첫 결정
+
+> **핵심 인사이트 · 결론** [해석] 첫 임무부터 3급 승급까지 먼저 만든다. 귀환 때 추천과 레벨을 함께 안내하는 안을 시험하고, 결제 유도와 영구 사망 기본 설정은 보류한다.
+
+| 결정 | 개발 범위와 근거 |
+| --- | --- |
+| **먼저 만든다** | 민간인을 지키며 물건을 회수하는 임무 하나, 항목별 결산, 학교 추천과 심사를 잇는다. [3급 승급 순간](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1323s)에 능력 상한 100과 다음 일 안내가 함께 뜬다. |
+| **비교 실험한다** | [귀환 화면](https://www.youtube.com/watch?v=WviJPjP-jyw&t=650s)은 이미 추천인을 알려준다. 여기에 ‘지금 추천 가능 · 심사는 레벨 10부터’처럼 두 조건을 나란히 쓰면 추천 후 다음 임무로 이어지는지 본다. |
+| **보류한다** | 심사 실패를 이해하지 못하는 상태에서 경험치 가속과 재추첨을 권하는 기능, 영구 사망을 기본으로 두는 설정은 미룬다. [전투 평가 S와 도주 탈락](https://www.youtube.com/watch?v=y24nhrz9BJU&t=1953s)이 동시에 뜬 사례부터 재현한다. |
+
+[Roblox 공식 게임](https://www.roblox.com/games/113191753203169/CALAMITY) · Sushi Deluxe Studios · 2027년 1월 1일 UTC · [장면별 데이터 탐색기](explorer.html#csv-10) · [조사 방법](#reference)
+
+## 생성과 전투
+
+캐릭터를 만들 때 이미 다음 판의 동료를 의식하게 된다. 아래 플레이어는 20점 중 가문과 술식에 18점을 썼다. 남은 2점을 처치 수입에 쓸지, 친구 옆에서 둘 다 강해지는 데 쓸지가 첫 번째 경제적 선택이다.
+
+[![9단계 확정 화면. 젠인 6점, 주술사 무료, 십종영법술 12점, 수입 특전 2점](images/best-build-character-creation.webp)](images/best-build-character-creation.webp)
+
+*I02 · [All Things How의 생성 화면](https://allthings.how/calamity-roblox-best-build/). 왼쪽은 확정 전 내역, 오른쪽 위는 잔여 0점이다. 무한 생명, 결점 없음, Rough CE가 나온 사례다.*
+
+[확인] [생성 규칙](https://trello.com/c/HIAt5Urb)에서 특성(Special)·주력 색·종족은 무작위다. 가문·진로·술식·특전에는 기본 20점을 쓰고 결점을 받아 최대 30점까지 늘린다. [관찰] 확정 화면은 생명부터 외모·가문·술식·특전·결점을 거쳐 최종 확인까지 9단계다. 확정 후 선택이 잠긴다는 안내에는 [상점의 술식 변경](https://trello.com/c/EXWNhnQZ) 같은 예외가 있다.
+
+| 같은 2점으로 바뀌는 행동 | 효과 | 다음 플레이에 대한 가설 |
+| --- | --- | --- |
+| [S02 · Works for Money](https://trello.com/c/JnIW4APz) | 저주나 주저사 처치 시 등급에 따라 60~700엔 | 혼자 다닐 때도 이동 중 적에게 멈출 이유가 생긴다. |
+| [S03 · My Best Friend](https://trello.com/c/8vxVS8l2) | 근처 파티원과 자신의 피해량이 각각 8% 증가 | 흩어져 찾는 시간과 모여 싸우는 시간을 구분할 이유가 생긴다. |
+| [S04 · Owes Mei Mei](https://trello.com/c/2FgC0Tfu) | 2점을 받아오는 대신 엔 수입 25% 차감 | 초반에 두 선택을 모두 얻어도 장기적으로 초기화 자금을 늦게 모은다. |
+
+### 적을 붙잡을지, 자원을 아낄지
+
+[확인] [십종영법술](https://trello.com/c/B6GhpDir)의 옥견은 표적을 차례로 물고 돌아온다. 지속 소환을 열면 주력을 써서 전장에 붙들어 둘 수 있다. 죽으면 한동안 다시 부를 수 없다. 추적 강화는 숨은 적을 드러내고 측면 공격 강화는 한 번의 방어로 양쪽을 막기 어렵게 만든다. 같은 술식 안에서 추적과 교전 중 어디에 투자할지 갈린다. 두꺼비로 동료를 구하거나 사슴으로 주변을 회복시키는 선택도 있다.
+
+[해석] 프로토타입에서는 짧게 호출하고 물리는 경우와 계속 소환해 민간인 곁을 지키는 경우부터 비교한다. 소환 유지 시간, 임무당 피격 횟수, 민간인 피해와 종료 시 남은 주력을 함께 기록하면 유지가 항상 유리한지 판단할 수 있다. 소환수의 민간인 피해 판정은 [미확인]이다.
+
+## 첫 임무
+
+[관찰] 아래는 [revolver agz의 87분 55초 솔로 성장 영상](https://www.youtube.com/watch?v=WviJPjP-jyw) 한 편에서 이어지는 장면이다. 같은 캐릭터의 흐름을 유지했다. 편집본 재생 시각으로 신규 이용자의 실제 소요 시간을 추정하지 않았다.
+
+| 장면 ID · 영상 시각 | 플레이어가 본 것 | 다음에 달라지는 행동 |
+| --- | --- | --- |
+| A303 · [05:03](https://www.youtube.com/watch?v=WviJPjP-jyw&t=303s) → [05:13](https://www.youtube.com/watch?v=WviJPjP-jyw&t=313s) | 감지 훈련에서 보라색 원을 밟고 흔적 7칸 중 6칸을 채운다. 다음 장면에는 적과 방패 표시가 보인다. | 바닥을 살피던 시선이 적과의 거리로 옮겨간다. |
+| A527 · [08:47](https://www.youtube.com/watch?v=WviJPjP-jyw&t=527s) | 제단 통계에 4급, Curse 1, 능력 상한 50, Curse Point 5가 보인다. | 능력치 투자와 기술 습득을 따로 계획한다. |
+| A600 · [10:00](https://www.youtube.com/watch?v=WviJPjP-jyw&t=600s) | 아파트 안에서 쓰러진 대상 위에 B Grip이 뜬다. 주구 회수와 민간인 보호가 왼쪽에 남아 있다. | 적을 쓰러뜨린 뒤 마무리 동작을 찾아야 한다. |
+| A610 · [10:10](https://www.youtube.com/watch?v=WviJPjP-jyw&t=610s) | 왼쪽에 +284엔과 장신구가 뜬다. 가방에 E를 길게 누르라는 안내와 주구를 밖으로 가져가는 목표가 보인다. | 전리품을 받은 뒤에도 출구까지 운반해야 한다. |
+| A620 · [10:20](https://www.youtube.com/watch?v=WviJPjP-jyw&t=620s) → [10:25](https://www.youtube.com/watch?v=WviJPjP-jyw&t=625s) | 중앙의 S 요약 뒤에 세부 채점표가 나온다. 임무 시간 표기는 53초다. | 왜 만점을 받았는지 확인한다. |
+| A625~640 · [10:25](https://www.youtube.com/watch?v=WviJPjP-jyw&t=625s) → [10:30](https://www.youtube.com/watch?v=WviJPjP-jyw&t=630s) → [10:40](https://www.youtube.com/watch?v=WviJPjP-jyw&t=640s) | 귀환 표시가 8에서 3으로 줄고 도시를 지나는 차량 장면으로 바뀐다. | 다음 장소가 학교임을 확인하기 전 짧은 휴지가 생긴다. |
+| A650 · [10:50](https://www.youtube.com/watch?v=WviJPjP-jyw&t=650s) → [11:00](https://www.youtube.com/watch?v=WviJPjP-jyw&t=660s) | 학교에서 3급 Aoi에게 추천을 받으라는 안내가 뜬다. 이후 Tomoe와 대화해 Homework를 받는다. | 추천과 다른 과제를 함께 진행할 수 있다. 길을 잃었다고 판단할 근거는 없다. |
+
+### 한 번의 결산을 두 번 더하지 않기
+
+[관찰] A625의 **1,920점 만점**은 시간 250, 민간인 둘의 안전 120, 회수 800, 범인 제압 600, 떨어뜨리지 않기 150으로 읽힌다. 합계는 1,920이다. [해석] 전투가 끝난 뒤 물건을 놓치지 않고 돌아오는 행동에도 점수가 붙어 출구까지 긴장을 유지한다. 민간인을 다치게 했을 때의 추가 감점은 이 화면만으로 알 수 없다.
+
+| E01~03 · 항목 | 상세 기본 | 보너스 줄 | 먼저 뜬 요약과 대조 |
+| --- | ---: | ---: | ---: |
+| EXP | 177 | 933 | 1,110 |
+| Grade EXP | 187 | 974 | 1,161 |
+| 명성 | 2 | 6 | 8 |
+
+[관찰] [상세 결산](https://www.youtube.com/watch?v=WviJPjP-jyw&t=625s)의 두 줄을 더하면 [앞선 요약](https://www.youtube.com/watch?v=WviJPjP-jyw&t=620s)과 세 항목 모두 맞는다. 보너스 배율을 기본값에 단순히 곱하는 계산은 맞지 않는다. 앞서 나온 284엔은 처치 직후 표시다. [도감 수령 화면](https://allthings.how/calamity-roblox-max-level/)에도 발견 3건과 +25 EXP가 함께 보여 이 처치를 모든 유저의 첫 보상으로 볼 수 없다.
+
+[해석] 짧은 영상으로 보여줄 장면은 S가 뜬 순간부터 귀환 후 누구를 찾아가는지까지다. 아래의 S 탈락 장면과 나란히 놓으면 같은 글자가 서로 다른 결과로 이어지는 이유가 궁금해진다. [미확인] 영상의 큰 단어 자막과 재생기 이동 표시는 게임 효과에서 제외했다. 음성·편집음과 원본 효과음을 분리하지 못했다. [어주자 강화 설명](https://trello.com/c/GVWWcxIT)에는 명중 전까지 참격의 소리와 궤적을 감추는 선택이 있다. 예고음이 실제 회피에 영향을 주는지는 같은 거리에서 강화 전후 첫 방어 성공률을 비교해야 한다.
+
+## 동선과 화면
+
+[![학교·암시장·무소속의 활동과 승급 경로 도식](images/route.svg)](images/route.svg)
+
+*분석용 동선도 · [주술사](https://trello.com/c/jUm8rfW5), [주저사](https://trello.com/c/PriJxTDE), [무소속](https://trello.com/c/w0pMXZAe)의 활동 관계다. 지형이나 거리 비율을 나타내지 않는다.*
+
+[관찰] [PC 공략](https://allthings.how/calamity-roblox-grades-rank-up/)에서 학교 측은 N으로 전화를 열어 출근하고, E로 전화를 받아 차량에 탑승한다. 현장에서 감지와 추적을 거쳐 임무를 끝내고 학교로 돌아온다. [11:00 과제](https://www.youtube.com/watch?v=WviJPjP-jyw&t=660s)는 감지 키 J를 보여준다. [미확인] 모든 임무가 같은 입력 순서를 요구하는지, 모바일·패드 배치는 어떤지 직접 시험하지 않았다.
+
+[![빛을 따라가는 이동 튜토리얼 중 오른쪽에 겹쳐 열린 주술고 전화와 출근 버튼](images/phone-jujutsu-tech-clock-in.webp)](images/phone-jujutsu-tech-clock-in.webp)
+
+*[All Things How의 전화 화면](https://allthings.how/calamity-roblox-grades-rank-up/) · 바위 틈의 빛, 거리 69 studs, 오른쪽 Clock In을 함께 볼 수 있다. 화면을 연 상태만 확인된다.*
+
+[![아파트 회수 중 목표와 전리품, 체력, 레벨 및 전화 위치를 분리한 HUD 도식](images/hud.svg)](images/hud.svg)
+
+*분석용 HUD 도식 · [A600](https://www.youtube.com/watch?v=WviJPjP-jyw&t=600s)과 [A610](https://www.youtube.com/watch?v=WviJPjP-jyw&t=610s)을 종합했다. 전투 시선과 다음 목적지 안내가 떨어져 있다.*
+
+[해석] 처음에는 빛과 거리만 좇아도 되지만 귀환 후에는 왼쪽의 추천인 이름, 화면 가장자리의 방향, 중앙 NPC의 이름을 연결해야 한다. 소형 화면에서는 추천 후보에 가까워졌을 때 대화 버튼에 ‘추천 요청 가능’을 붙여 잘못 말을 거는 횟수를 측정할 만하다.
+
+### 암시장에서는 전화가 선택지가 된다
+
+[관찰] Captinttb가 [02:52에 카게무라와 대화](https://www.youtube.com/watch?v=DjwTkcM_0Sc&t=172s)한 뒤 [03:02에 연 전화](https://www.youtube.com/watch?v=DjwTkcM_0Sc&t=182s)에는 여관 강도, 학교 습격, 2급 잠금 항목, 주술사 사냥이 나란히 있다. [03:22 일지](https://www.youtube.com/watch?v=DjwTkcM_0Sc&t=202s)에는 거대 저주와 장막 보스의 거리 및 위치 찾기도 보인다. 이 셋을 한 임무의 연속 단계로 세지 않았다.
+
+[![카게무라가 3급 승급을 걸고 15분 안에 표적을 쓰러뜨리라고 하는 대화](images/kagemura-big-job-grade-3.webp)](images/kagemura-big-job-grade-3.webp)
+
+*[Fafnir 02:51](https://www.youtube.com/watch?v=MUAF9ZXR2u8&t=171s) · [CIX 발췌 화면](https://cixgaming.com/articles/roblox-calamity-how-to-grade-up/) 판독. 15분은 이 의뢰의 제한 시간이다.*
+
+[미확인] 보드는 자신을 쫓는 상위 용병 무리 격퇴를 설명하고, 위 화면은 특정 표적을 찾아가는 의뢰다. 등급과 버전별로 출발 대사부터 완료까지 다시 볼 필요가 있다. 무소속도 보드에 있지만 신규 생성 시 세 번째 진영으로 열리는지는 확인하지 못했다.
+
+## 승급과 실패
+
+**Curse는 캐릭터 레벨, Grade는 투자 한도를 정하는 등급, S와 A는 수행 평가다.** [관찰] A620에서 Grade EXP가 1,161로 표시돼 첫 기준 690을 471만큼 넘지만, 귀환 시 Curse는 4다. 첫 심사에는 10이 필요하다. 남는 471이 다음 등급으로 이월되는지는 이 화면으로 확인할 수 없다.
+
+[![준1급 일지에서 등급 경험치만 체크된 상태](images/grade-up-journal-checklist.webp)](images/grade-up-journal-checklist.webp)
+
+*E145 · [Captinttb 02:25](https://www.youtube.com/watch?v=AhgWjrQh6SI&t=145s)에서 재확인한 [CIX 발췌 장면](https://cixgaming.com/articles/roblox-calamity-how-to-grade-up/). 준1급까지 4,830/4,830을 채웠지만 레벨은 25/30, 추천은 0/1이고 심사는 남았다.*
+
+| 학교 경로 | 필요 Curse | 이번 구간 Grade EXP | 능력 상한 | 기본 HP |
+| --- | ---: | ---: | ---: | ---: |
+| 시작 4급 | — | — | 50 | 100 |
+| G01 · 3급 | 10 | 690 | 100 | 120 |
+| G02 · 2급 | 20 | 2,070 | 150 | 145 |
+| G03 · 준1급 | 30 | 4,830 | 200 | 170 |
+| G04 · 1급 | 40 | 9,660 | 250 | 200 |
+| G05 · 특급 | 50 | 18,400 또는 16,000 | 300 | 240 |
+
+[확인] [등급 보드](https://trello.com/c/3F4dJzwX)의 상한과 기본 HP를 사용했다. 250·200 구간은 보드에서 Special Grade 1, [Job 화면](images/grades-on-the-job-page.webp)에서 Grade 1이다. [21:58](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1318s)과 [22:03](https://www.youtube.com/watch?v=WviJPjP-jyw&t=1323s)을 비교하면 이 캐릭터는 최대 HP가 101에서 121로 변했다. 화면 차이는 20이고 개인 수치는 기본값과 다르다. 승급 안내가 뜰 때 Curse는 13, 전투 평가는 A다.
+
+[추정] [CIX의 12월 28일 화면 전사](https://cixgaming.com/articles/roblox-calamity-how-to-grade-up/)대로 승급 때마다 막대가 초기화되면 첫 네 구간 합은 17,250이다. 특급 18,400을 더하면 35,650 중 **51.6%**, [All Things How가 인용한 16,000](https://allthings.how/calamity-roblox-grades-rank-up/)으로 바꾸면 33,250 중 **48.1%**가 마지막 구간이다. 어느 쪽이든 요구량의 절반가량이 끝에 몰린다. 고등급 임무의 보상도 달라지므로 시간의 절반이 걸린다는 뜻은 아니다. 같은 서버에서 1급 직후의 빈 막대를 확인해야 수치를 고정할 수 있다.
+
+### 추천을 미리 받을 수 있는가
+
+[![4급 학생에게 3급 추천을 받아 상단에 1/1이 뜬 사례](images/grade-4-student-vouches-for-grade-3.webp)](images/grade-4-student-vouches-for-grade-3.webp)
+
+*C172 · [RealManis 02:52](https://www.youtube.com/watch?v=CkYXjlWcuZk&t=172s), [CIX 발췌](https://cixgaming.com/articles/roblox-calamity-how-to-grade-up/). 상단의 Grade 4와 1 of 1을 함께 읽어야 한다.*
+
+[관찰] [3급 일지](https://static.allthings.how/wp-content/uploads/2026/12/calamity-roblox-grade-3-checklist-journal.webp)는 3급 이상을 지목하지만 실제로는 Curse 6인 플레이어가 4급 학생에게 추천을 받았다. **레벨을 올리기 전에 추천부터 끝낼 수 있는 사례**다. 모든 동급 학생이 가능한지, 특정 NPC나 버전에 따른 예외인지는 [미확인]이다.
+
+### S를 받고도 떨어지는 순간
+
+[![전투 S 평가 바로 아래에 도주로 인한 심사 실패 문구가 뜬 화면](images/assessment-failed-you-ran.webp)](images/assessment-failed-you-ran.webp)
+
+*D1953 · [CarsonOnRBX 32:33](https://www.youtube.com/watch?v=y24nhrz9BJU&t=1953s), [CIX 발췌](https://cixgaming.com/articles/roblox-calamity-how-to-grade-up/). 상단의 전투 평가와 중앙의 빨간 심사 판정을 대조했다.*
+
+[관찰] [32:31](https://www.youtube.com/watch?v=y24nhrz9BJU&t=1951s) 임무 결과는 2,720/2,750점 S다. 2초 뒤 교관도 전투 S를 주지만 도주 사유로 승급 심사는 실패한다. [32:38](https://www.youtube.com/watch?v=y24nhrz9BJU&t=1958s)에는 교관과 다시 상호작용할 수 있다. [32:48](https://www.youtube.com/watch?v=y24nhrz9BJU&t=1968s)의 지하 구조 현장까지 편집 전환이 있어 15초 만에 재응시했다고 볼 수 없다. 어떤 행동이 도주로 판정됐는지도 이 결산만으로 특정하기 어렵다.
+
+[![전화에 표시된 추천 필요, 레벨 부족, 심사 배정, 10분 대기의 서로 다른 사례](images/phone-tells-you-what-is-missing.webp)](images/phone-tells-you-what-is-missing.webp)
+
+*I09 · [CIX가 모은 전화 화면](https://cixgaming.com/articles/roblox-calamity-how-to-grade-up/). [NUTNGa 02:36](https://www.youtube.com/watch?v=Kka8Yq68NaE&t=156s)·[03:53](https://www.youtube.com/watch?v=Kka8Yq68NaE&t=233s)·[04:53](https://www.youtube.com/watch?v=Kka8Yq68NaE&t=293s), [Rexon 21:00](https://www.youtube.com/watch?v=wJOcMgU-HjU&t=1260s)의 기사 캡처를 판독했다.*
+
+[해석] 오른쪽 아래의 10분은 Rexon의 특급 재시도 안내다. 그동안 일반 업무가 가능하다. ‘심사 실패 · 도주 판정 · 일반 임무 가능’을 한 자리에 두면 전투와 심사가 별개라는 점과 지금 할 수 있는 일이 분명해진다. 다른 등급의 대기시간은 별도 검증 대상이다.
+
+## 경제와 상품
+
+> **핵심 인사이트 · 결론** [해석] 과금에 앞서 막힌 이유를 구분해야 한다. 경험치 두 배가 추천을 대신하거나 심사 실패를 해결해 준다는 근거는 없다.
+
+| 지출 결정 | 엔으로 해결할 때 | Robux 선택 | 적용 조건과 근거 |
+| --- | ---: | ---: | --- |
+| P08 · 능력치 회수 | 250,000 | 50 | [능력치 포인트 재배분](https://trello.com/c/waxAdEqA) |
+| P09 · 기술 회수 | 100,000 | 50 | [스킬 트리의 Curse Point 회수](https://trello.com/c/18wO4jrw) |
+| P05 · 두 경험치 가속 | 250,000 | 75 | [30분, 접속 종료 시 정지](https://trello.com/c/3CzOXmbT) |
+| P06 · 수입 가속 | 300,000 | 75 | [30분, 접속 종료 시 정지](https://trello.com/c/j7AZLsgu) |
+| P07 · 술식 교체 | 미확인 | 150 | [다른 술식으로 변경, 기존 술식 투자분 환급](https://trello.com/c/EXWNhnQZ) |
+| P11~14 · 특성 재추첨 | 무료 기회 별도 | 50~500 | [1·3·5·10회 화면](https://beebom.com/calamity-specials-list/)에서 회당 50으로 동일 |
+
+[추정] 같은 50 Robux로 되돌릴 수 있는 두 선택의 엔 비용은 2.5배 차이가 난다. 수입 25%를 내주는 결점을 택했다면 기술 회수 비용 10만 엔을 모으는 데 총 133,334엔이 필요하다. 전액 차감 대상이고 마지막에 정수로 올린 계산이다. 엔 두 배를 엔으로 살 때도 평소 30분 적격 수입을 Y라 두면 추가 순수입은 Y−300,000이다. **분당 1만 엔**이 손익분기다. 대기·이동·실패를 포함한 실제 분당 수입 분포는 공개되지 않았다.
+
+[확인] [Roblox 패스 조회](https://apis.roblox.com/game-passes/v1/universes/10771959469/game-passes?passView=Full&pageSize=100)에서 판매 중인 세 종류는 전용 서버 100, 감정 표현 99, 흑섬 색상 150 Robux다. 조기 접근은 판매 종료다. 전용 서버는 서버 목록에서 본인·친구·파티가 쓰는 상품이다. [흑섬 색상 카드](https://trello.com/c/P4PZmsja)에는 50만 엔도 적혀 있다. 두 경로의 영구 적용 범위와 지역별 최종가는 미검증이다. [상품 14개 보기](explorer.html#csv-13)
+
+### 다시 키울 때 남는 것
+
+[확인] [생명 규칙](https://trello.com/c/RrvBBhkc)은 무한과 영구 사망을 구분한다. 후자는 생명 3개로 시작해 Curse 5레벨마다 1개씩 최대 3개까지 회복하고, 20레벨마다 특성을 한 번 다시 뽑는다. 20레벨 이후 환생과 이전 Curse 레벨당 다음 성장 EXP 1% 증가가 기재돼 있다. [육안](https://trello.com/c/xN5DKB7D)은 주력 소비 감소가 40%에서 영구 사망 모드 60%로 커진다. 이 모드를 고르는 순간 전투 자원 관리도 바뀐다.
+
+[확인] [최대 4슬롯과 특성 보존](https://trello.com/c/yvCm9uT5), [40칸 공용 은행](https://trello.com/c/h3MWiNmm)은 새 캐릭터가 이전 성과의 일부를 활용하게 한다. 암시장과 무기점에서 접근하며 특급 아이템은 3급, 보스 유물은 2급에서 꺼낼 수 있다. [미확인] 자발적 초기화와 생명 소진 각각에서 은행 밖 장비·엔이 얼마나 남는지, 환생 경험치가 누적되는지, 무한 생명의 무료 횟수가 같은지는 보류한다.
+
+[관찰] [특성 선택 화면](https://static.beebom.com/wp-content/uploads/2026/12/Rerolling-Specials-in-Calamity.jpg?w=1024)은 전설 5%다. [공개 보드](https://trello.com/b/K8NvypWm/calamity-official)의 [전설 제목](https://trello.com/c/EZA0kSoS)은 4.5%이나 구성 네 개는 각각 1.25%다. 등급 제목 다섯 개도 0.5 + 4.5 + 20 + 25 + 30 = 80%에 그친다. 실제 확률과 기대 결제액은 계산하지 않았다.
+
+## 레이드와 경쟁
+
+[관찰] [Rexon 09:49](https://www.youtube.com/watch?v=wJOcMgU-HjU&t=589s)에서 고죠는 특급 승급에는 추천을 쓸 수 없고, 특급을 세 번 쓰러뜨리거나 파티 등 목격자가 있을 때 한 번 쓰러뜨리라고 설명한다. [해석] 친구의 가치는 공격력을 더하는 데서 한 번의 성과를 인정해 주는 데까지 넓어진다. 같은 파티에 들어가기만 해도 되는지, 거리·기여도 제한이 있는지는 [미확인]이다.
+
+[![Finger Bearer 레이드 결산. 경험치 둘과 손가락 보상, 자동 귀환 표시](images/finger-bearer-raid-loot.webp)](images/finger-bearer-raid-loot.webp)
+
+*G460 · [Ruejix 07:40](https://www.youtube.com/watch?v=rtB7ggjtXsA&t=460s), [CIX 발췌](https://cixgaming.com/articles/roblox-calamity-sukuna-fingers/). 52킬, 42,780엔, Curse EXP 40,470, Grade EXP 0, 손가락 아이콘을 확인했다. 위쪽 잔재 경험치 11,432는 중복 가능성이 있어 더하지 않았다.*
+
+[관찰] 이 결산에는 귀환까지 36이라는 숫자와 즉시 떠나는 선택, 떠나기 전에 봉인을 풀라는 문구가 함께 뜬다. 이 플레이어의 등급 경험치가 0인 원인과 첫 격파 여부는 화면만으로 알 수 없다.
+
+| 방식 | 한 판이 끝나는 조건 | 반복을 결정하는 차이 |
+| --- | --- | --- |
+| [Finger Bearer](https://trello.com/c/7QEKzcoN) | 9파 뒤 10파 보스 | [첫 격파 손가락 1개 보장, 이후 1~3% 표기](https://trello.com/c/n0Gx5HIl). [그릇 특성](https://trello.com/c/KfxDHWqJ)에는 다른 보스 경로도 있다. |
+| [Ton Room](https://trello.com/c/v0pTPkr4) | 5파마다 강적, 15파에 Ogi | [불씨 한 개와 35% 확률로 한 개 추가](https://trello.com/c/BtDbmOI0). 처치 시 평균 1.35개를 기대한다. |
+| [Star Religious Group](https://trello.com/c/Fe18CKhy) | 10파 중 5파마다 분신전 | 반복되는 강적을 대비해 기술을 아낄 수 있다. 실제 자원 사용은 미검증이다. |
+| [Disciplinary Pit](https://trello.com/c/3ce6m8Mn) · [Cursed Warehouse](https://trello.com/c/ZhL5pUsi) | 무한 생존 중 전멸. 창고는 보관물을 모두 도난당해도 종료 | 창고에서는 적을 추격하는 사람과 남아 지키는 사람을 나눌 이유가 생긴다. |
+
+[추정] 첫 손가락을 받은 뒤 같은 보스만 10번 더 이겼을 때, 확률이 일정하고 독립이라면 추가로 하나 이상 얻을 확률은 1−(1−p)¹⁰이다. p가 1%면 **9.56%**, 3%면 **26.26%**다. 보정과 거래, 다른 획득처를 제외한 계산이다. [해석] 열 번을 전부 이기고도 원하는 물건이 없을 수 있다. 첫 확정품을 준 뒤 희귀품에만 의존하는 안과 누적 재료도 주는 안을 비교한다.
+
+### 시계가 다른 세 가지 활동
+
+[관찰] [별도 모드 공략](https://bloxinformer.com/wikis/calamity/ranked-and-game-modes/)은 캐릭터 슬롯의 Gamemodes에서 들어가는 활동을 구분한다. 아래 값은 안내 자료 기준이다.
+
+- **Duels**는 Curse 13부터 1·2·3인 팀별 순위를 따로 매긴다. 시작 950점, 배치 5경기, 경기당 3라운드 선승이다. 브론즈 1대1 기본 보상은 승리 900엔, 무승부 550엔, 패배 300엔이다. 연속 승리 감액과 보너스는 제외했다. 시즌 잔여 일수는 안내되지만 종료 시 초기화 범위는 미확인이다.
+- **Goodwill**은 도쿄와 교토가 10분간 제령하는 경기다. 한 마리당 1점, 기본 보상은 40점까지 증가한다고 한다. 매칭 대기, 입장창, 실제 수령 재화, 종료 후 월드 복귀, 다음 개최 간격은 확인하지 못했다. 10분은 경기 길이다.
+- **UPDATE 1**은 [Roblox의 예정 공지](https://www.roblox.com/events/1121955702464709392)다. [공식 일정 API](https://apis.roblox.com/virtual-events/v1/universes/10771959469/virtual-events?limit=25&sortOrder=Asc)의 기간은 한국 시각 2027년 1월 3일 07시 30분부터 7일 07시 33분까지다. 신규 콘텐츠 예고만 확인했다. 적용 시각과 보상, 반복 여부는 미확인이다.
+
+## 시장과 반응
+
+[확인] 2027년 1월 1일 11시 23분 UTC, [Roblox 동시 조회](https://games.roblox.com/v1/games?universeIds=10771959469,1359573625,3508322461,3808223175)에서 CALAMITY의 누적 방문은 34,139,234회, 즐겨찾기는 215,150건이다. [찬성 655,054와 반대 15,475](https://games.roblox.com/v1/games/votes?universeIds=10771959469,1359573625,3508322461,3808223175) 중 찬성은 97.69%다. 자발적으로 투표한 표본이다. 방문은 고유 인원과 다르며, 동시 접속 단면으로 장기 유지율이나 매출을 추정할 수 없다.
+
+| M01~04 · 게임 | 동시 접속 | 공개 소개와 비교할 선택 |
+| --- | ---: | --- |
+| [CALAMITY](https://www.roblox.com/games/113191753203169/CALAMITY) | 101,808명 | 생성 때 생명 규칙을 고르고 임무 귀환 뒤 다음 승급 행동이 바뀐다. |
+| [Jujutsu Shenanigans](https://www.roblox.com/games/9391468976/Jujutsu-Shenanigans) | 79,382명 | 기술·탈출·각성 조작을 앞세운다. CALAMITY에서 9단계를 확정하기 전에 기술을 체험시키면 첫 임무 진입이 늘어날지 본다. |
+| [Deepwoken](https://www.roblox.com/games/4111023553/Deepwoken) | 1,938명 | 캐릭터 영구 상실을 입장 전 경고한다. CALAMITY의 무한 생명 선택자가 새 빌드로 돌아오는지 따로 볼 이유다. |
+| [Jujutsu Infinite](https://www.roblox.com/games/10450270085/Jujutsu-Infinite) | 1,823명 | 오픈월드 제령과 대인전, 수집, 주말 경험치 가속을 소개한다. CALAMITY에서 같은 소재에 더해 추천·입회가 파티 결성에 기여하는지 검증한다. |
+
+[확인] CALAMITY의 등록일은 2026년 10월 19일, 조회 당시 최종 수정은 2027년 1월 1일 10시 12분 UTC다. 등록일을 출시일로 사용하지 않았다. [보드 변경 기록](https://trello.com/c/IMBQxCZl)의 모바일 임무 패널 조정과 컨트롤러 파티 수정은 12월 기록이며 1월 수정 내역은 불명이다. API 정원 15명과 [이전 영상 HUD의 Players 20](https://www.youtube.com/watch?v=DjwTkcM_0Sc&t=182s)도 다르다. 시작 장소와 실제 플레이 서버의 구분, 버전 변경 두 가능성이 남는다.
+
+[![Job 화면 중앙 같은 서버 주술사 한 명의 등급과 임무 기록, 우측 이번 생의 기록](images/grades-on-the-job-page.webp)](images/grades-on-the-job-page.webp)
+
+*I06 · [All Things How의 Job 화면](https://allthings.how/calamity-roblox-grades-rank-up/). 가운데는 같은 서버의 주술사 1명 중 1위다. 개인 직함과 서버 비교, 결투 랭크를 구분했다. 친구 전용·전체 순위와 보상은 미확인이다.*
+
+### 반복이 즐거운 사람과 초기화가 두려운 사람
+
+[관찰] [경쟁작 게시판의 한 토론](https://www.reddit.com/r/deepwoken/comments/1yycydj/calamity_deadass_just_stole_the_deepwoken_sun/)에는 기존 게임과 시각적으로 닮았다는 비판, 경비병에게 수배자의 위치를 알려 준 출시 전 경험, 20레벨마다 다시 키우며 조합을 바꾸는 게 좋다는 의견이 공존한다. [초기화 안내 영상 설명](https://www.youtube.com/watch?v=bET-RfoxmRc)은 캐릭터를 지우기 전에 은행과 개별 초기화를 쓰라고 권한다. [랭크 이용자의 영상 설명](https://www.youtube.com/watch?v=aVf2DvhRMM8)은 회피 위주 상대를 만난 뒤 개인 기술 순위를 바꿨다고 전한다. 후자 두 건은 설명란 표본이다.
+
+[해석] 초기화가 많다는 숫자는 상반된 상황을 묶는다. 새 조합으로 다시 출발한 사람과 잘못 고른 빌드를 수습하다 떠난 사람을 나누려면 초기화 직전 레벨, 새 술식 선택, 이후 첫 임무 완료가 함께 필요하다. 이 표본으로 반응의 비율이나 실제 이탈 원인을 판정할 수 없다.
+
+## 개발 검증
+
+[해석] 첫 개발 범위는 **생성 예산 → 회수 전투 → 세부 결산 → 추천과 심사 → 상한이 오른 상태로 다음 출동**이다. 결산에 전투 점수, 승급 판정, 실패 사유와 다음 행동을 별도 항목으로 기록한다. 다섯 등급과 여러 레이드를 채우기 전에 4급에서 3급까지 반복 가능한지 본다.
+
+| 순서 | 바꾸는 것과 비교군 | 주 지표 | 함께 지킬 조건 |
+| --- | --- | --- | --- |
+| 1 · 귀환 | 추천인만 제시하는 안과 추천 가능 시점·남은 레벨을 함께 쓰는 안 | 첫 690 충족 시 레벨 10 미만이고 추천이 없는 계정 중 10분 내 추천을 받은 비율 | 이후 30분 내 임무 재수락률, 추천 대상 외 NPC 접촉 수 |
+| 2 · 실패 | 최종 탈락 문구와 심사 중 이탈 경고를 더한 안 | 첫 도주 탈락자 중 24시간 안에 다시 심사를 시작한 비율 | 경고 노출 대상 전체의 탈락률과 첫 통과율도 확인한다. 실패자 구성 변화를 구분한다. |
+| 3 · 협동 | 첫 특급 조건을 대화로만 설명하거나 파티 초대 옆에도 노출 | 조건을 본 계정 중 24시간 내 입회 판정을 받은 비율 | 솔로 통과율, 파티 해산율, 친구와 낯선 파티 구분 |
+| 4 · 후반 | 첫 확정품 이후 무작위 보상만 주거나 누적 재료를 추가 | 첫 승리 계정 중 7일 안에 두 번째 레이드에 진입한 비율 | 교환량, 열 번 승리 후 미획득률, 플레이 시간 편중 |
+
+[추정] 측정 창은 실험 제안이다. 계정별 첫 노출로 한 번만 배정하고 기기·생명 모드·동행 여부를 나눈다. 파티원이 서로 다른 안내를 보는 간섭이 크면 파티 단위로 배정한다. 노출·추천·수신·임무 시작·귀환·심사 결과·재시도에 같은 임무 식별자를 붙인다. 중도 종료도 분모에 남긴다. 기준 전환율과 최소 개선 폭을 소규모 사전 측정으로 정한 뒤 주 지표 개선과 후속 행동의 악화 여부로 채택한다. 추천만 늘고 재출동이 줄면 현재 안내를 유지한다.
+
+## Reference
+
+- **대상과 시점** · [Sushi Deluxe Studios](https://www.roblox.com/communities/819859458/Sushi-Deluxe-Studios) · Place 113191753203169 · Universe 10771959469. [공식 링크 카드](https://trello.com/c/QYLOYA2Z)와 [게임 API](https://games.roblox.com/v1/games?universeIds=10771959469)를 대조했다. [별도 사전 접속 장소](https://trello.com/c/fGncYKqX)와 [12월 14일 가이드](https://www.youtube.com/watch?v=ivlGaZU4UDo)는 출시판 수치에서 제외했다.
+- **판독 범위** · 2027년 1월 1일 UTC까지 확인한 공개 자료다. [A 솔로](https://www.youtube.com/watch?v=WviJPjP-jyw), [B 주저사](https://www.youtube.com/watch?v=DjwTkcM_0Sc), [C 추천](https://www.youtube.com/watch?v=CkYXjlWcuZk), [D 탈락](https://www.youtube.com/watch?v=y24nhrz9BJU), [E 일지](https://www.youtube.com/watch?v=AhgWjrQh6SI), [F 특급 대사](https://www.youtube.com/watch?v=wJOcMgU-HjU), [G 레이드](https://www.youtube.com/watch?v=rtB7ggjtXsA) 7편의 26개 시점을 직접 판독했다. ID의 숫자는 원본 영상 시작 후 초다. 장면 표본이며 전편 연속 관찰, 동일 빌드 대조, 파티 동시 시점 검증은 하지 않았다.
+- **표기** · [확인] 공식 페이지·API·공개 보드의 기재 내용, [관찰] 플레이 영상·기사 화면·공략·이용자 발언, [추정] 가정에 따른 계산, [해석] 설계 판단, [미확인] 상충하거나 증거가 부족한 내용이다. 보드의 설명은 실서버 판정과 다를 수 있다. 직접 플레이·실결제·내부 로그 열람은 하지 않았다.
+- **원자료** · [장면](data/01-timeline.csv) · [시스템](data/02-systems.csv) · [등급](data/03-grades.csv) · [상품](data/04-products.csv) · [계산](data/05-economy.csv) · [시장](data/06-market.csv) · [사진 출처](data/07-images.csv). 실제 화면은 All Things How와 CIX Gaming의 공개 기사에서 인용했다. 동선·HUD 두 도식은 관찰을 바탕으로 재구성했다. [데이터 탐색기](explorer.html)에서 각 행의 출처와 본문으로 이동할 수 있다.
