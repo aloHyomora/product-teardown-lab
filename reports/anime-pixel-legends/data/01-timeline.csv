@@ -1,0 +1,17 @@
+ID,영상 시각,화면,행동,판독 근거,근거 ID,상태,조사일,출처,본문
+T01,00:13,Infinite,전투,W7 / BEST 6 / 2배속,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=13s,report.html#빈자리에서-기술-발동까지-15초
+T02,03:05,Rewards,코드 창,외부 메모장 노출. 기본 잔액으로 볼 수 없음,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=185s,report.html#빈자리에서-기술-발동까지-15초
+T03,06:11,Team,출전 후보 선택,Crow Ninja / 3명 / EQUIP,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=371s,report.html#빈자리에서-기술-발동까지-15초
+T04,06:16,Team,빈칸 채움,Lv.1 / 4명 / REMOVE,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=376s,report.html#빈자리에서-기술-발동까지-15초
+T05,06:21,Infinite,팀 반영,W23 / BEST 22 / 재시작,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=381s,report.html#빈자리에서-기술-발동까지-15초
+T06,06:26,Infinite,기술 알림,Crow Ninja 레벨 2,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=386s,report.html#빈자리에서-기술-발동까지-15초
+T07,06:41,Infinite,보스 등장,W25 / 451941젬,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=401s,report.html#빈자리에서-기술-발동까지-15초
+T08,06:51,Infinite,오프라인 안내,설정창이 일부 가림,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=411s,report.html#순위와-돌아올-시점
+T09,06:56,Infinite,보스 교전,W25 / 451941젬 / Crow Ninja 레벨 7,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=416s,report.html#빈자리에서-기술-발동까지-15초
+T10,07:01,Infinite,다음 웨이브,W26 / BEST 25 / 452031젬,A,[관찰],2027-01-01,https://www.youtube.com/watch?v=74m4_dIsNuE&t=421s,report.html#빈자리에서-기술-발동까지-15초
+T11,02:08,Infinite,자동 진행,W92 / BEST 99 / 2배속 / 친구 +10%,B,[관찰],2027-01-01,https://www.youtube.com/watch?v=APun3as8dvU&t=128s,report.html#전장과-메뉴
+T12,07:04,Hard 4-3,스토리 선택,권장 63000 / 팀 73456 / AUTO REPEAT,B,[관찰],2027-01-01,https://www.youtube.com/watch?v=APun3as8dvU&t=424s,report.html#첫-보상과-재도전
+T13,07:09,Gun Devil,일반 레이드,200젬 / 중형 2 / AUTO RAID OFF,B,[관찰],2027-01-01,https://www.youtube.com/watch?v=APun3as8dvU&t=429s,report.html#함께-싸울-이유
+T14,07:19,Twin Devils,일반 레이드,200젬 / 중형 2 / 메달 2,B,[관찰],2027-01-01,https://www.youtube.com/watch?v=APun3as8dvU&t=439s,report.html#함께-싸울-이유
+T15,06:10,Gear,지팡이 비교,23/100 / 자동 판매 켜짐 / 웨이브 시작 팀 강화,C,[관찰],2027-01-01,https://www.youtube.com/watch?v=AYHjqYNwsEU&t=370s,report.html#성장-비용과-획득처
+T16,12:07,Team,Bankai Captain,AWAKENED / 상한 80 / HP·ATK ×1.2,C,[관찰],2027-01-01,https://www.youtube.com/watch?v=AYHjqYNwsEU&t=727s,report.html#성장-비용과-획득처

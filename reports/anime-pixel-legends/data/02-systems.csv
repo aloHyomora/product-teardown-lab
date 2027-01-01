@@ -1,0 +1,21 @@
+ID,콘텐츠,입력·조건,결과·관찰,근거 ID,상태,조사일,출처,본문
+S01,무한,기본 4인 자동 전투,범위 2·단일 2,I,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-guide-how-infinite-mode-and-story-mode-work/,report.html#첫-보상과-재도전
+S02,무한 W5,보스 승리,젬·광석·요리 재료·소형 스크롤,I,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-guide-how-infinite-mode-and-story-mode-work/,report.html#첫-보상과-재도전
+S03,무한 W12,편성 변경,현재 웨이브 재시작,I,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-guide-how-infinite-mode-and-story-mode-work/,report.html#첫-보상과-재도전
+S04,무한 W20,전멸 사례,W1부터 재시도,I,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-guide-how-infinite-mode-and-story-mode-work/,report.html#첫-보상과-재도전
+S05,스토리 1-3,세 번째 웨이브에 정예,2성 통과·3성 추가 보상,I,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-guide-how-infinite-mode-and-story-mode-work/,report.html#첫-보상과-재도전
+S06,스토리 7-4,권장 30000에 40958,1성 사례,I,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-guide-how-infinite-mode-and-story-mode-work/,report.html#첫-보상과-재도전
+S07,스토리 7-5,첫 형태 격파,두 번째 형태 대응,I,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-guide-how-infinite-mode-and-story-mode-work/,report.html#첫-보상과-재도전
+S08,조작,전투 모드 선택,자동 또는 직접 궁극기,R,[확인],2027-01-01,https://www.roblox.com/games/127888232241302/Anime-Pixel-Legends?placeId=127888232241302&universeId=10774764208,report.html#전장과-메뉴
+S09,대장간,스토리 장비·광석,재련,I,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-guide-how-infinite-mode-and-story-mode-work/,report.html#성장-비용과-획득처
+S10,펫,알 부화,희귀 외형 수집,R,[확인],2027-01-01,https://www.roblox.com/games/127888232241302/Anime-Pixel-Legends?placeId=127888232241302&universeId=10774764208,report.html#성장-비용과-획득처
+S11,문장,다시 추첨,영웅 강화,R,[확인],2027-01-01,https://www.roblox.com/games/127888232241302/Anime-Pixel-Legends?placeId=127888232241302&universeId=10774764208,report.html#성장-비용과-획득처
+S12,거래,영웅 검색,단품과 묶음 입찰,T,[관찰],2027-01-01,https://beebom.com/anime-pixel-legends-soul-king/,report.html#소환-확률과-유료-상품
+S13,레이드,솔로 또는 파티,장비와 각성석,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+S14,Owl Empress,첫 형태 체력 30% 부근,두 번째 형태·체력 회복,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+S15,월드 보스,도전별 피해 합산,구간 보상과 상위 10명 추가분,W,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-world-boss/,report.html#순위와-돌아올-시점
+S16,길드 보스,일일 체력 초기화,격파 최고 레벨 주간 순위,H,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-guild-guide/,report.html#순위와-돌아올-시점
+S17,Pixelmas,시즌 선물 수령,각성석 합계 3000,S,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#순위와-돌아올-시점
+S18,오프라인,게임 종료,복귀 보상,R,[확인],2027-01-01,https://www.roblox.com/games/127888232241302/Anime-Pixel-Legends?placeId=127888232241302&universeId=10774764208,report.html#순위와-돌아올-시점
+S19,모바일,다수 버튼과 효과,첫 진입 혼란 사례,U,[관찰],2027-01-01,https://www.reddit.com/r/RobloxDevelopers/comments/1yi4qbl/how_does_anime_pixel_legends_have_so_many_players/,report.html#시장과-이탈-신호
+S20,태블릿,장시간 켜 두기,젬 축적과 소환 선호 사례,V,[관찰],2027-01-01,https://www.reddit.com/r/RobloxDevelopers/comments/1yi4qbl/comment/19u55gn5zu09x/,report.html#시장과-이탈-신호

@@ -1,0 +1,36 @@
+ID,대상,조건,값,단위,계산 기준,근거 ID,상태,조사일,출처,본문
+E01,Rare,각성 Lv.60,3000,젬,영웅 한 명,S,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#성장-비용과-획득처
+E02,Epic,각성 Lv.60,5000,젬,영웅 한 명,S,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#성장-비용과-획득처
+E03,Legendary,각성 Lv.60,10000,젬,영웅 한 명,S,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#성장-비용과-획득처
+E04,Mythic,각성 Lv.60,6000,각성석,영웅 한 명,S,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#성장-비용과-획득처
+E05,무한,보스 웨이브 클리어,2,각성석,획득,S,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#성장-비용과-획득처
+E06,길드,100토큰 / 주 1회,1500,각성석,획득,S,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#성장-비용과-획득처
+E07,아레나,500토큰 / 주 1회,1500,각성석,획득,S,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#성장-비용과-획득처
+E08,각성석 부족,782 보유·주간 교환 0건,2609,보스 승리,다른 수입 제외,S,[추정],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#성장-비용과-획득처
+E09,각성석 부족,782 보유·주간 교환 2건,1109,보스 승리,다른 수입 제외,S,[추정],2027-01-01,https://allthings.how/anime-pixel-legends-awakening-stones/,report.html#성장-비용과-획득처
+E10,Normal,Standard 1회,100,젬,Mythic 0.02% / 보장 +1,L,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-summon-rates-and-pity/,report.html#소환-확률과-유료-상품
+E11,Normal,7500젬 / 보장 0,1.489,%,75회 중 Mythic ≥ 1 / 독립,L,[추정],2027-01-01,https://allthings.how/anime-pixel-legends-summon-rates-and-pity/,report.html#소환-확률과-유료-상품
+E12,Gold,Standard 1회,1500,젬,Mythic 0.15% / 보장 +15,L,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-summon-rates-and-pity/,report.html#소환-확률과-유료-상품
+E13,Gold,7500젬 / 보장 0,0.748,%,5회 중 Mythic ≥ 1 / 독립,L,[추정],2027-01-01,https://allthings.how/anime-pixel-legends-summon-rates-and-pity/,report.html#소환-확률과-유료-상품
+E14,Diamond,Standard 1회,7500,젬,Mythic 0.5% / 보장 +75,L,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-summon-rates-and-pity/,report.html#소환-확률과-유료-상품
+E15,Diamond,7500젬 / 보장 0,0.5,%,1회 중 Mythic ≥ 1 / 독립,L,[추정],2027-01-01,https://allthings.how/anime-pixel-legends-summon-rates-and-pity/,report.html#소환-확률과-유료-상품
+E16,Normal,권장,57000,전투력,Owl Empress 기본치,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+E17,Normal,승리,200,젬,Owl Empress 기본치,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+E18,Normal,승리,1,각성석,Owl Empress 기본치,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+E19,Nightmare,권장,132000,전투력,Owl Empress 기본치,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+E20,Nightmare,승리,600,젬,Owl Empress 기본치,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+E21,Nightmare,승리,2,각성석,Owl Empress 기본치,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+E22,Abyss,권장,258000,전투력,Owl Empress 기본치,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+E23,Abyss,승리,1500,젬,Owl Empress 기본치,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+E24,Abyss,승리,3,각성석,Owl Empress 기본치,P,[관찰],2027-01-01,https://progameguides.com/roblox/complete-anime-pixel-legends-owl-empress-raid-guide/,report.html#함께-싸울-이유
+E25,월드 보스,누적 피해 500000,1,가방,도주·상위 보너스 제외,W,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-world-boss/,report.html#순위와-돌아올-시점
+E26,월드 보스,누적 피해 5000000,2,가방,도주·상위 보너스 제외,W,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-world-boss/,report.html#순위와-돌아올-시점
+E27,월드 보스,누적 피해 25000000,3,가방,도주·상위 보너스 제외,W,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-world-boss/,report.html#순위와-돌아올-시점
+E28,월드 보스,누적 피해 100000000,4,가방,도주·상위 보너스 제외,W,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-world-boss/,report.html#순위와-돌아올-시점
+E29,월드 보스,누적 피해 250000000,5,가방,도주·상위 보너스 제외,W,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-world-boss/,report.html#순위와-돌아올-시점
+E30,시장,동시 접속,1112147,명,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
+E31,시장,누적 방문,492433119,회,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
+E32,시장,최고 동접,1533711,명,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
+E33,시장,평균 플레이,152.58,분,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
+E34,시장,추천,286428,표,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
+E35,시장,비추천,23136,표,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
