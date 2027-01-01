@@ -1,0 +1,76 @@
+ID,순번,보상_꿀,누적_꿀,전체보상중_누적퍼센트,주요전환점_발췌,상태,조사일,출처,본문
+BEE01,1,200,200,0.0,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE02,2,400,600,0.0,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE03,3,500,1100,0.0,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE04,4,650,1750,0.0001,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE05,5,750,2500,0.0001,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE06,6,1000,3500,0.0001,Silver Egg,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE07,7,2100,5600,0.0002,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE08,8,2500,8100,0.0003,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE09,9,3200,11300,0.0005,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE10,10,10000,21300,0.0009,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE11,11,7500,28800,0.0012,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE12,12,10500,39300,0.0017,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE13,13,12000,51300,0.0022,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE14,14,25000,76300,0.0032,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE15,15,25000,101300,0.0043,Gold Egg,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE16,16,35000,136300,0.0058,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE17,17,44000,180300,0.0077,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE18,18,50000,230300,0.0098,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE19,19,50000,280300,0.0119,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE20,20,75000,355300,0.0151,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE21,21,100000,455300,0.0194,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE22,22,122000,577300,0.0245,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE23,23,150000,727300,0.0309,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE24,24,185000,912300,0.0388,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE25,25,200000,1112300,0.0473,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE26,26,225000,1337300,0.0568,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE27,27,250000,1587300,0.0675,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE28,28,275000,1862300,0.0792,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE29,29,300000,2162300,0.0919,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE30,30,320000,2482300,0.1055,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE31,31,350000,2832300,0.1204,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE32,32,400000,3232300,0.1374,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE33,33,450000,3682300,0.1565,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE34,34,500000,4182300,0.1778,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE35,35,1000000,5182300,0.2203,Diamond Egg,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE36,36,650000,5832300,0.2479,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE37,37,700000,6532300,0.2777,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE38,38,750000,7282300,0.3096,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE39,39,800000,8082300,0.3436,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE40,40,825000,8907300,0.3786,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE41,41,850000,9757300,0.4148,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE42,42,875000,10632300,0.452,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE43,43,1000000,11632300,0.4945,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE44,44,1150000,12782300,0.5433,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE45,45,1250000,14032300,0.5965,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE46,46,1500000,15532300,0.6602,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE47,47,2000000,17532300,0.7453,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE48,48,2200000,19732300,0.8388,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE49,49,2500000,22232300,0.945,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE50,50,2800000,25032300,1.0641,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE51,51,3000000,28032300,1.1916,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE52,52,3500000,31532300,1.3404,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE53,53,4000000,35532300,1.5104,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE54,54,4500000,40032300,1.7017,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE55,55,5000000,45032300,1.9142,Star Jelly,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE56,56,10000000,55032300,2.3393,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE57,57,12500000,67532300,2.8706,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE58,58,15000000,82532300,3.5082,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE59,59,20000000,102532300,4.3584,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE60,60,25000000,127532300,5.4211,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE61,61,30000000,157532300,6.6963,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE62,62,40000000,197532300,8.3966,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE63,63,50000000,247532300,10.522,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE64,64,60000000,307532300,13.0724,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE65,65,75000000,382532300,16.2604,Star Jelly,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE66,66,80000000,462532300,19.661,고추밭 필요,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE67,67,90000000,552532300,23.4867,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE68,68,100000000,652532300,27.7374,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE69,69,125000000,777532300,33.0509,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE70,70,150000000,927532300,39.427,Gifted Silver Egg,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE71,71,175000000,1102532300,46.8658,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE72,72,200000000,1302532300,55.3672,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE73,73,250000000,1552532300,65.9941,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE74,74,300000000,1852532300,78.7463,,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식
+BEE75,75,500000000,2352532300,100.0,Mythic Egg,관찰·누적 계산,2027-01-01,https://www.bsswiki.org/wiki/Black_Bear https://bssmeta.org/database/npcs/black-bear,report.html#성장이-다음-목표를-만드는-방식

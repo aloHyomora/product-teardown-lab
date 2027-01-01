@@ -1,0 +1,9 @@
+ID,시스템,조건,보상과_용도,한계,상태,조사일,출처,본문
+L01,Wealth Clock,벌 5종 발견·접속 한 시간,직접 수령 1~5티켓,중첩과 접속시간 구분,관찰·문헌,2027-01-01,https://bssmeta.org/database/activities/wealth-clock,report.html#접속을-늘리는-시간과-복귀를-부르는-시간
+L02,갈색곰,반복 의뢰 1시간 간격,100번째 신화 알,대기 기산점 이견,관찰·문헌,2027-01-01,https://www.bsswiki.org/wiki/Repeatable_Quests,report.html#접속을-늘리는-시간과-복귀를-부르는-시간
+L03,북극곰,15벌 구역·새 의뢰 대기 없음,매번 최대 에너지 +5% 가산,적 재출현이 제약,관찰·문헌,2027-01-01,https://bssmeta.org/database/npcs/polar-bear,report.html#접속을-늘리는-시간과-복귀를-부르는-시간
+L04,침,개인 보너스 22시간,추가 5개·영입에 250개,등장 주기와 구별,관찰·문헌,2027-01-01,https://www.bsswiki.org/wiki/Stinger https://bssmeta.org/guides/mobs?mob=Rogue+Vicious+Bee,report.html#접속을-늘리는-시간과-복귀를-부르는-시간
+L05,Robo Pass,30벌 구역·10장 미만·22시간,기계에서 1장 수령,수리 후 도전,관찰·문헌,2027-01-01,https://bssmeta.org/guides/activities,report.html#접속을-늘리는-시간과-복귀를-부르는-시간
+L06,화분,접속 중 성장,재료·넥타,기본 오프라인 정지,관찰·문헌,2027-01-01,https://bssmeta.org/guides/planters,report.html#접속을-늘리는-시간과-복귀를-부르는-시간
+L07,Nectar,꺼내 둔 효과는 비접속 시에도 감소,30벌 구역에서 1종 보관,5티켓,관찰·문헌,2027-01-01,https://www.bsswiki.org/wiki/Nectar,report.html#접속을-늘리는-시간과-복귀를-부르는-시간
+L08,Blender,일반 제작 개당 5분,제작 재료,Offline Voucher 예외,관찰·문헌,2027-01-01,https://www.bsswiki.org/wiki/Blender https://www.bsswiki.org/wiki/Crafting,report.html#접속을-늘리는-시간과-복귀를-부르는-시간
