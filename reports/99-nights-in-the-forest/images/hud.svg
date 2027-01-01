@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" role="img" aria-labelledby="t">
+<title id="t">서로 다른 플레이 장면에서 읽은 화면 정보의 상대 위치를 종합한 도식</title>
+<rect width="760" height="408" rx="16" fill="#122a31"/>
+<g font-family="Pretendard,Apple SD Gothic Neo,Malgun Gothic,sans-serif" fill="#f0f7ed" text-anchor="middle" font-size="22">
+<g fill="#203f44"><rect x="24" y="166" width="168" height="80" rx="12"/><rect x="548" y="24" width="188" height="100" rx="12"/><rect x="196" y="309" width="368" height="78" rx="12"/></g>
+<text x="380" y="51" font-size="26" font-weight="700">날짜 · 아침 배율</text>
+<text x="380" y="86" fill="#94e5cb">얼마나 왔나</text>
+<text x="642" y="63">지도 · 해시계</text><text x="642" y="99" fill="#94e5cb">돌아갈 때인가</text>
+<text x="108" y="197">허기</text>
+<path stroke="#476368" stroke-width="12" d="M49 222H167"/><path stroke="#ffab6e" stroke-width="12" d="M49 222H140"/>
+<circle cx="380" cy="211" r="80" fill="none" stroke="#ffcf88" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="380" y="199" fill="#ffcf88">자루 용량</text><text x="380" y="236" font-size="26">더 담나</text>
+<text x="380" y="341">도구 슬롯 · 사용 키</text><text x="380" y="373" fill="#94e5cb">싸울까, 옮길까</text>
+<text x="107" y="356" fill="#ffcf88">다이아</text>
+<text x="646" y="266">캠프 방향</text>
+<path d="M618 209H671L657 196M671 209L657 223" fill="none" stroke="#ffcf88" stroke-width="5"/>
+</g></svg>

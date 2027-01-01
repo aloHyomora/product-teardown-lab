@@ -1,0 +1,240 @@
+# 99 Nights in the Forest
+
+숲에 한 번 더 들어가면 앞으로 버틸 밤이 줄어든다. 기지에 남아 침대를 만든 사람과 동굴에서 아이를 구해 온 사람이 다음 아침에 같은 보상을 받는다.
+
+| 결정 | 첫 버전에서 확인할 행동 |
+| --- | --- |
+| **먼저 만든다** | 한 팀이 불을 지키며 짧은 수집과 긴 구조 중 하나를 고른다. 귀환 뒤 다음 아침에 누가 며칠을 벌었는지 보여준다. |
+| **비교 실험한다** | 배율만 표시한 팀과 ‘이 구조에 성공하면 7밤 → 6밤’까지 본 팀이 실제로 다르게 움직이는지 본다. |
+| **보류한다** | 장시간 순위 보상과 전멸 직후 결제 권유. 먼저 무료 구조 방법을 아는지, 다음 판에 같은 동료를 찾는지 확인한다. |
+
+> **핵심 인사이트 · 캠프가 안전해질수록 밖으로 나갈 이유가 약해진다.** 초반에는 구조로 줄일 밤이 많다. 후반에는 남은 밤이 그대로일 수도 있다. 그때부터는 구한 아이가 해 주는 일, 동료와 세운 약속, 기록이 중요해진다.
+
+[관찰] [협동 영상 1:11:10](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4270s)에는 아직 91일이다. [15초 뒤](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4285s) 침대 넷과 아이 넷이 ×9 옆에 뜨고 [1:11:30](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4290s)에는 100일이다. 99일을 목표로 삼아도 실제로 밤 99번을 견딜 필요는 없다. [남은 밤 계산표](data/03-nights.csv) · [장면별 근거](data/01-timeline.csv)
+
+## 첫날의 선택
+
+[확인] [Grandma’s Favourite Games의 공식 소개](https://www.roblox.com/games/79546208627805/99-Nights-in-the-Forest)는 친구들과 캠프를 만들고 누군가 지켜본다는 두 가지 단서만 준다. [관찰] 로비에서는 직업과 일일 과제를 확인하고 [일반 생존 1~5명](https://99nightsintheforest.wiki/beginner-guide-survive-first-nights)으로 시작할 수 있다. 공개 페이지의 서버 정원 25명과 한 판의 인원은 구분한다.
+
+![캠프 왼쪽 불 위 진행도와 뒤쪽 지도, 오른쪽 제작대](images/camp.jpg)
+
+*I01 · [PC Gamer / Grandma’s Favourite Games](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-tips/). 불 위 24/100은 레벨 3 진행 표시다. 남은 연료가 24초라는 뜻으로 읽으면 안 된다. 오른쪽 작업대도 같은 통나무를 요구한다.*
+
+| 구간 | 화면에서 무엇을 읽나 | 다음 행동과 실패 가능성 |
+| --- | --- | --- |
+| 첫 지시 | [A01 · 01:19](https://www.youtube.com/watch?v=QU8-0vIdS_E&t=79s) 장작을 넣어 100%를 채우라는 노란 문구, 묘목과 0/5 | 도끼로 나무를 베고 장작을 모은다. 묘목을 줍는 행동만으론 목표가 차지 않는다. |
+| 첫 변화 | [D01 · 00:18](https://www.youtube.com/watch?v=V4BMGT0Tukw&t=18s) 장작과 불 위 노란 막대 | 불을 키우면 안개 너머로 갈 수 있는 영역이 넓어진다. 장작을 전부 태우면 지도 제작이 늦어진다. |
+| 첫 외출 | [B01 · 01:27](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=87s) 탑에서 더 좋은 장비를 가졌다는 경고와 1/5, [01:32](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=92s) 이동 중 2/5 | 이미 가진 장비와 운반할 재료를 구별한다. 눈앞에 물건이 있어도 돌아갈 여유가 적으면 포기한다. |
+| 첫밤 | [생존 가이드](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-tips/)에서 불 유지와 야간 위협을 설명한다. | 캠프에 머물며 고기를 익히고 다음 외출을 준비한다. 불이 켜져도 신도 습격에는 별도 방어가 필요하다. |
+| 다음 날 | [제작표](https://op.gg/ko/roblox/wiki/99-nights-in-the-forest/crafting)의 지도 비용은 목재 3개다. | 길을 기억하는 부담을 줄인 뒤 실종 게시판이나 상인에게 간다. 길 찾기보다 허기가 급하면 사냥으로 돌아간다. |
+
+서로 다른 영상의 장면을 플레이 순서로 배열했다. 00:18과 01:19의 차이로 숙련도나 튜토리얼 시간을 계산할 수 없다.
+
+![도끼 손전등 자루에서 하나를 고르는 상인 화면](images/trade.jpg)
+
+*I02 · [PC Gamer의 토끼발 거래](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-tips/). 세 도구 가운데 하나만 고른다. 본문은 2일차, 이미지 설명은 첫날을 가리켜 첫 방문일은 고정하지 않았다.*
+
+[해석] **첫 보상에서 팀의 병목이 드러난다.** 불이 자꾸 꺼지는 팀에는 도끼가, 빈손으로 먼 길을 되풀이하는 팀에는 자루가, 어두워질 때까지 탐색하는 팀에는 손전등이 매력적이다. 첫 거래 후 벌목량, 한 번에 가져온 물건 수, 야간 생환율을 각각 비교하면 선택이 어떤 문제를 풀었는지 알 수 있다.
+
+## 구조와 귀환
+
+![캠프에서 건물과 동굴로 갈라져 다시 불로 돌아오는 경로](images/route.svg)
+
+*분석 도식 · 실제 위치는 판마다 달라진다. [실종 아동 공략](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-missing-kid-locations/)과 [제작표](https://99nightsintheforest-wiki.wiki/guides/crafting-bench-recipes/)를 바탕으로 짧은 수집과 긴 구조의 귀환 지점을 표시했다.*
+
+![두 포스터에는 FOUND, 셋째에는 느낌표, 넷째에는 검은 가림이 있는 게시판](images/board.jpg)
+
+*I03 · [PC Gamer의 게시판 화면](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-missing-kid-locations/). 이미 구한 두 명, 지금 찾을 한 명, 가려진 마지막 한 명이 같은 판에 남아 있다.*
+
+[관찰] 게시판에서 방향과 거리를 확인하고 지도에 드러난 지형을 따라간다. 가까워지면 아이의 울음이 들린다는 기사 설명이 있다. 동굴 앞에서는 목줄을 찬 동물이 목표를 알려 준다. 찾는 일과 데려오는 일 사이에 전투가 끼어 있다.
+
+![동굴 입구의 철창과 파란 목줄을 찬 늑대들](images/cave.jpg)
+
+*I04 · [PC Gamer의 동굴](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-missing-kid-locations/). 철창 색과 목줄을 함께 보자. 화면 밖에 있는 적까지 이 한 장으로 셀 수는 없다.*
+
+| 대상 | 가이드의 수호 동물 사례 | 구조 후 돌보면 맡는 일 |
+| --- | --- | --- |
+| Dino | 늑대 5마리 | 나무를 벤다. 불과 제작에 쓸 목재를 보탠다. |
+| Kraken | 알파 늑대 4마리 | 물고기를 잡아 텐트에 둔다. |
+| Squid | 곰 2마리 | 음식을 익힌다. 5레벨이면 빈 냄비에도 넣는다. |
+| Koala | 곰 6마리 | 고철을 구한다. 후반 제작 수요를 덜어 준다. |
+
+[관찰] [The Click](https://www.theclick.gg/all-children-in-99-nights-in-the-forest/)과 [BloxStonks](https://bloxstonks.com/blog/99-nights-in-the-forest-missing-kids/)의 수호 동물 예시다. [PC Gamer](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-missing-kid-locations/)는 첫 아이의 빨간 열쇠를 설명하지만 BloxStonks는 필요 없다고 적었다. **[미확인]** 현재 첫 문 조건은 첫 무리 처치 직후 열쇠 드롭과 개문 안내를 함께 봐야 한다.
+
+[관찰] [B03 · 04:16](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=256s)은 첫 구조 챕터지만 화면에는 붕대를 든 캐릭터가 달린다. [04:38](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=278s)이 되면 동굴 위에서 아래쪽 적을 겨누고 재장전 문구가 뜬다. 다른 영상의 [D02 · 02:47](https://www.youtube.com/watch?v=V4BMGT0Tukw&t=167s)에서는 캠프에 구조 안내와 텐트가 나타난다. [02:52](https://www.youtube.com/watch?v=V4BMGT0Tukw&t=172s)에는 그 옆에 아이가 서 있다. 적을 쓰러뜨린 장소와 성공을 확인하는 장소가 다르다.
+
+[해석] 구출한 아이가 눈앞에 남으면 늦게 귀환한 동료도 팀의 성과를 알아본다. [2026년 여름 업데이트 기록](https://pluvarion.com/games/7326934954/events/?page=2)과 [아이의 직업 안내](https://allthings.how/99-nights-in-the-forest-what-the-kids-have-jobs-update-adds/)에 따르면 귀환 후 대화하고 음식을 주거나 잃어버린 물건을 찾아줘 친밀도를 올린다. 기존의 날짜 보너스에 반복 노동 절감이 더해졌다. 2026년 5월 협동 영상에는 이 기능을 소급하지 않았다.
+
+## 시간의 가격
+
+[관찰] [아이 한 명은 밤마다 하루 추가](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-missing-kid-locations/), [침대도 각 종류당 하루 추가](https://99nightsintheforest-wiki.wiki/guides/crafting-bench-recipes/)다. 기본 네 침대와 네 아이, 특수 효과 없는 일반 판을 기준으로 계산했다. 여기서 ×9는 밤이 끝날 때 날짜가 9일 올라간다는 뜻이다. 실시간 전투나 캐릭터가 9배로 빨라진다는 의미는 없다.
+
+**[추정] 남은 밤 = (99 − 현재 일수)를 (1 + 설치한 침대 수 + 귀환한 아이 수)로 나눈 뒤 올림.** 99일 이상이면 0이다. 다음 아침부터 배율을 고정하며 출정 준비, 전멸, 추가 획득을 제외한다.
+
+| 지금 | 선택 | 전 → 후 | 줄어드는 밤 |
+| --- | --- | --- | --- |
+| 50일 | ×1 → ×2 | 49 → 25밤 | 24밤 |
+| 50일 | ×5 → ×6 | 10 → 9밤 | 1밤 |
+| 50일 | ×8 → ×9 | 7 → 6밤 | 1밤 |
+| 90일 | ×8 → ×9 | 2 → 1밤 | 1밤 |
+| 91일 | ×8 → ×9 | 1 → 1밤 | 0밤 |
+
+> **핵심 인사이트 · 90일에 결정적이던 마지막 구조가 91일에는 시간을 아껴 주지 못한다.** 90일에 ×8이면 다음 아침이 98일이다. 그날 밤 전에 한 명을 더 데려오면 99일로 끝낼 수 있다. 91일에는 그대로 있어도 99일이다.
+
+[해석] 이 차이는 구조에 한밤이 더 걸릴 때 특히 중요하다. 이미 91일이고 목표가 완주뿐인 팀은 안전을 택할 만하다. 구조 배지나 100일 이후 기록이 목표라면 판단이 달라진다. 이 계산은 추가 구조의 **날짜 가치만** 보여준다. [90개 조건 보기](data/03-nights.csv)
+
+### 같은 고철 5개로 시간을 볼까, 시간을 줄일까
+
+| 침대 | 작업대 | 목재 | 고철 | 신도 보석 | 같은 시점에 포기하는 것 |
+| --- | --- | --- | --- | --- | --- |
+| 낡은 침대 | 1 | 20 | 0 | 0 | 불을 키울 통나무와 지도 재료 |
+| 일반 침대 | 2 | 0 | 5 | 0 | 고철 5개짜리 해시계의 잔여 시간 표시 |
+| 좋은 침대 | 3 | 10 | 10 | 0 | 같은 고철 10개가 드는 냄비와 스튜 |
+| 거대 침대 | 4 | 20 | 30 | 1 | 같은 비용의 탄약 상자 |
+| 침대 합계 |  | 50 | 45 | 1 | 작업대 제외 |
+| 작업대 2~4 추가분 |  | 50 | 31 | 2 | 단계별 고철 1 + 10 + 20 |
+| **합계** |  | **100** | **76** | **3** | 지도·방어물·연료는 별도 |
+
+[관찰] [OP.GG](https://op.gg/ko/roblox/wiki/99-nights-in-the-forest/crafting)와 [조합표](https://99nightsintheforest-wiki.wiki/guides/crafting-bench-recipes/), [3단계 단가](https://toyboxvalues.com/ko/99-nights/crafting/crafting-bench-tier-3/)를 대조했다. [다른 제작표](https://99-nights-in-the-forest.com/wiki/crafting)의 3단계 고철 15개를 쓰면 총 81개다. 현재 구매창 확인 전에는 76개를 기준 시나리오로 쓴다. [제작물 15종](data/02-crafting.csv)
+
+[해석] 혼자라면 해시계가 늦은 귀환을 한 번 막는 것만으로도 이득일 수 있다. 동료가 방향과 시간을 알려주는 팀이라면 침대로 빨리 넘어갈 여지가 생긴다. 반대로 식량이 끊기면 침대를 늘려도 그날 밤을 못 넘긴다. 밭에서 당근을 얻고 냄비로 스튜를 만들거나 남는 고기와 나무를 바이오연료로 바꾸면, 매번 식량과 석탄을 찾던 낮을 긴 원정에 쓸 수 있다.
+
+## 위협과 연출
+
+![상단 날짜와 오른쪽 시간, 중앙 자루와 왼쪽 허기, 아래 장비 위치](images/hud.svg)
+
+*HUD 분석 도식 · [A01](https://www.youtube.com/watch?v=QU8-0vIdS_E&t=79s), [B02](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=92s), [B04](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=278s), [C05](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4285s)의 상대 위치를 합쳤다. 같은 순간에 모든 정보가 나타나지 않는다. 해시계와 지도는 제작 여부에 따라 달라진다.*
+
+[해석] 자루 수량은 캐릭터 가까이에, 허기와 귀환 방향은 시야 가장자리에 있다. 가까운 전리품에 시선이 쏠리면 돌아갈 시간이 먼저 부족해질 수 있다. PC 표본에서 지도 M과 재장전 R이 보인다. 터치 화면에서 이동 중 같은 정보를 가리지 않는지는 기기 검증이 필요하다.
+
+![개발자가 플레이어 크기와 두 발로 선 사슴을 나란히 그린 초기 스케치](images/deer-study.png)
+
+*I05 · [Roblox 개발진 인터뷰](https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940)에 실린 크기 비교 스케치. [확인] 개발진은 어린 플레이어도 받아들일 수 있는 공포와 한눈에 알아볼 상징을 원했다.*
+
+| 위협 | 알아차리는 단서 | 응답과 실수 비용 |
+| --- | --- | --- |
+| 사슴과 올빼미 | 어두워진 숲과 추격 | 불로 돌아갈 길을 잡고 손전등으로 시간을 번다. 올빼미에게 탄약을 계속 쓰면 다음 동굴 전투가 불리하다. |
+| 숫양 | 콧김과 경고 아이콘 | 돌진을 비스듬히 피한다. 아이의 울음과 반대로, 소리가 나면 접근을 멈춰야 한다. |
+| 신도 | 캠프를 공격하는 무리 | 불 근처에서도 방어가 필요하다. 묘목으로 길을 좁히거나 함정을 놓고, 원정대가 돌아올 시간을 번다. |
+| 수호 동물 | 목줄과 철창, 적 체력 | 높은 곳에서 사격할 수 있지만 재장전하는 동안 공격이 끊긴다. |
+
+[관찰] [PC Gamer 생존 기사](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-tips/)와 [실종 아동 기사](https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-missing-kid-locations/)의 소리 설명을 사용했다. 원본 효과음과 영상 편집음은 분리하지 못했다. [확인] [개발진](https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940)은 총격에 즉시 반응하도록 먼저 체력 감소를 보여 주고 서버 판정이 다르면 되돌렸다고 설명했다. 늑대의 체력이 오르내린다는 제보도 있었다. [해석] 반응 속도와 명중에 대한 신뢰를 함께 보려면 판정이 번복된 직후 같은 적에게 낭비한 추가 사격 수를 측정할 만하다.
+
+![숲속 회색 요새의 계단과 푸른 표식](images/fort-front.jpeg)
+
+*I06 · [개발진 공개 화면](https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940). 낮은 동굴과 달리 요새는 높은 벽과 푸른 표식으로 보인다. 개발진은 다이아를 반복해서 모을 던전을 목표로 했다.*
+
+[관찰] Pinnat의 [13:35](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=815s)와 [18:30](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=1110s)은 제작자가 요새로 구분한 챕터다. 중간의 [15:07](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=907s)은 침대·나침반 챕터지만 실제로는 38일, 출구 화살표와 자루 6/15가 보인다. 편집본의 두 챕터 간격으로 재입장 주기나 침대 완성 시각을 정하지 않았다.
+
+### 팀이 99일을 넘기는 25초
+
+| 협동 영상 | 화면에서 확인한 변화 | 판단 |
+| --- | --- | --- |
+| [C01 · 1:11:10](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4270s) | 밤 0:00, 상단 91일, 캠프에 세 캐릭터, 왼쪽 아래 다이아 158 | 나란히 서서 춤을 청한다. 설명만으로 듀오라고 분류하면 놓치는 장면이다. |
+| [C02 · 1:11:12](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4272s) | 아침으로 바뀌고 보상 문구가 떠도 상단에는 91일이 남아 있다. | 날짜 표시와 보상 시점이 어긋난다. |
+| [C03 · 1:11:15](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4275s) | 사슴 쪽으로 카메라가 바뀐다. SKIP, 다이아 161 | 차액 +3이 일반 99일 보상과 일치한다. |
+| [C05 · 1:11:25](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4285s) | 97일로 숫자가 오르는 중에 ×9, 침대와 아이 아이콘 각 4개 | 날짜가 왜 뛰는지 팀의 기여를 모아 보여준다. |
+| [C06 · 1:11:30](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4290s)~[1:11:35](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4295s) | 100일, INFO와 SKIP이 남고 사슴이 동굴로 들어간다. | 플레이를 계속할 여지가 있다. 최초 조작 가능 프레임은 미확인이다. |
+
+[해석] **함께 찍을 장면은 보상 직전부터 시작된다.** 캠프에서 세 명이 나란히 기다릴 때 이미 기념사진의 구도가 만들어졌다. 다른 팀에서도 이런 행동이 반복되는지는 목표 직전의 집결과 이모트 사용을 따로 세어야 한다.
+
+## 경제와 상품
+
+한 판에서 쓰는 목재·고철·신도 보석과 로비에서 쓰는 다이아를 구분해야 한다. [저장 안내](https://newgamescout.com/99-nights-in-the-forest/save-progress)와 [기존 공략](https://backyarddrunkard.com/game-guides/99nitf-save-progress/)에 따르면 새 판에서는 캠프와 장비를 다시 마련하고 다이아·해금 직업·최고 기록은 이어진다. [진행 중인 팀에 재합류한 사례](https://www.reddit.com/r/99nightsintheforest/comments/1vjkl9v/)만으로 전원 종료 후 이어하기가 가능하다고 판단하지 않았다.
+
+![로비 일일 임무 세 개와 초기화까지 9시간 48분](images/quests.jpg)
+
+*I07 · [esports.gg / Grandma’s Favourite Games](https://esports.gg/news/roblox/diamonds-99-nights-in-the-forest/). 가구 20종, 특수 나무 벌목, 4레벨 요새 공략이 한 화면에 있다. 9시간 48분은 촬영 당시 남은 시간이다.*
+
+| 다이아 유입 | 일반 보상 | 플레이 방식에 미치는 영향 |
+| --- | --- | --- |
+| 생존 | 50일 2개, 99일 추가 3개 | 완주까지 이정표 보상 합계 5개. 영상 C에서 마지막 +3을 대조했다. |
+| 일일 임무 | 1개당 5개, 하루 세 과제 합계 15개 | 완주 외에 판을 시작할 구체적인 이유 세 가지가 생긴다. 고난도 과제도 섞인다. |
+| 신도 요새 | 다이아 상자 5개 사례 | 잘 싸우는 팀은 이미 구축한 기지를 활용해 원정을 반복한다. |
+| 아이 친밀도 | Kraken·Squid·Koala 각각 5레벨 배지 5·6·8개 | 배지판에서 수령한다. 반복 상자 수급과 분리한다. |
+
+[관찰] [일반·하드 구분](https://esports.gg/news/roblox/diamonds-99-nights-in-the-forest/) · [요새와 과제](https://rblxguide.com/games/99-nights-in-the-forest/updates/how-to-get-diamonds) · [돌봄 배지](https://allthings.how/99-nights-in-the-forest-what-the-kids-have-jobs-update-adds/). **일반 99일의 생존 이정표와 일일 과제 하나의 보상량은 같다.** 걸리는 시간이나 성공 확률은 다르다. 배지, 두 배 행사, 코드는 기본 계산에서 빼고 같은 판에서 중복 획득할 수 있다는 점을 남겼다.
+
+| 직업 | 정가 사례 | 생존 보상만 모으면 | 하루 세 과제만 모으면 |
+| --- | --- | --- | --- |
+| Camper · 허기 관리 | 10개 | 2판 | 1일 |
+| Scavenger · 운반량 증가 | 25개 | 5판 | 2일 |
+| Medic · 붕대 2개 | 40개 | 8판 | 3일 |
+
+[추정] 잔액 0에서 [직업 가격](https://gamingroute.com/99-nights-classes-tier-list/)과 [능력 안내](https://robunavi.com/99-nights-in-the-forest/classes)를 기준으로 5개 또는 15개로 나눠 올림했다. [2026년 9월 개편 기록](https://oofwiki.com/99-nights-in-the-forest/updates)은 일반 직업 상시 판매와 순환 할인을 설명한다. 구판의 재고 대기를 현재 가격 계산에 넣지 않았다.
+
+### 어디에서 결제를 고려하나
+
+| 노출 상황 | 목록 가격 · Robux | 무료 경로와 불확실성 |
+| --- | --- | --- |
+| 로비 다이아 구매 | 20개 99 / 100개 400 / 250개 900 / 700개 2,500 | 개당 4.95 / 4 / 3.60 / 3.57. 20개로 Scavenger까지 5개 부족하다. 일일 과제 하나로 채울 수 있다. |
+| 자신·동료·전원 소생 | 목록 A 70 / 120 / 290, 자료 B 55 / 95 / 230 | 살아 있는 동료의 붕대가 대안이다. 세 옵션의 동시 노출, 지역가와 현행 결제창 가격은 미확인이다. |
+| Decorator Pass | 199, 패스 ID 1637362713 | 꾸미기 도구와 가구 거래 편의. 다이아 직업과 별도다. |
+
+[관찰] [목록 A](https://virtualeconomyindex.com/roblox/99-nights/) · [자료 B](https://golrox.com/en/blog/99-nights-in-the-forest-roblox) · [패스 등록](https://www.rolimons.com/gamepass/1637362713). 판매 중지된 구 직업 패스, 사용자의 실제 결제 금액과 매출 비중은 따로 봐야 한다. [상품 원자료](data/06-products.csv)
+
+## 함께 남는 이유
+
+[관찰] 동료가 쓰러지면 노란 표식을 찾고, 위험한 곳이면 자루에 담아 옮긴 뒤 붕대나 구급상자를 써서 살릴 수 있다. [PC 조작 가이드](https://www.pcgamer.com/games/survival-crafting/roblox-99-nights-in-the-forest-revive/)는 운반 F, 소생 E 길게 누르기를 설명한다. 전멸하면 이 경로를 쓸 생존자가 없다. 붕대를 한 명에게 몰아주면 그 사람이 쓰러지는 순간 팀의 선택지가 줄어든다.
+
+| 공개 사례 | 관찰한 행동 | 대안 설명과 개발 판단 |
+| --- | --- | --- |
+| [무작위 5인 · 2026-06-26](https://www.reddit.com/r/99nightsintheforest/comments/1ug55vd) | 65일에도 모두 남아 있어 팀 배지를 함께 노렸다. 두 명을 살리고 99일 후 친구를 맺었다. | 원래 호흡이 잘 맞은 팀일 수도 있다. 다음 판 동행을 측정한다. |
+| [공동 고철 갈등 · 06-10](https://www.reddit.com/r/99nightsintheforest/comments/1u20xgw) | 동료가 선반을 벽처럼 배치한 뒤 불이 꺼지고 이탈했다는 글이다. | 고철 사용과 연료 고갈의 인과는 불명확하다. 합의할 다음 제작물만 공유해 본다. |
+| [시간 부족 · 05-31](https://www.reddit.com/r/99nightsintheforest/comments/1tswkyj) | 일정 때문에 초반에 떠나며 장비를 남기거나 혼자 시작한다는 반응이 있다. | 전투 난도를 낮춰도 해결하기 어렵다. 남은 밤을 알려주고 이탈 전 물자 인계를 돕는다. |
+| [초보 팀 · lwz 05:03](https://www.youtube.com/watch?v=BYMWhGWUXJ8&t=303s) | 설명란에 따르면 친구가 죽어 [17:05](https://www.youtube.com/watch?v=BYMWhGWUXJ8&t=1025s)에 다시 시작한다. | 실패가 즉시 세션 종료로 이어지지 않았다. 재도전과 완전 이탈을 나눠 본다. |
+
+![왼쪽 Top days 순위와 중앙 개인 최고 일수 및 99일 최단 시간](images/stats.jpg)
+
+*I08 · [esports.gg / Grandma’s Favourite Games](https://esports.gg/news/roblox/diamonds-99-nights-in-the-forest/). 이 계정은 최고 228일, 최단 1시간 58분 36초다. 배지 25/54, 직업 3/40도 같이 보인다. 계정 한 개의 기록이다.*
+
+[해석] ‘얼마나 오래 버텼나’와 ‘얼마나 빨리 99일을 넘겼나’는 상반된 숙련 목표다. [최단 시간을 선호한 반응](https://www.reddit.com/r/99nightsintheforest/comments/1uwnqms)도 있다. 화면 왼쪽 순위판의 서버·세계 범위, 전용 친구 순위, 순위 보상과 갱신 주기는 미확인이다. 채팅으로 기록을 비교하는 것과 전용 기능은 구분했다.
+
+## 운영과 시장
+
+[확인] [2025년 10월 개발진 인터뷰](https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940)에 따르면 세 개발자가 약 3개월 동안 만들어 6월에 출시했다. Dead Rails와 며칠간 생존하는 도전에서 영감을 얻었다. [Roblox의 2026년 시상 결과](https://about.roblox.com/newsroom/2026/09/2026-roblox-innovation-awards)에서는 Best Survival Game에 선정됐다.
+
+[관찰] [Rolimon’s](https://www.rolimons.com/game/79546208627805) 조회본에서 누적 방문 **312억 8,201만 5,854회**, 동시 접속 254,723명, 역대 최고 동접 14,153,173명(2025-10-04)이다. 투표 6,311,023표 중 찬성 5,714,763표로 90.552%다. 조회일은 2027-01-01이며 색인의 실제 집계 시각은 알 수 없다. 방문에는 재방문이 포함된다.
+
+공개 평균 플레이 15.99분과 [협동 영상의 71분 09초 기록](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4270s), [초보 팀 설명란의 156분 38초](https://www.youtube.com/watch?v=BYMWhGWUXJ8&t=10420s)는 모집단과 측정 기준이 다르다. 완주한 두 팀만으로 전체 완주율이나 초반 이탈률을 역산할 수 없다. **[해석] 첫 15분에 남길 성과로는 첫 귀환과 팀 목표 하나가 적절하다.** 99일에 닿지 못한 사람도 자신이 바꾼 캠프를 확인할 수 있기 때문이다.
+
+| 비교 대상 | 다음 행동을 부르는 것 | 99 Nights에서 달라지는 선택 |
+| --- | --- | --- |
+| [Dead Rails](https://www.roblox.com/games/116495829188952/Dead-Rails) | 치료제를 향해 열차로 전진한다. | 고정된 불까지 돌아와야 한다. 앞으로 더 갈 거리와 복귀 여유를 동시에 판단한다. |
+| [DOORS](https://www.roblox.com/games/6516141723/DOORS) | 공식 소개부터 죽음을 통해 배우라고 권한다. | 동료가 회수할 기회가 남는다. 물자를 들고 우회해서라도 팀의 누적 시간을 지킬지 결정한다. |
+
+### 업데이트와 별도 행사
+
+| 자료 시점 | 참여와 시간 | 얻는 것과 돌아오는 경로 |
+| --- | --- | --- |
+| [개발진 · 2025-10](https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940) | 당시 주말 패치 전 45분 샌드박스 파티 | 개발자 대화, 물품 지급, 버그 발견. 당시 핼러윈의 사탕과 한정 직업은 별도 시즌 콘텐츠다. |
+| [가이드 · 2026-06](https://rblxguide.com/games/99-nights-in-the-forest/updates/update-party) | 5·10인 행사 방, 사전 카운트 30분과 본 행사 30분 구분 | 일반 일수·요새 보상과 배지 대신 운영자 지급을 설명한다. 종료 후 자동 복귀와 입장 마감 미확인. |
+| [참가자 · 2026-11](https://www.reddit.com/r/99nightsintheforest/comments/1xqbclg/no_weekly_update_party/) | 패치가 없는 주에도 참여했다는 글과 늦게 도착한 사례 | 다이아 20개를 받았다는 반응과 못 받았다는 반응이 공존한다. 입장과 지급을 따로 기록한다. |
+| [크리스마스 · 2026-12](https://oofwiki.com/99-nights-in-the-forest/updates) | 순록 구출 후 황금 선물을 여는 시즌 사례 | 지팡이 사탕을 로비 직업·가구·펫 스킨에 사용한다. 조사일의 진행 여부와 종료 시각은 미확인이다. |
+
+한 영상에서 연속 두 회차의 개장과 폐장을 확인하지 못했다. 45분과 30분은 출처 시점별 설명이며 현재 고정 주기로 쓰지 않는다. [Roblox의 The Hollow](https://about.roblox.com/newsroom/2026/10/the-hollow-halloween-survival-event)는 사슴이 등장한 별도 플랫폼 행사라 일반전 보상에서 제외했다.
+
+## 첫 실험
+
+> **핵심 인사이트 · 첫 시제품은 ‘돌아온 뒤 팀이 다음 목적지를 바꾸는가’로 평가한다.** 첫 구조가 끝나도 모두 불 앞에서 기다린다면 구조물과 몬스터를 추가하기 전에 다음 선택이 보이는지 점검한다.
+
+[해석] 캠프 한 곳, 근처 폐가, 먼 동굴, 두 종류의 제작 선택, 두 번 이상의 낮과 밤이면 이 질문을 시험할 수 있다. 한 명이 원정을 떠난 사이 다른 한 명이 불을 살리고 침대를 완성할 수 있게 한다. 첫 아침에는 날짜 변화의 원인을 사람과 시설 단위로 표시한다.
+
+| 순서 | 비교할 조건 | 성공 판단과 부작용 |
+| --- | --- | --- |
+| 1 · 귀환 | 배율만 표시 / 현재와 성공 후의 남은 밤을 함께 표시 | 배정 후 15분 안에 첫 외출·생환·두 번째 출발까지 한 팀 ÷ 전체 배정 팀. 첫밤 전멸과 무리한 구조 실패가 늘면 확대를 멈춘다. |
+| 2 · 협동 | 작업대 기본 화면 / 팀원이 선택한 다음 제작물과 부족량 표시 | 다른 팀원이 재료를 보태 완성한 팀 ÷ 배정된 다인 팀. 두 번째 귀환 전 이탈과 제작 종류 감소를 함께 본다. |
+| 3 · 재도전 | 기존 쓰러짐 안내 / 운반 가능 여부와 붕대 보유자 안내 | 첫 쓰러짐 후 무료 소생 성공 팀 ÷ 생존자가 남은 첫 쓰러짐 팀. 전체 전멸과 전멸 10분 내 재시작도 분리한다. |
+
+팀 단위로 무작위 배정하고 실험은 한 번에 하나씩 진행한다. 솔로·친구·무작위 팀과 첫 판·재방문을 구분한다. **출발**은 캠프 경계 밖으로 나가 건물이나 동굴에 진입할 때, **생환**은 살아서 돌아와 물자를 넣거나 아이를 내려놓을 때로 정의한다. 경계만 왕복하는 행동은 제외한다.
+
+날짜, 침대·아이 수, 목표, 출발·귀환, 전투불능·소생, 이탈 사유와 새 판 시작을 같은 판 식별자로 잇는다. 장기 판단에는 무작위로 만난 팀 중 두 명 이상이 7일 내 새 일반전을 함께 시작한 팀 비율을 쓴다. 끊겼던 방에 재접속한 경우와 행사 방은 제외한다. 현재 수치와 표본 분산이 없어 목표 상승폭은 실험 전 관측 후 정한다.
+
+## Reference
+
+**조사 기준** 2027-01-01 KST · [Roblox 일반 생존](https://www.roblox.com/games/79546208627805/99-Nights-in-the-Forest) · Grandma’s Favourite Games · Place 79546208627805 · Universe 7326934954. 라이브 빌드 번호, 매출, 내부 리텐션, 결제창, 모바일 조작은 확인하지 못했다. 직접 플레이 없이 공개 영상 4편의 지정 시점을 재생해 판독했다. 전 구간 연속 계측은 하지 않았다.
+
+- **[확인]** 공식 소개·개발진 발표. **[관찰]** 공개 영상·이미지·가이드·개인 사례. **[추정]** 명시한 조건의 계산. **[해석]** 설계 판단과 제안. **[미확인]** 현행 여부 또는 근거 부족.
+- **영상** [A Magib](https://www.youtube.com/watch?v=QU8-0vIdS_E&t=79s) · [B Pinnat](https://www.youtube.com/watch?v=KtII1JBdIPQ&t=278s) · [C Turankh](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4285s) · [D 구조 가이드](https://www.youtube.com/watch?v=V4BMGT0Tukw&t=167s)는 화면 판독, [E lwz](https://www.youtube.com/watch?v=BYMWhGWUXJ8&t=8458s)는 설명란만 참고했다. 시간은 각 영상 시작 기준이다. 큰 편집 자막과 제작자 로고는 게임 HUD에서 제외했다.
+- **근거 범위** [개발진 인터뷰](https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940)와 [공식 수상 내역](https://about.roblox.com/newsroom/2026/09/2026-roblox-innovation-awards)은 해당 시점의 설명이다. 독립 공략은 당시 자료로 읽고, Reddit은 검색 색인의 글·댓글 표본으로만 사용했다. 전원 이탈 후 복구, 첫 동굴 잠금, 작업대 3 비용은 같은 버전에서 재검증할 항목이다.
+- **원자료** [타임라인](data/01-timeline.csv) · [제작](data/02-crafting.csv) · [남은 밤](data/03-nights.csv) · [시스템](data/04-systems.csv) · [다이아](data/05-diamonds.csv) · [상품](data/06-products.csv) · [시장](data/07-market.csv) · [공식 자료와 반응](data/08-evidence.csv) · [이미지 원본](data/09-images.csv). 실제 화면 7장과 개발 스케치 1장에 출처를 표시했다. 동선과 HUD 두 도식은 분석용으로 재구성했다.

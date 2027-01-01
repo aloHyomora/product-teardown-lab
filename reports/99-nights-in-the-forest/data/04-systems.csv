@@ -1,0 +1,15 @@
+ID,시스템,행동,조건,검증,출처,조사일_KST,본문
+S01,로비,"일반 생존 1~5명, 서버 정원과 구분",모드 구별,[관찰] 가이드,https://99nightsintheforest.wiki/beginner-guide-survive-first-nights,2027-01-01,report.html#첫날의-선택
+S02,모닥불,통나무 투입으로 확장,제작 목재 포기,[관찰] 가이드,https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-tips/,2027-01-01,report.html#첫날의-선택
+S03,교역,토끼발로 도끼·손전등·자루 중 택1,첫 등장 시점 상충,[관찰] 가이드,https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-tips/,2027-01-01,report.html#첫날의-선택
+S04,Dino,늑대 5 → 귀환 후 성장하면 벌목,첫 열쇠 상충,[관찰] 가이드,https://www.theclick.gg/all-children-in-99-nights-in-the-forest/ https://bloxstonks.com/blog/99-nights-in-the-forest-missing-kids/ https://allthings.how/99-nights-in-the-forest-what-the-kids-have-jobs-update-adds/,2027-01-01,report.html#구조와-귀환
+S05,Kraken,알파 늑대 4 사례 → 낚시,마릿수 변동 확인 필요,[관찰] 가이드,https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-missing-kid-locations/ https://allthings.how/99-nights-in-the-forest-what-the-kids-have-jobs-update-adds/,2027-01-01,report.html#구조와-귀환
+S06,Squid,곰 2 사례 → 요리,자동 냄비 투입 Lv5,[관찰] 가이드,https://www.theclick.gg/all-children-in-99-nights-in-the-forest/ https://allthings.how/99-nights-in-the-forest-what-the-kids-have-jobs-update-adds/,2027-01-01,report.html#구조와-귀환
+S07,Koala,곰 6 사례 → 고철,4종 성장 기능은 후속 판,[관찰] 가이드,https://www.theclick.gg/all-children-in-99-nights-in-the-forest/ https://allthings.how/99-nights-in-the-forest-what-the-kids-have-jobs-update-adds/,2027-01-01,report.html#구조와-귀환
+S08,요새,신도와 교전해 다이아 반복 획득,재입장 주기 미확인,[확인] 개발자,https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940,2027-01-01,report.html#위협과-연출
+S09,올빼미,손전등으로 일시 저지,추격 지속 위험,[관찰] 가이드,https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-tips/,2027-01-01,report.html#위협과-연출
+S10,숫양,소리와 경고 후 돌진,기사 음향 설명,[관찰] 가이드,https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-tips/,2027-01-01,report.html#위협과-연출
+S11,동료 구조,동료 운반 후 붕대로 소생,전멸 시 불가,[관찰] 가이드,https://www.pcgamer.com/games/survival-crafting/roblox-99-nights-in-the-forest-revive/,2027-01-01,report.html#함께-남는-이유
+S12,새 판,"기지 초기화, 직업과 다이아 보존",재합류와 구분,[관찰] 가이드,https://newgamescout.com/99-nights-in-the-forest/save-progress,2027-01-01,report.html#경제와-상품
+S13,Update Party,가이드상 카운트 30분과 행사 30분,2026년 6월,[관찰] 가이드,https://rblxguide.com/games/99-nights-in-the-forest/updates/update-party,2027-01-01,report.html#운영과-시장
+S14,크리스마스,순록 구조→황금 선물→시즌 상점,2026년 12월,[관찰] 가이드,https://oofwiki.com/99-nights-in-the-forest/updates,2027-01-01,report.html#운영과-시장

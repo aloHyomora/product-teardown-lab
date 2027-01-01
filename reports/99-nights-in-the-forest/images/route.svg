@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="title desc">
+<title id="title">캠프에서 출발해 되돌아오는 두 경로</title>
+<desc id="desc">짧은 길은 근처 건물과 작업대를, 긴 길은 게시판과 동굴을 거쳐 캠프로 돌아온다. 실제 맵 좌표는 아니다.</desc>
+<defs>
+<marker id="gold" orient="auto" refX="9" refY="5" markerWidth="7" markerHeight="7" viewBox="0 0 10 10"><path fill="#ffce79" d="M0 0 10 5 0 10Z"/></marker>
+<marker id="mint" orient="auto" refX="9" refY="5" markerWidth="7" markerHeight="7" viewBox="0 0 10 10"><path fill="#7de4c2" d="M0 0 10 5 0 10Z"/></marker>
+</defs>
+<rect width="760" height="470" rx="18" fill="#102e2c"/>
+<g font-family="Pretendard,Apple SD Gothic Neo,Malgun Gothic,sans-serif" fill="#f8f4e5" text-anchor="middle" font-size="23" font-weight="700">
+<text x="380" y="47" font-size="28">같은 불에서 출발하는 두 번의 외출</text>
+<circle cx="380" cy="232" r="116" stroke="#cbd6c9" stroke-dasharray="7 9" fill="#1d403a" stroke-width="2"/>
+<g stroke-width="4" fill="none">
+<path d="M311 218 Q250 103 146 163" stroke="#7de4c2" marker-end="url(#mint)"/>
+<path d="M126 248 Q155 373 321 291" stroke="#7de4c2" marker-end="url(#mint)"/>
+<path d="M448 217 Q524 71 636 162" stroke="#ffce79" marker-end="url(#gold)"/>
+<path d="M642 248 Q625 391 441 291" stroke="#ffce79" marker-end="url(#gold)"/>
+</g>
+<path d="M379 257 Q340 246 364 210 L370 222 Q386 200 380 183 Q412 211 405 238 Q400 253 379 257" fill="#ff9355"/>
+<path d="M381 256 Q364 241 387 221 Q399 249 381 256" fill="#ffe08d"/>
+<text x="380" y="289">캠프</text>
+<text x="119" y="202">주변 건물</text><text x="121" y="232" fill="#7de4c2">고철 수집</text>
+<text x="641" y="202">동굴</text><text x="641" y="232" fill="#ffce79">수호 동물</text>
+<text x="211" y="117" fill="#7de4c2">지도</text><text x="526" y="108" fill="#ffce79">실종 게시판</text>
+<text x="198" y="366" fill="#7de4c2">작업대에 투입</text><text x="555" y="366" fill="#ffce79">아이를 데려오기</text>
+<path stroke="#4b6661" d="M40 389H720"/>
+<text x="380" y="434" font-size="22">다음 아침에 침대와 구조한 아이가 하루씩 더해진다</text>
+</g></svg>
