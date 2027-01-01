@@ -1,0 +1,96 @@
+ID,행동,화면 판독,영상,재생 시각,상태,조사일,출처,본문
+A0,출발,"숲으로 향하는 목표, 0/6",A,00:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=0s,report.html#첫-왕복
+A5,편집,구독 유도 그래픽이 중앙을 가림,A,00:05,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=5s,report.html#전투와-구조
+A15,탐색,주황 표식과 초록 좀비가 함께 보임,A,00:15,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=15s,report.html#첫-왕복
+A50,기절,줍기 목표로 전환,A,00:50,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=50s,report.html#첫-왕복
+A55,포획,G 안내와 노란 별,A,00:55,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=55s,report.html#첫-왕복
+A60,운반,"등 뒤에 좀비, G DROP",A,01:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=60s,report.html#귀환-동선
+A75,도착,금색 패드 옆에서 우리로 이동,A,01:15,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=75s,report.html#귀환-동선
+A77,등록,"1/6, 0/20, 지갑 0",A,01:17,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=77s,report.html#첫-왕복
+A80,수금,"지갑 9, 2.4/s, 목표 0/20",A,01:20,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=80s,report.html#첫-왕복
+A81,수금,"지갑 12, 목표 9/20",A,01:21,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=81s,report.html#첫-왕복
+A82,수금,목표 12/20,A,01:22,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=82s,report.html#첫-왕복
+A90,설정,설정 창이 떠 있음,A,01:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=90s,report.html#첫-왕복
+A96,재접근,"목표 12/20, 패드로 복귀",A,01:36,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=96s,report.html#첫-왕복
+A99,완료,"지갑 52, 목표 20/20",A,01:39,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=99s,report.html#첫-왕복
+A112,구매,"Spinning Kick 확인 버튼, 잔액 52",A,01:52,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=112s,report.html#첫-왕복
+A120,재출발,"지갑 32, 1 다음 R 안내와 BEST INCOME 보드",A,02:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=120s,report.html#시장과-이용자
+A150,재교전,"숲에서 너클 장착, R 자리에 4",A,02:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=150s,report.html#첫-왕복
+A210,귀환,HOME 문과 운반 중 G DROP,A,03:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=210s,report.html#귀환-동선
+A295,피격,"숲 전투, 지갑 426",A,04:55,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=295s,report.html#전투와-구조
+A300,다운,일반 HUD 대신 하트 게이지,A,05:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=300s,report.html#전투와-구조
+A302,구조,CLICK 하트와 포기 버튼,A,05:02,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=302s,report.html#전투와-구조
+A307,구조,붉은 가장자리와 다수의 하트,A,05:07,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=307s,report.html#전투와-구조
+A310,복귀,"숲에서 73/115, 426, 2/6, 6.1/s",A,05:10,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=310s,report.html#전투와-구조
+A315,재교전,너클을 들고 표적과 마주침,A,05:15,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=315s,report.html#전투와-구조
+A390,시즌,"선물 15/60, 무료 산타 모자 CLAIM, 일일 과제 3종",A,06:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=390s,report.html#시즌과-일일-과제
+A391,수령,산타 모자 미리보기와 EQUIP,A,06:31,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=391s,report.html#시즌과-일일-과제
+A395,복귀,"산타 옆에서 모자 착용, 선물 15",A,06:35,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=395s,report.html#시즌과-일일-과제
+A420,재진입,"얼음 타격, 선물 15",A,07:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=420s,report.html#시즌과-일일-과제
+B10,로딩,겨울 로딩 화면,B,00:10,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=10s,report.html#첫-왕복
+B20,출발,숲 목표와 화살표,B,00:20,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=20s,report.html#첫-왕복
+B30,전투,기절 목표와 주먹 타격,B,00:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=30s,report.html#전투와-구조
+B48,전투,기절 목표 유지,B,00:48,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=48s,report.html#첫-왕복
+B50,기절,줍기 목표와 +3 XP,B,00:50,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=50s,report.html#첫-왕복
+B60,운반,집으로 향하는 화살표와 G DROP,B,01:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=60s,report.html#귀환-동선
+B70,귀환,"0/6 울타리 앞, G DROP",B,01:10,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=70s,report.html#귀환-동선
+B72,메뉴,비어 있는 우리 목록 0/6,B,01:12,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=72s,report.html#첫-왕복
+B74,등록,"1/6, +11 XP, 개체 +2/s와 상단 +0/s, 목표 0/20",B,01:14,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=74s,report.html#첫-왕복
+B76,축적,"상단 +2/s, 1/6, 지갑 0",B,01:16,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=76s,report.html#첫-왕복
+B82,수금,"금색 패드 위 지갑 16, 목표 0/20",B,01:22,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=82s,report.html#첫-왕복
+B84,이탈,"지갑 18, 목표 18/20, E Open",B,01:24,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=84s,report.html#첫-왕복
+B87,완료,"지갑 26, 목표 20/20",B,01:27,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=87s,report.html#첫-왕복
+B101,구매 전,"지갑 28, Spinning Kick 20",B,01:41,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=101s,report.html#첫-왕복
+B103,구매 후,"지갑 8, 가격 20 표시 유지",B,01:43,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=103s,report.html#첫-왕복
+B104,기술 획득,기술 I 금색 점등,B,01:44,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=104s,report.html#첫-왕복
+B105,두 번째 기술,Leaping Kicks 900,B,01:45,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=105s,report.html#무기와-환생
+B106,복귀,상점 밖 R 지시,B,01:46,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=106s,report.html#첫-왕복
+B115,발동,"회전 타격 섬광, R 자리에 10",B,01:55,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=115s,report.html#전투와-구조
+B117,타격,"검은 파편, R 자리에 8",B,01:57,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=117s,report.html#전투와-구조
+B125,재사용,R 문자 복귀,B,02:05,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=125s,report.html#전투와-구조
+B170,운반,사다리와 G DROP,B,02:50,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=170s,report.html#귀환-동선
+B190,수금,"2/6, 4.1/s, 패드 위 +4",B,03:10,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=190s,report.html#첫-왕복
+B540,시즌,"67/140, 일일 과제 귀환 3, 큰 얼음 4, KO 24",B,09:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=540s,report.html#시즌과-일일-과제
+B840,비교,광장 게시판 두 개와 얼음,B,14:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=840s,report.html#시장과-이용자
+B1315,기절,노란 별과 타격 효과,B,21:55,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1315s,report.html#전투와-구조
+B1325,운반,큰 좀비를 끌며 귀환,B,22:05,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1325s,report.html#교체와-확장
+B1350,판매 전,"6/6, 52/s, Runner 5.3/s 판매가 318, 운반 23/s",B,22:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1350s,report.html#교체와-확장
+B1355,판매 후,"5/6, 47/s, 잔액 2.1K",B,22:35,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1355s,report.html#교체와-확장
+B1360,재등록,"6/6, 70/s, 패드 13.8K",B,22:40,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1360s,report.html#교체와-확장
+B1365,수금,"16.3K, 패드 위 +70",B,22:45,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1365s,report.html#교체와-확장
+B1369,확장 전,"7번째 칸 3.1K, 잔액 16.3K",B,22:49,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1369s,report.html#교체와-확장
+B1370,확장 후,"6/7, 70/s, 13.2K, 다음 16K, +2칸 19 Robux",B,22:50,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1370s,report.html#교체와-확장
+C60,카타나,Ironclad Thrust 100K,C,01:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=60s,report.html#무기와-환생
+C150,운반,G DROP과 HOLD TO THROW 동시 노출,C,02:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=150s,report.html#귀환-동선
+C170,만석,"8/8, 329/s, Shambler 4/s 판매가 240",C,02:50,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=170s,report.html#교체와-확장
+C171,판매,"7/8, 하단 생산량 표시는 아직 329/s",C,02:51,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=171s,report.html#교체와-확장
+C172,빈칸,"7/8, 325/s, ×2 타이머",C,02:52,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=172s,report.html#교체와-확장
+C173,운반,"개체 47/s, G DROP",C,02:53,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=173s,report.html#교체와-확장
+C174,등록,"8/8, +475 XP, 개체 94/s, 총 325/s",C,02:54,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=174s,report.html#교체와-확장
+C175,갱신,"8/8, 419/s, 492/680 XP",C,02:55,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=175s,report.html#교체와-확장
+C180,서버,"People 패널에 Kills, Level, Money",C,03:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=180s,report.html#시장과-이용자
+C195,카타나,"Swift Assault 175K, I·II 점등",C,03:15,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=195s,report.html#무기와-환생
+C570,경고,대형 적과 발밑 붉은 부채꼴,C,09:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=570s,report.html#전투와-구조
+C690,교체 후보,"8/8, 448/s, Runner 11/s, Bruiser 110/s",C,11:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=690s,report.html#교체와-확장
+C1050,다운,설원에서 하트 UI,C,17:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1050s,report.html#전투와-구조
+C1060,복귀,"설원 이동, 체력 535/535",C,17:40,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1060s,report.html#전투와-구조
+C1140,선행 체험,"Axe 개발 중 160 Robux, 대검 7M",C,19:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1140s,report.html#유료-상품
+C1230,설원,"다리와 눈 덮인 나무, 적 무리",C,20:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1230s,report.html#귀환-동선
+C1350,회수,"9/10, 935/s, 150/s 운반, 패드 +7.5K",C,22:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1350s,report.html#무기와-환생
+C1355,성장,"10/10, 1.1K/s, Lv15",C,22:35,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1355s,report.html#무기와-환생
+C1500,환생 조건,"1.2M, Fatty 68/s 이상, Bruiser 87/s 이상, 10/10",C,25:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1500s,report.html#무기와-환생
+C1501,환생 연출,"REBIRTH 1, 0/11, 지갑 0, 기존 개체 잔상",C,25:01,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1501s,report.html#무기와-환생
+C1503,초기화,"0/11, 0/s, LV1, 0/24 XP, 선물 472, Knuckles",C,25:03,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1503s,report.html#무기와-환생
+C1508,복귀,"광장 쪽 이동, 0/11",C,25:08,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1508s,report.html#무기와-환생
+D450,우리 관리,"5/6, 43/s, Fatty 29/s부터 Shambler 2/s까지",D,07:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=450s,report.html#교체와-확장
+D472,얼음,"광장 얼음 타격, 선물 46",D,07:52,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=472s,report.html#시즌과-일일-과제
+D473,전환,"산타 옆, 선물 51, 다시 보이는 얼음. 컷 경계",D,07:53,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=473s,report.html#시즌과-일일-과제
+D510,무기 후보,"Lv4, 너클 III, 세 무기 각 40K",D,08:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=510s,report.html#무기와-환생
+D575,지역 문,Lv4에 9레벨 부족. 환생 전까지 +1 또는 +5 판매,D,09:35,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=575s,report.html#유료-상품
+D630,기지 간판,"기지 위 54/s, 6/6 표시",D,10:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=630s,report.html#시장과-이용자
+D795,특전,"Triple Jump 보유, Zombie Throw 75K, Long Dash 200K",D,13:15,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=795s,report.html#무기와-환생
+D799,무기 후보,"Lv4, 너클 IV, 단검·대검 각 40K, 잔액 149K",D,13:19,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=799s,report.html#무기와-환생
+D801,무기 후보,"대검·카타나 각 40K, 도끼 160 Robux",D,13:21,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=801s,report.html#무기와-환생
+D805,구매 확인,"카타나 SURE?, 잔액 149K",D,13:25,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=805s,report.html#무기와-환생
+D807,차감,"109K, 카타나 40K 발광",D,13:27,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=807s,report.html#무기와-환생
+D810,구매 후,"카타나 장착, 단검·대검 각 7M, Lv4",D,13:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=810s,report.html#무기와-환생

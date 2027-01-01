@@ -1,0 +1,15 @@
+ID,자료,근거 범위,상태,기준일,출처,본문
+S01,게임,Press Cult 및 PC 조작,확인,2027-01-01,https://www.roblox.com/games/110301899020581/Drag-a-Zombie-Home,report.html#reference
+S02,공식,세 게임 동시 조회,확인,2027-01-01,"https://games.roblox.com/v1/games?universeIds=10776692342,7709344486,10781594103",report.html#reference
+S03,투표,찬반 투표,확인,2027-01-01,https://games.roblox.com/v1/games/votes?universeIds=10781594103,report.html#reference
+S04,이벤트,Lost Presents 개최 기간,확인,2027-01-01,https://apis.roblox.com/virtual-events/v1/universes/10781594103/virtual-events,report.html#reference
+S05,패스,판매 중 기본가,확인,2027-01-01,https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100,report.html#reference
+S06,가이드,초반 · 장비 · 출석,관찰,2027-01-01,https://allthings.how/drag-a-zombie-home-starter-guide-first-zombie-to-7-pen-slots/,report.html#reference
+S07,통계,일평균 및 표본 최고,관찰,2027-01-01,https://rovitals.com/game/110301899020581,report.html#reference
+S08,시즌,시즌 과제 스크린샷,관찰,2027-01-01,https://hindi3.sportskeeda.com/roblox-news/drag-zombie-home-lost-presents-event-guide,report.html#reference
+S09,특전,특전 가격 스크린샷,관찰,2027-01-01,https://hindi3.sportskeeda.com/roblox-news/drag-zombie-home-perks-guide,report.html#reference
+S10,식별,Place와 Universe 연결,확인,2027-01-01,https://apis.roblox.com/universes/v1/places/110301899020581/universe,report.html#reference
+A,DansoMacaroni RBX,영상 시작 00:00 기준,관찰,2026-12-31,https://www.youtube.com/watch?v=vcHj844vraI,report.html#reference
+B,Osfox Gaming,영상 시작 00:00 기준,관찰,2026-12-26,https://www.youtube.com/watch?v=Sa85b1yBf_o,report.html#reference
+C,Superlex Plays 후반,영상 시작 00:00 기준,관찰,2026-12-31,https://www.youtube.com/watch?v=vSXlWg0uKQE,report.html#reference
+D,Superlex Plays 성장,영상 시작 00:00 기준,관찰,2026-12-30,https://www.youtube.com/watch?v=qCoko7b5M0w,report.html#reference

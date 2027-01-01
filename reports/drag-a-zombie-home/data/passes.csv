@@ -1,0 +1,8 @@
+ID,패스,기본가(Robux),효과,조건·한계,패스 ID,상태,확인 시각(UTC),출처,본문
+P01,Supporter,49,머리 위와 채팅 후원자 태그 및 Dark Aura,능력치 효과 명시 없음,2127944300,[확인] 판매 중,2027-01-01 11:39,https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100,report.html#유료-상품
+P02,+2 Pen Slots,49,최대 수용량 외에 두 칸 추가,추가 포획이 있어야 증산. 가이드 19와 API 49가 달라 기본가 채택,2123679792,[확인] 판매 중,2027-01-01 11:39,https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100,report.html#유료-상품
+P03,LOST PRESENTS PREMIUM,149,시즌 추가 보상 줄 개방. 얼음 운반 연출·울타리·간판·춤,선물 수집 필요. 획득품은 종료 뒤에도 보존,2132904691,[확인] 판매 중,2027-01-01 11:39,https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100,report.html#유료-상품
+P04,2ND WEAPON SLOT,149,무기 두 개 장착. 1·2로 바꿔 기술 조합,무기 지급이나 동시 공격은 명시되지 않음,2130105658,[확인] 판매 중,2027-01-01 11:39,https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100,report.html#유료-상품
+P05,FAST TELEPORT,149,귀환 재사용 300초에서 150초로 단축,게임 내 상점에서 TELEPORT HOME 특전 선취득 필요,2134074953,[확인] 판매 중,2027-01-01 11:39,https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100,report.html#유료-상품
+P06,EARLY ACCESS,199,신규 무기 선행 체험 및 완성된 기술 사용,정식 출시 시 재구매·강화 필요. 이후 다음 무기로 이동,2130411789,[확인] 판매 중,2027-01-01 11:39,https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100,report.html#유료-상품
+P07,x2 Money,199,우리 수입 영구 2배,환생과 중첩. 합산·곱산 방식은 미확인,2123867423,[확인] 판매 중,2027-01-01 11:39,https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100,report.html#유료-상품

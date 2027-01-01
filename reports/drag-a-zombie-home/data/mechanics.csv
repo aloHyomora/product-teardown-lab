@@ -1,0 +1,23 @@
+ID,시스템,시작 조건,결과와 다음 선택,상태,출처 ID 또는 영상 초,조사일,근거,본문
+M01,기본 전투,무기 장착,"좌클릭 공격, F 방어·패링, Q 회피",확인,게임,2027-01-01,https://www.roblox.com/games/110301899020581/Drag-a-Zombie-Home,report.html#전투와-구조
+M02,기절,표적 쓰러짐,"별과 줍기 목표, 경험치",관찰,B50 A55,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=50s https://www.youtube.com/watch?v=vcHj844vraI&t=55s,report.html#첫-왕복
+M03,운반,G 잡기,"G 놓기, 우리까지 귀환",확인,게임,2027-01-01,https://www.roblox.com/games/110301899020581/Drag-a-Zombie-Home,report.html#귀환-동선
+M04,기지,우리 도착,점유 칸 증가 후 생산량 표시,관찰,B74 B76,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=74s https://www.youtube.com/watch?v=Sa85b1yBf_o&t=76s,report.html#첫-왕복
+M05,수금,패드 접근,지갑 증가 뒤 목표 갱신,관찰,A80 A82,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=80s https://www.youtube.com/watch?v=vcHj844vraI&t=82s,report.html#첫-왕복
+M06,장착,첫 기술 구입,너클 장착 여부와 안내 문구 대조,관찰,B106 A120,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=106s https://www.youtube.com/watch?v=vcHj844vraI&t=120s,report.html#첫-왕복
+M07,반격 예고,대형 적 근접,적 앞 붉은 부채꼴,관찰,C570,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=570s,report.html#전투와-구조
+M08,다운,하트 UI,숲에서 복귀해 재교전,관찰,A302 A310,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=302s https://www.youtube.com/watch?v=vcHj844vraI&t=310s,report.html#전투와-구조
+M09,친구 소생,친구 다운,E로 구조. 거리와 시간은 모름,확인,게임,2027-01-01,https://www.roblox.com/games/110301899020581/Drag-a-Zombie-Home,report.html#전투와-구조
+M10,만석,남는 칸 없음,판매 후 입고 또는 확장,관찰,B1350 B1370,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1350s https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1370s,report.html#교체와-확장
+M11,확장,칸 구입,빈칸에는 수입 증가 없음,관찰,B1369 B1370,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1369s https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1370s,report.html#교체와-확장
+M12,투척,운반 중,마우스 길게 누르기 안내,관찰,C150,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=150s,report.html#전투와-구조
+M13,지역 문,Lv4에 9레벨 부족,입장 기준 Lv13 추론,추정,D575,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=575s,report.html#무기와-환생
+M14,무기 선택,카타나 구입,남은 두 무기 가격 변화,관찰,D799 D810,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=799s https://www.youtube.com/watch?v=qCoko7b5M0w&t=810s,report.html#무기와-환생
+M15,환생,돈과 특정 개체 2종,초기화와 추가 칸,관찰,C1500 C1503,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1500s https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1503s,report.html#무기와-환생
+M16,출석,Daily Gifts,선물과 기간제 배율,관찰,가이드,2027-01-01,https://allthings.how/drag-a-zombie-home-starter-guide-first-zombie-to-7-pen-slots/,report.html#시즌과-일일-과제
+M17,시즌,Lost Presents 활성,"얼음, 자루 운반, 썰매와 15단계",확인,이벤트,2027-01-01,https://apis.roblox.com/virtual-events/v1/universes/10781594103/virtual-events,report.html#시즌과-일일-과제
+M18,과제,일일 창,귀환과 얼음 등 별개 조건,관찰,A390 B540,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=390s https://www.youtube.com/watch?v=Sa85b1yBf_o&t=540s,report.html#시즌과-일일-과제
+M19,순위,광장,Best Income에서 본인과 비교,관찰,A120,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=120s,report.html#시장과-이용자
+M20,서버 목록,People 창,"Kills, Level, Money",관찰,C180,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=180s,report.html#시장과-이용자
+M21,이빨,스킨 상점,일일 무료분과 추가 한도,관찰,가이드,2027-01-01,https://allthings.how/drag-a-zombie-home-starter-guide-first-zombie-to-7-pen-slots/,report.html#무기와-환생
+M22,귀환 가속,Teleport Home 특전,패스가 대기시간을 150초로 단축,확인,패스,2027-01-01,https://apis.roblox.com/game-passes/v1/universes/10781594103/game-passes?passView=Full&pageSize=100,report.html#유료-상품

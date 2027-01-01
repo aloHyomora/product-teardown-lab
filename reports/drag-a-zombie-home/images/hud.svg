@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="393" viewBox="0 0 800 393" role="img" aria-labelledby="title">
+<title id="title">첫 수금 직후, 지갑과 튜토리얼 목표의 시차</title>
+<style>text{font-family:Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;fill:#f3f9ff;font-weight:bold;text-anchor:middle;font-size:22px}.hint{font-weight:500;font-size:18px;fill:#bbe0ed}.coin{fill:#ffdc82}.ok{fill:#84ecc4}</style>
+<rect width="800" height="393" rx="16" fill="#102d40"/>
+<text x="38" y="43" style="text-anchor:start">첫 수금 직후  /  A 01:20</text>
+<g fill="#23465d"><rect x="145" y="72" width="213" height="52" rx="26"/><rect x="369" y="72" width="111" height="52" rx="26"/><rect x="491" y="72" width="167" height="52" rx="26"/><rect x="315" y="139" width="170" height="53" rx="10"/></g>
+<text x="194" y="106" class="coin">$9</text><text x="284" y="106" class="ok">+$2.4/s</text><text x="424" y="106">1 / 6</text><text x="574" y="106">Lv 1 · 15 XP</text>
+<text x="400" y="173" class="coin">0 / 20</text>
+<path d="M141 96H111V145H72M488 166H559M305 271H176" stroke="#8fb5c5" stroke-width="2" fill="none"/>
+<text x="88" y="175" class="hint">지갑 · 생산량</text><text x="661" y="172" class="hint">첫 기술 목표액</text>
+<ellipse cx="107" cy="275" rx="59" ry="21" fill="#edb14d"/><ellipse cx="107" cy="268" rx="55" ry="17" fill="#ffdc82"/>
+<text x="106" y="324" class="hint">수금 패드</text>
+<g fill="#2e5769"><rect x="306" y="254" width="188" height="34" rx="17"/><rect x="311" y="293" width="62" height="42" rx="8"/><rect x="379" y="293" width="49" height="42" rx="8"/><rect x="434" y="293" width="55" height="42" rx="8"/></g>
+<text x="400" y="278" class="ok" style="font-size:18px">100 / 100</text><text x="342" y="321" class="hint">너클</text><text x="405" y="321" class="hint">잠금</text><text x="462" y="321" class="hint">B</text>
+<text x="666" y="269" class="hint">01:21  지갑 12 · 목표 9</text><text x="666" y="303" class="hint">01:22  지갑 12 · 목표 12</text>
+<text x="36" y="371" class="hint" style="text-anchor:start">화면 재구성  /  상단은 경제와 성장, 하단은 체력과 장비를 보여준다.</text>
+</svg>

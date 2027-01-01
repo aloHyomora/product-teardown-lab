@@ -1,0 +1,25 @@
+ID,항목,값,단위,조건 또는 계산,상태,출처 ID 또는 영상 초,조사일,근거,본문
+E01,Spinning Kick,20,코인,28에서 8로,관찰,B101 B103,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=101s https://www.youtube.com/watch?v=Sa85b1yBf_o&t=103s,report.html#첫-왕복
+E02,Leaping Kicks,900,코인,기술 I의 45배,관찰,B105,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=105s,report.html#무기와-환생
+E03,7번째 칸,3100,코인,3.1K 표기 환산,관찰,B1369,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1369s,report.html#교체와-확장
+E04,8번째 칸,16000,코인,16K 표기 환산,관찰,B1370,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1370s,report.html#교체와-확장
+E05,Runner Lv2,318,판매 코인,5.3/s × 60,관찰,B1350,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1350s,report.html#교체와-확장
+E06,Shambler Lv3,684,판매 코인,11/s 표시 × 60과 24 차이,관찰,C170,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=170s,report.html#교체와-확장
+E07,교체 순증 B,17.7,코인/초,23 − 5.3. 총량은 52에서 70으로 표시,추정,B1350 B1360,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1350s https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1360s,report.html#교체와-확장
+E08,교체 순증 C,90,코인/초,419 − 329. ×2 표시 중,관찰,C170 C175,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=170s https://www.youtube.com/watch?v=vSXlWg0uKQE&t=175s,report.html#교체와-확장
+E09,확장과 교체 동률 B,645,초,반올림 (3100 + 318) ÷ 5.3. 선수금 후 한 번만 선택,추정,B1350 B1369,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1350s https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1369s,report.html#교체와-확장
+E10,확장과 교체 동률 G11,1469,초,반올림 (3100 + 132) ÷ 2.2. 판매가 가정,추정,가이드 B1369,2027-01-01,https://allthings.how/drag-a-zombie-home-starter-guide-first-zombie-to-7-pen-slots/ https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1369s,report.html#교체와-확장
+E11,Triple Jump,15000,코인,세 번째 점프,관찰,특전,2027-01-01,https://hindi3.sportskeeda.com/roblox-news/drag-zombie-home-perks-guide,report.html#무기와-환생
+E12,Zombie Throw,75000,코인,운반 중 던지기,관찰,D795 C150,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=795s https://www.youtube.com/watch?v=vSXlWg0uKQE&t=150s,report.html#무기와-환생
+E13,Long Dash,200000,코인,대시 거리 증가,관찰,D795,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=795s,report.html#무기와-환생
+E14,Bigger Pouch,100000,코인,이빨 용량 15→25,관찰,가이드,2027-01-01,https://allthings.how/drag-a-zombie-home-starter-guide-first-zombie-to-7-pen-slots/,report.html#무기와-환생
+E15,Katana,40000,코인,149K→109K,관찰,D801 D807,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=801s https://www.youtube.com/watch?v=qCoko7b5M0w&t=807s,report.html#무기와-환생
+E16,단검 및 대검,7000000,코인/개,카타나 장착 직후에 각각 기존 40K의 175배,관찰,D799 D810,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=799s https://www.youtube.com/watch?v=qCoko7b5M0w&t=810s,report.html#무기와-환생
+E17,Ironclad Thrust,100000,코인,카타나 II,관찰,C60,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=60s,report.html#무기와-환생
+E18,Swift Assault,175000,코인,카타나 III,관찰,C195,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=195s,report.html#무기와-환생
+E19,환생 1,1200000,코인,추가로 Fatty 68/s 이상 및 Bruiser 87/s 이상,관찰,C1500,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1500s,report.html#무기와-환생
+E20,첫 환생 직후,11,칸,10칸 보유 사례. 0/11로 변경,관찰,C1503,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1503s,report.html#무기와-환생
+E21,문 앞 레벨 +1,24,Robux,다음 환생까지. 당시 표시,관찰,D575,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=575s,report.html#유료-상품
+E22,문 앞 레벨 +5,80,Robux,다음 환생까지. 당시 표시,관찰,D575,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=575s,report.html#유료-상품
+E23,NOW FOR,160,Robux,환생 화면. 결제 결과 불명,관찰,C1500,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=1500s,report.html#유료-상품
+E24,시즌 일일 과제,450,선물,A 화면의 50 + 130 + 270. 모두 완료 가정,추정,A390,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=390s,report.html#시즌과-일일-과제
