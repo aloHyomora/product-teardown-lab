@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="502" viewBox="0 0 840 502" font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<title>성체가 된 뒤의 네 가지 선택</title>
+<rect width="840" height="502" fill="#102e39" rx="22"/>
+<text x="34" y="58" font-size="32" font-weight="750" text-anchor="start" fill="#faffff">성체가 된 뒤의 네 가지 선택</text>
+<rect x="27" y="84" width="786" height="72" rx="12" fill="#1c414b"/><rect x="27" y="84" width="184" height="72" rx="12" fill="#93ead0"/>
+<text x="119" y="130" font-size="26" font-weight="750" text-anchor="middle" fill="#102e39">계속 동행</text>
+<text x="357" y="129" font-size="24" font-weight="600" text-anchor="middle" fill="#faffff">우정 1단계</text>
+<text x="508" y="129" font-size="27" font-weight="600" text-anchor="middle" fill="#93ead0">→</text>
+<text x="667" y="129" font-size="24" font-weight="600" text-anchor="middle" fill="#faffff">다른 펫에 XP 사용</text>
+<rect x="27" y="167" width="786" height="72" rx="12" fill="#1c414b"/><rect x="27" y="167" width="184" height="72" rx="12" fill="#c8c4ff"/>
+<text x="119" y="213" font-size="26" font-weight="750" text-anchor="middle" fill="#102e39">네온 합성</text>
+<text x="357" y="212" font-size="24" font-weight="600" text-anchor="middle" fill="#faffff">같은 종 성체 4마리</text>
+<text x="508" y="212" font-size="27" font-weight="600" text-anchor="middle" fill="#93ead0">→</text>
+<text x="667" y="212" font-size="24" font-weight="600" text-anchor="middle" fill="#faffff">발광 외형과 새 성장</text>
+<rect x="27" y="250" width="786" height="72" rx="12" fill="#1c414b"/><rect x="27" y="250" width="184" height="72" rx="12" fill="#ffdca0"/>
+<text x="119" y="296" font-size="26" font-weight="750" text-anchor="middle" fill="#102e39">허브 등록</text>
+<text x="357" y="295" font-size="24" font-weight="600" text-anchor="middle" fill="#faffff">제안 중 장착 제한</text>
+<text x="508" y="295" font-size="27" font-weight="600" text-anchor="middle" fill="#93ead0">→</text>
+<text x="667" y="295" font-size="24" font-weight="600" text-anchor="middle" fill="#faffff">거래 시 우정 초기화</text>
+<rect x="27" y="333" width="786" height="72" rx="12" fill="#1c414b"/><rect x="27" y="333" width="184" height="72" rx="12" fill="#afdbff"/>
+<text x="119" y="379" font-size="26" font-weight="750" text-anchor="middle" fill="#102e39">방생</text>
+<text x="357" y="378" font-size="24" font-weight="600" text-anchor="middle" fill="#faffff">티켓 수령</text>
+<text x="508" y="378" font-size="27" font-weight="600" text-anchor="middle" fill="#93ead0">→</text>
+<text x="667" y="378" font-size="24" font-weight="600" text-anchor="middle" fill="#faffff">알 등으로 교환</text>
+<text x="420" y="466" font-size="24" font-weight="600" text-anchor="middle" fill="#acead9">한 마리의 가치   /   관계 · 외형 · 교환 · 재투자</text>
+</svg>
