@@ -1,0 +1,23 @@
+ID,항목,수치,단위,조건과 산식,검증,조사일 KST,근거,본문
+E01,Sand 잔여 270000 XP · 사과,35,개,"270000 ÷ 7800 올림, 자동 XP·변이 제외",[추정] 계산,2027-01-01,https://allthings.how/chop-a-tree-and-grow-an-egg-how-to-play-in-roblox/ https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#지금-부화할까-한-번-더-먹일까
+E02,Sand 잔여 270000 XP · 바나나,2,개,"270000 ÷ 180000 올림, 자동 XP·변이 제외",[추정] 계산,2027-01-01,https://allthings.how/chop-a-tree-and-grow-an-egg-how-to-play-in-roblox/ https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#지금-부화할까-한-번-더-먹일까
+E03,Sand 잔여 91000 XP · 사과,12,개,"91000 ÷ 7800 올림, 자동 XP·변이 제외",[추정] 계산,2027-01-01,https://allthings.how/chop-a-tree-and-grow-an-egg-how-to-play-in-roblox/ https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#지금-부화할까-한-번-더-먹일까
+E04,Sand 잔여 91000 XP · 바나나,1,개,"91000 ÷ 180000 올림, 자동 XP·변이 제외",[추정] 계산,2027-01-01,https://allthings.how/chop-a-tree-and-grow-an-egg-how-to-play-in-roblox/ https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#지금-부화할까-한-번-더-먹일까
+E05,Sand 잔여 7800 XP · 사과,1,개,"7800 ÷ 7800 올림, 자동 XP·변이 제외",[추정] 계산,2027-01-01,https://allthings.how/chop-a-tree-and-grow-an-egg-how-to-play-in-roblox/ https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#지금-부화할까-한-번-더-먹일까
+E06,Sand 잔여 7800 XP · 바나나,1,개,"7800 ÷ 180000 올림, 자동 XP·변이 제외",[추정] 계산,2027-01-01,https://allthings.how/chop-a-tree-and-grow-an-egg-how-to-play-in-roblox/ https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#지금-부화할까-한-번-더-먹일까
+E07,힘 +30/타,334,타,"10000 ÷ 30 올림, 별도 보너스 제외",[추정] 계산,2027-01-01,https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#첫-펫의-수입이-바꾸는-것
+E08,힘 +90/타,112,타,"10000 ÷ 90 올림, 별도 보너스 제외",[추정] 계산,2027-01-01,https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#첫-펫의-수입이-바꾸는-것
+E09,힘 +240/타,42,타,"10000 ÷ 240 올림, 별도 보너스 제외",[추정] 계산,2027-01-01,https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#첫-펫의-수입이-바꾸는-것
+E10,Pigeon 단독,2084,초,"25000 ÷ 12 올림, 잔액 0에서 초 단위 지급 가정",[추정] 사례,2027-01-01,https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#첫-펫의-수입이-바꾸는-것
+E11,Giant Kangaroo 단독,2,초,"25000 ÷ 19800 올림, 잔액 0에서 초 단위 지급 가정",[추정] 사례,2027-01-01,https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#첫-펫의-수입이-바꾸는-것
+E12,훈련 2→3,25000,캐시,타당 힘 30→90,[관찰] 가이드,2027-01-01,https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#첫-펫의-수입이-바꾸는-것
+E13,훈련 3→4,350000,캐시,타당 힘 90→240,[관찰] 가이드,2027-01-01,https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#첫-펫의-수입이-바꾸는-것
+E14,우리 5→7,1200000,캐시,2칸 증가,[관찰] 가이드,2027-01-01,https://allthings.how/how-to-play-chop-a-tree-and-feed-an-egg-in-roblox-beginner-guide/,report.html#첫-펫의-수입이-바꾸는-것
+E15,두 번째 받침대,540000,캐시,병렬 성장,[관찰] 가이드,2027-01-01,https://allthings.how/chop-a-tree-and-grow-an-egg-how-to-play-in-roblox/,report.html#첫-펫의-수입이-바꾸는-것
+E16,Lumberjack,15,P,기본 분당 1P,[관찰] 가이드,2027-01-01,https://allthings.how/chop-a-tree-and-grow-an-egg-how-to-play-in-roblox/,report.html#첫-펫의-수입이-바꾸는-것
+E17,Yule Reindeer,250,초콜릿,힘 4배,[관찰] 가이드,2027-01-01,https://techwiser.com/chop-a-tree-and-grow-an-egg-christmas-event-guide/,report.html#크리스마스와-평소의-차이
+E18,Candy Cane Axe,100,초콜릿,힘과 캐시 2.1배,[관찰] 가이드,2027-01-01,https://techwiser.com/chop-a-tree-and-grow-an-egg-christmas-event-guide/,report.html#크리스마스와-평소의-차이
+E19,Christmas Base Skin,150,초콜릿,부화 속도 +50%,[관찰] 가이드,2027-01-01,https://techwiser.com/chop-a-tree-and-grow-an-egg-christmas-event-guide/,report.html#크리스마스와-평소의-차이
+E20,Moss,2.5,%,"Rare 단일 등급 표시, 04:00",[관찰] 원영상 화면,2027-01-01,https://www.youtube.com/watch?v=-9InHd92Yu0&t=240s,report.html#지금-부화할까-한-번-더-먹일까
+E21,Sand,8.5,%,"Rare 단일 등급 표시, 03:22",[관찰] 원영상 화면,2027-01-01,https://www.youtube.com/watch?v=ZAVIb2tcCDQ&t=202s,report.html#지금-부화할까-한-번-더-먹일까
+E22,Wood,38,%,"Rare 단일 등급 표시, 04:00",[관찰] 원영상 화면,2027-01-01,https://www.youtube.com/watch?v=-9InHd92Yu0&t=240s,report.html#지금-부화할까-한-번-더-먹일까
