@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="586" viewBox="0 0 800 586" font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif" role="img"><title>벌 한 마리를 늘리는 동안 흐른 시간</title><rect width="800" height="586" rx="22" fill="#f1f6f4"/>
+<text x="31" y="55" font-size="38" font-weight="800" fill="#193e3b">벌 한 마리 증가당 플레이 시간</text>
+<text x="32" y="100" font-size="26" font-weight="500" fill="#43675f">xNose  ·  무과금과 매크로 금지  ·  다른 목표 병행</text>
+<text x="30" y="173" font-size="30" font-weight="600" fill="#193e3b">15 → 20</text>
+<text x="30" y="206" font-size="23" font-weight="500" fill="#496a63">총 2시간</text>
+<rect x="206" y="145" width="550" height="27" rx="8" fill="#dae6e2"/><rect x="206" y="145" width="24.44" height="27" rx="8" fill="#409889"/>
+<text x="207" y="208" font-size="30" font-weight="600" fill="#193e3b">24분</text>
+<text x="30" y="269" font-size="30" font-weight="600" fill="#193e3b">20 → 25</text>
+<text x="30" y="302" font-size="23" font-weight="500" fill="#496a63">총 3시간</text>
+<rect x="206" y="241" width="550" height="27" rx="8" fill="#dae6e2"/><rect x="206" y="241" width="36.67" height="27" rx="8" fill="#409889"/>
+<text x="207" y="304" font-size="30" font-weight="600" fill="#193e3b">36분</text>
+<text x="30" y="365" font-size="30" font-weight="600" fill="#193e3b">25 → 35</text>
+<text x="30" y="398" font-size="23" font-weight="500" fill="#496a63">총 29시간</text>
+<rect x="206" y="337" width="550" height="27" rx="8" fill="#dae6e2"/><rect x="206" y="337" width="177.22" height="27" rx="8" fill="#eeaf36"/>
+<text x="207" y="400" font-size="30" font-weight="600" fill="#193e3b">2시간 54분</text>
+<text x="535" y="399" font-size="26" font-weight="600" fill="#93441d">직전의 4.8배</text>
+<text x="30" y="461" font-size="30" font-weight="600" fill="#193e3b">35 → 40</text>
+<text x="30" y="494" font-size="23" font-weight="500" fill="#496a63">총 45시간</text>
+<rect x="206" y="433" width="550" height="27" rx="8" fill="#dae6e2"/><rect x="206" y="433" width="550.00" height="27" rx="8" fill="#cb632c"/>
+<text x="207" y="496" font-size="30" font-weight="600" fill="#193e3b">9시간</text>
+<text x="535" y="495" font-size="26" font-weight="600" fill="#93441d">직전의 3.1배</text>
+<text x="30" y="558" font-size="25" font-weight="500" fill="#405e58">누적 시간 차이 ÷ 늘어난 벌 수  ·  영상 제목 기준 근삿값</text>
+</svg>
