@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 from lxml import html, etree
 from markdown_it import MarkdownIt
+import community
 
 HERE = Path(__file__).resolve().parent
 REPORTS = HERE.parent / 'reports'
@@ -19,6 +20,7 @@ REPO = 'https://github.com/aloHyomora/product-teardown-lab'
 ROAD = 'road-to-area-51'
 SVE = 'sve-audit'
 SNIPE = 'snipe-for-animals'
+reactions = community.read_rows(community.SOURCE)
 md = MarkdownIt('commonmark', {'html': False}).enable('table').enable('strikethrough')
 editions = [
     ('report', '경영진용 역기획', '488a3438', ['첫 버전의 결정', '실험 판정 기준']),
@@ -57,6 +59,8 @@ def frame(title, content, tools, script=''):
 <nav class="tools"><a href="../../">전체 보고서</a>{tools}</nav></div></header>{content}{script}</body></html>'''
 
 def explorer(folder, title, tables, note):
+    if folder in reactions:
+        tables['community'] = community.dataset(reactions[folder])
     data = json.dumps(tables, ensure_ascii=False, separators=(',',':')).replace('<', r'\u003c')
     content = f'''<main class="desk">
 <div class="label">데이터 탐색기</div><h1>{title}</h1><p class="note">{note}</p>
@@ -420,4 +424,5 @@ if __name__=='__main__':
     speed()
     road()
     library()
+    community.publish(OUT, reactions)
     check()

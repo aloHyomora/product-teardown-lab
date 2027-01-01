@@ -1,0 +1,32 @@
+.voices{margin:36px 0;font:16px/1.72 system-ui,sans-serif;color:#102e3c;overflow-wrap:anywhere}
+.voices #community,.voice,#controls{scroll-margin-top:110px}
+.voices .voice-note,.compare .scope,.summary-line span{color:#49636f;font-size:14px}
+.voice{background:#fff;border:1px solid #cddfdb;padding:20px;border-radius:12px;line-height:1.7;color:#102e3c;min-width:0}
+.voice[hidden]{display:none}
+.voices .voice{margin:14px 0}
+.voice a,.voice b,.voices a{color:#006e65}
+.voice .voice-name{display:block;font-size:19px;font-weight:750;line-height:1.35;letter-spacing:-.035em;text-decoration:none;margin-bottom:10px}
+.voice a:hover{text-decoration:underline}
+.voice .voice-top,.voice .voice-origin{font-size:13px;font-weight:600;color:#48636d}
+.voice p,.voices .voice p{margin:10px 0;font-size:16px}
+.voice p.voice-sub,.voices .voice p.voice-sub{color:#385561;font-size:14px}
+.voice-sub b{margin-right:6px}
+.voice-links,.summary-line{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;font-weight:650}
+.compare .intro{margin-bottom:22px}
+.compare h2{font-size:20px;letter-spacing:-.04em}
+.signals,#cases{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0}
+.signals>div{background:#e2f2ed;padding:20px;border-radius:12px}
+.signals strong{font-size:18px;letter-spacing:-.05em}
+.signals p,.signals b{font-size:15px;display:block;margin-top:10px}
+.compare .scope{margin:12px 0}
+.compare summary{padding:0;color:#006e65}
+.compare details p{max-width:80ch;margin-top:8px}
+#controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 14px;margin:24px 0 16px;align-items:end;border-block:1px solid #c2d7d3;padding:18px 0}
+#controls label{font-size:13px;font-weight:700}
+#controls :is(input,select,button){border:1px solid #adc6c3;background:white;padding:0 10px;height:43px;width:100%;border-radius:7px;font-size:15px;display:block;margin-top:4px;font-weight:500}
+#controls button{color:white;background:#006e65;border:0}
+.summary-line{justify-content:space-between;align-items:center}
+.summary-line span{font-weight:400}
+.voice:target{outline:3px solid #047865}
+@media(max-width:990px){.signals,#cases{grid-template-columns:repeat(2,minmax(0,1fr))}.signals>div:last-child{grid-column:1/-1}#controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){.signals,#cases{grid-template-columns:1fr}.voice,.signals>div{padding:16px}.compare .intro h1{font-size:30px}#controls{gap:10px 6px}#controls :is(input,select){font-size:16px;padding:0 4px}}
