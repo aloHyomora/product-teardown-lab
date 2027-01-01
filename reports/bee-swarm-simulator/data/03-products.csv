@@ -1,13 +1,13 @@
 ID,상품,Robux,분류,내용과_조건,상태,자료일,출처,본문
-P01,×2 Convert Speed Voucher,250,Shop 교환권,벌집 변환 속도 2배·계정당 1회 사용,관찰,2027-01-01,https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
-P02,×2 Bee Gather Voucher,400,Shop 교환권,벌의 채집분 2배·계정당 1회 사용,관찰,2027-01-01,https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
-P03,Cub Buddy Voucher,600,Shop 교환권,토큰 수집과 간헐 선물·미보유 시 1회 사용,관찰,2027-01-01,https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
-P04,Bear Bee Voucher,800,Shop 교환권,알 1개·변신 중 꽃가루 2배·계정당 1회 사용,관찰,2027-01-01,https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
-P05,Ticket Voucher,400,Shop 교환권,티켓 100·하루 1장 사용,관찰,2027-01-01,https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
-P06,Frosty’s Fun Pack,400,Beesmas 한정 1회·구성 발췌,Gifted Frosty Bee Egg·티켓 교환권 3·Slot-Swapper 5,관찰,2026-12-25,https://bssmeta.org/guides/beesmas https://www.bsswiki.com/wiki/shops/robux-shop,report.html#상품과-시간
-P07,Lion’s Royal Riches,800,Beesmas 한정 1회·구성 발췌,Gifted Lion Bee Egg·티켓 500,관찰,2026-12-25,https://bssmeta.org/guides/beesmas https://www.bsswiki.com/wiki/shops/robux-shop,report.html#상품과-시간
-P08,Snowy Starlight Special,1700,Beesmas 한정 1회·구성 발췌,Star Egg·Offline Voucher·Slot-Swapper 10,관찰,2026-12-25,https://bssmeta.org/guides/beesmas https://www.bsswiki.com/wiki/shops/robux-shop,report.html#상품과-시간
-P09,Merry Mythic Megabundle,4500,Beesmas 한정 1회·구성 발췌,Choose-A-Mythic Egg·Star Treat·티켓 1500,관찰,2026-12-25,https://bssmeta.org/guides/beesmas https://www.bsswiki.com/wiki/shops/robux-shop,report.html#상품과-시간
+P01,×2 Convert Speed Voucher,250,Shop 교환권,벌집 변환 속도 2배·계정당 1회 사용,등록가·효과 확인,2027-01-01,https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100 https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
+P02,×2 Bee Gather Voucher,400,Shop 교환권,벌의 채집분 2배·계정당 1회 사용,등록가·효과 확인,2027-01-01,https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100 https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
+P03,Cub Buddy Voucher,600,Shop 교환권,토큰 수집과 간헐 선물·미보유 시 1회 사용,등록가·효과 확인,2027-01-01,https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100 https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
+P04,Bear Bee Voucher,800,Shop 교환권,알 1개·변신 중 꽃가루 2배·계정당 1회 사용,등록가·효과 확인,2027-01-01,https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100 https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
+P05,Ticket Voucher,400,Shop 교환권,티켓 100·하루 1장 사용,등록가 확인·구성 관찰,2027-01-01,https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100 https://www.bsswiki.org/wiki/Robux_Shop,report.html#상품과-시간
+P06,Frosty’s Fun Pack,400,Beesmas 한정 1회·구성 발췌,Gifted Frosty Bee Egg·티켓 교환권 3·Slot-Swapper 5,등록가 확인·구성 관찰,2026-12-25,https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100 https://bssmeta.org/guides/beesmas https://www.bsswiki.com/wiki/shops/robux-shop,report.html#상품과-시간
+P07,Lion’s Royal Riches,800,Beesmas 한정 1회·구성 발췌,Gifted Lion Bee Egg·티켓 500,등록가 확인·구성 관찰,2026-12-25,https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100 https://bssmeta.org/guides/beesmas https://www.bsswiki.com/wiki/shops/robux-shop,report.html#상품과-시간
+P08,Snowy Starlight Special,1700,Beesmas 한정 1회·구성 발췌,Star Egg·Offline Voucher·Slot-Swapper 10,등록가 확인·구성 관찰,2026-12-25,https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100 https://bssmeta.org/guides/beesmas https://www.bsswiki.com/wiki/shops/robux-shop,report.html#상품과-시간
+P09,Merry Mythic Megabundle,4500,Beesmas 한정 1회·구성 발췌,Choose-A-Mythic Egg·Star Treat·티켓 1500,등록가 확인·구성 관찰,2026-12-25,https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100 https://bssmeta.org/guides/beesmas https://www.bsswiki.com/wiki/shops/robux-shop,report.html#상품과-시간
 4492467,x2 Ticket Chance,,기존 패스,판매 꺼짐·가격 null,확인,2027-01-01,https://apis.roblox.com/game-passes/v1/universes/601130232/game-passes?passView=Full&pageSize=100,report.html#상품과-시간
 4257788,Bear Bee,,기존 패스,판매 꺼짐·가격 null,확인,2027-01-01,https://apis.roblox.com/game-passes/v1/universes/601130232/game-passes?passView=Full&pageSize=100,report.html#상품과-시간
 4231126,x2 Bee Gather Pollen,,기존 패스,판매 꺼짐·가격 null,확인,2027-01-01,https://apis.roblox.com/game-passes/v1/universes/601130232/game-passes?passView=Full&pageSize=100,report.html#상품과-시간

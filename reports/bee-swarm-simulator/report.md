@@ -1,14 +1,103 @@
 # Bee Swarm Simulator
 
-무과금·무매크로 연재에서 벌 25마리까지 6시간이 걸렸다. 다음 10마리에 29시간, 그다음 5마리에 45시간을 더 썼다.
+한 시간 도전에서 무과금 계정은 벌 18마리, 2,000 Robux 예산을 받은 계정은 26마리까지 키웠다. 누적 꿀은 약 20.7배 차이였고, 진입 가능한 구역은 두 곳 차이였다.
 
-> **핵심 인사이트 · 25마리에서 확장이 느려지고, 35마리부터는 벌 수만 보면 성장을 놓친다.** [해석] 가장 먼저 살펴볼 유저는 25번째 벌을 얻은 뒤 새 칸도, 장비도, 다른 목표도 진전시키지 못한 사람이다.
+> **핵심 인사이트 · 25마리까지는 새 구역에 먼저 들어갈 수 있고, 그 뒤로는 지금 부족한 한 가지에 따라 결제 가치가 갈린다.** [해석] 같은 제작자가 25번째 벌은 무료 의뢰로 얻고, 다른 도전의 30번째 벌에는 100 Robux를 썼다. 결제를 이해하려면 마지막 한 마리를 얻을 다른 방법이 얼마나 가까웠는지 봐야 한다.
 
-- **먼저 제작** · 25마리 문에 도착하면 새 칸과 다음 장비까지 남은 비용을 함께 보여 준다.
-- **비교 실험** · 35마리 직후 첫 보스에서 물러난 유저에게 지금 키울 벌과 병행할 의뢰를 알려 주고 다음 날 재도전을 비교한다.
-- **보류** · 모든 칸의 가격 인하. 다른 목표를 선택한 시간과 할 일을 찾지 못한 시간을 먼저 구분한다.
+- **먼저 제작** · 빈칸 값과 알값을 나눠 표시하고, 다음 무료 알까지 남은 의뢰와 재료로 쓰일 알의 용도를 보여 준다.
+- **비교 실험** · 변환 2배 상품에 본인의 최근 왕복 중 줄어들 대기 시간을 함께 표시한다. 구매율, 실제 절약 시간, 7일 뒤 복귀율을 본다.
+- **보류** · 35마리 이후의 과금 유저의 성장 속도를 가정한 난도 상향. 같은 목표까지 걸린 시간과 지출이 함께 확인되는 후반 기록이 부족하다.
 
-[공식 게임 · Onett](https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator) · 2027년 1월 1일 UTC · [시간 기록](explorer.html#csv-32) · [구간별 계산](explorer.html#csv-33) · [이탈 위험 검증](explorer.html#csv-34) · [10단계 목표](explorer.html#csv-29) · [장기 흥행](#일곱-해의-흥행)
+[공식 게임 · Onett](https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator) · 2027년 1월 1일 UTC · [10단계 과금 비교](explorer.html#csv-35) · [등록가](explorer.html#csv-36) · [구매 장면](explorer.html#csv-37) · [계산 근거](explorer.html#csv-38) · [무과금 시간](#무과금으로-목표마다-걸린-시간) · [장기 흥행](#일곱-해의-흥행)
+
+## 첫 한 시간의 과금 격차
+
+[관찰] [AG Gaming의 두 계정 도전](https://www.youtube.com/watch?v=GrfaR4gD3kI&t=42s)은 한 시간 안에 꿀을 최대한 많이 모으는 실험이다. **무과금은 15마리 구역까지, 과금은 20마리와 25마리 구역까지 진입할 자격**을 얻었다. 20마리의 [개미 도전](https://www.bsswiki.org/wiki/Ant_Challenge)에는 입장권 한 장도 필요하다. 25마리부터 정상 상점의 장비에 투자할 수 있다. 두 계정의 의뢰 배지는 모두 0/10이었다. 의뢰를 따라가는 첫 방문자에게 같은 차이가 생길지는 모른다.
+
+[관찰] 과금 계정은 [신화 벌 선택 알과 소모품을 담은 당시 한정 팩 1,000](https://www.youtube.com/watch?v=GrfaR4gD3kI&t=1127s)과 [Bear Bee 교환권 800](https://www.youtube.com/watch?v=GrfaR4gD3kI&t=1129s)을 산 뒤 [시계를 켰다](https://www.youtube.com/watch?v=GrfaR4gD3kI&t=1172s). 두 구매창의 합은 1,800 Robux다. 2,000은 예산이고 총청구액은 미확인이다. 도전 종료 무렵 게임 안 접속 배지는 무과금 65분, 과금 63분이었다. 각각 한 번씩 플레이해 벌 조합, 코드, 소모품과 일시 강화의 효과가 섞였다.
+
+[![과금 도전의 꿀 배지와 벌집. 맨 위 비어 있는 칸 하나는 벌 수에서 제외했다](images/bm-paid.jpg)](images/bm-paid.jpg)
+
+[AG Gaming · 37분 33초](https://www.youtube.com/watch?v=GrfaR4gD3kI&t=2253s) · 누적 약 7,482만, 잔고 960,411. [벌집](https://www.youtube.com/watch?v=GrfaR4gD3kI&t=2244s)의 다섯 열에 6·5·5·5·5마리가 있다. 27칸 중 26칸을 채웠다.
+
+[![무과금 도전의 꿀 배지와 가방. 왼쪽 위 배지에 약 361만, 상단 잔고에 294399가 보인다](images/bm-free.jpg)](images/bm-free.jpg)
+
+[AG Gaming · 17분 56초](https://www.youtube.com/watch?v=GrfaR4gD3kI&t=1076s) · 왼쪽 꿀 배지에서 누적량을 읽었다. [2초 뒤 도감](https://www.youtube.com/watch?v=GrfaR4gD3kI&t=1078s)에는 보유 18마리, 발견 17종이 따로 나온다.
+
+[![두 계정의 누적 꿀, 남은 꿀과 벌 수를 각각 비교한 그래프](images/bm.svg)](images/bm.svg)
+
+[해석] **누적 꿀, 잔고, 벌 수는 각각 다른 질문에 답한다.** 벌어들인 양에는 투자에 쓴 꿀도 들어간다. 더 빨리 번 계정은 더 비싼 칸을 사고 다음 채집에 쓸 장비를 마련할 수 있다. 따라서 잔고만 보면 차이를 놓치고, 누적 수입 배수를 그대로 완료 시간에 적용하면 의뢰와 재료 수집까지 같은 속도로 빨라진다고 가정하게 된다.
+
+## 단계별로 달라지는 결제 동기
+
+[관찰] 아래에서 시간은 시작 이후 누적 플레이 시간, 가격은 Robux다. 25·30마리 도전은 제작자와 연도, 이벤트 지원이 다른 기록이다. 35마리부터는 무과금 도달 기록과 과금으로 줄일 수 있는 과정을 나눠 제시했다. [단계별 두 경로와 출처](explorer.html#csv-35) · [Roblox 상품 등록가](https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100)
+
+### 01~03 첫 왕복과 15마리
+
+[관찰] 무과금 연재에서 [10마리에 약 45분](https://www.youtube.com/watch?v=xZixxJU2m-g&t=2650s), [다른 계정은 15마리에 한 시간](https://www.youtube.com/watch?v=188xKz7--Tw&t=232s)이 걸렸다. 과금 도전은 한 시간 안에 두 구간을 모두 통과했다. 같은 제작자의 5·10·15번째 부화 시각은 대조하지 못했다.
+
+- **가방이 작아 자주 돌아온다.** [추정] Honey Pouch 25로 얻는 꿀 1만은 상점의 첫 알 3개 합계 7,750을 넘는다. 무료 첫 알과 검은곰의 은알이 있으면 5마리에 닿는다. 가방을 키워 왕복 자체를 줄이는 [650꿀짜리 Jar](#01-첫-가방과-다섯-마리)도 경쟁한다.
+- **벌집 앞에서 기다린다.** [확인] ×2 Convert Speed 250은 변환을, ×2 Bee Gather 400은 벌의 직접 채집을 영구 강화한다. [추정] 채집 60초, 이동 20초, 변환 20초라면 변환만 강화할 때 90초다. 벌이 총 채집의 20%를 담당한다면 두 상품을 모두 써도 50+20+10으로 80초다. 가방당 수입이 같을 때 시간당 처리량은 각각 **11.1%와 25%** 늘어난다. [왕복 계산](explorer.html#csv-38)
+- **토큰을 놓치거나 강한 벌을 바로 쓰고 싶다.** [확인] Cub Buddy 600은 토큰을 줍고 간헐적으로 선물을 준다. Bear Bee 800은 변신 중 꽃가루 2배와 이동 효과를 준다. [해석] 앞의 상품은 손을 덜 쓰게 하고, 뒤의 상품은 새 벌과 눈에 보이는 변신을 첫 세션부터 제공한다. [첫 구매 회고](https://www.reddit.com/r/BeeSwarmSimulator/comments/1bem0n2)에는 두 상품을 일찍 산 사람과 18레벨에 Bear Bee를 산 사람이 함께 있다.
+
+### 04~05 마지막 한 마리의 가격
+
+[관찰] **25마리**까지 무과금 [xNose는 6시간](https://www.youtube.com/watch?v=m-GqtQ0o6UQ&t=474s), [Hoops는 7시간](https://www.youtube.com/watch?v=jPg7WvosEJA&t=728s)을 기록했다. AG Gaming의 과금 계정은 한 시간 도전 끝에 이미 26마리였다. 별도로 [Yarikz의 2023년 도전](https://www.youtube.com/watch?v=kaBPRok0elg&t=737s)은 25마리에 1시간 미만을 보고했다. [약 12,000 지출 진술](https://www.youtube.com/watch?v=kaBPRok0elg&t=1030s)과 [1,800티켓 두 묶음 및 신화 알 3개](https://www.youtube.com/watch?v=kaBPRok0elg&t=22s)가 보인다. 두 예산으로 비슷한 문까지 갔어도 신화 벌 세 마리를 Gifted로 만든 계정은 보유 전력이 다르다.
+
+[관찰] **30마리**까지 [Hoops는 12시간](https://www.youtube.com/watch?v=uP8ZBhHvJoQ&t=668s), [Yarikz의 2022년 별도 도전](https://www.youtube.com/watch?v=ugs6QUrUj7Q&t=587s)은 약 10,000을 쓰고 2시간을 보고했다. 둘 다 다른 유저의 지원을 받았고, 유료 쪽에는 당시 Digital Bee와 [한정 묶음](https://www.youtube.com/watch?v=ugs6QUrUj7Q&t=26s)이 포함됐다. 10시간은 두 기록의 차이다. 2023년 도전에서 1시간을 더 플레이한 결과로 이어 붙일 수 없다.
+
+[해석] **결제 직전 가장 설명력이 높은 단서는 빈칸과 무료 대안의 거리다.** 두 번 모두 마지막 알이 부족했다.
+
+- **24 → 25마리** · [2023년 영상 11분 37초부터](https://www.youtube.com/watch?v=kaBPRok0elg&t=697s) 일반 알을 살 꿀이 부족하자 세 밭의 꽃가루를 모아 검은곰 6번째 의뢰의 은알을 받았다. 고액을 먼저 써도 무료 보상이 가까우면 그쪽을 택했다.
+- **29 → 30마리** · [2022년 영상 9분 38초부터](https://www.youtube.com/watch?v=ugs6QUrUj7Q&t=578s) 37,681,253꿀에서 빈칸 값 37,085,938을 내자 595,315가 남았다. 다시 채집하는 대신 [은알 100을 결제](https://www.youtube.com/watch?v=ugs6QUrUj7Q&t=582s)했다. 이때 구매로 끝낸 일은 이미 산 칸을 채우는 것이었다.
+
+[해석] **20마리부터 새로 열리는 상품도 있다.** [공식 설명](https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100)에 따르면 Sticker Planter 100은 20마리 이상, 1인 10개 한도다. 약 3시간 키운 뒤 스티커와 희귀 이상 버섯을 얻는다. 구매 자격, 상점 자동 노출, 실제 결제는 따로 확인해야 한다.
+
+### 06~07 35마리부터 장비 재료까지
+
+[관찰] [무과금 연재](#무과금으로-목표마다-걸린-시간)는 35마리 35시간, 꽃잎 지팡이 72시간, 40마리 80시간, 코코넛 가방 약 200시간이다. [정령곰 두 번째 의뢰에서 패스 구매를 물은 사례](https://www.reddit.com/r/BeeSwarmSimulator/comments/1fb8at7)는 고민만 확인된다. 이 단계부터 같은 목표까지 과금 계정이 줄인 시간은 미확인이다.
+
+[추정] **250이나 650을 쓴 경우는 얼마나 달라질까?** [같은 무과금 연재의 구간별 시간](explorer.html#csv-33) 중 절반만 앞의 100초 왕복 형태로 반복하고 나머지는 그대로라고 가정해 보자. 변환만 2배면 구간 전체의 5%, 직접 채집과 변환을 함께 강화하면 10%가 줄어든다.
+
+- **25 → 35마리** · 기준 29시간에서 변환만 강화하면 27시간 33분, 두 효과를 합치면 26시간 6분이 된다.
+- **35 → 40마리** · 기준 45시간에서 각각 42시간 45분과 40시간 30분이 된다. 두 효과로 절약하는 시간은 반복 비중이 25%일 때 2시간 15분, 75%일 때 6시간 45분까지 달라진다.
+
+반복 비중은 실제 측정값이 아니다. 보스 재등장이나 의뢰가 끝나는 시점이 정해져 있다면 절약한 시간에 다른 활동을 하고도 다음 장비를 같은 날에 얻을 수 있다. [가정별 계산](explorer.html#csv-38)에서 TIME으로 검색하면 12가지 조합을 볼 수 있다.
+
+[추정] **고정량 꿀의 가치는 빠르게 떨어진다.** [Honey Vault 1,700의 500만 꿀](https://www.bsswiki.org/wiki/Robux_Shop)은 26번째 빈칸 300만을 충당한다. [빈칸 가격](explorer.html#csv-15)이 오르면 30번째의 13.48%, 35번째의 2.39%, 40번째의 0.56%만 채운다. 상한가의 기본 알만 쓰는 경우 25→30마리 비용 중 빈칸 비중은 63%, 30→35마리는 92%다. 알을 공짜로 얻어도 남는 부담이 커진다.
+
+[해석] 반대로 **제작에 필요한 마지막 다이아 알**에는 가치가 남는다. [다이아 가면](https://www.bsswiki.org/wiki/Diamond_Mask)에 필요한 5개 중 4개가 있다면 400짜리 한 개가 알 조건을 끝낸다. [티켓 상점](https://www.bsswiki.org/wiki/Diamond_Egg)에서 5개를 모두 바꾸면 2,000장으로, 다음 목표인 Star Treat 두 개 분량이다. 유료 알은 의뢰를 기다리는 시간과 티켓을 다른 곳에 쓸 기회를 함께 보전한다. 다른 재료가 더 늦게 모이면 제작일은 그대로다.
+
+### 08 Gifted 40종과 티켓
+
+[관찰] [무과금 192시간에 37종](https://www.reddit.com/r/BeeSwarmSimulator/comments/12ttl52/how_many_days_in_playtime_did_it_take_for_you_to/)인 계정과 [약 528시간에 최상급 별 부적을 보유](https://www.reddit.com/r/BeeSwarmSimulator/comments/1f4f87o/around_30_days_playtime_no_macrof2p_hows_my/)한 계정은 다른 사람이다. [168시간에 부적 보유를 보고한 댓글](https://www.reddit.com/r/BeeSwarmSimulator/comments/1rco8hu)은 시즌 팩과 오프라인 교환권을 언급했다. 유료 팩 여부와 최초 획득 시점이 불분명해 소요 시간 비교에서 뺐다.
+
+[추정] **37종에서 남은 세 종류를 이미 일반 상태로 갖고 있다면** [Star Treat](https://www.bsswiki.org/wiki/Star_Treat)을 종류별로 하나씩, 총 3,000티켓으로 해결할 수 있다. 아직 발견하지 못한 Gifted에 한한다. 1,800티켓 두 묶음은 9,000에 600장이 남는다. [2026년 Merry Mythic Megabundle](https://bssmeta.org/guides/beesmas) 4,500에 포함된 Star Treat 1개와 티켓 1,500장에 510티켓 1,700을 더하면 총 6,200에 10장이 남는다. 구매 전 티켓이 0인 두 예시다. [부적 제작용 꿀 100억](https://www.bsswiki.org/wiki/Star_Amulet)은 별도로 모아야 한다.
+
+[해석] **어떤 불확실성을 없애는지가 다르다.** [공식 설명](https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100)상 Mythic Egg 1,200은 신화 등급을 보장하고 종류는 무작위다. Star Egg 800은 현재 보유한 Gifted를 기준으로 후보를 좁힌다. 과거에 발견하고 지금은 뺀 벌이 다시 나오면 발견 수가 그대로다. 선택 알은 원하는 신화 벌을, Star Treat은 고른 벌의 Gifted 전환을 해결한다. 이 차이가 후반 묶음의 가치를 만든다.
+
+### 09~10 최종 도구와 레벨
+
+[관찰] 무과금·무매크로 사례는 [적색 낫 약 714시간](https://www.reddit.com/r/BeeSwarmSimulator/comments/1f4f87o/around_30_days_playtime_no_macrof2p_hows_my/), [청색 도구 768시간 이내](https://www.reddit.com/r/BeeSwarmSimulator/comments/1md20g4)다. [시즌 Robux 팩을 모두 샀다는 유저](https://www.reddit.com/r/BeeSwarmSimulator/comments/1tt0bzf)는 8레벨에서 적색 낫과 20레벨까지 진행했다고 썼지만 접속 시간을 밝히지 않았다.
+
+[해석] [적색과 청색 도구](#09-세-가지-벌집)의 의뢰 250회는 채집이 빨라져도 완료해야 한다. 50번째 빈칸만 약 2.17조 꿀이다. 반복하는 벌집 변환이나 조합 변경에 쓰는 시간이 길 때 영구 효과와 자리 교환 도구의 가치가 남는다. 이번에 확인한 상품 중 의뢰 횟수나 전원 20레벨을 직접 채워 주는 것은 없었다.
+
+## 상점 구성과 리텐션 검증
+
+[해석] **같은 금액으로 지금 얻을 수 있는 양과 며칠에 걸쳐 얻는 양이 다르다.** [교환권과 시즌 구성](#상품과-시간)을 [티켓의 쓰임](https://www.bsswiki.org/wiki/Tabby_Bee)에 맞춰 보면 결제와 재접속의 연결이 보인다.
+
+- **당장 100장이 모자랄 때** · 400으로 즉시 100티켓을 받거나, 거래 가능한 100티켓 교환권을 얻는다. 교환권은 하루 한 장만 쓸 수 있다. 같은 400의 Frosty 묶음은 교환권 세 장을 줘서 세 번의 사용일에 걸쳐 300티켓을 받는다. 두 번째와 세 번째 접속 때 할 일이 생긴다.
+- **Tabby Bee에 필요한 500장을 처음 모을 때** · 100장씩 다섯 번이면 2,000, 510장 묶음은 1,700, 시즌 Lion 묶음은 800에 500장과 Gifted Lion Bee 알을 준다. [시즌 상점 기록](https://www.bsswiki.com/wiki/shops/robux-shop)상 한정 묶음은 각각 한 번이다. 상시 상품의 가격이 한정 상품과 비교할 기준을 만든다.
+- **접속 사이에 제작이 밀릴 때** · Snowy 1,700의 [Offline Voucher](https://bssmeta.org/database/items/offline-voucher)는 로그아웃마다 최대 24시간 화분·블렌더·시즌 하우스 진행을 돕는다. 접속 중 꽃가루 수입과는 별개다. [시즌 4종](https://bssmeta.org/guides/beesmas)을 모으면 벌집 외형도 붙는다. 개인 성장과 수집 완성이 다른 결제 동기로 겹친다.
+
+[관찰] [22시간 무과금 사례](https://www.reddit.com/r/BeeSwarmSimulator/comments/1yxqzbi/good_progress_for_22hour_playtime/)는 거래로 Bear Bee와 Cub Buddy를 얻었다. [유료 벌도 교체 후 복구할 수 있을 것으로 생각한 사례](https://www.reddit.com/r/BeeSwarmSimulator/comments/1g3hup6/)와 [지출 후에도 스티커 의뢰 때문에 중단한 회고](https://www.reddit.com/r/BeeSwarmSimulator/comments/1e6qww7)도 있다. 보유 아이콘만으로 결제자를 판정하거나 큰 지출을 잔존의 증거로 사용하면 오판할 수 있다.
+
+[해석] **실험은 막힌 순간에 시작한다.** 24·29마리에서 빈칸은 있고 알이 없는 유저를 나눠, 한쪽에 다음 무료 알까지 남은 의뢰를 추가 표시한다. 양쪽 모두 유료 알 가격과 재료 용도는 같은 방식으로 보여 준다. 두 번째 실험은 변환 대기 비중이 비슷한 계정끼리 2배 문구에 예상 절약 초를 덧붙인 효과를 본다.
+
+- **첫 결제** · 해당 단계에서 아직 결제하지 않은 상품 노출 계정 중 24시간 안에 처음 구매한 비율을 본다. 상점 열기, 확인창, 구매 성공, 실제 사용을 따로 기록한다. 직접 결제, 선물, 거래와 이미 보유한 효과를 구분한다.
+- **성장과 복귀** · 실험 대상 전체의 다음 문 도달률, 7일 내 도달 시간 분포, 7일째 복귀율과 노출 계정당 7일 매출을 함께 비교한다. 미도달자를 분모에 남긴다. 재구매는 기존 결제자에서 따로 본다. 버전, 시즌, 협동 지원, 자동화, 접속 밖 진행을 구분한다.
+- **중단 기준** · 구매율이 올라도 다음 구역에 도달하지 못한 비율이나 희귀 벌을 잘못 바꾼 뒤 문의하는 비율이 함께 오르면 확대를 보류한다. [미확인] 실제 전환율과 결제 직전 노출 규칙, 상품별 매출 순위, 인과적 시간 절감량은 공개 자료로 확인되지 않았다.
+
 
 ## 무과금으로 목표마다 걸린 시간
 
@@ -583,7 +672,7 @@
 
 ## 상품과 시간
 
-[확인] Roblox의 [기존 게임패스 API](https://apis.roblox.com/game-passes/v1/universes/601130232/game-passes?passView=Full&pageSize=100)에 남은 네 상품은 모두 판매 꺼짐이며 가격은 비어 있었다. 무료 가격으로 계산할 수 없다. [관찰] [상점 기록](https://www.bsswiki.org/wiki/Robux_Shop)은 Shop 탭에서 거래 가능한 교환권을 별도로 설명한다. 아래 가격은 문헌상 Robux다. 지역별 결제 화면, 추천 팝업 조건과 실판매량은 미확인이다.
+[확인] Roblox의 [기존 게임패스 API](https://apis.roblox.com/game-passes/v1/universes/601130232/game-passes?passView=Full&pageSize=100)에 남은 네 상품은 모두 판매 꺼짐이며 가격은 비어 있었다. 무료 가격으로 계산할 수 없다. [관찰] [상점 기록](https://www.bsswiki.org/wiki/Robux_Shop)은 Shop 탭에서 거래 가능한 교환권을 별도로 설명한다. [확인] 아래 교환권 5종과 한정 묶음 4종의 문헌 가격은 [Roblox 등록가](https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100)와 일치한다. [등록 목록 97건](explorer.html#csv-36)에는 단종 표시가 있는 상품도 포함돼 있다. 지역별 결제 화면, 추천 팝업 조건과 실판매량은 미확인이다.
 
 |ID|교환권|Robux|실제로 달라지는 구간|
 |---|---|---:|---|
@@ -595,7 +684,7 @@
 
 [추정] 한 왕복 100초 중 변환이 20초이고 그 시간만 절반으로 줄어든다면 다음 왕복은 90초다. 같은 양을 버는 조건에서 시간당 증가율은 100 ÷ 90 − 1, 약 **11.1%**다. 이동이 길거나 변환 중 다음 의뢰를 고르던 사람은 체감이 더 작을 수 있다. 실제 효율을 알려면 가방을 비우기만 기다린 시간을 따로 재야 한다.
 
-[관찰] [Beesmas 공개 당시 안내](https://bssmeta.org/guides/beesmas)와 [상점 대조표](https://www.bsswiki.com/wiki/shops/robux-shop)는 시즌 4종을 400·800·1,700·4,500 Robux로 기록한다. 단순 합은 7,400이다. 첫 묶음에는 자리 교환 도구 5개, 최고가에는 신화 벌 선택 알과 티켓 1,500 등이 포함된다. Snowy Starlight는 공개판 기록의 Star Egg를 사용했다. 테스트판 구성과 구분했다. [상품별 구성 및 기존 패스 ID](explorer.html#csv-16)
+[관찰] [Beesmas 공개 당시 안내](https://bssmeta.org/guides/beesmas)와 [상점 대조표](https://www.bsswiki.com/wiki/shops/robux-shop)는 시즌 4종을 400·800·1,700·4,500 Robux로 기록한다. 단순 합은 7,400이다. 첫 묶음에는 자리 교환 도구 5개, 최고가에는 신화 벌 선택 알과 티켓 1,500 등이 포함된다. Snowy Starlight는 공개판 기록의 Star Egg를 사용했다. 같은 가격의 Gifted Diamond 버전도 공식 등록돼 있어 지역별로 어떤 알을 받는지는 미확인이다. [상품별 구성 및 기존 패스 ID](explorer.html#csv-16)
 
 [해석] 교환권은 기다리는 시간, 시즌 묶음은 성장 재료와 배치 실험 비용에 영향을 준다. 무료 획득만으로도 배치 실수를 고칠 수 있는지 먼저 본다. 잘못된 칸을 알려 주지 않은 상태에서 교환 상품을 권하면 조작 혼란과 구매 의향을 구분하기 어렵다.
 
@@ -674,5 +763,8 @@
 
 - **[확인]** Roblox 공식 설명·API와 비교작 개발사 발표. **[관찰]** 아래 영상의 화면, 기사, 팬 문서, 커뮤니티 게시물. 팬 문서는 서로 같은 자료를 인용할 수 있다. **[추정]** 공개 수치에 조건을 둔 계산. **[해석]** 설계 판단과 실험 제안. **[미확인]** 직접 플레이·결제, 음향, 현재 모바일 조작, 내부 확률, 매출·잔존율, 개별 이용자의 이탈 원인. 최신 개발자 Discord 공지 원문은 확보하지 못했다.
 - **기존 영상 표본**은 [A FWOG](https://www.youtube.com/watch?v=i3-eV6o48gM), [B VitaminSleepy](https://www.youtube.com/watch?v=D6CYJq2h24c), [C BubbaTV24](https://www.youtube.com/watch?v=qyfbaIMe9Ws), [D Decco BSS](https://www.youtube.com/watch?v=Dzh5jtGUp40), [F LusionBSS](https://www.youtube.com/watch?v=u2vtV3WgIiY), [G Banana](https://www.youtube.com/watch?v=ZdU-vYRKqps)다. 원본 시작을 00:00으로 놓고 장면을 선별 판독했다. 재생 시각은 초 미만을 버렸다. 초반 A·B·C와 버섯 F·G는 2026년 12월 조합 개편 전 자료다. D는 개편 뒤 해설이며 제작자의 시간당 수익 주장을 성과로 쓰지 않았다.
-- **교차 검증**은 게임 기획, 화면·동선·연출, 경제·상품, 시장·행동 담당의 자료를 모아 별도 QA에서 장면과 합계를 다시 확인하는 방식으로 진행했다. 가방 0과 정산 완료를 나눴고, 35마리 계산에 필요한 상점 알을 34개로 검산했다. 본문의 사진은 해설을 위한 장면 인용이고 도식과 그래프 여덟 장은 관찰을 재구성했다.
+- **교차 검증**은 게임 기획, 화면·동선·연출, 경제·상품, 시장·행동 담당의 자료를 모아 별도 QA에서 장면과 합계를 다시 확인하는 방식으로 진행했다. 가방 0과 정산 완료를 나눴고, 35마리 계산에 필요한 상점 알을 34개로 검산했다. 본문의 사진은 해설을 위한 장면 인용이고 도식과 그래프 아홉 장은 관찰을 재구성했다.
 - **원자료**는 [영상](data/01-timeline.csv) · [성장](data/02-growth.csv) · [상품](data/03-products.csv) · [공식 수치](data/04-roblox.csv) · [의뢰](data/05-quests.csv) · [시스템](data/06-systems.csv) · [장면별 출처](data/07-scenes.csv) · [유저 반응](data/08-reactions.csv)이다. [데이터 탐색기](explorer.html#all)에서 A109, H35, P01 등의 ID를 검색하면 해당 출처와 본문으로 이동할 수 있다.
+
+- **과금 비교** · [AG Gaming의 2025년 두 계정 실험](https://www.youtube.com/watch?v=GrfaR4gD3kI), [Yarikz의 2022년 30마리](https://www.youtube.com/watch?v=ugs6QUrUj7Q)와 [2023년 25마리](https://www.youtube.com/watch?v=kaBPRok0elg)를 구분했다. 첫 영상의 벌 수와 배지, 접속 시간을 두 번 독립적으로 판독했다. 영상 시각은 재생 위치다. 예산과 지출 진술은 영수증 총계로 검증하지 못했다. 과거 한정 팩의 현재 구입 가능 여부를 전제하지 않았다.
+- **추가 자료** · [10단계 비교](data/22-payment.csv) · [Roblox 상품 등록 내역](data/23-store.csv) · [장면별 판독](data/24-bm-scenes.csv) · [상품과 성장 계산](data/25-model.csv). [공식 API](https://apis.roblox.com/developer-products/v2/universes/601130232/developerproducts?limit=100)에서 상품 ID와 등록 가격을 확인했다. 묶음의 구성과 사용 제한은 [상점 기록](https://www.bsswiki.org/wiki/Robux_Shop) 및 [시즌 안내](https://bssmeta.org/guides/beesmas)를 참조했다. 반복 구매, 구매 동기, 이탈 사례의 대표성은 미확인이다.
