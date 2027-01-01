@@ -1,0 +1,14 @@
+ID,장면 또는 조건,근거와 판단,검증,자료일 또는 영상 시각,출처 URL,조사일 KST,본문
+S01,배낭 이동,펫 분류 + 버튼으로 Nursery 이동 확인,[확인],2026-06-02,https://upliftgames.zendesk.com/hc/en-us/articles/39534126015252-How-can-I-quickly-travel-to-areas-in-Adopt-Me https://upliftgames.zendesk.com/hc/article_attachments/49870807218836,2027-01-01,report.html#집에서-섬까지
+S02,펫 확대,머리 위 요청에서 대상 주위의 행동 선택으로,[확인],2024-11-04,https://www.playadopt.me/news/pet-needs-revamp https://cdn.sanity.io/images/d4ypzn9i/production/915807d6e688ecf263df58487934e1167146948d-1280x720.webp?w=750,2027-01-01,report.html#집에서-섬까지
+S03,누적 50회,선택형 요청 등장 가능,[확인],2024-11-04,https://www.playadopt.me/news/pet-needs-revamp,2027-01-01,report.html#집에서-섬까지
+S04,누적 100회,특정 물건 요청 등장 가능. 해당 요청 XP와 Bucks 세 배,[확인],2024-11-04,https://www.playadopt.me/news/pet-needs-revamp,2027-01-01,report.html#집에서-섬까지
+S05,Pet Pen,시간당 접속 800 XP·미접속 200 XP. 한 단계 후 방문. 우정 제외,[확인],2025-09-12,https://www.playadopt.me/news/pet-pen-and-pet-releaser-features-notes,2027-01-01,report.html#집에서-섬까지
+S06,관전,빈 양측과 반응 버튼은 거래 관전 화면,[확인],2026-06-02,https://upliftgames.zendesk.com/hc/en-us/articles/39521894817812-Trading-Safety https://upliftgames.zendesk.com/hc/article_attachments/39521894809236,2027-01-01,report.html#거래와-집의-가치
+S07,집,우편함 옆 표지로 공개. 집 수정 시 거래 취소,[확인],2026-06-02,https://upliftgames.zendesk.com/hc/en-us/articles/39521788449044-House-Trading https://upliftgames.zendesk.com/hc/article_attachments/39521768799380,2027-01-01,report.html#거래와-집의-가치
+S08,면허,Jake의 세 문항 전부 정답. 재시도 허용,[확인],2026-08-03,https://upliftgames.zendesk.com/hc/en-us/articles/39522591429524-Trade-License-Trade-Reporting-FAQ,2027-01-01,report.html#거래와-집의-가치
+S09,허브,2시간·면허·첫 네온. 등록·제안 펫 장착 금지,[확인] 도입 시,2026-07-31,https://www.playadopt.me/news/trading-hub-notes,2027-01-01,report.html#거래와-집의-가치
+S10,허브 휴대전화,외부 등록·검색으로 변경. 클래식 거래 서버 비교 실험,[확인],2026-11-20,https://www.playadopt.me/news/quality-of-life-improvements,2027-01-01,report.html#거래와-집의-가치
+S11,전시,프로필과 집 전시대에 익힌 재주를 포즈로 사용,[확인],2026-11-20,https://www.playadopt.me/news/quality-of-life-improvements,2027-01-01,report.html#거래와-집의-가치
+S12,보존,완성 우정 레벨만 합산. 거래는 우정 초기화,[확인],2025-07-22,https://upliftgames.zendesk.com/hc/en-us/articles/39521550936468-Friendship-Bar,2027-01-01,report.html#네-마리의-비용
+S13,잠금,잠금은 합성 차단. 거래 불가 재료는 합성 결과로 제약 이전,[확인],2026-05-08,https://www.playadopt.me/news/new-weather-needs,2027-01-01,report.html#네-마리의-비용
