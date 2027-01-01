@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, sans-serif"><title>하루 방문 5만 회를 처음 넘긴 날부터의 두 게임 방문 추이</title><rect width="800" height="540" fill="#f1f6f8" rx="16"/>
+<text x="34" y="48" text-anchor="start" fill="#173448" font-size="28" font-weight="750">하루 방문 100만 회까지, 두 게임 모두 나흘</text>
+<text x="34" y="82" text-anchor="start" fill="#173448" font-size="18" font-weight="500">일 방문 5만 회를 처음 넘긴 관측일을 0일로 맞춘 비교  ·  단위 만 회</text>
+<circle cx="43" cy="120" r="7" fill="#007264"/>
+<text x="60" y="127" text-anchor="start" fill="#007264" font-size="19" font-weight="700">Drag   12/26 – 12/31</text>
+<circle cx="381" cy="120" r="7" fill="#6050aa"/>
+<text x="398" y="127" text-anchor="start" fill="#6050aa" font-size="19" font-weight="700">Snipe   11/26 – 12/01</text>
+<text x="74" y="443.0" text-anchor="end" fill="#173448" font-size="16" font-weight="500">0</text>
+<path stroke="#cedbe0" d="M89 437.0H761" stroke-dasharray="0"/>
+<text x="74" y="374.0" text-anchor="end" fill="#173448" font-size="16" font-weight="500">100</text>
+<path stroke="#7693a1" d="M89 368.0H761" stroke-dasharray="7 4"/>
+<text x="74" y="305.0" text-anchor="end" fill="#173448" font-size="16" font-weight="500">200</text>
+<path stroke="#cedbe0" d="M89 299.0H761" stroke-dasharray="0"/>
+<text x="74" y="236.00000000000003" text-anchor="end" fill="#173448" font-size="16" font-weight="500">300</text>
+<path stroke="#cedbe0" d="M89 230.00000000000003H761" stroke-dasharray="0"/>
+<text x="74" y="167.0" text-anchor="end" fill="#173448" font-size="16" font-weight="500">400</text>
+<path stroke="#cedbe0" d="M89 161.0H761" stroke-dasharray="0"/>
+<text x="144" y="468" text-anchor="middle" fill="#173448" font-size="19" font-weight="700">0일</text>
+<rect x="102" y="432.75" width="38" height="4.25" rx="3" fill="#007264"/>
+<text x="121" y="425" text-anchor="middle" fill="#007264" font-size="16" font-weight="700">6.2</text>
+<rect x="148" y="426.36" width="38" height="10.64" rx="3" fill="#6050aa"/>
+<text x="167" y="418" text-anchor="middle" fill="#6050aa" font-size="16" font-weight="700">15.4</text>
+<text x="255" y="468" text-anchor="middle" fill="#173448" font-size="19" font-weight="700">1일</text>
+<rect x="213" y="432.46" width="38" height="4.54" rx="3" fill="#007264"/>
+<text x="232" y="424" text-anchor="middle" fill="#007264" font-size="16" font-weight="700">6.6</text>
+<rect x="259" y="412.17" width="38" height="24.83" rx="3" fill="#6050aa"/>
+<text x="278" y="404" text-anchor="middle" fill="#6050aa" font-size="16" font-weight="700">36.0</text>
+<text x="366" y="468" text-anchor="middle" fill="#173448" font-size="19" font-weight="700">2일</text>
+<rect x="324" y="429.04" width="38" height="7.96" rx="3" fill="#007264"/>
+<text x="343" y="421" text-anchor="middle" fill="#007264" font-size="16" font-weight="700">11.5</text>
+<rect x="370" y="382.00" width="38" height="55.00" rx="3" fill="#6050aa"/>
+<text x="389" y="374" text-anchor="middle" fill="#6050aa" font-size="16" font-weight="700">79.7</text>
+<text x="477" y="468" text-anchor="middle" fill="#173448" font-size="19" font-weight="700">3일</text>
+<rect x="435" y="397.88" width="38" height="39.12" rx="3" fill="#007264"/>
+<text x="454" y="390" text-anchor="middle" fill="#007264" font-size="16" font-weight="700">56.7</text>
+<rect x="481" y="383.30" width="38" height="53.70" rx="3" fill="#6050aa"/>
+<text x="500" y="375" text-anchor="middle" fill="#6050aa" font-size="16" font-weight="700">77.8</text>
+<text x="588" y="468" text-anchor="middle" fill="#173448" font-size="19" font-weight="700">4일</text>
+<rect x="546" y="343.59" width="38" height="93.41" rx="3" fill="#007264"/>
+<text x="565" y="336" text-anchor="middle" fill="#007264" font-size="16" font-weight="700">135</text>
+<rect x="592" y="355.79" width="38" height="81.21" rx="3" fill="#6050aa"/>
+<text x="611" y="348" text-anchor="middle" fill="#6050aa" font-size="16" font-weight="700">118</text>
+<text x="699" y="468" text-anchor="middle" fill="#173448" font-size="19" font-weight="700">5일</text>
+<rect x="657" y="286.31" width="38" height="150.69" rx="3" fill="#007264"/>
+<text x="676" y="278" text-anchor="middle" fill="#007264" font-size="16" font-weight="700">218</text>
+<rect x="703" y="177.26" width="38" height="259.74" rx="3" fill="#6050aa"/>
+<text x="722" y="169" text-anchor="middle" fill="#6050aa" font-size="16" font-weight="700">376</text>
+<text x="36" y="515" text-anchor="start" fill="#173448" font-size="17" font-weight="500">Trendwatch  ·  2026년 UTC 일별 집계  /  실제 출시일이나 고유 이용자 수와는 다르다.</text>
+</svg>
