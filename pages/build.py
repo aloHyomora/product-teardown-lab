@@ -370,7 +370,18 @@ def library():
 
 
 
+def check_size():
+    # Cloudflare refuses larger files and, on the free plan, larger sites.
+    files=[p for p in OUT.rglob('*') if p.is_file()]
+    for path in files:
+        size=path.stat().st_size/2**20
+        if size>25:
+            raise ValueError(f'{path.relative_to(OUT).as_posix()}: {size:.1f} MiB. 파일 하나는 25 MiB까지 올릴 수 있습니다.')
+    if len(files)>20000:
+        raise ValueError(f'파일이 {len(files)}개입니다. 사이트에는 20,000개까지 올릴 수 있습니다.')
+
 def check():
+    check_size()
     ids={}
     links=[]
     for path in OUT.rglob('*.html'):

@@ -36,6 +36,18 @@ Snipe For Animals는 `reports/snipe-for-animals/report.md` 한 편으로 합쳤�
 
 저장소를 비공개로 바꾸면 사이트가 내려가고, 워크플로는 검사만 한다. 다시 공개한 뒤에는 저장소 관리자가 Settings의 Pages에서 Source를 GitHub Actions로 골라야 한다. 그다음 푸시나 `Run workflow`부터 다시 배포한다.
 
+## Cloudflare로 배포하기
+
+저장소를 비공개로 두고도 조직 사람에게 사이트를 보여 주기 위한 설정이다. 아래를 마치기 전에는 Cloudflare로 아무것도 올라가지 않는다. 1~4번은 저장소와 Cloudflare 계정의 관리자가 한다.
+
+1. Cloudflare에서 `Edit Cloudflare Workers` 권한의 토큰을 만든다. GitHub 저장소의 Settings > Secrets and variables > Actions에 토큰을 `CLOUDFLARE_API_TOKEN`, 계정 ID를 `CLOUDFLARE_ACCOUNT_ID`라는 Secret으로 넣는다.
+2. GitHub의 Actions > `Check and publish reports` > `Run workflow`에서 **빈 페이지만 올리는 칸**을 켜고 실행한다.
+3. Cloudflare의 Workers & Pages > `product-teardown-lab` > Access에서 `Protect this Worker behind Access`를 켜고 **All traffic**을 고른다. 볼 수 있는 사람의 이메일을 정책에 넣는다.
+4. GitHub의 같은 화면에서 Variables에 `CLOUDFLARE_URL`을 만들고 `https://product-teardown-lab.<계정이름>.workers.dev`를 넣는다.
+5. `Run workflow`를 한 번 더 실행한다. 이번에는 빈 페이지 칸을 켜지 않는다. 이후로는 `main`에 푸시할 때마다 갱신된다.
+
+업로드할 때마다 [잠금 확인](cloudflare.py)이 로그인하지 않은 상태로 네 주소를 연다. 하나라도 로그인 화면으로 이어지지 않으면 올리지 않는다. 파일 하나는 25 MiB, 사이트는 20,000개까지이며 빌드가 먼저 확인한다. 설정은 [wrangler.jsonc](wrangler.jsonc)에 있다.
+
 ## 로컬에서 확인하기
 
 저장소 루트에서 Python 3.12 이상으로 실행한다. Windows에서는 `python3` 대신 `py`를 쓴다.

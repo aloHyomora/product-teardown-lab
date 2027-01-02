@@ -5,6 +5,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      blank:
+        description: Cloudflare에 빈 페이지만 올린다 (로그인 제한을 켜기 전 첫 실행)
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -42,8 +47,31 @@ jobs:
         with:
           path: _site
 
+      # Cloudflare stays off until a manager adds the two secrets and the CLOUDFLARE_URL variable.
+      - name: Make a blank page for the first Cloudflare upload
+        if: inputs.blank
+        run: |
+          rm -rf _site && mkdir _site
+          echo '<!doctype html><meta charset="utf-8"><title>준비 중</title>준비 중입니다.' > _site/index.html
+      - name: Confirm that strangers cannot open the Cloudflare site
+        if: vars.CLOUDFLARE_URL != '' && !inputs.blank
+        run: python pages/cloudflare.py "$CLOUDFLARE_URL"
+        env:
+          CLOUDFLARE_URL: ${{ vars.CLOUDFLARE_URL }}
+      - if: vars.CLOUDFLARE_URL != '' || inputs.blank
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+      - name: Upload to Cloudflare
+        if: vars.CLOUDFLARE_URL != '' || inputs.blank
+        run: npx --yes wrangler@4.177.0 deploy --config pages/wrangler.jsonc
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+
   deploy:
-    if: ${{ !github.event.repository.private }}
+    if: ${{ !github.event.repository.private && !inputs.blank }}
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 12
