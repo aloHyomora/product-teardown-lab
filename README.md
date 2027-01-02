@@ -1,17 +1,17 @@
 # product-teardown-lab
 
-**[웹 보고서와 데이터 탐색기 열기 ↗](https://alohyomora.github.io/product-teardown-lab/)**
+**[웹 보고서와 데이터 탐색기 열기 ↗](https://xreal-mafia-tbd.github.io/product-teardown-lab/)**
 
 로그인이나 설치 없이 브라우저에서 보고서를 읽고 표를 검색할 수 있습니다.
 
-새 역기획은 `reports/<게임명>/report.md` 또는 `report.html`을 `main`에 올리면 웹 목록과 데이터 탐색기에 자동으로 반영됩니다. [등록 방법](pages/README.md) · [자동 배포 상태](https://github.com/aloHyomora/product-teardown-lab/actions/workflows/pages.yml)
+새 역기획은 `reports/<게임명>/report.md` 또는 `report.html`을 `main`에 올리면 웹 목록과 데이터 탐색기에 자동으로 반영됩니다. [등록 방법](pages/README.md) · [자동 배포 상태](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)
 
 | 게임 | 웹 보고서 | 데이터 탐색기 |
 |---|---|---|
-| Road to Area 51 | [종합 보고서](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/report.html) · [핵심 질문 20개](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/report.html#cjudge) | [자료 검색](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html) · [시스템 평가](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html#bench) |
-| +1 Speed Vehicle Evolve | [경영진용](https://alohyomora.github.io/product-teardown-lab/reports/sve-audit/report.html) · [탈것 13종](https://alohyomora.github.io/product-teardown-lab/reports/sve-audit/vehicles.html) | [자료 검색](https://alohyomora.github.io/product-teardown-lab/reports/sve-audit/explorer.html) · [레벨별 비용](https://alohyomora.github.io/product-teardown-lab/reports/sve-audit/explorer.html#levels) |
-| Snipe For Animals | [웹 보고서](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/report.html) · [A1 후속 검증](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/report.html#a1-후속-검증) · [A2 역할별 검증 통합](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/report.html#a2-역할별-검증-통합) | [표·본문·출처](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all) |
-| +1 Speed Keyboard Escape | [경영진용](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html) · [첫 60초](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#sequence) · [성장 계산기](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#growth) | [자료 검색](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html) · [동접 검산](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html#refresh_hours) · [원자료와 검증 방법](reports/speed-keyboard-escape/) |
+| Road to Area 51 | [종합 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/report.html) · [핵심 질문 20개](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/report.html#cjudge) | [자료 검색](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html) · [시스템 평가](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html#bench) |
+| +1 Speed Vehicle Evolve | [경영진용](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/report.html) · [탈것 13종](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/vehicles.html) | [자료 검색](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/explorer.html) · [레벨별 비용](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/explorer.html#levels) |
+| Snipe For Animals | [웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/report.html) · [A1 후속 검증](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/report.html#a1-후속-검증) · [A2 역할별 검증 통합](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/report.html#a2-역할별-검증-통합) | [표·본문·출처](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all) |
+| +1 Speed Keyboard Escape | [경영진용](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html) · [첫 60초](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#sequence) · [성장 계산기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#growth) | [자료 검색](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html) · [동접 검산](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html#refresh_hours) · [원자료와 검증 방법](reports/speed-keyboard-escape/) |
 
 ## +1 Speed Vehicle Evolve · Roblox 역기획
 
@@ -39,11 +39,11 @@
 
 ### 온라인과 오프라인에서 열기
 
-[웹 보고서](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/report.html)에서 그림을 확대하고 [탐색기](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html)에서 검색과 점수 조정을 할 수 있습니다. 오프라인에서는 [저장소 ZIP](https://github.com/aloHyomora/product-teardown-lab/archive/refs/heads/main.zip)을 풀고 `reports/road-to-area-51/report.html`을 엽니다.
+[웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/report.html)에서 그림을 확대하고 [탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html)에서 검색과 점수 조정을 할 수 있습니다. 오프라인에서는 [저장소 ZIP](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/archive/refs/heads/main.zip)을 풀고 `reports/road-to-area-51/report.html`을 엽니다.
 
 ## Snipe For Animals · Roblox 역기획
 
-첫 포획에서 우리 배치, 반복 수입과 훈련을 거쳐 다음 구역에 진입하는 과정을 분석했습니다. 2026년 12월에 따로 냈던 네 편을 [보고서 한 편](reports/snipe-for-animals/report.md)으로 합쳤습니다. 표와 본문 문단, 인용 출처를 [데이터 탐색기](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all)에서 함께 검색할 수 있습니다.
+첫 포획에서 우리 배치, 반복 수입과 훈련을 거쳐 다음 구역에 진입하는 과정을 분석했습니다. 2026년 12월에 따로 냈던 네 편을 [보고서 한 편](reports/snipe-for-animals/report.md)으로 합쳤습니다. 표와 본문 문단, 인용 출처를 [데이터 탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all)에서 함께 검색할 수 있습니다.
 
 [경영진용 원문](reports/pm-488a3438-371b-49b7-b879-c03ab6a580f9.md) · [후속 검증 통합 원문](reports/pm-759fe574-1e48-4009-a5f0-6dfb64f2850d.md) · [후속 검증 원문](reports/pm-938ead75-5841-48d2-a7fb-eea830bb09a1.md) · [최종본 원문](reports/pm-59922590-2372-42f0-86bb-4c093bcc89db.md)
 

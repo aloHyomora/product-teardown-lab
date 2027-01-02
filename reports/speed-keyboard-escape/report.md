@@ -782,7 +782,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 *실제 화면 · FrostbiteGaming [Fv 00:30](https://www.youtube.com/watch?v=Qgw88xP7F6E&t=30s) · Vehicle의 영상 30초 · Lv7·217.1 Speed·현재 18·0승이다. 일일 보상과 친구 효과가 섞여 있다.*
 
-[공식 자료] [Vehicle Evolve](https://www.roblox.com/games/72971764459344)는 Dumbest Creations, Place 72971764459344, Universe 10313492194다. [기존 조사](https://alohyomora.github.io/product-teardown-lab/reports/sve-audit/report.html)의 차량 영상 세 편을 다시 봤다. 여기서는 Fv·Rv·Sv로 표기한다. 제목·채널·화면과 이전 기록은 맞지만 공개 설명에 ID가 없어 영상 단독 식별은 보류했다. **기존 시장 부록의 동명 Keyboard 행은 다른 Place여서 제외했다.** [22개 항목 대조와 기존 원장](explorer.html#peer_vehicle)
+[공식 자료] [Vehicle Evolve](https://www.roblox.com/games/72971764459344)는 Dumbest Creations, Place 72971764459344, Universe 10313492194다. [기존 조사](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/report.html)의 차량 영상 세 편을 다시 봤다. 여기서는 Fv·Rv·Sv로 표기한다. 제목·채널·화면과 이전 기록은 맞지만 공개 설명에 ID가 없어 영상 단독 식별은 보류했다. **기존 시장 부록의 동명 Keyboard 행은 다른 Place여서 제외했다.** [22개 항목 대조와 기존 원장](explorer.html#peer_vehicle)
 
 |축|Keyboard Escape|Vehicle Evolve|
 |---|---|---|
@@ -805,7 +805,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [영상 관찰] **설명란에 [공식 Place](https://www.roblox.com/pl/games/72971764459344/1-Speed-Vehicle-Evolve)가 있는 네 번째 영상으로 검산했다.** [Vx 00:10](https://www.youtube.com/watch?v=6PHcoGjuQxc&t=10s) 은 이미 Lv8·현재 20·0승이다. [Vx 00:18](https://www.youtube.com/watch?v=6PHcoGjuQxc&t=18s) 정산판 앞 0승에서 19초 허브 1승, 20초 진화창, [Vx 00:21](https://www.youtube.com/watch?v=6PHcoGjuQxc&t=21s) 성공 뒤 다시 0승이다. 전환 직전과 직후 레벨 8, 현재 20과 317 Speed는 같다. [Vx 00:24](https://www.youtube.com/watch?v=6PHcoGjuQxc&t=24s) 다음 대상은 ×1.25, 6레벨과 10승이다. [Vx 00:58](https://www.youtube.com/watch?v=6PHcoGjuQxc&t=58s) 에는 +3승을 한 번에 받는다. [SUPER KLOCEK의 9개 표본](explorer.html#peer_extra)
 
-[계산] K01의 동접 관측치는 699시간 합계 4,286명, 평균 6.13명이다. 빠진 21시간을 0으로 두지 않았다. 30일 평균이 100명에 닿으려면 그 시간 평균이 약 3,224.48명이어야 한다. 관측 최고는 23명, 별도 28일 평균은 6.005명이다. 같은 699개 정시의 K00은 17,162.47명이다. [기존 자료](https://github.com/aloHyomora/product-teardown-lab/blob/main/reports/sve-audit/market.md)의 과거 평균 12명과 12월 30일 누적 방문 1,982,807회는 이번 관측과 구분했다. 증가율 +16.63%는 작은 기저와 두 주의 서로 다른 결측이 섞여 있다.
+[계산] K01의 동접 관측치는 699시간 합계 4,286명, 평균 6.13명이다. 빠진 21시간을 0으로 두지 않았다. 30일 평균이 100명에 닿으려면 그 시간 평균이 약 3,224.48명이어야 한다. 관측 최고는 23명, 별도 28일 평균은 6.005명이다. 같은 699개 정시의 K00은 17,162.47명이다. [기존 자료](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/blob/main/reports/sve-audit/market.md)의 과거 평균 12명과 12월 30일 누적 방문 1,982,807회는 이번 관측과 구분했다. 증가율 +16.63%는 작은 기저와 두 주의 서로 다른 결측이 섞여 있다.
 
 **일곱 설명을 같은 기준으로 대조했다.** 신뢰도는 원인 판단에 관한 것이다. 플레이 장면에서 차이가 보인다는 사실만으로 수천 배의 규모 차이를 배분하지 않았다.
 

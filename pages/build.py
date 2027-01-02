@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 REPORTS = HERE.parent / 'reports'
 OUT = Path(sys.argv[1]).resolve() if __name__ == '__main__' else HERE / '_site'
 WEB = OUT / 'reports'
-REPO = 'https://github.com/aloHyomora/product-teardown-lab'
+REPO = 'https://github.com/XREAL-Mafia-TBD/product-teardown-lab'
 ROAD = 'road-to-area-51'
 SVE = 'sve-audit'
 SNIPE = 'snipe-for-animals'

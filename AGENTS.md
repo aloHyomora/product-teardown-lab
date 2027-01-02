@@ -6,7 +6,7 @@
 
 ## 작업 시작
 
-- `git status -sb`, `git remote -v`, `git fetch origin main`으로 작업 트리와 [원격 저장소](https://github.com/aloHyomora/product-teardown-lab)를 확인한다. 다른 PC에서 반영한 변경을 먼저 통합한다. 로컬 변경이나 미추적 원고를 덮어쓰지 않는다.
+- `git status -sb`, `git remote -v`, `git fetch origin main`으로 작업 트리와 [원격 저장소](https://github.com/XREAL-Mafia-TBD/product-teardown-lab)를 확인한다. 다른 PC에서 반영한 변경을 먼저 통합한다. 로컬 변경이나 미추적 원고를 덮어쓰지 않는다.
 - 공유 링크도 공식 게임 페이지까지 따라가 게임명, 제작자, Place ID, Universe ID와 조사 기준일을 확인한다. 공유 코드나 비공개 서버 초대 주소 대신 공개 게임 주소를 인용한다. 직접 확인해도 대상이 모호할 때만 식별에 필요한 정보를 요청한다.
 - **요청의 종류를 먼저 구분한다.** "○○ 게임 분석해"나 게임 링크는 [표준 목차](prompts/03-report-template.md)를 모두 채우는 기본 보고서다. 이미 있는 보고서에 대한 "이 부분도 분석해"는 그 보고서의 `추가 분석`에 `### A번호` 소제목 하나를 더하는 일이다. 추가 요청으로 새 폴더를 만들거나 기본 절의 제목과 순서를 바꾸지 않는다.
 - 기존 보고서와 ID를 대조한다. 같은 게임이면 원래 경로와 공개 주소를 유지하면서 업데이트와 기존 근거를 재검증하고 달라진 판단을 밝힌다. 새 게임이면 고유한 폴더를 만든다.
@@ -46,6 +46,6 @@ PM은 게임의 핵심 재미, 반복을 부르는 선택, 이탈 원인과 개�
 1. [로컬 검증 절차](pages/README.md#로컬에서-확인하기)에 따라 테스트와 빌드를 실행한다. PC와 모바일 화면에서 목록에 게임이 한 번만 표시되는지, 목차와 이미지가 열리는지 확인한다. 탐색기에서 실제 항목을 검색해 원고와 수치·출처를 대조한다.
 2. 이번 작업의 원고와 필요한 파일만 경로를 지정해 스테이징한다. `git diff --cached --stat`과 `git diff --cached --check`로 누락과 무관한 변경을 점검한다. 임시 빌드 폴더와 다른 작업의 파일은 제외한다.
 3. 커밋을 `origin/main`에 푸시하거나 저장소의 PR 절차로 병합한다. 다른 PC에서 먼저 푸시했다면 최신 변경을 통합하고 다시 검증한다. 강제 푸시는 하지 않는다.
-4. `main` 갱신으로 [Pages 워크플로](.github/workflows/pages.yml)가 자동 실행된다. 별도 배포 요청을 기다리거나 `gh-pages`에 직접 푸시하지 않는다. [Actions 실행 기록](https://github.com/aloHyomora/product-teardown-lab/actions/workflows/pages.yml)에서 빌드와 배포 결과를 확인한다. 실패하면 원인을 수정하고 다시 검증한다.
-5. [공개 커밋](https://alohyomora.github.io/product-teardown-lab/revision.txt)이 해당 변경을 포함한 최신 `main`과 일치하는지 대조한다. [공개 목록](https://alohyomora.github.io/product-teardown-lab/)에서 로그인과 다운로드 없이 웹 보고서와 데이터 탐색기가 열리는지 확인한다.
+4. `main` 갱신으로 [Pages 워크플로](.github/workflows/pages.yml)가 자동 실행된다. 별도 배포 요청을 기다리거나 `gh-pages`에 직접 푸시하지 않는다. [Actions 실행 기록](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)에서 빌드와 배포 결과를 확인한다. 실패하면 원인을 수정하고 다시 검증한다.
+5. [공개 커밋](https://xreal-mafia-tbd.github.io/product-teardown-lab/revision.txt)이 해당 변경을 포함한 최신 `main`과 일치하는지 대조한다. [공개 목록](https://xreal-mafia-tbd.github.io/product-teardown-lab/)에서 로그인과 다운로드 없이 웹 보고서와 데이터 탐색기가 열리는지 확인한다.
 6. 사용자에게 핵심 발견과 조사 한계, **웹 보고서와 데이터 탐색기 각각의 직접 링크**, 반영 커밋과 배포 확인 결과를 전달한다. 권한이나 실행 오류로 막혔다면 가능한 작업을 마치고 GitHub 반영과 실제 공개 중 어디까지 완료됐는지 구분해 알린다.

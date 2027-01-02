@@ -1,6 +1,6 @@
 # 역기획 보고서 자동 배포
 
-[전체 보고서](https://alohyomora.github.io/product-teardown-lab/)는 `main`에 푸시하거나 PR을 병합하면 [GitHub Actions](https://github.com/aloHyomora/product-teardown-lab/actions/workflows/pages.yml)가 갱신한다. [배포된 커밋](https://alohyomora.github.io/product-teardown-lab/revision.txt)은 공개 사이트에서 확인할 수 있다.
+[전체 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/)는 `main`에 푸시하거나 PR을 병합하면 [GitHub Actions](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)가 갱신한다. [배포된 커밋](https://xreal-mafia-tbd.github.io/product-teardown-lab/revision.txt)은 공개 사이트에서 확인할 수 있다.
 
 ## 새 게임 추가
 
