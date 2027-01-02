@@ -1,8 +1,6 @@
 # +1 Speed Keyboard Escape
 
-> 웹 보고서와 데이터 탐색기 링크는 저장소 루트에서 `python3 pages/check.py --serve`(Windows는 `py`)를 실행한 동안 열린다.
-
-[웹 보고서](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html) · [데이터 탐색기](http://127.0.0.1:8000/reports/speed-keyboard-escape/explorer.html) · [원고](report.md) · [CSV 72개](data/)
+[웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html) · [데이터 탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html) · [원고](report.md) · [CSV 72개](data/)
 
 SecretVerse Studio의 [공식 게임](https://www.roblox.com/games/95082159892680/)을 2026년 12월 31일 한국 시간 기준으로 분석했다. 추가 분석 A1과 A2는 2027년 1월 2일에 더했다. Place ID는 **95082159892680**, Universe ID는 **9584852943**이다. 동명 게임 81245647985532를 분석 대상에서 제외했다.
 
@@ -12,17 +10,17 @@ SecretVerse Studio의 [공식 게임](https://www.roblox.com/games/9508215989268
 
 |찾는 내용|보고서에서 볼 곳|직접 확인할 자료|
 |---|---|---|
-|시장성 및 흥행 이력|[14시 집계와 11시 행사 비교](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html#hourly) · [출시 이후 성장](images/arc.png)|[마감 수치](data/refresh.csv) · [720시간](data/refresh_hours.csv) · [장기 관측](data/market_history.csv) · [제외 조건](data/market_summary.csv)|
-|처음 보는 길에서 다음 행동까지|[루프](images/loop.png) · [장면 11개](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html#sequence) · [감정 가설](images/feeling.png)|[상태와 판단 시점](data/design_windows.csv) · [초별 관측](data/seconds.csv) · [피드백](data/fx_samples.csv)|
-|실제 이동과 성장|[이동 시간](images/run.png) · [조건별 계산기](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html#growth)|[71개 요구량](data/levels.csv) · [다른 채널](data/level_check.csv) · [곡선](data/curve.csv) · [가정별 결과](data/scenario.csv)|
-|실패·정산·환생의 차이|[보존 도식](images/retain.png) · [승리 잔고 계산기](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html#spending)|[상황별 보존](data/design_save.csv) · [장비 및 이동 비용](data/bm-costs.csv) · [후반 성장](data/prestige.csv)|
+|시장성 및 흥행 이력|[14시 집계와 11시 행사 비교](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#hourly) · [출시 이후 성장](images/arc.png)|[마감 수치](data/refresh.csv) · [720시간](data/refresh_hours.csv) · [장기 관측](data/market_history.csv) · [제외 조건](data/market_summary.csv)|
+|처음 보는 길에서 다음 행동까지|[루프](images/loop.png) · [장면 11개](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#sequence) · [감정 가설](images/feeling.png)|[상태와 판단 시점](data/design_windows.csv) · [초별 관측](data/seconds.csv) · [피드백](data/fx_samples.csv)|
+|실제 이동과 성장|[이동 시간](images/run.png) · [조건별 계산기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#growth)|[71개 요구량](data/levels.csv) · [다른 채널](data/level_check.csv) · [곡선](data/curve.csv) · [가정별 결과](data/scenario.csv)|
+|실패·정산·환생의 차이|[보존 도식](images/retain.png) · [승리 잔고 계산기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#spending)|[상황별 보존](data/design_save.csv) · [장비 및 이동 비용](data/bm-costs.csv) · [후반 성장](data/prestige.csv)|
 |공간·시청각·월드|[키캡](images/keycaps.png) · [조작 화면](images/hud.png) · [맵](images/map.png)|[음향](data/sound.csv) · [화면 좌표](data/visual_boxes.csv) · [월드](data/visual_worlds.csv)|
 |과금 · 소셜 · 라이브|[경제 흐름](images/economy.png) · [행사 현장](images/live.png)|[상품 319개](data/products.csv) · [영상 가격](data/bm-scenes.csv) · [행사 기록](data/fx_live.csv) · [공개 반응](data/market_community.csv)|
-|경쟁작과 숏폼|[17개 대조작](images/peer.png) · [Vehicle Evolve 집중 비교](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html#vehicle)|[성과](data/peers.csv) · [행동과 비용](data/peer_rules.csv) · [영상 26편](data/videos.csv) · [추천 장면 10개](data/clips.csv)|
-|추가 분석|[A1 연령대와 커뮤니티 운영](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html#ops) · [A2 숏폼 확산과 공지 원문](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html#spread)|[쇼츠 상위 영상](data/shorts.csv)|
-|개발 우선순위와 한계|[최소 구성](images/minimum.png) · [40문답](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html#questions) · [QA와 Reference](http://127.0.0.1:8000/reports/speed-keyboard-escape/report.html#qa)|[50개 기능 평가](data/systems.csv) · [성공과 위험 각 10개](data/factors.csv) · [질문별 판단](data/questions.csv) · [열람 기록](data/link_status.csv)|
+|경쟁작과 숏폼|[17개 대조작](images/peer.png) · [Vehicle Evolve 집중 비교](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#vehicle)|[성과](data/peers.csv) · [행동과 비용](data/peer_rules.csv) · [영상 26편](data/videos.csv) · [추천 장면 10개](data/clips.csv)|
+|추가 분석|[A1 연령대와 커뮤니티 운영](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#ops) · [A2 숏폼 확산과 공지 원문](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#spread)|[쇼츠 상위 영상](data/shorts.csv)|
+|개발 우선순위와 한계|[최소 구성](images/minimum.png) · [40문답](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#questions) · [QA와 Reference](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#qa)|[50개 기능 평가](data/systems.csv) · [성공과 위험 각 10개](data/factors.csv) · [질문별 판단](data/questions.csv) · [열람 기록](data/link_status.csv)|
 
-원고 안의 표 링크는 웹 보고서에서 열면 탐색기의 해당 행으로 연결된다. 예를 들어 [질문 1의 답과 근거](http://127.0.0.1:8000/reports/speed-keyboard-escape/explorer.html#questions/Q01)에서 GC12를 누르면 관찰 시각과 영상 주소가 나온다. 탐색기에서 보이는 표는 일부 열이다. 행을 선택하면 숨겨진 열과 검증 상태까지 확인할 수 있다. 내려받기는 필터 적용 전 표 전체를 저장한다.
+원고 안의 표 링크는 웹 보고서에서 열면 탐색기의 해당 행으로 연결된다. 예를 들어 [질문 1의 답과 근거](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html#questions/Q01)에서 GC12를 누르면 관찰 시각과 영상 주소가 나온다. 탐색기에서 보이는 표는 일부 열이다. 행을 선택하면 숨겨진 열과 검증 상태까지 확인할 수 있다. 내려받기는 필터 적용 전 표 전체를 저장한다.
 
 ## 읽을 때 주의할 점
 

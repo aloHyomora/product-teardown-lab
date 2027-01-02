@@ -1,22 +1,14 @@
 # product-teardown-lab
 
-Roblox 게임을 역기획해 웹 보고서와 검색할 수 있는 데이터로 모으는 저장소입니다. 비공개라서 권한을 받은 사람만 볼 수 있습니다.
+Roblox 게임을 역기획해 웹 보고서와 검색할 수 있는 데이터로 공개하는 저장소입니다.
 
-## 보고서 읽기
-
-저장소를 받은 폴더에서 아래 명령을 실행하고 <http://127.0.0.1:8000/>을 엽니다. 전체 게임의 보고서와 데이터 탐색기를 내 PC에서 볼 수 있습니다. Windows에서는 `python3` 대신 `py`를 씁니다.
-
-```sh
-python3 pages/check.py --serve
-```
-
-원고만 읽으려면 GitHub에서 [`reports/`](reports/)의 `report.md`를 엽니다.
+**[보고서 읽기 ↗](https://xreal-mafia-tbd.github.io/product-teardown-lab/)** · 로그인이나 설치 없이 전체 게임의 보고서와 데이터 탐색기를 볼 수 있습니다.
 
 ## 역기획 시작하기
 
 Claude Code나 Codex에서 이 저장소를 열고 게임 링크를 보내면 됩니다.
 
-**1. 저장소를 받습니다.** 저장소 권한이 있는 GitHub 계정으로 로그인해야 합니다.
+**1. 저장소를 받습니다.**
 
 ```sh
 git clone https://github.com/XREAL-Mafia-TBD/product-teardown-lab.git
@@ -32,12 +24,12 @@ git clone https://github.com/XREAL-Mafia-TBD/product-teardown-lab.git
 | Codex | `$teardown https://www.roblox.com/games/게임번호` |
 | 둘 다 | 게임 링크만 보내도 시작합니다. |
 
-조사, 근거 확인, 원고 작성, 저장소 반영까지 한 번에 진행합니다. **완성된 보고서는 `main`에 바로 올라가 모두가 받게 됩니다.** 먼저 검토하고 싶다면 "초안까지만"이라고 덧붙이세요.
+조사, 근거 확인, 원고 작성, 공개까지 한 번에 진행합니다. **완성된 보고서는 `main`에 올라가 공개 사이트에 바로 실립니다.** 먼저 검토하고 싶다면 "초안까지만"이라고 덧붙이세요.
 
 ### 미리 필요한 것
 
 - Git과 [Python 3.12 이상](https://www.python.org/downloads/). 필요한 패키지는 첫 검사 때 저장소의 `.venv`에 자동으로 설치됩니다.
-- 완성본을 올리려면 이 저장소의 쓰기 권한이 필요합니다. 없으면 저장소 관리자에게 요청하세요. 읽기 권한만 있어도 초안은 내 PC에서 만들 수 있습니다.
+- 바로 공개하려면 이 저장소의 쓰기 권한이 필요합니다. 권한이 없으면 포크한 뒤 PR로 보냅니다.
 - 웹 검색을 쓸 수 있어야 합니다. 영상 장면까지 확인하려면 브라우저 도구도 켭니다.
 
 ## 이렇게 요청하세요
@@ -47,7 +39,7 @@ git clone https://github.com/XREAL-Mafia-TBD/product-teardown-lab.git
 | 기본 보고서 만들기 | `/teardown <링크>` |
 | 토큰을 적게 쓰고 훑어보기 | `/teardown <링크> 간단히` |
 | 영상을 더 많이 보고 깊게 조사하기 | `/teardown <링크> 심층` |
-| 올리지 않고 원고만 받기 | `/teardown <링크> 초안까지만` |
+| 공개하지 않고 원고만 받기 | `/teardown <링크> 초안까지만` |
 | 있는 보고서에 질문 더하기 | `/teardown Fisch 무과금으로 마지막 섬까지 얼마나 걸리는지도 분석해` |
 
 Codex에서는 `/teardown` 대신 `$teardown`을 씁니다. 후속 질문의 답은 새 보고서를 만들지 않고 그 게임의 `추가 분석`에 쌓입니다.
@@ -72,7 +64,7 @@ Codex에서는 `/teardown` 대신 `$teardown`을 씁니다. 후속 질문의 답
 | `reports/<게임명>/` | 원고 `report.md`, 표 `data/`, 그림 `images/` |
 | [`.agents/skills/teardown/`](.agents/skills/teardown/SKILL.md) | 역기획 절차와 자료 수집 스크립트. Claude Code용 `.claude/skills/teardown/`도 이 절차를 읽습니다. |
 | [`prompts/`](prompts/) | 표준 목차, 쓰기 기준, 역할별 지시 |
-| [`pages/`](pages/README.md) | 웹 화면 빌드와 검사 방법 |
+| [`pages/`](pages/README.md) | 웹 사이트 빌드, 검사, 배포 방법 |
 
 직접 쓴 원고도 `reports/<게임명>/report.md`에 넣으면 자동으로 등록됩니다. 올리기 전에 검사를 실행하세요.
 
@@ -80,4 +72,4 @@ Codex에서는 `/teardown` 대신 `$teardown`을 씁니다. 후속 질문의 답
 python3 pages/check.py --serve
 ```
 
-통과하면 로컬 주소에서 완성된 화면을 볼 수 있습니다. `main`에 올린 뒤에는 같은 검사가 GitHub에서도 돕니다. 실패하면 [검사 기록](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)에서 원인을 확인합니다.
+Windows에서는 `python3` 대신 `py`를 씁니다. 통과하면 로컬 주소에서 공개될 화면을 미리 볼 수 있습니다. 공개가 늦어지거나 실패하면 [배포 기록](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)에서 원인을 확인합니다.

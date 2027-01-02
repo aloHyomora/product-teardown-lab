@@ -1,8 +1,6 @@
 # +1 Speed Vehicle Evolve 조사 자료
 
-> 저장소 루트에서 `python3 pages/check.py --serve`(Windows는 `py`)를 실행하고 `http://127.0.0.1:8000/reports/sve-audit/report.html`을 열면 웹 보고서가 나온다. 탈것 사진은 같은 폴더의 `vehicles.html`이다.
-
-[PM 원문](../pm-5e6201ea-8bd2-44b1-97a7-107a1b2896da.md) · [검증 기록](QA.md)
+[보고서 열기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/report.html) · [PM 원문](../pm-5e6201ea-8bd2-44b1-97a7-107a1b2896da.md) · [검증 기록](QA.md) · [사진으로 보는 탈것](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/vehicles.html)
 
 2026년 12월 30일 KST 기준이다. [연령대와 커뮤니티 운영](community-ops.csv), [업데이트와 상품 기록](update-log.csv), [영상 확산](shorts.csv)은 2027년 1월 2일에 더한 추가 분석의 자료다. PM 원문을 고치면 배포할 때 웹 보고서가 공통 화면으로 다시 만들어진다. 예전 주소는 [render.py](render.py)가 유지한다.
 

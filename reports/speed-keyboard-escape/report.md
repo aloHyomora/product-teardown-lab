@@ -781,7 +781,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 *실제 화면 · FrostbiteGaming [Fv 00:30](https://www.youtube.com/watch?v=Qgw88xP7F6E&t=30s) · Vehicle의 영상 30초 · Lv7·217.1 Speed·현재 18·0승이다. 일일 보상과 친구 효과가 섞여 있다.*
 
-[공식 자료] [Vehicle Evolve](https://www.roblox.com/games/72971764459344)는 Dumbest Creations, Place 72971764459344, Universe 10313492194다. [기존 조사](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/blob/main/reports/pm-5e6201ea-8bd2-44b1-97a7-107a1b2896da.md)의 차량 영상 세 편을 다시 봤다. 여기서는 Fv·Rv·Sv로 표기한다. 제목·채널·화면과 이전 기록은 맞지만 공개 설명에 ID가 없어 영상 단독 식별은 보류했다. **기존 시장 부록의 동명 Keyboard 행은 다른 Place여서 제외했다.** [22개 항목 대조와 기존 원장](explorer.html#peer_vehicle)
+[공식 자료] [Vehicle Evolve](https://www.roblox.com/games/72971764459344)는 Dumbest Creations, Place 72971764459344, Universe 10313492194다. [기존 조사](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/report.html)의 차량 영상 세 편을 다시 봤다. 여기서는 Fv·Rv·Sv로 표기한다. 제목·채널·화면과 이전 기록은 맞지만 공개 설명에 ID가 없어 영상 단독 식별은 보류했다. **기존 시장 부록의 동명 Keyboard 행은 다른 Place여서 제외했다.** [22개 항목 대조와 기존 원장](explorer.html#peer_vehicle)
 
 |축|Keyboard Escape|Vehicle Evolve|
 |---|---|---|
