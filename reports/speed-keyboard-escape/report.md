@@ -19,6 +19,7 @@
 **추가 분석에서 더해진 판단**
 
 - [A1. 유저 연령대와 커뮤니티 운영](#ops) · 운영 책임자는 유저의 30%가 9~15세라고 말했다. Discord에서만 주는 코드는 이 나이의 유저가 받기 어렵다.
+- [A2. 숏폼 확산과 공지 원문](#spread) · 많이 본 숏폼은 기록 도전보다 금색 길과 숨은 장소를 보여 줬다. 공유용 첫 장면은 발견거리로 만든다.
 
 SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · 조사일 2026년 12월 31일 한국 시간. [공식 게임](https://www.roblox.com/games/95082159892680/1-Speed-Keyboard-Escape-Candy-Chocolate) · [영상별 계정과 버전](explorer.html#videos) · [14시 기준 재계산](explorer.html#refresh) · [같은 길 네 번의 기록](explorer.html#traversal) · [질문 40개](explorer.html#questions)
 
@@ -630,7 +631,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 |7월 18일 [J 00:00](https://www.youtube.com/watch?v=slXFhigk4qk&t=0s) 마쟈TV|613,671|1→3세계 화살표와 무과금 조건을 먼저 내건다.|무과금은 채널의 주장이고 관리자 시계는 편집돼 있다.|
 |12월 30일 [S 00:00](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=0s) 소멸|85,066|과자 길에 기억을 묻고 옛 랭킹과 달라진 출발점을 보여 준다.|복귀 동기로 쓰인 변화다. 짧은 노출 기간을 고려해야 한다.|
 
-[미확인] TikTok 원게시물은 공개 검색 접근이 제한돼 조회수·댓글·유입 성과를 적지 않았다. [제작진 취재](https://www.bfmtv.com/tech/gaming/jeu-developpe-en-quelques-mois-millions-de-dollars-a-la-cle-comment-le-studio-secret-verse-compte-faire-de-roblox-un-tremplin-pour-rivaliser-avec-ubisoft_AV-202610160147.html)의 방송 연동 설명과 [K 00:07](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=7s) 의 TIKFINITY 버튼은 방송 참여가 설계의 일부라는 단서다. [황금 키 Shorts](https://www.youtube.com/shorts/2FmNp3v_e8E)의 얼굴 합성·화살표·금빛 강조를 게임 효과음이나 획득 연출로 귀속하지 않았다. 같은 서버에 있다는 사실만으로 친구라고 단정할 수 없다. 팀 점수 역전과 속도 차이, 마지막 0.03초는 함께 기록을 겨루고 재현하기 쉬운 챌린지 후보들이다.
+[미확인] 12월 31일에는 TikTok 검색이 막혀 조회수와 댓글을 적지 못했다. 이틀 뒤 로그인 없이 열린 원게시물 6편의 수치는 [A2](#spread)에 더했다. 유입 성과는 여전히 알 수 없다. [제작진 취재](https://www.bfmtv.com/tech/gaming/jeu-developpe-en-quelques-mois-millions-de-dollars-a-la-cle-comment-le-studio-secret-verse-compte-faire-de-roblox-un-tremplin-pour-rivaliser-avec-ubisoft_AV-202610160147.html)의 방송 연동 설명과 [K 00:07](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=7s) 의 TIKFINITY 버튼은 방송 참여가 설계의 일부라는 단서다. [황금 키 Shorts](https://www.youtube.com/shorts/2FmNp3v_e8E)의 얼굴 합성·화살표·금빛 강조를 게임 효과음이나 획득 연출로 귀속하지 않았다. 같은 서버에 있다는 사실만으로 친구라고 단정할 수 없다. 팀 점수 역전과 속도 차이, 마지막 0.03초는 함께 기록을 겨루고 재현하기 쉬운 챌린지 후보들이다.
 
 **실제 장면을 기준으로 고른 숏폼 후보 10개** · 글자와 장면의 가독성, 결과가 뒤집히는 정도, 목표 전달을 각 5점으로 평가했다. 편집 제안을 위한 판단이며 실제 성과 순위와 다르다. 7위는 시작·종료 장면의 간격이 길다.
 
@@ -651,9 +652,9 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [분석 가설] 공식 커뮤니티의 공개 토론 30개는 **Discord가 자동 요약한 글**을 재분류했다. 12월 31일 12:34 첫 화면 20건과 다음 화면의 선택 10건이다. [연속 알림을 끄고 싶다는 4인 토론](explorer.html#market_community/MC19), [월드 재잠금 관련 42인 토론](explorer.html#market_community/MC20), [일정이 남았는데 과제가 사라졌다는 제보](explorer.html#market_community/MC01)가 있었다. [배율이 필요하다](explorer.html#market_community/MC13)는 반응과 [고환생에서 속도 보너스는 아쉽다](explorer.html#market_community/MC27)는 반응도 공존한다. 참여자는 중복될 수 있고 토론 인원은 동의자 수와 다르다. 오류와 운영 시각은 실제 서버별 기록으로 확인해야 한다.
 
-**이어서 볼 추가 분석** · [A1. 유저 연령대와 커뮤니티 운영](#ops)
+[미확인] 제작사가 말한 9~15세 30% 밖의 연령 구성은 알 수 없다. 1월 2일 제작사 인터뷰와 외부 조사를 다시 검색했지만 새 자료가 없었다. Roblox는 게임별 비율을 제작자에게만 보여 주므로 제작사가 자기 통계를 공개해야 확인된다.
 
-> **미조사** · 제작사 발언으로 확인되지 않은 유저 연령 비율과 TikTok 원게시물의 조회수·댓글.
+**이어서 볼 추가 분석** · [A1. 유저 연령대와 커뮤니티 운영](#ops) · [A2. 숏폼 확산과 공지 원문](#spread)
 
 ## 8. 소셜과 커뮤니티 운영
 
@@ -682,9 +683,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [공식 자료] [배지 10종](https://badges.roblox.com/v1/universes/9584852943/badges?limit=100&sortOrder=Asc)에서 12월 31일 12:29:16 기준 Welcome 367,035,700건, 첫 환생 156,088,117건이다. [계산] 두 누적 수여 건수의 비는 42.527%, 최근 하루 85,786 ÷ 194,884는 44.019%다. 하루 전 들어온 사람이 오늘 환생할 수 있다. **첫날 환생 전환율이나 재방문율을 이 비율로 계산할 수 없다.** [집계 분모](explorer.html#bm-costs/BM-C46)
 
-**이어서 볼 추가 분석** · [A1. 유저 연령대와 커뮤니티 운영](#ops)
-
-> **미조사** · X의 공지 원문, 행사 조기 종료에 대한 제작사의 답변.
+**이어서 볼 추가 분석** · [A1. 유저 연령대와 커뮤니티 운영](#ops) · [A2. 숏폼 확산과 공지 원문](#spread)
 
 ## 9. 라이브 운영
 
@@ -1214,9 +1213,9 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 |---|---|---|
 | 5월 24일 | [그룹 공지](https://www.roblox.com/communities/1074557114/SecretVerse-Studio)에서 모바일 균형 문제로 8단계가 늦어진다고 알리고 사과했다. | 늦어지는 이유를 함께 적었다. |
 | 8월 16일 | 거래 기능을 열었다. 12월 하순에는 마지막 순간 물건을 빼는 사기 제보가 [공식 Discord](https://discord.com/topics/1447480888064741406)에 올라왔다. | 물건이 바뀌면 확인을 처음부터 다시 받는다. |
-| 12월 31일 무렵 | 행사 캐릭터가 공지된 종료 전에 사라져 배지를 받지 못했다는 불만이 나왔다. | 종료 시각은 게임 안에서 유저의 현지 시각으로 보여 준다. |
+| 12월 31일 무렵 | 행사 캐릭터가 공지된 종료 전에 사라져 배지를 받지 못했다는 불만이 나왔다. 개발진이 고쳐 되살렸다. [자세한 과정](#spread) | 종료 시각은 게임 안에서 유저의 현지 시각으로 보여 준다. |
 
-Discord 제보 두 건은 공개 토론의 자동 요약으로 읽었다. 제작사의 답변은 확인하지 못했다.
+Discord 제보 두 건은 공개 토론의 자동 요약으로 읽었다. 거래 사기 제보에 대한 제작사의 답변은 확인하지 못했다.
 
 #### 우리 게임에 적용한다면
 
@@ -1226,9 +1225,87 @@ Discord 제보 두 건은 공개 토론의 자동 요약으로 읽었다. 제작
 | 비교 실험할 것 | 큰 행사를 한 달 전과 일주일 전에 등록할 때. 알림 신청자 중 실제 접속한 비율을 비교한다. |
 | 보류할 것 | 거래 기능. 교환 직전 재확인과 기록 조회를 먼저 만든다. |
 
+---
+
+### A2. 숏폼 확산과 공지 원문
+
+*요청일 2027-01-02 · 질문: 지금 미조사 있음으로 나오는 것들 모두 전수조사 별도 세션으로 시작해*
+
+> **핵심 인사이트 · 이 질문의 결론** [분석 가설] 많이 본 숏폼은 누가 더 빨리 달렸는지보다 **이 길에 뭐가 더 숨어 있는지**를 보여 줬다. 화면을 덮은 금색 키, 벽 바깥 길, 속도 칸에 넣는 숫자가 그 예다. 다리를 아슬아슬하게 건너는 장면은 게임을 반복하게 하지만, 처음 보는 사람을 멈추게 한 표본에서는 중심이 아니었다.
+
+#### 많이 본 숏폼은 무엇을 보여 줬나
+
+[영상 관찰] YouTube Shorts를 게임 이름으로 검색해 조회수가 많은 순서로 8편을 골랐다. 화면을 직접 보니 모두 분홍 키나 갈색 키가 깔린 이 게임의 길이 나온다.
+
+| 게시일 | 조회수 | 화면에서 본 장면 |
+|---|---:|---|
+| [7월 20일](https://www.youtube.com/shorts/dkWfCXpWGEk) | 30,120,824 | 얼굴이 달린 초콜릿 벽이 표정을 바꾸고 아바타가 키 위로 넘어진다. 플레이 기록이 아니라 이 게임을 흉내 낸 짧은 애니메이션이다. |
+| [10월 7일](https://www.youtube.com/shorts/o2Mm0o3ycII) | 5,102,667 | 길 전체가 금색 키로 덮이고 밟는 동안 승리 숫자가 이어서 뜬다. |
+| [12월 31일](https://www.youtube.com/shorts/ip4BiQduy8s) | 3,344,704 | 금색 길 끝에 초록색 200T Wins 키가 놓여 있다. 작은 금색 키는 빨간 화살표로 짚어 준다. |
+| [6월 6일](https://www.youtube.com/shorts/hNDIkRa47NM) | 2,826,866 | 공연을 기다리다가 어두워진 무대 앞에서 150배 훈련대를 보여 준다. |
+| [7월 3일](https://www.youtube.com/shorts/Da9jUmyi5OA) | 2,633,000 | 속도 칸에 67을 넣은 뒤 분홍 길과 전혀 다른 어두운 방이 나온다. |
+| [6월 23일](https://www.youtube.com/shorts/ahPvrlQVKQs) | 2,528,602 | 화살표를 따라 코스 벽 바깥의 좁은 길로 나간다. |
+
+[외부 통계] 조회수는 1월 2일 오후 값이다. 나머지 두 편은 [환생을 되풀이하며 배율을 키우는 장면](https://www.youtube.com/shorts/Qn5Lhm05f7M) 417,382회, [금색 키캡을 사고 보상을 모으는 장면](https://www.youtube.com/shorts/fJc0Qm4TRdQ) 230,445회다. 표본은 검색 결과 상위 25건에서 골랐으므로 전체 순위가 아니다. [전체 표본](explorer.html#shorts)
+
+[미확인] 금색 길과 숨은 방을 누구나 같은 방법으로 볼 수 있는지는 시험하지 않았다. 관리자 효과나 편집일 수도 있다. 영상에서 본 것을 게임 안에서 찾지 못하면 기대가 실망으로 바뀐다.
+
+[분석 가설] 7장의 숏폼 후보 1위는 사라지는 다리였다. 이번 표본은 그 순위를 뒷받침하지 않는다. 다리는 규칙을 설명하는 컷으로 두고, 첫 장면 후보에는 숨은 길과 커다란 보상을 추가해 비교한다.
+
+#### 같은 영상도 TikTok에서는 댓글이 더 붙었다
+
+[외부 통계] 로그인 없이 열린 TikTok 원게시물 6편의 공개 수치다.
+
+| 게시일 | 조회수 | 댓글 | 장면 |
+|---|---:|---:|---|
+| [7월 22일](https://www.tiktok.com/embed/v2/7665115411528109342) | 3,500,000 | 4,439 | Shorts 1위와 같은 애니메이션 |
+| [7월 28일](https://www.tiktok.com/embed/v2/7667374985349975328) | 2,200,000 | 1,251 | 최고 레벨을 내건 빠른 주행 |
+| [6월 7일](https://www.tiktok.com/embed/v2/7648334077266889998) | 809,300 | 57 | 숨은 금색 키 찾기 |
+| [8월 20일](https://www.tiktok.com/embed/v2/7675868041485372693) | 227,900 | 54 | 관리자 행사에서 얻는 한정 물건 |
+| [5월 28일](https://www.tiktok.com/embed/v2/7644846637453413654) | 92,600 | 37 | 방송 화면과 함께 보는 레벨업 |
+| [6월 14일](https://www.tiktok.com/embed/v2/7650964796363279646) | 14,000 | 25 | 업데이트 직전의 보라색 소용돌이 |
+
+[계산] 같은 애니메이션이 YouTube에서는 3,012만 회에 댓글 약 2,000개, TikTok에서는 350만 회에 4,439개를 받았다. 조회 1,000회당 댓글로 바꾸면 약 0.07개와 1.27개다. 한 작품의 비교라 플랫폼 전체의 차이로 넓히지 않는다. 댓글 본문은 로그인 없이 보이지 않아 무엇에 반응했는지는 미확인이다.
+
+#### X는 매주 소식보다 사고를 알릴 때 쓰였다
+
+[공식 자료] 제작사는 5월 1일 [유일한 X 계정](https://x.com/SecretVerseRBX/status/2050180359002702041)을 열었다고 적었다. 1월 2일 팔로워는 약 1만 1천 명이다. 로그인 없이 보이는 최근 글 네 건 가운데 두 건이 10월 27일의 접속 장애였다.
+
+| 한국 시각 | 공지 | 유저가 알 수 있었던 것 |
+|---|---|---|
+| 10월 27일 08:13 | [게임이 내려간 이유를 조사 중](https://x.com/SecretVerseRBX/status/2114857918277247066) | 저장 기록은 사라지지 않았고 곧 돌아온다. |
+| 10월 27일 08:53 | [다시 열렸다는 안내와 게임 주소](https://x.com/SecretVerseRBX/status/2114868104920478173) | 바로 들어갈 수 있다. |
+| 12월 28일 16:07 | [새 협동 공포 게임 예고](https://x.com/SecretVerseRBX/status/2137445235034915195) | 1월에 다른 게임이 나온다. |
+
+[분석 가설] 첫 글은 원인을 모르는 상태에서도 가장 불안한 질문인 저장 기록부터 답했다. 40분 뒤에는 돌아갈 주소를 붙였다. 장애 공지의 좋은 순서다. 반대로 보이는 글에서는 12월의 주간 행사를 찾지 못했다. 평소 소식은 게임 행사 목록과 Discord가 맡는 것으로 보인다.
+
+[외부 통계] 재개 직후인 09시 [외부 동접 표본](https://www.rolimons.com/game/95082159892680)은 13,161명으로, 다음 날 같은 시각 20,934명보다 적었다. 요일과 전날 행사 영향이 섞여 장애 탓이라고 나눌 수 없다.
+
+[미확인] 검색 결과에는 Roblox의 오류로 게임이 내려갔다는 제작사 글의 일부가 나온다. 원문을 열지 못해 원인으로 확정하지 않았다. 계정의 나머지 글 190여 건은 로그인해야 이어 볼 수 있다.
+
+#### 행사가 일찍 끝나자 되살렸다
+
+[외부 자료] 12월 31일 Giftsplosion의 Builderman이 사라졌다. 이 행사는 [같은 날까지 열리기로 되어 있었다](https://beebom.com/roblox-giftsplosion-2026-event/). [공식 Discord의 토론 요약](https://discord.com/topics/1447480888064741406/1588107216160952371)에는 여덟 시간가량 배지를 받을 수 없었고, 개발사 현지 시각에 맞춰 행사가 끝난 탓이라고 적혀 있다. 운영진은 개발진에 전달했다고 답했다. 이후 개발진이 캐릭터를 되살렸고 유저들이 배지를 받았다.
+
+[계산] [공식 배지 수](https://badges.roblox.com/v1/badges/420046184979012)도 이 설명과 맞는다. 12월 31일 12시 29분 986,368건에서 1월 2일 1,017,529건으로 31,161건 늘었다. 1월 2일의 최근 하루 수여는 1건뿐이라 지금은 행사가 끝난 것으로 보인다.
+
+[미확인] 제작사가 직접 쓴 사과나 설명은 찾지 못했다. Discord 내용은 자동 요약이라 틀릴 수 있다. 서버 안의 공지를 읽거나 제작사에 물어야 답변 원문을 확인할 수 있다.
+
+#### 우리 게임에 적용한다면
+
+| 결정 | 만들 것과 판단 기준 |
+|---|---|
+| 먼저 만들 것 | 정상 플레이로 닿을 수 있는 숨은 길 하나. 영상 조회수가 아니라 찾은 뒤 친구를 부르거나 같은 길을 다시 뛴 비율을 본다. |
+| 비교 실험할 것 | 첫 장면을 숨은 길로 연 영상과 사라지는 다리로 연 영상. 3초 뒤 남은 시청자와 게임 페이지를 누른 비율을 비교한다. |
+| 보류할 것 | 여러 지역의 행사를 사람이 직접 끄는 방식. 종료 시각을 협정 세계시 하나로 저장하고 화면에는 유저의 현지 시각을 보여 준 뒤에 행사를 늘린다. |
+
+---
+
 ## Reference
 
-**추가 분석 A1**의 조사일은 2027년 1월 2일이다. 그룹 회원과 행사는 오후 2시 무렵 Roblox 공개 API에서, Discord 인원은 초대 정보에서 읽었다. 서버에 들어가거나 코드를 입력하지는 않았다. X 게시물과 로그인이 필요한 공식 링크는 확인하지 못했다. 항목별 출처와 한계는 [연령대와 커뮤니티 운영 자료](explorer.html#community-ops)에 있다.
+**추가 분석 A2**의 조사일은 2027년 1월 2일이다. Shorts는 검색 결과 상위 25건에서 화면으로 확인한 8편, TikTok은 로그인 없이 열린 6편이다. TikTok의 큰 수치는 반올림돼 있다. X는 로그인 없이 보이는 글만 읽었다. 영상별 장면과 한계는 [숏폼 표본](explorer.html#shorts), 공지와 행사 대응은 [운영 자료](explorer.html#community-ops)에 있다.
+
+**추가 분석 A1**의 조사일은 2027년 1월 2일이다. 그룹 회원과 행사는 오후 2시 무렵 Roblox 공개 API에서, Discord 인원은 초대 정보에서 읽었다. 서버에 들어가거나 코드를 입력하지는 않았다. 로그인이 필요한 공식 링크는 확인하지 못했고, X 게시물은 A2에서 따로 읽었다. 항목별 출처와 한계는 [연령대와 커뮤니티 운영 자료](explorer.html#community-ops)에 있다.
 
 ![Roblox 게임 화면의 제목과 인증된 제작 그룹](images/m-00200.jpg)
 
@@ -1243,7 +1320,7 @@ Discord 제보 두 건은 공개 토론의 자동 요약으로 읽었다. 제작
 |핵심 영상|[K 00:01](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=1s) 제로 상태 · [M 00:23](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s) 기존 계정 · [D 05:15](https://www.youtube.com/watch?v=UERNrFVAIOA&t=315s) 잔고 · [J 00:27](https://www.youtube.com/watch?v=slXFhigk4qk&t=27s) 무과금 표방 · [R 03:00](https://www.youtube.com/watch?v=c_ksWt_bxao&t=180s) 고배율 · [MO 00:00](https://www.youtube.com/watch?v=fsykg_OPZf4&t=0s) 터치 · [WP 02:13](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=133s) 숙련 · [S 01:37](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=97s) 겨울 복귀 · [L 57:54](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3474s) 생방송. [26편의 원제·채널·계정과 식별 상태](explorer.html#videos) · [장면과 원시각](explorer.html#screens) · [11구간 대표 화면](explorer.html#timeline)|
 |영상의 범위|설명에 Place가 있는 14편, 제목에 있는 Q·X 2편, 제작 그룹 화면 대조 M 1편이다. 나머지 9편은 채널 공지·서사·편집 등 보조 자료로 구분했다. 조회수는 조사 시점의 공개 재생 수이며 게임 입장자 수가 아니다.|
 |상품·보상|[게임 패스](https://apis.roblox.com/game-passes/v1/universes/9584852943/game-passes?passView=Full&pageSize=100) · [개발자 상품](https://apis.roblox.com/developer-products/v2/universes/9584852943/developerproducts?limit=100) · [전체 상품](explorer.html#products) · [영상과 현재가](explorer.html#bm-scenes) · [환생·초월](explorer.html#prestige) · [배지](explorer.html#badges). 구독 API와 계정별 가격은 검증하지 못했다.|
-|비교와 반응|[18개 게임의 ID와 공식 수치](explorer.html#peer_sources) · [Vehicle 추가 식별](explorer.html#peer_extra) · [YouTube 반응](explorer.html#comments) · [공개 토론 요약](explorer.html#market_community) · [장면 후보](explorer.html#clips). 표본 선택과 자동 요약 편향이 있다. TikTok 원문 조회가 제한됐다.|
+|비교와 반응|[18개 게임의 ID와 공식 수치](explorer.html#peer_sources) · [Vehicle 추가 식별](explorer.html#peer_extra) · [YouTube 반응](explorer.html#comments) · [공개 토론 요약](explorer.html#market_community) · [장면 후보](explorer.html#clips). 표본 선택과 자동 요약 편향이 있다. TikTok은 A2의 6편만 원게시물을 확인했다.|
 |원본 데이터|[모든 표와 개별 CSV](explorer.html) · [마감 기준 시간별 수치](data/refresh_hours.csv) · [11시 기준 원자료](data/market_hours.csv) · [성장 모형](data/curve.csv) · [상품 등록표](data/products.csv) · [질문 40개](data/questions.csv) · [출처별 열람 확인](explorer.html#link_status). URL이 열리는 것과 주장이 참인 것은 따로 검증했다.|
 
 **표기** · [직접 검증]은 독립 계정의 실제 플레이에만 쓴다. 이번 보고서에는 그 방식으로 확인한 결과가 없다. [영상 관찰]은 원영상에서 읽은 표본이다. 댓글·토론은 사용자 반응으로 구별했다. [공식 자료]는 Roblox와 제작진 공개 정보, [외부 통계]는 통계 사이트의 표본, [계산]은 공개값을 가공한 수치, [분석 가설]은 설계 해석과 조건부 모형, [미확인]은 판정 보류다. [외부 자료]는 추가 분석에서 읽은 보도, 공략과 공개 토론이다. 공략과 보도에는 별도 출처를 달았다. 실제 화면과 직접 그린 분석 도식은 캡션에서 구분했다.
