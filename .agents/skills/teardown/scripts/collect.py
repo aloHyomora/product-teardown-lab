@@ -1,6 +1,7 @@
 """Collect the public facts of a Roblox game, save them as CSV and print only a short summary.
 
     python collect.py <game link | place id> [--slug folder-name] [--dry-run]
+    python collect.py "game name"                    list games with that name, nothing is written
     python collect.py --peers <link> <link> ...      one line per game, nothing is written
 
 Standard library only. A new game gets reports/<slug>/ with data, a cover and a report.md skeleton.
@@ -15,6 +16,7 @@ import statistics
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -55,6 +57,19 @@ def paged(url, rows, cursor, parameter):
         if not token:
             return out, False
     return out, True
+
+
+def search(name):
+    url = 'https://apis.roblox.com/search-api/omni-search?pageType=all&sessionId=1&searchQuery='
+    found = {c['universeId']: c for group in get(url + urllib.parse.quote(name)).get('searchResults', [])
+             for c in group.get('contents', []) if c.get('rootPlaceId')}
+    if not found:
+        sys.exit(f'"{name}"로 찾은 게임이 없습니다. 게임 링크가 필요합니다.')
+    print(f'링크가 아니라 이름이라 Roblox에서 "{name}"을 찾았습니다. 맞는 게임의 Place로 다시 실행하세요.')
+    games = get('https://games.roblox.com/v1/games?universeIds=' + ','.join(str(u) for u in list(found)[:8]))['data']
+    print('Place | 이름 | 제작자 | 동접 | 방문')
+    for game in games:
+        print(f'{game["rootPlaceId"]} | {clean(game["name"])} | {game["creator"]["name"]} | {game["playing"]:,} | {game["visits"]:,}')
 
 
 def place_id(text):
@@ -157,6 +172,8 @@ def main():
     if not args.link:
         parser.error('게임 링크를 적으세요.')
 
+    if not re.search(r'\d{6,}|roblox\.com|://', args.link):
+        return search(args.link)
     place = place_id(args.link)
     universe = get(f'https://apis.roblox.com/universes/v1/places/{place}/universe').get('universeId')
     if not universe:
