@@ -66,8 +66,7 @@ def recent(rows):
 def sample_card(row, compare=False):
     r = {k:escape(v) for k,v in row.items()}
     slug = r['경로']
-    anchor = 'c22' if slug == 'road-to-area-51' else 'community'
-    game = (f'<a class="voice-name" href="reports/{slug}/report.html#{anchor}">{r["게임"]} ↗</a>'
+    game = (f'<a class="voice-name" href="reports/{slug}/report.html#community">{r["게임"]} ↗</a>'
             if compare else '')
     return f'''<div class="voice sample" id="voice-{r['ID']}" data-slug="{slug}"
  data-topic="{r['주제']}" data-type="{r['자료']}" data-tone="{r['반응']}" data-source="{r['출처묶음']}"
@@ -129,7 +128,7 @@ def summary(groups):
         coverage += f'''<tr><th><a href="community.html?game={slug}#controls">{name}</a></th>
 <td>{len(group)}</td><td>{sources(group)}</td><td>{peak}/{len(group)}</td>
 <td>{sum(r['자료']=='시청자·클립' for r in group)}</td><td>{len(recent(group)) or '—'}</td>
-<td class="decision"><a href="reports/{slug}/report.html#{'c22' if slug=='road-to-area-51' else 'community'}">{escape(title)}</a></td></tr>'''
+<td class="decision"><a href="reports/{slug}/report.html#community">{escape(title)}</a></td></tr>'''
     return {'metrics':stats,'method':method,'distribution':distribution,'coverage':coverage}
 
 

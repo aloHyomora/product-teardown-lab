@@ -57,22 +57,33 @@ class ReportTests(unittest.TestCase):
         self.assertEqual(records['sources']['rows'][0][1],'https://example.org')
         self.assertIn('explorer.html#table-1',(self.web/folder/'report.html').read_text())
 
-    def test_ready_html_wins_and_keeps_custom_explorer(self):
-        self.fixture('demo/report.html','<title>Demo</title><p>Reader</p>')
-        self.fixture('demo/report.md','# Duplicate')
+    def test_custom_widgets_stay_inside_the_shared_page(self):
+        self.fixture('demo/report.md',report())
+        self.fixture('demo/render.py','''from lxml import html
+import standard
+
+def article():
+    sections = ''.join(f'<h2>{name}</h2><p>[확인] 본문</p>' for name in [*standard.NUMBERED, 'Reference'])
+    return (html.fromstring('<div><h1>Demo</h1><blockquote><p>핵심 인사이트 · 결론</p></blockquote><p>먼저 만들 것, 비교 실험할 것, 보류할 것</p><div id="game-chart"></div>'+sections+'</div>'),
+            '<link rel="stylesheet" href="assets/widgets.css">', '<script src="assets/graph.js"></script>')
+''')
         self.fixture('demo/explorer.html','<title>Explorer</title>')
         self.fixture('demo/assets/graph.js','// graph')
         build.library()
         self.assertIn('보고서 <b>4</b>',(self.out/'index.html').read_text())
-        for file in ['report.html','explorer.html','assets/graph.js']:
+        for file in ['explorer.html','assets/graph.js']:
             self.assertEqual((self.src/'demo'/file).read_bytes(),(self.web/'demo'/file).read_bytes())
+        standard.check_page(self.web/'demo/report.html')
+        page = html.parse(str(self.web/'demo/report.html'))
+        self.assertTrue(page.xpath('//main[@class="reader"]/article//*[@id="game-chart"]'))
+        self.assertTrue(page.xpath('//link[@href="assets/widgets.css"] and //script[@src="assets/graph.js"]'))
+        self.assertEqual(len(page.xpath('//span[@class="ev"][@data-kind="확인"]')),12)
 
-    def test_html_without_explorer(self):
-        self.fixture('images/first.png','image')
-        self.fixture('demo/report.html','<title>Demo</title><p>Starter</p><img src="../images/first.png">')
-        build.library()
-        self.assertEqual(self.data('demo')['text']['rows'][0][1],'Starter')
-        self.assertTrue((self.web/'images/first.png').is_file())
+    def test_separate_html_report_is_refused(self):
+        self.fixture('demo/report.md',report())
+        self.fixture('demo/report.html','<title>Demo</title><p>Own design</p>')
+        with self.assertRaisesRegex(ValueError,'demo: report.html은 받지 않습니다'):
+            build.library()
 
     def test_pm_with_shared_image_ignores_drafts_and_existing_reports(self):
         self.fixture('pm-new.md',report('새 게임 — 최종 보고서',s1='![경로](images/game.jpg)\n\n본문'))
@@ -89,12 +100,11 @@ class ReportTests(unittest.TestCase):
         self.assertTrue((self.web/'images/game.jpg').is_file())
 
     def test_broken_local_reference_fails_checks(self):
-        self.fixture('demo/report.html','<h1>Demo</h1><img src="missing.jpg">')
-        build.new_report('demo',self.src/'demo/report.html',4)
+        self.fixture('demo/report.md',report(s2='![없는 장면](missing.jpg)'))
         for asset in ['lab.css','explorer.js']:
             build.put(self.out/asset,'')
-        build.put(self.out/'index.html','<p>Home</p>')
-        with self.assertRaisesRegex(AssertionError,'missing.jpg'):
+        with self.assertRaisesRegex((AssertionError,FileNotFoundError),'missing.jpg'):
+            build.library()
             build.check()
 
     def test_invalid_csv_fails_before_publication(self):
@@ -119,23 +129,28 @@ class ReportTests(unittest.TestCase):
         self.rejects(report(extra=ADDED.replace('---\n\n###','###')),'구분선')
         self.rejects(report(extra=ADDED.replace('질문','내용')),'요청일과 질문')
 
-    def test_navigation_separates_additions_and_marks_gaps(self):
-        self.fixture('demo/report.md',report(s8='> **미조사** · Discord 운영',extra=ADDED))
+    def test_navigation_lists_subheadings_and_marks_gaps(self):
+        self.fixture('demo/report.md',report(s2='### 한 판의 흐름\n\n본문',s8='> **미조사** · Discord 운영',extra=ADDED))
         build.library()
         nav = html.parse(str(self.web/'demo/report.html')).xpath('//aside//details')[0]
-        self.assertEqual([b.text for b in nav.xpath('.//b')],['기본 보고서','추가 분석 1건'])
+        self.assertEqual([a.text for a in nav.xpath('.//a[@class="part"]')],['핵심 결론',*[n+(' ' if n.startswith('8') else '') for n in standard.NUMBERED],'추가 분석','Reference'])
+        self.assertEqual([(a.text,a.getprevious().text) for a in nav.xpath('.//a[@class="sub"]')],
+                         [('한 판의 흐름',standard.NUMBERED[1]),('A1. 과금 비교','추가 분석')])
         self.assertEqual(nav.xpath('.//a[small]/@href'),['#8-소셜과-커뮤니티-운영'])
-        self.assertEqual(len(nav.xpath('.//a')),13)
 
     def test_unknown_dataset_link_fails(self):
         self.rejects(report(s1='[자료](explorer.html#csv-3)'),'없는 자료로 연결됨')
 
-    def test_custom_pages_share_the_section_headings(self):
+    def test_published_pages_share_one_shell_and_headings(self):
         self.fixture('demo/report.html','<h1>Demo</h1><main><h2>자유 제목</h2></main>')
+        with self.assertRaisesRegex(ValueError,'demo: 공통 보고서 화면이 아닙니다'):
+            standard.check_page(self.src/'demo/report.html')
+        shell = '<h1>Demo</h1><main class="reader"><aside class="rail"><a class="part" href="#">핵심 결론</a></aside>'
+        self.fixture('demo/report.html',shell+'<h2>자유 제목</h2></main>')
         with self.assertRaisesRegex(ValueError,'demo: 웹 보고서의 목차'):
             standard.check_page(self.src/'demo/report.html')
         sections = ''.join(f'<h2>{name}</h2>' for name in [*standard.NUMBERED,'Reference'])
-        self.fixture('demo/report.html',f'<h1>Demo</h1><main>{sections}</main>')
+        self.fixture('demo/report.html',shell+sections+'</main>')
         standard.check_page(self.src/'demo/report.html')
 
 

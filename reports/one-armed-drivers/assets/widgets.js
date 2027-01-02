@@ -3,57 +3,6 @@
   const $ = s => document.querySelector(s);
   const all = s => [...document.querySelectorAll(s)];
   const num = n => n.toLocaleString("ko-KR");
-  const button = $("#toc-toggle");
-  const nav = $(".contents");
-  const links = all(".chapter-links a");
-  const sections = links.map(a => $(a.hash));
-  const setMenu = isOpen => button.setAttribute("aria-expanded", String(isOpen));
-  button.addEventListener("click", () => setMenu(button.getAttribute("aria-expanded") !== "true"));
-  document.addEventListener("click", e => {
-    if (!nav.contains(e.target) || e.target.closest("a")) setMenu(false);
-  });
-  document.addEventListener("keydown", e => {
-    if (e.key === "Escape" && button.getAttribute("aria-expanded") === "true") {
-      setMenu(false);
-      button.focus();
-    }
-  });
-  nav.addEventListener("focusout", e => {
-    if (!nav.contains(e.relatedTarget)) setMenu(false);
-  });
-  let previous = -1;
-  function track() {
-    let current = 0;
-    const cutoff = button.getBoundingClientRect().height ? 130 : 90;
-    sections.forEach((part, i) => {
-      if (part.getBoundingClientRect().top <= cutoff) current = i;
-    });
-    const maxY = document.documentElement.scrollHeight - innerHeight;
-    $("#progress").style.transform = "scaleX(" + Math.min(1, Math.max(0, scrollY / (maxY || 1))) + ")";
-    if (maxY - scrollY < 2) current = links.length - 1;
-    if (previous === current) return;
-    previous = current;
-    links.forEach(a => a.removeAttribute("aria-current"));
-    links[current].setAttribute("aria-current", "location");
-    $("#current-section").textContent = links[current].lastChild.textContent;
-    const panel = $("#toc");
-    if (getComputedStyle(button).display === "none") {
-      const top = links[current].offsetTop;
-      if (top < panel.scrollTop || top + 48 > panel.scrollTop + panel.clientHeight) {
-        panel.scrollTop = Math.max(0, top - panel.clientHeight / 2);
-      }
-    }
-  }
-  let scheduled = false;
-  function queueTrack() {
-    if (scheduled) return;
-    scheduled = true;
-    requestAnimationFrame(() => { scheduled = false; track(); });
-  }
-  addEventListener("scroll", queueTrack, { passive: true });
-  addEventListener("resize", queueTrack);
-  addEventListener("pageshow", queueTrack);
-  track();
 
   const money = ["#purse", "#added", "#spent", "#part"].map($);
   function calculate() {

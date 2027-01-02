@@ -60,9 +60,9 @@ footer {border-top:1px solid var(--line);background:white}
 footer .wrap {justify-content:space-between;min-height:98px}
 footer a {text-decoration:none;font-weight:700}
 
-.intro, .mast {background:var(--navy);color:#f9fcfa}
+.mast {background:white;border-bottom:1px solid var(--line)}
 .hero {display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(24px,4vw,65px);align-items:center;padding:38px 0 23px}
-.overline {display:flex;align-items:center;gap:10px;color:var(--mint);font-size:.76rem;font-weight:700;letter-spacing:.09em}
+.overline {display:flex;align-items:center;gap:10px;color:var(--teal);font-size:.76rem;font-weight:700;letter-spacing:.09em}
 .overline i {width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.7}
 h1 {font-size:clamp(1.8rem,3.24vw,2.86rem);line-height:1.17;letter-spacing:-.045em;text-wrap:balance}
 .opening h1 {margin:10px 0 18px}
@@ -72,7 +72,6 @@ blockquote p:first-child {font-size:.89rem;color:var(--teal);margin-bottom:6px}
 .opening blockquote {border-color:var(--mint);background:transparent;margin-top:24px;padding:0 0 0 20px;line-height:1.75;font-size:1.09rem}
 .opening blockquote p:first-child {color:var(--mint)}
 .visual {min-width:0}
-.intro a, .mast a {color:#b3f3e5}
 .intro a.video {color:#ffc0a0}
 .intro figure {background:none;border:0}
 .intro figure .magnify {border-radius:12px}
@@ -236,11 +235,11 @@ input[type=range] {min-height:28px}
 .explore .wrap {max-width:1540px}
 .mast {padding:28px 0}
 .mast h1 {font-size:clamp(1.65rem,2.35vw,2.3rem);margin:8px 0 20px}
-.mast h1 span {font-weight:490;font-size:.7em;color:#c7e2e7;margin-left:10px}
+.mast h1 span {font-weight:490;font-size:.7em;color:var(--muted);margin-left:10px}
 .shortcuts, .headrow nav, .headrow, .pagination, .list-header, .detail-head, .detail-head nav, .search-line, #matches, .chips {
   display:flex;align-items:center;flex-wrap:wrap;gap:8px
 }
-.shortcuts a {border:1px solid #416172;font-size:.88rem;padding:4px 12px;border-radius:18px;color:#e5f1f5;text-decoration:none}
+.shortcuts a {border:1px solid #c7d9d8;font-size:.88rem;padding:4px 12px;border-radius:18px;color:var(--ink);text-decoration:none}
 .shortcuts a:hover, .shortcuts a[aria-current] {background:#c9f4e7;color:#034b46;border-color:transparent}
 .board {padding-block:25px 50px}
 .filters {display:grid;grid-template-columns:1fr 1.1fr .65fr auto;gap:14px;align-items:end}
@@ -427,7 +426,7 @@ input[type=range] {min-height:28px}
 @media print {
   :root, body {background:white;--gap:0;font-size:11pt}
   .bar, .context .quick, .skip, #nav, .lab, .q-tools, footer, .magnify:after {display:none!important}
-  .intro, .intro *, .mast, .mast * {background:white!important;color:var(--ink)!important}
+  .mast, .mast * {background:white!important;color:var(--ink)!important}
   .hero, .layout, .pair {display:block;padding:0}
   .chapter {box-shadow:none;border:none;padding:0}
   .chapter+.chapter {break-before:page}

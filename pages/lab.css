@@ -40,14 +40,16 @@ button,select{cursor:pointer}
 footer{margin:34px 0;color:var(--muted);font-size:13px}
 @media(max-width:960px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.shelf{grid-template-columns:1fr}.bar{min-height:58px}.brand{font-size:16px}.intro{margin:34px 0 20px}.intro p{font-size:13px}.description h2{font-size:24px}.description{padding:20px}}
-.reader{width:min(1220px,94%);margin:30px auto;display:grid;grid-template-columns:250px minmax(0,1fr);gap:26px;align-items:start}
-.rail{position:sticky;top:15px;max-height:94vh;overflow:auto;padding:14px 0;font-size:14px}
+.reader{width:min(1240px,94%);margin:30px auto;display:grid;grid-template-columns:272px minmax(0,1fr);gap:26px;align-items:start}
+.rail{position:sticky;top:15px;max-height:calc(100vh - 30px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c3d2d1 transparent;padding:14px 8px 14px 0;font-size:14px;line-height:1.5}
 .rail strong,.rail a,summary{padding:8px 12px;display:block}
 .rail strong{font-size:19px;letter-spacing:-.04em}
-.rail a[aria-current]{background:var(--accent);color:white;border-radius:6px}
+.rail a[aria-current]{background:var(--tint);color:var(--accent);font-weight:750;border-radius:6px}
 .rail details{margin-top:20px;padding-top:12px;border-top:1px solid var(--line)}
 summary{cursor:pointer;font-weight:700;display:list-item}
-.rail details a{color:var(--muted)}
+.rail details a{color:var(--muted);padding-block:5px}
+.rail details .part{color:var(--ink);font-weight:750;padding-top:13px}
+.rail details .sub{padding-left:24px}
 .prose{padding:clamp(20px,4.4vw,64px);border-radius:12px;border:1px solid var(--line);background:white;line-height:1.87;min-width:0}
 .prose h1,.desk h1{font-size:clamp(24px,3vw,36px);letter-spacing:-.05em;line-height:1.35;margin:10px 0 20px;text-wrap:balance}
 .prose h2{margin:62px 0 18px;border-top:3px solid var(--ink);padding-top:16px;letter-spacing:-.04em;line-height:1.4}
@@ -58,6 +60,7 @@ summary{cursor:pointer;font-weight:700;display:list-item}
 .prose em{color:var(--muted);font-size:14px;font-style:normal}
 .prose blockquote{margin:20px 0;padding:3px 22px;background:var(--tint);border-left:4px solid var(--accent)}
 .prose :target{background:#fff4cd;outline:4px solid #fff4cd}
+.prose :is(div,section,figure,details,blockquote):target{background-color:transparent;outline:3px solid #e9c56a;outline-offset:3px}
 .prose a:not([href]){color:var(--muted)}
 .prose a:not([href])::after{content:" (선행 파일 미포함)";font-size:13px}
 .scroll,.grid{overflow:auto}
@@ -120,3 +123,23 @@ button:disabled{opacity:.5;cursor:default}
 .prose hr{border:0;border-top:3px double var(--accent);margin:72px 0 0}
 .prose hr+h2{border-top:0;margin-top:20px}
 .prose hr+h3{margin-top:22px;font-size:23px;letter-spacing:-.04em;line-height:1.4}
+.prose figure{margin:30px 0}
+.prose figure img{margin:0 auto}
+.prose figcaption{margin-top:9px;color:var(--muted);font-size:14px;line-height:1.65}
+.prose .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin:30px 0}
+.prose .pair figure{margin:0;min-width:0}
+.prose img{cursor:zoom-in}
+.prose a img{cursor:pointer}
+.prose .ev{font-weight:700;font-size:.9em;color:#00665d}
+.prose .ev:is([data-kind="해석"],[data-kind="분석 가설"]){color:#604e87}
+.prose .ev:is([data-kind="추정"],[data-kind="계산"]){color:#205383}
+.prose .ev[data-kind="미확인"]{color:#934215}
+.zoom{width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:14px;border:0;background:none;color:white}
+.zoom::backdrop{background:#07131ef2}
+.zoom[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px}
+.zoom button{justify-self:end;color:white;background:#294257;border:1px solid #547580;border-radius:7px;padding:7px 14px;font-size:14px}
+.zoom div{overflow:auto;display:flex}
+.zoom img{margin:auto;max-width:100%;max-height:100%;cursor:zoom-in;background:white}
+.zoom .large img{max-width:none;max-height:none;cursor:zoom-out}
+.zoom p{margin:0 auto;max-width:900px;text-align:center;font-size:15px;max-height:18vh;overflow:auto}
+@media(max-width:840px){.prose .pair{grid-template-columns:1fr}.rail details a{padding-block:8px}.rail details nav{max-height:60vh;overflow:auto;border:1px solid var(--line);border-radius:9px;background:white;padding-bottom:8px}}

@@ -27,6 +27,26 @@ def body(h2):
         yield el
 
 
+def slug(text):
+    return re.sub(r'[^\w -]', '', text.lower()).replace(' ', '-')
+
+
+def heading_ids(tree):
+    """Give every heading an address. Addresses set by a report's render.py stay."""
+    headings = tree.xpath('.//h1|.//h2|.//h3|.//h4|.//h5')
+    seen = set(tree.xpath('.//@id'))
+    for i, h in enumerate(headings, 1):
+        if h.get('id'):
+            continue
+        base = key = slug(plain(h)) or f's{i}'
+        n = 1
+        while key in seen:
+            key = f'{base}-{n}'
+            n += 1
+        seen.add(key)
+        h.set('id', key)
+
+
 def validate(tree, name):
     """Raise one error that lists every departure from the standard."""
     problems = []
@@ -76,8 +96,11 @@ def validate(tree, name):
 
 
 def check_page(path):
-    """Every published reader, custom ones included, shows the same section headings in order."""
+    """Every published reader uses the shared page and shows the same section headings in order."""
     tree = html.parse(str(path), parser=html.HTMLParser(encoding='utf-8', huge_tree=True))
+    if not tree.xpath('//main[@class="reader"]/aside[@class="rail"]//a[@class="part"]'):
+        raise ValueError(f'{path.parent.name}: 공통 보고서 화면이 아닙니다. report.html 대신 report.md를 쓰고, '
+                         '전용 기능은 render.py의 article()에 둡니다 (pages/README.md)')
     titles = [plain(h) for h in tree.xpath('//main//h2')]
     expected = NUMBERED + ([EXTRA] if EXTRA in titles else []) + [REFERENCE]
     if titles != expected:
@@ -85,20 +108,18 @@ def check_page(path):
 
 
 def navigation(tree):
-    """Table of contents with the shared sections and the requested additions kept apart."""
-    def link(h, note=''):
-        return f'<a href="#{escape(h.get("id"))}">{escape(plain(h))}{note}</a>'
-    base, more, tail = '', '', ''
-    for h in tree.xpath('./h2'):
-        if plain(h) == EXTRA:
-            additions = [el for el in body(h) if el.tag == 'h3']
-            more = f'<b class="group">{EXTRA} {len(additions)}건</b>'+''.join(link(el) for el in additions)
-        elif plain(h) == REFERENCE:
-            tail = link(h)
-        else:
-            gap = any(el.tag == 'blockquote' and plain(el).startswith(GAP) for el in body(h))
-            base += link(h, f' <small>{GAP} 있음</small>' if gap else '')
-    return '<b class="group">기본 보고서</b>'+base+more+'<hr>'+tail
+    """Sections with their subheadings below, the way every report lists them."""
+    def link(h, kind, note=''):
+        return f'<a class="{kind}" href="#{escape(h.get("id"))}">{escape(plain(h))}{note}</a>'
+    top = tree.find('h1')
+    out = [f'<a class="part" href="#{escape(top.get("id"))}">핵심 결론</a>']
+    for el in tree.iterchildren('h2', 'h3'):
+        if el.tag == 'h3':
+            out.append(link(el, 'sub'))
+            continue
+        gap = any(b.tag == 'blockquote' and plain(b).startswith(GAP) for b in body(el))
+        out.append(link(el, 'part', f' <small>{GAP} 있음</small>' if gap else ''))
+    return ''.join(out)
 
 
 def dataset_key(path, root):

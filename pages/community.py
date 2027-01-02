@@ -15,10 +15,8 @@ samples = study.read()
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE/'reactions.csv'
 FIELDS = ['ID','경로','게임','날짜','날짜 기준','자료','근거','주제','반응','관찰','해석','검증 지표','원문']
-# Custom readers already have curated comment tables with stable, linked record IDs.
-CUSTOM = {'one-armed-drivers': ('audience','reactions'),
-          'speed-keyboard-escape': ('shorts','comments'),
-          'road-to-area-51': ('c22','community')}
+# Explorers made for one report keep their own comment table with stable, linked record IDs.
+CUSTOM = {'one-armed-drivers': 'reactions', 'speed-keyboard-escape': 'comments', 'road-to-area-51': 'community'}
 
 
 def read_rows(path):
@@ -45,8 +43,7 @@ def read_rows(path):
 def card(row, compare=False):
     r = {k:escape(v) for k,v in row.items()}
     slug = r['경로']
-    anchor = 'c22' if slug == 'road-to-area-51' else 'community'
-    name = (f'<a class="voice-name" href="reports/{slug}/report.html#{anchor}">{r["게임"]} ↗</a>'
+    name = (f'<a class="voice-name" href="reports/{slug}/report.html#community">{r["게임"]} ↗</a>'
             if compare else '')
     return f'''<div class="voice" id="voice-{r['ID']}" data-slug="{slug}" data-topic="{r['주제']}"
  data-type="{r['자료']}" data-tone="{r['반응']}" data-date="{r['날짜'] if r['날짜 기준']=='게시' else ''}">
@@ -57,7 +54,7 @@ def card(row, compare=False):
 
 
 def section(slug, rows):
-    dataset = CUSTOM[slug][1] if slug in CUSTOM else 'sample'
+    dataset = CUSTOM.get(slug, 'sample')
     return f'''<div class="voices"><h3 id="community">유저 반응과 행동 패턴</h3>
 <p class="voice-note">2027.01.02 기준 · 공개 사례를 요약했다. 관찰일은 자료를 확인한 날이다. 해석과 지표는 검증할 가설이며 전체 유저의 의견 분포는 알 수 없다.</p>
 {study.section(samples[slug])}
@@ -77,35 +74,10 @@ def insert_once(page, target, replacement):
 def add_to_reader(path, slug, rows):
     page = path.read_text(encoding='utf-8')
     css = '<link rel="stylesheet" href="../../community.css">'
-    if slug == 'road-to-area-51':
-        # Preserve the paginated 22nd chapter and its original comment analysis.
-        slot = '<aside class="shell">'
-        page = insert_once(page, slot, slot+'<a href="../../community.html?game=road-to-area-51">유저 반응 비교 ↗</a>')
-        page = insert_once(page,'</head>',css+'</head>')
-        pos = page.index('</h3>',page.index('id="c22"'))+5
-        block = study.section(samples[slug])
-        page = page[:pos]+'<div class="voices road-study">'+block+'</div>'+page[pos:]
-    else:
-        block = section(slug,rows)
-        if slug == 'sve-audit':
-            page = insert_once(page,'</style>','</style>'+css)
-        else:
-            page = insert_once(page,'</head>',css+'</head>')
-        if slug in CUSTOM:
-            key = CUSTOM[slug][0]
-            start = page.index(f'<section id="{key}"')
-            pos = page.index('</section>',start)
-            page = page[:pos]+block+page[pos:]
-            link = f'<a href="#{key}"><'
-            end = page.index('</a>',page.index(link))+4
-            page = page[:end]+'<a href="#community">유저 반응과 행동 패턴</a>'+page[end:]
-        elif slug == 'sve-audit':
-            slot = f'<h2 id="{standard.AFTER_AUDIENCE}">'
-            page = insert_once(page,slot,block+slot)
-            page = insert_once(page,'</nav>','<a href="report.html#community">유저 반응과 행동 패턴</a></nav>')
-        else:
-            slot = f'<h2 id="{standard.AFTER_AUDIENCE}">'
-            page = insert_once(page,slot,block+slot)
+    page = insert_once(page,'</head>',css+'</head>')
+    page = insert_once(page,f'<h2 id="{standard.AFTER_AUDIENCE}">',section(slug,rows)+f'<h2 id="{standard.AFTER_AUDIENCE}">')
+    after = f'<a class="part" href="#{standard.AFTER_AUDIENCE}">'
+    page = insert_once(page,after,'<a class="sub" href="#community">유저 반응과 행동 패턴</a>'+after)
     path.write_text(page,encoding='utf-8')
 
 

@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 from decimal import Decimal, localcontext
 from statistics import mean, median
 
-from render import HOME, explorer, load_data, report
+from render import HOME, PANELS, article, explorer, load_data
 
 
 def close(actual, saved, precision=5):
@@ -129,12 +129,15 @@ def check_report(t):
     assert len(t['systems']['rows']) == 50
     assert sum(r[2] == '포함' for r in t['systems']['rows']) == 10
     assert len(t['questions']['rows']) == 40 and len(t['factors']['rows']) == 20
-    for name, fn in [('report', report), ('explorer', explorer)]:
-        actual = (HOME / (name + '.html')).read_text('utf-8')
-        expected = '\n'.join(s.rstrip() for s in fn(t).splitlines()) + '\n'
-        assert actual == expected, f'{name}.html is stale. Run render.py'
+    actual = (HOME / 'explorer.html').read_text('utf-8')
+    expected = '\n'.join(s.rstrip() for s in explorer(t).splitlines()) + '\n'
+    assert actual == expected, 'explorer.html is stale. Run render.py'
+    body, _, _ = article()
+    ids = body.xpath('.//@id')
+    assert len(set(ids)) == len(ids) and set(PANELS) <= set(ids)
+    assert len(body.xpath('.//details[contains(@class, "qa")]')) == 40
     print(len(t), 'CSV tables ·', sum(len(v['rows']) for v in t.values()),
-          'rows · both HTML outputs match the source')
+          'rows · the article and explorer match the source')
 
 
 if __name__ == '__main__':

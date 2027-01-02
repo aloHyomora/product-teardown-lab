@@ -1,4 +1,4 @@
-"""Check the two published pages and reproduce the report's numeric comparisons."""
+"""Check the article and explorer and reproduce the report's numeric comparisons."""
 from __future__ import annotations
 
 import json
@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 from lxml import html
 from PIL import Image
 
-from render import ROOT, GUIDE, PARTS, TITLE, build, datasets, records, md_tree
+from render import ROOT, GUIDE, TITLE, article, build, datasets, records, md_tree
 
 
 def mmss(seconds):
@@ -25,27 +25,29 @@ class ReportTest(unittest.TestCase):
         cls.data = datasets()
         cls.rows = {k: records(cls.data, k) for k in cls.data}
         cls.by_id = {row['ID']: row for group in cls.rows.values() for row in group}
-        cls.pages = {key: (ROOT / key).read_text(encoding='utf-8')
-                     for key in ['report.html', 'explorer.html']}
-        cls.report, cls.explorer = [html.fromstring(page) for page in cls.pages.values()]
+        cls.pages = {'explorer.html': (ROOT / 'explorer.html').read_text(encoding='utf-8')}
+        cls.explorer = html.fromstring(cls.pages['explorer.html'])
+        cls.report, cls.head, cls.tail = article()
 
     def test_rebuild(self):
         for filename, markup in build().items():
             self.assertTrue(self.pages[filename] == markup, f'Run render.py to update {filename}')
         self.assertTrue(json.loads(self.explorer.get_element_by_id('tables').text) == self.data)
         self.assertEqual(self.report.find('.//h1').text_content(), TITLE)
-        self.assertEqual([h.text_content() for h in self.report.findall('.//h2')], list(PARTS.values()) + ['Reference'])
-        self.assertNotIn('**', self.report.find('.//article').text_content())
-        self.assertEqual(self.report.xpath('//section/@id'), list(GUIDE))
+        self.assertNotIn('**', self.report.text_content())
+        self.assertEqual([i for i in self.report.xpath('.//h1/@id | .//h2/@id | .//h3/@id') if i in GUIDE], list(GUIDE))
         for tree in (self.report, self.explorer):
             ids = tree.xpath('//@id')
             self.assertEqual(len(set(ids)), len(ids))
-            for rel in tree.xpath('//script/@src | //link/@href'):
+        for markup in (self.pages['explorer.html'], self.head, self.tail):
+            for rel in re.findall(r'<(?:script|link)[^>]* (?:src|href)="([^"]+)"', markup):
                 self.assertTrue((ROOT / rel).is_file(), rel)
-        source = md_tree((ROOT / 'report.md').read_text(encoding='utf-8'))
+        # The shared table of contents replaces the one written for GitHub readers.
+        source = md_tree(re.sub(r'<!-- contents -->.*?<!-- /contents -->', '',
+                                (ROOT / 'report.md').read_text(encoding='utf-8'), flags=re.S))
         self.assertFalse(set(source.xpath('//a/@href')) - set(self.report.xpath('//a/@href')))
         self.assertEqual(len(source.xpath('//table')), len(self.report.xpath('//table')))
-        self.assertEqual(source.xpath('//img/@src'), self.report.xpath('//figure//img/@src'))
+        self.assertEqual(source.xpath('//img/@src'), self.report.xpath('//img/@src'))
 
     def test_csv_and_navigation(self):
         self.assertEqual(set(self.data), {p.stem for p in (ROOT / 'data').glob('*.csv')})
@@ -84,18 +86,16 @@ class ReportTest(unittest.TestCase):
                     self.assertIn(link.fragment, self.report.xpath('//@id'), href)
 
     def test_images(self):
-        figures = self.report.xpath('//figure')
-        self.assertEqual(len(figures), 39)
+        images = self.report.xpath('//img')
+        self.assertEqual(len(images), 39)
         used = Counter()
-        for figure in figures:
-            image, = figure.xpath('./button/img')
+        for image in images:
             self.assertTrue(image.get('alt'))
-            self.assertTrue(figure.xpath('./figcaption//a[@href]'))
+            self.assertTrue(image.getparent().getnext().xpath('./em//a[@href]'))
             src = image.get('src')
             used[src] += 1
             if not src.endswith('.svg'):
                 with Image.open(ROOT / src) as photo:
-                    self.assertEqual(photo.size, (int(image.get('width')), int(image.get('height'))))
                     photo.verify()
         self.assertEqual(used, Counter(p.relative_to(ROOT).as_posix()
                                        for p in (ROOT / 'images').glob('*') if not p.name.startswith('.')))

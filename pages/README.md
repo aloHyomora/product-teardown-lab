@@ -15,14 +15,16 @@ reports/my-game/
     first-play.webp
 ```
 
-- **목차는 [보고서 표준 양식](../prompts/03-report-template.md)을 따른다.** [검사](standard.py)가 빠진 절, 순서, 추가 분석의 구분선과 요청일을 확인하고 어긋나면 배포를 멈춘다. 맞춤 HTML을 포함한 모든 웹 보고서의 `h2` 목차를 마지막에 한 번 더 대조한다.
+- **목차는 [보고서 표준 양식](../prompts/03-report-template.md)을 따른다.** [검사](standard.py)가 빠진 절, 순서, 추가 분석의 구분선과 요청일을 확인하고 어긋나면 배포를 멈춘다. 모든 웹 보고서가 같은 화면과 `h2` 목차를 쓰는지 마지막에 한 번 더 대조한다.
 - Markdown은 첫 줄에 `# 게임 이름`을 쓰고 본문에 `![첫 플레이](images/first-play.webp)`처럼 상대 경로로 이미지를 연결한다. 첫 문단과 `cover.jpg` 등 표지 이미지 또는 첫 로컬 이미지를 목록에 사용한다.
 - 기존 PM 형식인 `reports/pm-<id>.md`도 첫 줄이 `# 제목`이면 자동으로 추가한다. 공용 이미지는 `images/파일명`으로 연결한다. 같은 보고서를 두 형식에 중복 등록하지 않는다.
-- 웹 보고서가 이미 있다면 `report.html`을 올린다. 같은 폴더에 Markdown도 있으면 HTML을 우선한다. 웹 전용 파일은 같은 폴더와 `assets`, `data`, `images`, `figures`, `output`, `css`, `js`, `fonts` 아래에 둔다. 브라우저에서 직접 열 수 있는 상대 경로를 쓴다.
+- **화면은 모든 보고서가 같다.** 왼쪽 목차에는 절마다 `###` 소제목이 번호 없이 이어지고, 본문 디자인은 [공통 스타일](lab.css)과 [공통 스크립트](reader.js)가 맡는다. 원본 폴더에 `report.html`을 두면 빌드가 멈춘다.
+- 그래프나 계산기 같은 전용 기능은 같은 폴더의 `render.py`에 `article()` 함수로 둔다. 본문 트리, `<head>`에 더할 태그, 페이지 끝에 더할 태그를 차례로 돌려주면 빌더가 공통 화면 안에 넣는다. [One Armed Drivers](../reports/one-armed-drivers/render.py)를 참고한다. 전용 스타일은 그 기능에만 적용한다.
+- 웹 전용 파일은 같은 폴더와 `assets`, `data`, `images`, `figures`, `output`, `css`, `js`, `fonts` 아래에 둔다. 브라우저에서 직접 열 수 있는 상대 경로를 쓴다.
 - `explorer.html`이 있으면 그대로 게시한다. 없으면 보고서의 표, 문단, 외부 출처 및 게임 폴더 바로 아래와 `data/`의 UTF-8 CSV에서 검색·정렬 가능한 탐색기를 만든다. CSV에 머리글을 넣고 열 수를 맞춘다. 본문에서는 `explorer.html#file-<CSV 파일 이름>`으로 연결한다.
 - 작업 중에는 게임 폴더에 `.draft` 파일을 두거나 폴더 이름을 `_`로 시작한다. PM 단일 원고는 제목에 `초안`을 넣는다. 이 표시는 Pages 목록에서만 제외하며 공개 저장소에 푸시한 파일은 GitHub에서 볼 수 있다.
 
-Road to Area 51, +1 Speed Vehicle Evolve, +1 Speed Keyboard Escape, One Armed Drivers는 맞춤 화면을 유지하면서 공통 목차를 쓴다. 원고를 고치면 HTML도 함께 갱신한다. Vehicle Evolve는 `reports/sve-audit/render.py`, Keyboard Escape와 One Armed Drivers는 각 폴더의 `render.py`를 실행한다. Road to Area 51의 `report.html`은 직접 고친다.
+Road to Area 51, +1 Speed Vehicle Evolve, +1 Speed Keyboard Escape, One Armed Drivers는 각 폴더의 `render.py`로 전용 기능과 예전 주소를 더한다. 원고를 고치면 웹 보고서는 배포할 때 자동으로 갱신된다. 전용 `explorer.html`은 저장소에 있는 파일을 그대로 쓰므로 자료를 바꿨다면 함께 갱신한다. Keyboard Escape와 One Armed Drivers는 `render.py`를 실행하고, Road to Area 51은 파일 안의 자료를 직접 고친다.
 
 Snipe For Animals는 `reports/snipe-for-animals/report.md` 한 편으로 합쳤다. 이전 주소 `integrated.html`, `followup.html`, `final.html`은 해당 부분으로 이동시킨다. 합치기 전의 `pm-*.md` 네 편은 기록으로 남기며 사이트에는 싣지 않는다.
 

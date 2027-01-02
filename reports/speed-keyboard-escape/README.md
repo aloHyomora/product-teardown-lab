@@ -36,9 +36,9 @@ SecretVerse Studio의 [공식 게임](https://www.roblox.com/games/9508215989268
 python -B reports/speed-keyboard-escape/verify.py
 ```
 
-[검산 코드](verify.py)는 CSV를 읽어 시장 집계와 등급, 첫 60초의 성장량, 레벨별 곡선과 통과 시간, 상품·질문 ID를 확인한다. 두 HTML이 원고·데이터를 반영하는지도 새로 렌더링한 값과 대조한다. 외부 조회나 게임 내부 검증은 수행하지 않는다.
+[검산 코드](verify.py)는 CSV를 읽어 시장 집계와 등급, 첫 60초의 성장량, 레벨별 곡선과 통과 시간, 상품·질문 ID를 확인한다. 본문의 전용 기능과 40문답이 모두 만들어지는지, 탐색기가 데이터를 반영하는지도 확인한다. 외부 조회나 게임 내부 검증은 수행하지 않는다.
 
-[원고](report.md), [자료 선택 목록](tables.txt), CSV를 변경하면 [렌더러](render.py)로 이 폴더의 두 HTML을 함께 갱신한 뒤 검산한다. 관측치가 달라지면 본문 수치와 분석용 PNG도 따로 대조한다.
+[원고](report.md), [자료 선택 목록](tables.txt), CSV를 변경하면 [렌더러](render.py)로 `explorer.html`을 갱신한 뒤 검산한다. 웹 보고서는 배포할 때 원고에서 만들어진다. 관측치가 달라지면 본문 수치와 분석용 PNG도 따로 대조한다.
 
 ```sh
 python -B reports/speed-keyboard-escape/render.py
@@ -48,4 +48,4 @@ work=$(mktemp -d)
 python -B pages/build.py "$work/site"
 ```
 
-저장소의 일반 빌더는 완성된 HTML을 우선한다. 오프라인에서는 이 폴더 전체를 유지한 채 [report.html](report.html) 또는 [explorer.html](explorer.html)을 연다. 원영상과 외부 통계에는 인터넷 연결이 필요하다.
+웹 보고서는 사이트 빌더가 공통 화면으로 만들며, 그래프와 계산기는 `render.py`의 `article()`이 더한다. 오프라인에서는 이 폴더 전체를 유지한 채 [explorer.html](explorer.html)을 열거나 위 명령으로 만든 사이트를 연다. 원영상과 외부 통계에는 인터넷 연결이 필요하다.

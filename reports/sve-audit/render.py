@@ -1,11 +1,6 @@
-"""Rebuild report.html from the PM manuscript with pages/requirements.txt.
-
-Run python reports/sve-audit/render.py after editing reports/pm-5e6201ea-*.md.
-The page styles and the links above the chapter list are kept from report.html.
-"""
+"""Turn the PM manuscript into the body of this report. pages/build.py adds the shared page around it."""
 import re
 import sys
-from html import escape
 from pathlib import Path
 
 from lxml import html
@@ -31,34 +26,16 @@ ANCHORS = {
 }
 
 
-def build():
-    page = (HOME / 'report.html').read_text(encoding='utf-8')
+def article():
+    """Body, extra head markup and extra markup at the end of the page."""
     body = MarkdownIt('commonmark', {'html': False}).enable('table').render(SOURCE.read_text(encoding='utf-8'))
-    tree = html.fragment_fromstring(body, create_parent='div')
-    standard.validate(tree, SOURCE.name)
-    links, used = [], set()
-
-    def heading(match):
-        level, title = match[1], match[2]
-        plain = ' '.join(html.fragment_fromstring(title, create_parent='p').text_content().split())
-        key = ANCHORS.get(plain) or re.sub(r'[^\w -]', '', plain.lower()).replace(' ', '-')
-        assert key not in used, f'중복 제목: {plain}'
-        used.add(key)
-        if level in '23':
-            style = ' class="part"' if level == '2' else ''
-            links.append(f'<a{style} href="#{key}">{escape(plain)}</a>')
-        return f'<h{level} id="{key}">{title}</h{level}>'
-
-    body = re.sub(r'<h([2-5])>(.*?)</h\1>', heading, body)
-    body = body.replace('<table>', '<div class="wrap"><table>').replace('</table>', '</table></div>')
     body = body.replace('src="images/', 'src="../images/').replace('href="sve-audit/"', 'href="README.md"')
     body = body.replace('href="sve-audit/', 'href="').replace('href="QA.md"', 'href="QA.html"')
-    body = body.replace('<h1>', '<h1 id="s1">', 1)  # the opening was chapter 1
-    page = re.sub(r'(<nav>.*?<hr>).*?</nav>', lambda m: m[1] + ''.join(links) + '</nav>', page, count=1, flags=re.S)
-    page = re.sub(r'<article>.*?</article>', lambda m: '<article>' + body + '</article>', page, count=1, flags=re.S)
-    (HOME / 'report.html').write_text(page, encoding='utf-8', newline='\n')
-    print('report.html', len(used), 'headings')
-
-
-if __name__ == '__main__':
-    build()
+    tree = html.fragment_fromstring(body, create_parent='div')
+    standard.validate(tree, SOURCE.name)
+    tree.find('h1').set('id', 's1')  # the opening was chapter 1
+    for h in tree.iter('h2', 'h3'):
+        if standard.plain(h) in ANCHORS:
+            h.set('id', ANCHORS[standard.plain(h)])
+    standard.heading_ids(tree)
+    return tree, '', ''

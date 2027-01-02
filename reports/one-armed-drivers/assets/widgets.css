@@ -1,0 +1,81 @@
+/* Widgets of this report. pages/lab.css styles everything else. */
+.prose{--pine:#006e65;--dark:#102e3c;--yellow:#ffcb62;--sans:inherit;--mono:ui-monospace,Consolas,monospace}
+.widget button,.widget input,.widget select{font:inherit;color:inherit}
+.widget input,.widget select{min-width:0;background:white;border:1px solid #b8cac8;border-radius:7px;padding:9px 10px}
+.h0{--cat:#09665a}.h1{--cat:#26588a}.h2{--cat:#6b51a3}.h3{--cat:#58372c}.h4{--cat:#ae470d}.h5{--cat:#52646e}.h6{--cat:#766e67}
+.widget{background:#fff;border:1px solid #c8d8d4;border-radius:12px;box-shadow:0 4px 14px #17393805;padding:24px;margin:24px 0 28px;line-height:1.55;font-variant-numeric:tabular-nums}
+.widget-head,.widget-foot,.range-values,.cash-result,.hand-axis,.mile-scale{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.widget-head b{font-size:19px;letter-spacing:-.035em;color:var(--dark)}
+.widget a,.widget-foot,.widget-head .tiny,.widget p{font-size:14px}
+.widget p,.widget-foot,.widget-head .tiny{color:var(--muted)}
+.prose .widget p{margin:9px 0 0;line-height:1.65}
+.presets{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}
+.widget button{font-size:14px;border:1px solid #bdd1cd;border-radius:7px;padding:7px 12px;min-height:38px;line-height:1.4;background:#f7f9f8;font-weight:630}
+.widget button[aria-pressed=true],.widget button:not(:disabled):hover{color:#fff;background:#0c4651;border-color:#0c4651}
+.widget input[type=range]{width:100%;height:30px;padding:0;accent-color:var(--pine);display:block;margin:12px 0 0;cursor:ew-resize}
+.cash-fields{display:grid;grid-template-columns:1fr 1fr 1fr 1.85fr;gap:12px}
+.cash-fields label{display:grid;gap:6px;font-size:14px;font-weight:650;color:#314e5c}
+.cash-fields input,.cash-fields select{font-size:16px;background:#fff;width:100%;height:44px}
+.cash-result{padding:17px 20px;margin:18px 0 12px;background:#102e3c;border-radius:8px;flex-wrap:wrap}
+.cash-result span{color:white;font:600 16px var(--mono)}
+.cash-result strong{color:var(--yellow);font-size:19px}
+.cash-result.pass strong{color:#9ae7c5}
+.hand-grid{display:grid;grid-template-columns:repeat(37,minmax(0,1fr));gap:2px;margin:20px 0 4px}
+.hand-grid .hand{border-radius:3px;line-height:38px;text-align:center;color:white;font-size:12px;text-decoration:none;background:var(--cat)}
+.hand-grid .hand:hover{outline:2px solid #092e41;outline-offset:1px}
+.hand-axis,.mile-scale{font:12px var(--mono);color:#5a6a74}
+.key{display:flex;gap:7px 18px;flex-wrap:wrap;font-size:14px;margin:16px 0 12px}
+.key i{display:inline-block;border-radius:2px;width:10px;height:10px;margin-right:5px;background:var(--cat)}
+.range-values{margin:19px 0 25px;font-size:15px}
+.mile-track{margin:0 7px;background:#dbe5e4;height:8px;border-radius:5px;position:relative}
+#miles{height:100%;background:#0a736b;border-radius:5px}
+.mile-track a{position:absolute;top:4px;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid #27535c}
+.mile-track a.earned{background:var(--yellow);border-color:#17424a}
+.mile-track a:hover{outline:3px solid #e59847}
+#plot{width:100%;height:auto;display:block;margin:20px 0 8px;cursor:crosshair;overflow:visible;touch-action:pan-y}
+#plot text{font-family:var(--sans);font-size:16px;fill:#475f6e}
+#plot .event-note{fill:#943f10;font-weight:670}
+#plot .peak-label{fill:var(--pine);font-weight:750}
+#plot .grid path{stroke:#d3e1df;stroke-width:1}
+.chart-actions,.chart-actions div{display:flex;align-items:center;gap:14px;font-size:15px}
+.chart-actions strong{font-size:18px}
+.chart-actions button{min-width:40px}
+#chart-link{margin-left:auto}
+@media(max-width:960px){
+  .hand-grid{gap:1px}
+}
+@media(max-width:760px){
+  .cash-fields{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cash-fields label:last-child{grid-column:1/-1}
+  .hand-grid{grid-template-columns:repeat(13,1fr);gap:4px;margin-bottom:0}
+  .hand-axis{display:none}
+  .widget{padding:19px}
+}
+@media(max-width:650px){
+  .widget{padding:16px 14px}
+  .widget-head{align-items:baseline;flex-wrap:wrap}
+  .widget-head b{font-size:17px}
+  .widget-head .tiny,.widget a,.widget-foot,.widget p{font-size:13px}
+  .widget button{padding:8px 10px;font-size:13px}
+  .cash-fields{gap:10px 8px}
+  .cash-fields label{font-size:12px}
+  .cash-result{padding:14px}
+  .cash-result span{font-size:14px}
+  .cash-result strong{font-size:16px}
+  .hand-grid .hand{font-size:11px}
+  .hand-grid{grid-template-columns:repeat(10,1fr)}
+  .range-values{font-size:14px}
+  .mile-scale{font-size:11px}
+  .mile-track a{width:13px;height:13px;border-width:2px}
+  #plot text{font-size:24px}
+  #plot .event-note{font-size:23px;transform:translate(68px,-5px)}
+  #plot .peak-label{font-size:24px;transform:translate(-8px,0)}
+  .chart-actions,.chart-actions div{gap:7px;flex-wrap:wrap;font-size:13px}
+  .chart-actions strong{font-size:15px}
+  .chart-actions button{min-width:34px}
+  .chart-actions #chart-link{margin-left:auto}
+  .history .presets{display:grid;grid-template-columns:1fr 1fr}
+}
+@media print{
+  .widget{print-color-adjust:exact}
+}

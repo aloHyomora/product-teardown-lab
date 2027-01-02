@@ -1,49 +1,18 @@
 'use strict';
 
+const byId = id => document.getElementById(id);
+const records = JSON.parse(byId('records').textContent);
+const fmt = n => Number(n).toLocaleString('ko-KR', {maximumFractionDigits: 2});
+const safe = value => String(value).replace(/[&<>"']/g, ch =>
+  ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[ch]));
+const timeLink = (label, url) => '<a class="video" target="_blank" rel="noopener noreferrer" href="' +
+  safe(url) + '">' + safe(label) + ' ↗</a>';
+
+function gameShot(file, label, details) {
+  return '<img src="images/' + encodeURIComponent(file) + '" alt="' + safe(label) + '"><figcaption>' + details + '</figcaption>';
+}
+
 document.querySelectorAll('[data-interactive]').forEach(el => { el.hidden = false; });
-
-const contents = byId('nav');
-const menuButton = byId('menu');
-const mobileNav = matchMedia('(max-width: 960px)');
-function showMenu(open) {
-  menuButton.setAttribute('aria-expanded', String(open));
-  contents.classList.toggle('open', open);
-  if (open) contents.querySelector('[aria-current]')?.focus({preventScroll:true});
-}
-menuButton.onclick = () => showMenu(!contents.classList.contains('open'));
-document.addEventListener('click', event => {
-  if (event.target !== menuButton && (!contents.contains(event.target) || event.target.closest('a'))) showMenu(false);
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && contents.classList.contains('open')) {
-    showMenu(false);
-    menuButton.focus();
-  }
-});
-
-const toc = [...contents.querySelectorAll('a')];
-const chapters = toc.map(a => byId(a.hash.slice(1)));
-let currentLink;
-let queued = false;
-function markReading() {
-  queued = false;
-  const end = document.documentElement.scrollHeight - innerHeight;
-  byId('progress').style.transform = 'scaleX(' + Math.min(1, Math.max(0, scrollY / end)) + ')';
-  const ix = scrollY >= end - 4 ? chapters.length - 1 :
-    chapters.reduce((acc, chapter, i) => chapter.getBoundingClientRect().top <= 140 ? i : acc, 0);
-  if (toc[ix] === currentLink) return;
-  currentLink?.removeAttribute('aria-current');
-  currentLink = toc[ix];
-  currentLink.setAttribute('aria-current', 'location');
-  const y = currentLink.offsetTop - contents.scrollTop;
-  if (!mobileNav.matches && (y < 48 || y > contents.clientHeight - 55)) {
-    contents.scrollTop = currentLink.offsetTop - contents.clientHeight / 2;
-  }
-}
-window.addEventListener('scroll', () => {
-  if (!queued) requestAnimationFrame(markReading);
-  queued = true;
-}, {passive: true});
 
 const questions = [...document.querySelectorAll('details.qa')];
 const qFilter = byId('find-question');
@@ -274,9 +243,7 @@ updateWins();
 const redraw = new ResizeObserver(() => {
   updateHour();
   updateGrowth();
-  markReading();
 });
 redraw.observe(view);
 redraw.observe(chart);
-markReading();
 visitAnchor();

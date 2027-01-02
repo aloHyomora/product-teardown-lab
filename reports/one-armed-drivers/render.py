@@ -1,4 +1,4 @@
-"""Render this report and the offline-capable explorer from report.md and data/*.csv."""
+"""Widgets and body of this report, and its offline-capable explorer, from report.md and data/*.csv."""
 from __future__ import annotations
 
 import csv
@@ -40,9 +40,6 @@ GUIDE = {
     'ops': 'A1 유저 연령대와 커뮤니티 운영',
     'reference': 'Reference',
 }
-# The shared table of contents (pages/standard.py) and the first chapter of each section.
-PARTS = dict(zip(['market', 'choice', 'start', 'controls', 'cash', 'shop', 'audience', 'crew', 'live', 'peers', 'test'],
-                 standard.NUMBERED, strict=True)) | {'ops': standard.EXTRA}  # the first requested addition
 # Columns selected for the compact table. All other columns are in the detail pane.
 SECTIONS = {
     '주행과 행동': [
@@ -150,40 +147,6 @@ def dialog():
 <div id="view-caption"></div></dialog>'''
 
 
-def still(img, caption):
-    src = img.get('src')
-    alt = esc(img.get('alt'))
-    if src.endswith('.svg'):
-        doc = etree.parse(str(ROOT / src))
-        w,h = (doc.getroot().get(i) for i in ('width','height'))
-    else:
-        with Image.open(ROOT / src) as pic:
-            w, h = pic.size
-    classes = ['photo']
-    if src.endswith('.svg'):
-        classes.append('sketch')
-    elif int(w) < 300:
-        classes.append('crop')
-    elif int(w) / int(h) < 1.1:
-        classes.append('square')
-    path = esc(src)
-    loading = 'fetchpriority="high"' if 'official-' in src else 'loading="lazy" decoding="async"'
-    credit = write_html(caption).removeprefix('<em>').removesuffix('</em>')
-    return f'''<figure class="{' '.join(classes)}">
-<button type="button" class="magnify" aria-label="{alt} 크게 보기">
-<img src="{path}" alt="{alt}" width="{w}" height="{h}" {loading}>
-<span aria-hidden="true">⤢</span></button>
-<figcaption>{credit}</figcaption></figure>'''
-
-
-def figures(items):
-    out = []
-    for i in range(0, len(items), 2):
-        part = items[i:i+2]
-        out.append('<div class="pair">' + ''.join(part) + '</div>' if len(part) == 2 else part[0])
-    return '\n'.join(out)
-
-
 def transform(tree):
     for a in tree.xpath('.//a[@href]'):
         href = a.get('href')
@@ -208,51 +171,6 @@ def transform(tree):
 def md_tree(s):
     parser = MarkdownIt('commonmark', {'html': True}).enable('table')
     return transform(html.fragment_fromstring(parser.render(s),create_parent='div'))
-
-
-def tag_labels(text):
-    labels = ['확인','관찰','추정','해석','미확인']
-    return re.sub(r'\[(확인|관찰|추정|해석|미확인)\]',
-                  lambda m: f'<span class="label label-{labels.index(m[1])}">{m[0]}</span>',text)
-
-
-def nav_markup():
-    links = []
-    for n,(key,name) in enumerate(GUIDE.items()):
-        if key in PARTS:
-            links.append(f'<b class="group">{PARTS[key]}</b>')
-        links.append(f'<a href="#{key}"><span>{n:02d}</span>{name}</a>')
-    return '<nav class="chapter-links" aria-label="목차">' + ''.join(links) + '</nav>'
-
-
-def opening(md):
-    tree = md_tree(md)
-    title = clean(tree.find('h1'))
-    assert title == TITLE
-    intro = clean(tree.find('p'))
-    call = clean(tree.find('blockquote')[1]).replace('[해석] ','')
-    image = still(tree.xpath('p/img')[0],tree.xpath('p/em')[0])
-    lists = tree.findall('ul')
-    picks = []
-    for i,(li, to) in enumerate(zip(lists[0].findall('li'),('damage','test','shop'),strict=True),1):
-        marker = li.find('.//strong')
-        picks.append(f'''<li><a href="#{to}"><strong><i>{i:02d}</i>{clean(marker)} <span>↘</span></strong>
-<span>{esc(marker.tail.strip())}</span></a></li>''')
-    added = ''.join('<p>' + esc(li.text or '') + ''.join(write_html(el) + esc(el.tail or '') for el in li) + '</p>'
-                    for li in (lists[1] if len(lists) > 1 else []))
-    if added:
-        added = f'<div class="take"><b>추가 분석에서 더해진 판단</b><div>{added}</div></div>'
-    return f'''<section id="verdict" class="opening">
-<div class="hero"><div class="wrap hero-inner">
-<div class="hero-copy">
-<div class="eyebrow"><span>ROBLOX</span><b> / </b>VEHICLE SIM<b> / </b>2027. 01. 01</div>
-<h1>One Armed Drivers <small>[ALPHA]</small></h1>
-<p>{esc(intro)}</p>
-<div class="stats"><a href="#reference">플레이 영상 7편</a><a href="explorer.html#timeline">판독 장면 343개</a><a href="#test">실험 제안 9개</a></div>
-</div>{image}</div></div>
-<div class="wrap decisions">
-<div class="take"><b>핵심 인사이트 · 결론</b><span>{esc(call)}</span></div>
-<ul>{''.join(picks)}</ul>{added}</div></section>'''
 
 
 def hands(data):
@@ -365,72 +283,31 @@ def market(data):
 <script type="application/json" id="points">{pack(stream)}</script></div>'''
 
 
-def chapter(key, n, markup, data):
-    tree = md_tree(markup)
-    first = tree[0]
-    level = 'h2' if key == 'reference' else 'h3'
-    assert first.tag == level
-    title = clean(first)
-    widgets = {'hands': hands, 'badges': badge_map, 'market':market, 'budget':budget}
-    body = []
-    pictures = []
-    idx = 1
-    while idx < len(tree):
-        el = tree[idx]
-        idx += 1
-        if el.tag == 'p' and el.find('img') is not None:
-            pictures.append(still(el.find('img'), tree[idx].find('em')))
-            idx += 1
-            continue
-        if pictures:
-            body.append(figures(pictures))
-            pictures = []
+def article():
+    """Body, extra head markup and extra markup at the end of the page. pages/build.py adds the shared page."""
+    data = datasets()
+    source = (ROOT/'report.md').read_text(encoding='utf-8')
+    tree = md_tree(re.sub(r'<!-- contents -->.*?<!-- /contents -->\n?', '', source, flags=re.S))
+    tree.find('h1').set('id', 'verdict')
+    widgets = {'hands': hands, 'badges': badge_map, 'market': market, 'budget': budget}
+    keys, key = [], None
+    for el in list(tree):
         if el.tag is etree.Comment:
             token = el.text.strip()
             if token.startswith('widget:'):
-                body.append(widgets[token.split(':')[1]](data))
-        elif el.tag == 'table':
-            body.append(f'<div class="table-wrap">{write_html(el)}</div>')
-        else:
-            if el.tag == 'p' and len(el) == 1 and el[0].tag == 'em':
-                el.set('class','footnote')
-            body.append(write_html(el))
-    body.append(figures(pictures))
-    prose = tag_labels('\n'.join(body))
-    part = ''
-    if key in PARTS:
-        anchor = re.sub(r'[^\w -]', '', PARTS[key]).replace(' ', '-')
-        part = f'<h2 class="part" id="{anchor}">{PARTS[key]}</h2>\n'
-    return f'''{part}<section id="{key}" class="chapter">
-<div class="chapter-index"><span>{n:02d}</span>{GUIDE[key] if key != "reference" else "조사 방법과 출처"}</div>
-<{level} class="title">{esc(title)}</{level}>
-{prose}</section>'''
-
-
-def report(data):
-    source = (ROOT/'report.md').read_text(encoding='utf-8')
-    intro, rest = re.split(r'<!-- contents -->.*?<!-- /contents -->',source,flags=re.S)
-    standard.validate(md_tree(re.sub(r'(?m)^<a id=.*\n','',source)), 'one-armed-drivers')
-    parts = re.split(r'<a id="([a-z]+)"></a>\s*',re.sub(rf'(?m)^(## (\d.*|{standard.EXTRA})|---)\n','',rest))[1:]
-    assert parts[::2] == list(GUIDE)[1:]
-    chapters = [chapter(key,n,markup,data) for n,(key,markup)
-                in enumerate(zip(parts[::2],parts[1::2],strict=True),1)]
-    description = source.splitlines()[2]
-    return head('웹 보고서',description) + f'''<link rel="stylesheet" href="assets/reader.css">
-<script defer src="assets/reader.js"></script><script defer src="assets/lightbox.js"></script></head>
-<body class="reader">{header('report')}
-<main id="main">{opening(intro)}
-<div class="wrap essay">
-<aside class="contents" aria-label="보고서 탐색"><div class="toc-wrap">
-<button class="toggle" id="toc-toggle" aria-controls="toc" aria-expanded="false">
-<span>목차</span><b id="current-section">핵심 판단</b><i aria-hidden="true">⌄</i></button>
-<div class="toc" id="toc"><div class="toc-heading">보고서 목차</div>
-{nav_markup()}<a class="toc-action" href="explorer.html">데이터 탐색기 <span>↗</span></a></div></div></aside>
-<article>{''.join(chapters)}
-<footer class="end"><a href="#verdict">↑ 처음으로</a><a href="explorer.html">데이터 탐색기 →</a></footer></article>
-</div></main>
-{dialog()}</body></html>
-'''
+                el.addprevious(html.fragment_fromstring(widgets[token.split(':')[1]](data)))
+            el.drop_tree()
+        elif el.tag == 'p' and not clean(el) and el.xpath('a[@id]'):
+            key = el[0].get('id')
+            el.drop_tree()
+        elif key and (el.tag == 'h3' or clean(el) == standard.REFERENCE):
+            el.set('id', key)
+            keys.append(key)
+            key = None
+    assert keys == list(GUIDE)[1:], keys
+    standard.validate(tree, 'one-armed-drivers')
+    return (tree, '<link rel="stylesheet" href="assets/widgets.css">',
+            '<script src="assets/widgets.js"></script>')
 
 
 def explorer(data):
@@ -508,7 +385,7 @@ def explorer(data):
 
 def build():
     data = datasets()
-    return {'report.html': report(data), 'explorer.html': explorer(data)}
+    return {'explorer.html': explorer(data)}
 
 
 if __name__ == '__main__':

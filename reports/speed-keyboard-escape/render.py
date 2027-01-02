@@ -36,11 +36,6 @@ SECTIONS = [
     ('questions', '핵심 질문 40개'), ('ops', 'A1 유저 연령대와 커뮤니티 운영'),
     ('reference', 'Reference'), ('qa', 'QA 결과와 한계')
 ]
-# The shared table of contents (pages/standard.py) by the position of its first chapter.
-PARTS = dict(zip([1, 4, 6, 8, 12, 18, 19, 20, 21, 22, 24], standard.NUMBERED, strict=True))
-PARTS[28] = standard.EXTRA
-REFERENCE = [key for key, _ in SECTIONS].index('reference')
-
 
 def pack(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c').replace('&', r'\u0026')
@@ -83,27 +78,23 @@ def load_data():
 
 
 def page(content, section, description, script='', data=None):
-    is_report = section == '웹 보고서'
-    switch = ('explorer.html', '데이터 탐색기') if is_report else ('report.html', '웹 보고서')
-    menu = '<button class="flat" type="button" id="menu" aria-controls="nav" aria-expanded="false">목차</button>' if is_report else ''
-    progress = '<div class="progress" id="progress"></div>' if is_report else ''
     return f'''<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102639">
+<meta name="theme-color" content="#ffffff">
 <title>{NAME} · {section} | Product Teardown Lab</title>
 <meta name="description" content="{escape(description)}">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="{'reader' if is_report else 'explore'}" id="top">
+<body class="explore" id="top">
 <a class="skip" href="#main">본문으로</a>
 <header class="bar"><div class="wrap">
 <a href="../../" class="brand" aria-label="Product Teardown Lab 전체 보고서"><span class="logo" aria-hidden="true"></span>Product Teardown Lab</a>
 <span class="where">{section}</span>
-<nav aria-label="화면 이동">{menu}<a class="flat home" href="../../">전체 보고서</a><a class="switch" href="{switch[0]}">{switch[1]} <span aria-hidden="true">↗</span></a></nav>
-</div>{progress}</header>
+<nav aria-label="화면 이동"><a class="flat home" href="../../">전체 보고서</a><a class="switch" href="report.html">웹 보고서 <span aria-hidden="true">↗</span></a></nav>
+</div></header>
 {content}
 <dialog id="lightbox" aria-label="이미지 크게 보기"><form method="dialog"><button aria-label="닫기" class="close">닫기 ×</button></form><figure><div class="pan"></div><figcaption></figcaption></figure></dialog>
 <script type="application/json" id="records">{pack(data)}</script>
@@ -144,100 +135,23 @@ def load_report(tables):
         assert all(len(row) == cols for row in tbl.xpath('./tbody/tr'))
         for th in tbl.xpath('./thead/tr/th'):
             th.set('scope', 'col')
-        title = ' · '.join(th.text_content() for th in tbl.xpath('./thead/tr/th')[:3])
-        outer = html.Element('div', {'class': 'table', 'aria-label': title, 'role': 'region', 'tabindex': '0'})
-        tbl.getparent().replace(tbl, outer)
-        outer.append(tbl)
-        tbl.set('class', f'cols-{cols}')
-    for p in doc.xpath('./p'):
-        if p.text:
-            prefix = re.match(r'^\[(공식 자료|영상 관찰|계산|외부 통계|외부 자료|분석 가설|미확인)\] ', p.text)
-            if prefix:
-                tag = html.Element('span', {'class': 'tag', 'data-type': prefix[1]})
-                tag.text = prefix[1]
-                tag.tail = ' ' + p.text[prefix.end():]
-                p.text = None
-                p.insert(0, tag)
     pics = {r[6]: r[0] for r in tables['screens']['rows']}
     locations = {}
-    for i, img in enumerate(doc.xpath('.//img')):
-        p = img.getparent()
-        caption = p.getnext()
+    for img in doc.xpath('.//img'):
+        caption = img.getparent().getnext()
         assert caption is not None and caption[0].tag == 'em'
-        src_path = img.get('src')
-        actual = src_path.endswith('.jpg')
-        name = Path(src_path).name
-        uid = pics[name] if actual else 'plot-' + Path(src_path).stem
+        name = Path(img.get('src')).name
+        actual = name.endswith('.jpg')
+        uid = pics[name] if actual else 'plot-' + Path(name).stem
         locations[name] = uid
-        with Image.open(HOME / src_path) as im:
-            img.set('width', str(im.width))
-            img.set('height', str(im.height))
+        with Image.open(HOME / img.get('src')) as im:
             im.verify()
-        if i:
-            img.set('loading', 'lazy')
-        else:
-            img.set('fetchpriority', 'high')
-        img.set('decoding', 'async')
-        frame = html.Element('figure', {'class': 'scene' if actual else 'plot', 'id': uid})
-        btn = etree.SubElement(frame, 'button', {'class': 'magnify', 'type': 'button',
-                                                'aria-label': '확대 · ' + img.get('alt')})
-        btn.append(img)
-        cap = etree.SubElement(frame, 'figcaption')
-        caption[0].tag = 'span'
-        cap.append(caption[0])
+        img.getparent().set('id', uid)
         if actual:
-            link = etree.SubElement(cap, 'a', {'class': 'picref', 'href': f'explorer.html#screens/{uid}'})
+            link = etree.SubElement(caption[0], 'a', {'href': f'explorer.html#screens/{uid}'})
             link.text = uid
-        doc.remove(caption)
-        doc.replace(p, frame)
-    chunks = [[]]
-    for el in doc:
-        if el.tag == 'hr' or el.tag == 'h2' and el.text != standard.REFERENCE:
-            continue  # report() adds the shared section headings
-        if el.tag in ('h2', 'h3'):
-            chunks.append([])
-        chunks[-1].append(el)
-    assert len(chunks) == len(SECTIONS) and chunks[REFERENCE][0].text == standard.REFERENCE
-    return chunks, locations
-
-
-def menu():
-    out = ['<a href="#overview" class="overview-link">핵심 결론</a>']
-    for i, (key, name) in enumerate(SECTIONS[1:], 1):
-        if i in PARTS:
-            out.append(f'<div class="group">{PARTS[i]}</div>')
-        if i == REFERENCE:
-            out.append('<div class="group">출처와 검증</div>')
-        out.append(f'<a href="#{key}"><small>{i:02}</small>{name}</a>')
-    return '<aside id="nav"><nav aria-label="보고서 목차">' + '\n'.join(out) + '</nav></aside>'
-
-
-def intro(ch):
-    heading, lead, quote, steps, key, picture, label, added, by = ch
-    short = [
-        '반응하는 길과 성장, 정산 선택, 실패 뒤 재출발',
-        '키 눌림과 소리, 복귀 거리, 장비 구매 후 획득량 안내',
-        '다단계 초월, 장비 종류 확대와 대형 행사'
-    ]
-    decisions = ''.join(f'<li><b>{label}</b><span>{s}</span></li>' for label, s in
-                        zip(['먼저 만들 것', '비교 실험할 것', '보류할 것'], short))
-    return f'''<section class="intro" id="overview"><div class="wrap">
-<div class="hero">
-<div class="opening"><div class="overline">ROBLOX <i></i> SECRETVERSE STUDIO <i></i> 2026.12.31</div>
-{markup(heading)}{markup(lead)}{markup(quote)}</div>
-<div class="visual">{markup(picture)}
-<div class="kpis"><a href="#market"><small>30일 평균 동접 · S</small><b>17,154<span>명</span></b></a>
-<a href="explorer.html#refresh/CK10"><small>최근 7일 전주비</small><b>−10.83<span>%</span></b></a>
-<a href="#reset"><small>실패 후 재출발 · K</small><b>1.87<span>영상초</span></b></a></div></div>
-</div>
-<ol class="decisions">{decisions}</ol>
-<div class="key">{markup(key)}</div>
-<div class="key">{markup(label)}{markup(added)}</div>
-</div></section>
-<div class="wrap context"><details><summary>판단 근거와 조사 범위</summary>{markup(steps)}{markup(by)}
-<p>독립 시험 계정 없이 공개 화면과 자료를 분석했다. 표본 시각은 원영상 기준이며 플레이 시간, 이탈률과 실제 구매액은 확인하지 못했다.</p></details>
-<div class="quick"><a href="#first">첫 60초</a><a href="#simulation">성장 계산기</a><a href="#wallet">장비 손익</a><a href="#questions">질문 40개</a><a href="#reference">근거</a></div></div>'''
-
+            link.getprevious().tail = (link.getprevious().tail or '') + ' ' if link.getprevious() is not None else ''
+    return doc, locations
 
 
 MARKET = '''
@@ -292,13 +206,13 @@ PANELS = {'market': (2, MARKET), 'first': (2, TIMELINE), 'simulation': (3, SIMUL
 
 
 def questions(nodes, tables):
-    assert len(nodes) == 122
-    out = [''.join(map(markup, nodes[:2])), '''
+    assert len(nodes) == 123
+    out = [''.join(map(markup, nodes[:3])), '''
 <div class="q-tools" data-interactive hidden>
 <input id="find-question" type="search" aria-label="질문과 답 검색" placeholder="질문과 답 검색">
 <span id="q-count" role="status"></span><button type="button" id="toggle">모두 열기</button></div>''']
     for i, row in enumerate(tables['questions']['rows']):
-        q, answer, limit = nodes[2+3*i:5+3*i]
+        q, answer, limit = nodes[3+3*i:6+3*i]
         uid, sep, question = q.text_content().partition(' · ')
         assert sep and uid == row[0] and question == row[2]
         out.append(f'''<details class="qa" id="{uid}"><summary><b>{uid}</b> {escape(question)}</summary>
@@ -306,28 +220,9 @@ def questions(nodes, tables):
     return '\n'.join(out)
 
 
-def body_blocks(nodes, key, tables):
-    if key == 'questions':
-        return questions(nodes, tables)
-    after, panel = PANELS.get(key, (0, ''))
-    blocks = []
-    j = 0
-    while j < len(nodes):
-        el = nodes[j]
-        if (el.get('class') == 'scene' and j+1 < len(nodes) and
-                nodes[j+1].get('class') == 'scene' and j+1 != after):
-            blocks.append('<div class="pair">' + markup(el) + markup(nodes[j+1]) + '</div>')
-            j += 2
-        else:
-            blocks.append(markup(el))
-            j += 1
-        if j == after:
-            blocks.append(panel)
-    return '\n'.join(blocks)
-
-
-def report(tables):
-    chunks, anchors = load_report(tables)
+def article():
+    """Body, extra head markup and extra markup at the end of the page. pages/build.py adds the shared page."""
+    tables = load_data()
     data = {'timeline': tables['timeline']['rows'],
             'thresholds': [[int(r[5]), int(r[4])] for r in tables['upgrades']['rows'][:8]],
             'profiles': [[r[1].replace(' 가정', ''), float(r[4])*100, float(r[3]), float(r[5])]
@@ -337,26 +232,33 @@ def report(tables):
         assert len(data[key]) == 720
     assert len(data['profiles']) == 5 and len(data['timeline']) == 11
     assert all((HOME/'images'/r[8]).is_file() for r in data['timeline'])
-    content = ['<main id="main">', intro(chunks[0]), '<div class="wrap layout">', menu(), '<article>']
-    for i, chunk in enumerate(chunks[1:], 1):
-        key = SECTIONS[i][0]
-        if i in PARTS:
-            group = PARTS[i]
-            anchor = re.sub(r'[^\w -]', '', group).replace(' ', '-')
-            content.append(f'<h2 class="part" id="{anchor}">{group}</h2>')
-        elif i == REFERENCE:
-            group = '출처와 검증'
-        content.append(f'''<section id="{key}" class="chapter">
-<div class="kicker"><a href="#{key}" aria-label="{i}절 링크">{i:02}</a> {group}</div>
-{markup(chunk[0])}
-{body_blocks(chunk[1:], key, tables)}
-</section>''')
-    content.append('''</article></div></main><footer><div class="wrap"><a href="#top">맨 위로 ↑</a>
-<a href="explorer.html">전체 데이터 탐색기 ↗</a></div></footer>''')
-    result = page('\n'.join(content), '웹 보고서', chunks[0][1].text_content(), 'reader', data)
-    assert len(anchors) == len(tables['screens']['rows']) + 20
-    return result
-
+    doc, pictures = load_report(tables)
+    assert len(pictures) == len(tables['screens']['rows']) + 20
+    doc.find('h1').set('id', SECTIONS[0][0])
+    chapters = [el for el in doc if el.tag == 'h3' or el.tag == 'h2' and el.text == standard.REFERENCE]
+    assert len(chapters) == len(SECTIONS) - 1
+    for h, (key, _) in zip(chapters, SECTIONS[1:]):
+        h.set('id', key)
+    for key, (after, panel) in PANELS.items():
+        # A picture and its caption count as one block.
+        el, = doc.xpath(f'./h3[@id="{key}"]')
+        for _ in range(after):
+            el = el.getnext()
+            if el.find('img') is not None:
+                el = el.getnext()
+        el.addnext(html.fragment_fromstring(panel.strip()))
+    start, = doc.xpath('./h3[@id="questions"]')
+    nodes = []
+    for el in start.itersiblings():
+        if el.tag in ('h2', 'h3', 'hr'):
+            break
+        nodes.append(el)
+    group = html.fragment_fromstring(questions(nodes, tables), create_parent='div')
+    for el in nodes:
+        doc.remove(el)
+    start.addnext(group)
+    return (doc, '<link rel="stylesheet" href="assets/widgets.css">',
+            f'<script type="application/json" id="records">{pack(data)}</script><script src="assets/widgets.js"></script>')
 
 
 def explorer(tables):
@@ -408,7 +310,7 @@ def explorer(tables):
 
 def build():
     tables = load_data()
-    for target, render in [('report', report), ('explorer', explorer)]:
+    for target, render in [('explorer', explorer)]:
         result = render(tables)
         doc = html.document_fromstring(result, parser=html.HTMLParser(huge_tree=True))
         ids = Counter(doc.xpath('//@id'))

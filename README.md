@@ -4,7 +4,7 @@
 
 로그인이나 설치 없이 브라우저에서 보고서를 읽고 표를 검색할 수 있습니다.
 
-새 역기획은 `reports/<게임명>/report.md` 또는 `report.html`을 `main`에 올리면 웹 목록과 데이터 탐색기에 자동으로 반영됩니다. [등록 방법](pages/README.md) · [자동 배포 상태](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)
+새 역기획은 `reports/<게임명>/report.md`를 `main`에 올리면 웹 목록과 데이터 탐색기에 자동으로 반영됩니다. [등록 방법](pages/README.md) · [자동 배포 상태](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)
 
 | 게임 | 웹 보고서 | 데이터 탐색기 |
 |---|---|---|
@@ -21,8 +21,6 @@
 
 [진화 경로](reports/images/sve-tree.png) · [레벨별 성장 비용](reports/sve-audit/levels.csv) · [초기화와 보존](reports/sve-audit/reset.csv) · [판매 상품 80개](reports/sve-audit/bm-audit.csv) · [비교 게임 14종](reports/sve-audit/market-peers.csv)
 
-오프라인에서 사진과 도식을 함께 보려면 저장소를 내려받아 압축을 풀고 `reports/sve-audit/report.html`을 연다.
-
 ## Road to Area 51 · Roblox 역기획
 
 **[보고서 읽기](reports/road-to-area-51/report.md)** · [최종 질문 20개](reports/road-to-area-51/report.md#최종-핵심-질문-20) · [PDF 125쪽](reports/road-to-area-51/output/pdf/Road-to-Area-51.pdf) · [자료 안내](reports/road-to-area-51/) · [CSV 45개](reports/road-to-area-51/data/)
@@ -37,9 +35,9 @@
 
 2026년 12월 30일에 일반 2판과 북극 1판을 직접 플레이했다. 세 판 모두 초반에 실패해 후반과 결말은 [다른 플레이어들의 성공 기록](reports/road-to-area-51/data/run_results.csv)으로 확인했다.
 
-### 온라인과 오프라인에서 열기
+### 열기
 
-[웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/report.html)에서 그림을 확대하고 [탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html)에서 검색과 점수 조정을 할 수 있습니다. 오프라인에서는 [저장소 ZIP](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/archive/refs/heads/main.zip)을 풀고 `reports/road-to-area-51/report.html`을 엽니다.
+[웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/report.html)에서 그림을 확대하고 [탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html)에서 검색과 점수 조정을 할 수 있습니다. 오프라인에서는 [저장소 ZIP](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/archive/refs/heads/main.zip)을 풀고 [인쇄용 PDF](reports/road-to-area-51/output/pdf/Road-to-Area-51.pdf)나 `reports/road-to-area-51/explorer.html`을 엽니다.
 
 ## Snipe For Animals · Roblox 역기획
 

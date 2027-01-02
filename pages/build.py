@@ -1,6 +1,7 @@
 """Build a curated GitHub Pages tree into an empty output directory."""
 import base64
 import csv
+import importlib.util
 import json
 import re
 import shutil
@@ -51,10 +52,10 @@ def render(tag):
 def plain(tag):
     return ' '.join(tag.text_content().split())
 
-def frame(title, content, tools, script=''):
+def frame(title, content, tools, script='', head=''):
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
-<title>{escape(title)} · Product Teardown Lab</title><link rel="stylesheet" href="../../lab.css"></head>
+<title>{escape(title)} · Product Teardown Lab</title><link rel="stylesheet" href="../../lab.css">{head}</head>
 <body><header class="mast"><div class="bar"><a class="brand" href="../../" aria-label="전체 보고서 목록"><span class="mark"></span>Product Teardown Lab</a>
 <nav class="tools"><a href="../../">전체 보고서</a>{tools}</nav></div></header>{content}{script}</body></html>'''
 
@@ -76,21 +77,63 @@ def explorer(folder, title, tables, note):
     put(WEB/folder/'explorer.html', frame(title+' · 데이터 탐색기', content, '<a href="report.html">웹 보고서</a>', script))
     print(folder, len(tables), 'datasets',sum(len(t['rows']) for t in tables.values()),'rows')
 
-def document(folder, stem, title, tree, toc='', subtitle='', nav=None):
+def adapter(folder):
+    """A report's own render.py may add widgets and addresses. The page around them is always this builder's."""
+    path = REPORTS/folder/'render.py'
+    if not path.is_file():
+        return None
+    spec = importlib.util.spec_from_file_location('render_'+folder.replace('-', '_'), path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+def figures(tree, pair=False):
+    """Join an image and its caption line. Two or more in a row may stand side by side."""
+    for p in tree.xpath('.//p[img and not(normalize-space())][count(*)=1]'):
+        caption = p.getnext()
+        p.tag = 'figure'
+        if caption is not None and caption.tag == 'p' and len(caption) == 1 and caption[0].tag == 'em' \
+                and not (caption.text or '').strip() and not (caption[0].tail or '').strip():
+            caption.tag = 'figcaption'
+            caption[0].drop_tag()
+            p.append(caption)
+    if not pair:
+        return
+    for first in tree.xpath('./figure'):
+        second = first.getnext()
+        if first.getparent() is tree and second is not None and second.tag == 'figure':
+            row = html.Element('div', {'class':'pair'})
+            first.addprevious(row)
+            row.extend([first, second])
+
+LABELS = '확인|관찰|추정|해석|미확인|직접 검증|공식 자료|영상 관찰|계산|외부 통계|외부 자료|분석 가설'
+
+def document(folder, stem, title, tree, toc='', nav=None, head='', tail='', related='', pair=False):
+    figures(tree, pair)
     for table in tree.xpath('.//table'):
         wrapper = html.Element('div', {'class':'scroll', 'tabindex':'0'})
         table.addnext(wrapper)
         wrapper.append(table)
+    for a in tree.xpath('.//a[starts-with(@href,"https://")]'):
+        a.set('target', '_blank')
+        a.set('rel', 'noopener noreferrer')
     links = ''
     for i, h in enumerate(tree.xpath('.//h2'), 1):
         if not h.get('id'):
             h.set('id', f's{i}')
         links += f"""<a href="#{escape(h.get('id'))}">{escape(plain(h))}</a>"""
     nav = nav or links
-    content = f'''<main class="reader"><aside class="rail">{toc}<details open><summary>이 문서의 목차</summary>{nav}</details></aside>
-<article class="prose">{subtitle}{render(tree)}<a href="#" class="up">맨 위로 ↑</a></article></main>'''
+    if related:
+        related = f'<hr><b class="group">함께 볼 자료</b>{related}'
+    # Evidence labels in running text, never inside a tag or its attributes.
+    body = re.sub(rf'<[^>]*>|\[({LABELS})\]', lambda m: f'<span class="ev" data-kind="{m[1]}">[{m[1]}]</span>' if m[1] else m[0], render(tree))
+    content = f'''<main class="reader"><aside class="rail">{toc}<details open><summary>목차</summary><nav aria-label="보고서 목차">{nav}{related}</nav></details></aside>
+<article class="prose">{body}<a href="#" class="up">맨 위로 ↑</a></article></main>'''
     tools = ('<a href="report.html">웹 보고서</a>' if stem!='report' else '')+'<a href="explorer.html">데이터 탐색기</a>'
-    put(WEB/folder/(stem+'.html'), frame(title, content, tools, '<script src="../../reader.js"></script>'))
+    put(WEB/folder/(stem+'.html'), frame(title, content, tools, tail+'<script src="../../reader.js"></script>', head))
+
+def rail_title(tree):
+    return f'<strong>{escape(plain(tree.find("h1")))}</strong>'
 
 def snipe():
     """One report in the shared reader. Addresses of the earlier editions lead to their new place."""
@@ -122,17 +165,21 @@ def speed():
     dst.mkdir(parents=True)
     for photo in src.glob('review-*.png'):
         shutil.copyfile(photo,dst/photo.name)
-    for path in src.glob('*.html'):
-        page = path.read_text().replace('<nav><strong>PRODUCT TEARDOWN LAB</strong>',
-            '<nav><strong><a href="../../">← 전체 보고서</a></strong><a style="font-weight:750;color:#006658" href="explorer.html">데이터 탐색기 ↗</a>')
-        put(dst/path.name, speed_links(page))
-    for stem in ['README','game','bm','direction','visual','market','qa-independent']:
+    more = '<a href="vehicles.html">탈것 사진 13종</a><a href="QA.html">검증 기록</a><a href="README.html">근거 자료 색인</a>'
+    tree, head, tail = adapter(SVE).article()
+    tree = html.fragment_fromstring(speed_links(render(tree)))
+    document(SVE, 'report', plain(tree.find('h1')), tree, rail_title(tree),
+             standard.navigation(tree), head, tail, more)
+    photos = html.fromstring(speed_links((src/'vehicles.html').read_text(encoding='utf-8'))).find('.//article')
+    photos.tag = 'div'
+    document(SVE, 'vehicles', plain(photos.find('.//h1')), photos, '<strong>+1 Speed Vehicle Evolve</strong>', related=more)
+    for stem in ['README','QA','game','bm','direction','visual','market','qa-independent']:
         s = (src/(stem+'.md')).read_text()
         if stem=='README':
             s = s.split('## 검토 화면')[0]
             s = re.sub(r'압축본을.*?인터넷 연결이 필요하다\.', '표 링크를 누르면 데이터 탐색기에서 해당 자료가 열린다.', s)
         tree = html.fragment_fromstring(speed_links(markdown(s)), create_parent='div')
-        document(SVE, stem, plain(tree.find('h1')), tree, '<strong>+1 Speed Vehicle Evolve</strong><a href="README.html">근거 자료 색인</a><a href="QA.html">검증 기록</a>')
+        document(SVE, stem, plain(tree.find('h1')), tree, '<strong>+1 Speed Vehicle Evolve</strong>', related=more)
     tables = {}
     names = sorted(f.stem for f in src.glob('*.csv'))
     for key in dict.fromkeys([*sve_labels, *names]):
@@ -148,11 +195,11 @@ def road():
     for name in ['figures','data','output/pdf']:
         shutil.copytree(src/name,dst/name)
     home = '<a href="../../" style="font-size:14px;font-weight:650">← 전체 보고서</a>'
-    page = (src/'report.html').read_text()
-    page = page.replace('<aside class="shell">','<aside class="shell">'+home)
-    put(dst/'report.html',page)
+    tree, head, tail = adapter(ROAD).article()
+    document(ROAD, 'report', plain(tree.find('h1')), tree, rail_title(tree), standard.navigation(tree),
+             head, tail, '<a href="output/pdf/Road-to-Area-51.pdf">인쇄용 PDF</a>', pair=True)
     page = (src/'explorer.html').read_text()
-    page = page.replace('<aside id="side">','<aside id="side"><div style="padding:12px 18px 0;color:white">'+home.replace('style="','style="color:inherit;')+'</div>')
+    page = page.replace('<aside id="side">','<aside id="side"><div style="padding:12px 18px 0">'+home.replace('style="','style="color:inherit;')+'</div>')
     put(dst/'explorer.html',page)
     shutil.copyfile(src/'report.md',dst/'report.md')
 
@@ -169,11 +216,11 @@ def discover():
             continue
         if (folder/'.draft').exists():
             continue
-        for file in ['report.html', 'report.md']:
-            path = folder/file
-            if path.is_file():
-                yield folder.name, path
-                break
+        if (folder/'report.html').exists():
+            raise ValueError(f'{folder.name}: report.html은 받지 않습니다. 모든 보고서가 같은 화면을 쓰도록 본문은 report.md에, '
+                             '전용 기능은 render.py의 article()에 둡니다 (pages/README.md)')
+        if (folder/'report.md').is_file():
+            yield folder.name, folder/'report.md'
     for path in sorted(REPORTS.glob('pm-*.md')):
         if any(path.stem.startswith('pm-'+key) for key in PAIRED_PM):
             continue
@@ -276,48 +323,28 @@ def new_report(folder, path, number):
     if (WEB/folder/'report.html').exists() or folder in RESERVED-{SNIPE}:
         raise ValueError(f'Duplicate report destination: {folder}')
     raw=path.read_text(encoding='utf-8-sig')
-    is_md=path.suffix=='.md'
+    custom=None
     if path.parent!=REPORTS:
         package_files(folder)
-    if is_md:
-        tree=html.fragment_fromstring(markdown(raw),create_parent='div')
-        seen=set()
-        for i, h in enumerate(tree.xpath('.//h1|.//h2|.//h3|.//h4|.//h5'),1):
-            slug=re.sub(r'[^\w -]','',plain(h).lower()).replace(' ','-') or f's{i}'
-            key=slug
-            n=1
-            while key in seen:
-                key=f'{slug}-{n}'
-                n+=1
-            seen.add(key)
-            h.set('id',key)
-        attach_files(tree,path)
-        if is_md:
-            standard.validate(tree,folder)
+        custom=adapter(folder)
+    if custom:
+        tree,head,tail=custom.article()
     else:
-        tree=html.document_fromstring(raw,parser=html.HTMLParser(huge_tree=True))
-        # HTML exports may reuse the PM team's shared screenshot directory.
-        for url in tree.xpath('.//img/@src'):
-            if url.startswith('../images/'):
-                file = (path.parent/unquote(urlsplit(url).path)).resolve()
-                if file.is_relative_to(REPORTS/'images') and file.suffix.lower() in ASSETS:
-                    copy_asset(file, WEB/file.relative_to(REPORTS))
-    headings=tree.xpath('.//h1') or tree.xpath('.//title')
-    title=plain(headings[0]) if headings else folder
+        tree,head,tail=html.fragment_fromstring(markdown(raw),create_parent='div'),'',''
+    standard.heading_ids(tree)
+    attach_files(tree,path)
+    standard.validate(tree,folder)
+    title=plain(tree.find('h1'))
     if not title or not plain(tree):
         raise ValueError(f'Empty report: {path}')
     summary=next((plain(p) for p in tree.xpath('.//blockquote/p|.//p') if len(plain(p))>=12),'')
     summary=summary[:100]+'…' if len(summary)>100 else summary
     if not (WEB/folder/'explorer.html').exists():
-        tables=collect(tree,folder,is_md)
-        if is_md:
-            standard.check_dataset_links(tree,tables,folder)
+        tables=collect(tree,folder,True)
+        standard.check_dataset_links(tree,tables,folder)
         explorer(folder,escape(title),tables,'보고서에서 추출한 자료를 검색합니다.')
-    if is_md:
-        document(folder,'report',title,tree,'<strong>'+escape(title)+'</strong>',
-                 nav=standard.navigation(tree))
-    else:
-        put(WEB/folder/'report.html',raw)
+    document(folder,'report',title,tree,rail_title(tree),standard.navigation(tree),
+             head,tail,pair=bool(custom))
     root='reports/'+quote(folder)+'/'
     cover=next((root+f.name for f in sorted((WEB/folder).glob('cover.*'))
                 if f.suffix.lower() in {'.webp','.jpg','.jpeg','.png'}),None)

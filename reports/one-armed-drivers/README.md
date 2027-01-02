@@ -22,6 +22,6 @@ python -m unittest discover -s pages -p 'test_*.py' -v
 python pages/build.py "$(mktemp -d)/site"
 ```
 
-`report.md`, `data/*.csv`, `images/`가 원자료다. `render.py`는 본문과 표를 읽어 맞춤 HTML 두 개를 만든다. 사이트 빌더가 이 HTML을 우선하므로 원자료가 바뀌면 두 HTML을 다시 만들고 함께 커밋한다. `assets/`의 스타일과 스크립트는 두 화면에서 직접 읽는다.
+`report.md`, `data/*.csv`, `images/`가 원자료다. `render.py`의 `article()`은 본문에 그래프와 계산기를 더하고, 사이트 빌더가 이를 공통 보고서 화면에 넣는다. 탐색기는 저장소의 `explorer.html`을 그대로 게시하므로 원자료가 바뀌면 `render.py`로 다시 만들어 함께 커밋한다. `assets/widgets.*`는 보고서의 전용 기능, 나머지는 탐색기가 쓴다.
 
 `verify.py`는 원고와 결과물의 일치, ID와 링크, 39개 이미지, 재생 시각, 손 위치 분류, 거래·정산과 동시 접속 통계를 검사한다. 표본 범위를 바꿀 때는 해당 검사의 기준값과 본문도 함께 갱신한다. 외부 사이트의 현재 값이나 실제 동작은 이 검사로 확인할 수 없다.
