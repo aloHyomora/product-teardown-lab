@@ -1,0 +1,33 @@
+ID,구분,시각_UTC,항목,내용,수치,단위,검증 상태,출처,조사일_KST,한계,본문
+UL001,게임 생성,2026-12-20T16:01,게임 생성,공식 생성 시각,,,[확인],https://games.roblox.com/v1/games?universeIds=10791474046,2027-01-02,공개 시각은 따로 나오지 않음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL002,상품 등록,2026-12-20T16:10,Table Throw,개발자 상품 등록 시각,99,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10791474046/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL003,상품 등록,2026-12-20T16:10,Secret Agent Heist,개발자 상품 등록 시각,149,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10791474046/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL004,상품 등록,2026-12-20T16:10,Presidential Speech,개발자 상품 등록 시각,199,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10791474046/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL005,상품 등록,2026-12-20T16:10,Join class Now,개발자 상품 등록 시각,5,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10791474046/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL006,상품 등록,2026-12-21T18:19,Wheel Slot 7,개발자 상품 등록 시각,149,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10791474046/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL007,상품 등록,2026-12-21T18:19,Wheel Slots +2,개발자 상품 등록 시각,249,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10791474046/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL008,상품 등록,2026-12-21T18:19,Wheel Slot 8 (upgrade),개발자 상품 등록 시각,99,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10791474046/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL009,상품 등록,2026-12-22T02:02,Student Throw,개발자 상품 등록 시각,149,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10791474046/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL010,섬네일,2026-12-26,섬네일 교체,RoStats가 기록한 외형 변경,,,[관찰],https://rostats.io/games/10791474046,2027-01-02,바뀐 이미지의 효과는 알 수 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL011,행사,2026-12-27T17:00,New Boxes Feature !,상자 기능 행사. 1시간,,,[확인],https://apis.roblox.com/virtual-events/v1/universes/10791474046/virtual-events,2027-01-02,변경 내용 설명 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL012,콘텐츠,2026-12-30,"장난 7종, 상자 장식 4종",게임 안 업데이트 창을 본 가이드 기록,,,[관찰],https://allthings.how/dont-get-kicked-beginner-guide/,2027-01-02,기사 게시일 기준. 실제 적용일은 더 이를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL013,코드,2027-01-01,4MVISITS,코드 모음 사이트 한 곳의 등록일,,,[관찰],https://bloxarchive.com/dont-get-kicked-codes,2027-01-02,직접 입력하지 않음. 지급액과 배포처 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL014,행사,2027-01-02T00:00,Giant Hall Weekend,1월 4일 00시까지,,,[확인],https://apis.roblox.com/virtual-events/v1/universes/10791474046/virtual-events,2027-01-02,행사 뒤 효과는 1월 11일부터 비교 가능,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL015,하루 방문,2026-12-24,방문 증가분,하루 동안 늘어난 누적 방문,14712,회,[관찰],https://explorer.beyondaverage.io/game/10791474046/dont-get-kicked,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL016,하루 방문,2026-12-25,방문 증가분,하루 동안 늘어난 누적 방문,10766,회,[관찰],https://explorer.beyondaverage.io/game/10791474046/dont-get-kicked,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL017,하루 방문,2026-12-26,방문 증가분,하루 동안 늘어난 누적 방문,25787,회,[관찰],https://explorer.beyondaverage.io/game/10791474046/dont-get-kicked,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL018,하루 방문,2026-12-27,방문 증가분,하루 동안 늘어난 누적 방문,295680,회,[관찰],https://explorer.beyondaverage.io/game/10791474046/dont-get-kicked,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL019,하루 방문,2026-12-28,방문 증가분,하루 동안 늘어난 누적 방문,417312,회,[관찰],https://explorer.beyondaverage.io/game/10791474046/dont-get-kicked,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL020,하루 방문,2026-12-29,방문 증가분,하루 동안 늘어난 누적 방문,1152119,회,[관찰],https://explorer.beyondaverage.io/game/10791474046/dont-get-kicked,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL021,하루 방문,2026-12-30,방문 증가분,하루 동안 늘어난 누적 방문,3291201,회,[관찰],https://explorer.beyondaverage.io/game/10791474046/dont-get-kicked,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL022,하루 방문,2026-12-31,방문 증가분,하루 동안 늘어난 누적 방문,3875378,회,[관찰],https://explorer.beyondaverage.io/game/10791474046/dont-get-kicked,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL023,하루 방문,2027-01-01,방문 증가분,하루 동안 늘어난 누적 방문,4356713,회,[관찰],https://explorer.beyondaverage.io/game/10791474046/dont-get-kicked,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL024,게시 횟수,2026-12-25,서버 게시,하루에 새 버전을 올린 횟수,2,회,[관찰],https://rostats.io/games/10791474046,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL025,게시 횟수,2026-12-26,서버 게시,하루에 새 버전을 올린 횟수,8,회,[관찰],https://rostats.io/games/10791474046,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL026,게시 횟수,2026-12-27,서버 게시,하루에 새 버전을 올린 횟수,8,회,[관찰],https://rostats.io/games/10791474046,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL027,게시 횟수,2026-12-28,서버 게시,하루에 새 버전을 올린 횟수,2,회,[관찰],https://rostats.io/games/10791474046,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL028,게시 횟수,2026-12-29,서버 게시,하루에 새 버전을 올린 횟수,29,회,[관찰],https://rostats.io/games/10791474046,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL029,게시 횟수,2026-12-30,서버 게시,하루에 새 버전을 올린 횟수,10,회,[관찰],https://rostats.io/games/10791474046,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL030,게시 횟수,2026-12-31,서버 게시,하루에 새 버전을 올린 횟수,5,회,[관찰],https://rostats.io/games/10791474046,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL031,게시 횟수,2027-01-01,서버 게시,하루에 새 버전을 올린 횟수,9,회,[관찰],https://rostats.io/games/10791474046,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL032,게시 횟수,2027-01-02,서버 게시,하루에 새 버전을 올린 횟수,3,회,[관찰],https://rostats.io/games/10791474046,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산

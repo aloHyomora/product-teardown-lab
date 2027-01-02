@@ -1,0 +1,59 @@
+ID,구분,시각_UTC,항목,내용,수치,단위,검증 상태,출처,조사일_KST,한계,본문
+UL001,게임 생성,2026-11-29T19:39,게임 생성,공식 생성 시각,,,[확인],https://games.roblox.com/v1/games?universeIds=10779859122,2027-01-02,출시 인사는 12월 12일,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL002,상품 등록,2026-12-04T18:27,Pocket Change,개발자 상품 등록 시각,79,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL003,상품 등록,2026-12-04T18:27,Handful of Cash,개발자 상품 등록 시각,199,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL004,상품 등록,2026-12-04T18:27,Stack of Cash,개발자 상품 등록 시각,449,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL005,상품 등록,2026-12-04T18:27,Cash Vault,개발자 상품 등록 시각,899,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL006,상품 등록,2026-12-04T18:27,+10 Lookbook Slots,개발자 상품 등록 시각,79,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL007,상품 등록,2026-12-04T18:53,Starter Pack,개발자 상품 등록 시각,59,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL008,상품 등록,2026-12-09T17:55,Restock My Rails Now!,개발자 상품 등록 시각,99,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL009,상품 등록,2026-12-09T17:56,+1 Minute,개발자 상품 등록 시각,59,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL010,상품 등록,2026-12-09T20:06,Tea Party Edit,개발자 상품 등록 시각,129,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL011,상품 등록,2026-12-09T20:06,Festival Gold Edit,개발자 상품 등록 시각,129,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL012,상품 등록,2026-12-09T20:06,Party Season Drop,개발자 상품 등록 시각,129,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL013,상품 등록,2026-12-11T13:17,Spare Change,개발자 상품 등록 시각,45,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL014,상품 등록,2026-12-11T14:49,New Challenges Now,개발자 상품 등록 시각,29,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL015,상품 등록,2026-12-12T18:36,Gift VIP,개발자 상품 등록 시각,399,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL016,상품 등록,2026-12-12T18:36,Gift 2x Cash,개발자 상품 등록 시각,399,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL017,상품 등록,2026-12-12T18:36,Gift Lucky Thrifter,개발자 상품 등록 시각,249,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL018,상품 등록,2026-12-12T18:36,Gift Dye Kit,개발자 상품 등록 시각,149,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL019,상품 등록,2026-12-12T18:37,Gift Big Board,개발자 상품 등록 시각,99,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL020,상품 등록,2026-12-12T18:37,Gift Double Theme Vote,개발자 상품 등록 시각,79,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL021,공지,2026-12-12T23:37,Thrift Off Release!,출시 인사,,,[확인],https://groups.roblox.com/v1/groups/783933330/announcements,2027-01-02,공지 시각이며 적용 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL022,콘텐츠,2026-12-16,크리스마스 진열대,꾸미는 시간 3분에서 3분 30초,,,[관찰],https://thriftoff.wiki/updates/,2027-01-02,팬 위키가 영상과 화면을 비교해 적음. 하루 정도 어긋날 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL023,콘텐츠,2026-12-18,보상 인상,"참가 25에서 80, 평가 20에서 25",,,[관찰],https://thriftoff.wiki/updates/,2027-01-02,팬 위키가 영상과 화면을 비교해 적음. 하루 정도 어긋날 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL024,행사,2026-12-19T19:00,WEEKLY CONTESTS!,1월 9일까지로 연장,,,[확인],https://apis.roblox.com/virtual-events/v1/universes/10779859122/virtual-events,2027-01-02,주간전마다 접수와 투표가 겹침,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL025,공지,2026-12-20T22:09,Pro 서버,6분 라운드와 상금 1.5배. 일반전 4분,,,[확인],https://groups.roblox.com/v1/groups/783933330/announcements,2027-01-02,공지 시각이며 적용 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL026,콘텐츠,2026-12-22,평가 규칙 강화,대부분 1점이면 평가 수당 없음. 이전에는 모두 1점일 때,,,[관찰],https://thriftoff.wiki/updates/,2027-01-02,팬 위키가 영상과 화면을 비교해 적음. 하루 정도 어긋날 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL027,상품 등록,2026-12-22T12:53,Pick the Next Theme,개발자 상품 등록 시각,59,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL028,상품 등록,2026-12-22T12:53,Designer Trunk,개발자 상품 등록 시각,1799,Robux,[확인],https://apis.roblox.com/developer-products/v2/universes/10779859122/developerproducts?limit=100,2027-01-02,등록 시각이며 게임 안에 나온 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL029,공지,2026-12-25T00:44,MERRYTHRIFT 코드,첫 코드와 대회 주제 투표,,,[확인],https://groups.roblox.com/v1/groups/783933330/announcements,2027-01-02,공지 시각이며 적용 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL030,콘텐츠,2026-12-27,머리와 화장 진열대,전용 구역 추가,,,[관찰],https://thriftoff.wiki/updates/,2027-01-02,팬 위키가 영상과 화면을 비교해 적음. 하루 정도 어긋날 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL031,공지,2026-12-30T00:33,남성복 층과 신고,"배경 38개, 작품 신고, 휴대전화 문제 인정",,,[확인],https://groups.roblox.com/v1/groups/783933330/announcements,2027-01-02,공지 시각이며 적용 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL032,행사,2026-12-30T16:00,DUO MODE! 👯,1월 6일까지,,,[확인],https://apis.roblox.com/virtual-events/v1/universes/10779859122/virtual-events,2027-01-02,행사 뒤 유지 여부는 공지 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL033,공지,2027-01-01T00:00,새해 코드 4개,"Elite 서버, 찜 목록, 새 주제를 토요일로 예고",,,[확인],https://groups.roblox.com/v1/groups/783933330/announcements,2027-01-02,공지 시각이며 적용 시각과 다를 수 있음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL034,게시,2027-01-02T01:16,토요일 게시,공식 갱신 시각,,,[확인],https://games.roblox.com/v1/games?universeIds=10779859122,2027-01-02,Elite 서버와 찜 목록이 들어갔는지는 미확인,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL035,하루 방문,2026-12-18,방문 증가분,하루 동안 늘어난 누적 방문,546045,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL036,하루 방문,2026-12-19,방문 증가분,하루 동안 늘어난 누적 방문,2688370,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL037,하루 방문,2026-12-20,방문 증가분,하루 동안 늘어난 누적 방문,4357763,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL038,하루 방문,2026-12-21,방문 증가분,하루 동안 늘어난 누적 방문,5093626,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL039,하루 방문,2026-12-22,방문 증가분,하루 동안 늘어난 누적 방문,5457826,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL040,하루 방문,2026-12-23,방문 증가분,하루 동안 늘어난 누적 방문,5568898,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL041,하루 방문,2026-12-24,방문 증가분,하루 동안 늘어난 누적 방문,5098594,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL042,하루 방문,2026-12-25,방문 증가분,하루 동안 늘어난 누적 방문,4972267,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL043,하루 방문,2026-12-26,방문 증가분,하루 동안 늘어난 누적 방문,6010517,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL044,하루 방문,2026-12-27,방문 증가분,하루 동안 늘어난 누적 방문,7319050,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL045,하루 방문,2026-12-28,방문 증가분,하루 동안 늘어난 누적 방문,8947621,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL046,하루 방문,2026-12-29,방문 증가분,하루 동안 늘어난 누적 방문,9768294,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL047,하루 방문,2026-12-30,방문 증가분,하루 동안 늘어난 누적 방문,10799539,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL048,하루 방문,2026-12-31,방문 증가분,하루 동안 늘어난 누적 방문,10582695,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL049,하루 방문,2027-01-01,방문 증가분,하루 동안 늘어난 누적 방문,11958971,회,[관찰],https://explorer.beyondaverage.io/game/10779859122/thrift-off,2027-01-02,방문은 사람 수가 아님. 추적 시작 전은 없음,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL050,게시 횟수,2026-12-24,서버 게시,하루에 새 버전을 올린 횟수,3,회,[관찰],https://rostats.io/games/10779859122,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL051,게시 횟수,2026-12-25,서버 게시,하루에 새 버전을 올린 횟수,4,회,[관찰],https://rostats.io/games/10779859122,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL052,게시 횟수,2026-12-26,서버 게시,하루에 새 버전을 올린 횟수,5,회,[관찰],https://rostats.io/games/10779859122,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL053,게시 횟수,2026-12-27,서버 게시,하루에 새 버전을 올린 횟수,7,회,[관찰],https://rostats.io/games/10779859122,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL054,게시 횟수,2026-12-28,서버 게시,하루에 새 버전을 올린 횟수,8,회,[관찰],https://rostats.io/games/10779859122,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL055,게시 횟수,2026-12-29,서버 게시,하루에 새 버전을 올린 횟수,5,회,[관찰],https://rostats.io/games/10779859122,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL056,게시 횟수,2026-12-30,서버 게시,하루에 새 버전을 올린 횟수,9,회,[관찰],https://rostats.io/games/10779859122,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL057,게시 횟수,2026-12-31,서버 게시,하루에 새 버전을 올린 횟수,5,회,[관찰],https://rostats.io/games/10779859122,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
+UL058,게시 횟수,2027-01-01,서버 게시,하루에 새 버전을 올린 횟수,3,회,[관찰],https://rostats.io/games/10779859122,2027-01-02,콘텐츠 업데이트 수가 아님,report.html#a2-동접-추이와-업데이트-숏폼-확산
