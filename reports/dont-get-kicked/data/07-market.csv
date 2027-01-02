@@ -1,9 +1,9 @@
 ID,지표,값,단위,검증,시각·기준,근거,출처,본문
-M01,일 최고 동접,6328,명,[관찰],2026-12-28 UTC,N,https://www.spawnradar.com/games/10791474046/don-t-get-kicked,report.html#시장과-경쟁작
-M02,일 최고 동접,38214,명,[관찰],2026-12-29 UTC,N,https://www.spawnradar.com/games/10791474046/don-t-get-kicked,report.html#시장과-경쟁작
-M03,일 최고 동접,52601,명,[관찰],2026-12-30 UTC,N,https://www.spawnradar.com/games/10791474046/don-t-get-kicked,report.html#시장과-경쟁작
-M04,일 최고 동접,44094,명,[관찰],2026-12-31 UTC,N,https://www.spawnradar.com/games/10791474046/don-t-get-kicked,report.html#시장과-경쟁작
-M05,추적 최고 동접,52436,명,[관찰],2026-12-30,M,https://rocensus.com/games/10791474046/don-t-get-kicked,report.html#시장과-경쟁작
-M06,동시 접속,28334,명,[관찰],2027-01-01 18:17 KST,M,https://rocensus.com/games/10791474046/don-t-get-kicked,report.html#시장과-경쟁작
-M07,동시 접속,39972,명,[관찰],2027-01-01 21:18 KST,M,https://rocensus.com/games/10791474046/don-t-get-kicked,report.html#시장과-경쟁작
-M08,24시간 평균,33228,명,[관찰],2027-01-01 21:18 KST,M,https://rocensus.com/games/10791474046/don-t-get-kicked,report.html#시장과-경쟁작
+M01,일 최고 동접,6328,명,[관찰],2026-12-28 UTC,N,https://www.spawnradar.com/games/10791474046/don-t-get-kicked,report.html#12월-말-동시-접속
+M02,일 최고 동접,38214,명,[관찰],2026-12-29 UTC,N,https://www.spawnradar.com/games/10791474046/don-t-get-kicked,report.html#12월-말-동시-접속
+M03,일 최고 동접,52601,명,[관찰],2026-12-30 UTC,N,https://www.spawnradar.com/games/10791474046/don-t-get-kicked,report.html#12월-말-동시-접속
+M04,일 최고 동접,44094,명,[관찰],2026-12-31 UTC,N,https://www.spawnradar.com/games/10791474046/don-t-get-kicked,report.html#12월-말-동시-접속
+M05,추적 최고 동접,52436,명,[관찰],2026-12-30,M,https://rocensus.com/games/10791474046/don-t-get-kicked,report.html#12월-말-동시-접속
+M06,동시 접속,28334,명,[관찰],2027-01-01 18:17 KST,M,https://rocensus.com/games/10791474046/don-t-get-kicked,report.html#12월-말-동시-접속
+M07,동시 접속,39972,명,[관찰],2027-01-01 21:18 KST,M,https://rocensus.com/games/10791474046/don-t-get-kicked,report.html#12월-말-동시-접속
+M08,24시간 평균,33228,명,[관찰],2027-01-01 21:18 KST,M,https://rocensus.com/games/10791474046/don-t-get-kicked,report.html#12월-말-동시-접속

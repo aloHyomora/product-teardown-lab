@@ -2,8 +2,8 @@ ID,항목,산식과 전제,결과,상태,근거 ID,출처,조사일 UTC,본문
 E01,아파트 EXP,177 + 933,1110 EXP,[관찰] 표시값 합산,A625,https://www.youtube.com/watch?v=WviJPjP-jyw&t=625s,2027-01-01,report.html#첫-임무
 E02,아파트 등급 경험치,187 + 974,1161 Grade EXP,[관찰] 표시값 합산,A625,https://www.youtube.com/watch?v=WviJPjP-jyw&t=625s,2027-01-01,report.html#첫-임무
 E03,아파트 명성,2 + 6,8 명성,[관찰] 표시값 합산,A625,https://www.youtube.com/watch?v=WviJPjP-jyw&t=625s,2027-01-01,report.html#첫-임무
-E04,학교 누계,690 + 2070 + 4830 + 9660 + 18400,35650 Grade EXP,[추정] 조건부 계산,G05,https://cixgaming.com/articles/roblox-calamity-how-to-grade-up/,2027-01-01,report.html#승급과-실패
-E05,학교 누계 대안,앞 네 구간 17250 + 16000,33250 Grade EXP,[추정] 조건부 계산,G05b,https://allthings.how/calamity-roblox-grades-rank-up/,2027-01-01,report.html#승급과-실패
+E04,학교 누계,690 + 2070 + 4830 + 9660 + 18400,35650 Grade EXP,[추정] 조건부 계산,G05,https://cixgaming.com/articles/roblox-calamity-how-to-grade-up/,2027-01-01,report.html#등급마다-필요한-경험치와-능력-상한
+E05,학교 누계 대안,앞 네 구간 17250 + 16000,33250 Grade EXP,[추정] 조건부 계산,G05b,https://allthings.how/calamity-roblox-grades-rank-up/,2027-01-01,report.html#등급마다-필요한-경험치와-능력-상한
 E06,수입 차감 결점 채택,"100000 / 0.75 올림, 전액 적용",133334엔 총수입,[추정] 조건부 계산,S04,https://trello.com/c/2FgC0Tfu,2027-01-01,report.html#경제와-상품
 E07,엔 두 배 손익분기,"300000 / 30, 적격수입 동일",평시 분당 10000엔,[추정] 조건부 계산,P06,https://trello.com/c/j7AZLsgu,2027-01-01,report.html#경제와-상품
 E08,초기화 비용 비교,250000 / 100000,능력치가 스킬의 2.5배,[추정] 조건부 계산,P08·P09,https://trello.com/c/waxAdEqA https://trello.com/c/18wO4jrw,2027-01-01,report.html#경제와-상품

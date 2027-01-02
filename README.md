@@ -10,7 +10,7 @@
 |---|---|---|
 | Road to Area 51 | [종합 보고서](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/report.html) · [핵심 질문 20개](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/report.html#cjudge) | [자료 검색](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html) · [시스템 평가](https://alohyomora.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html#bench) |
 | +1 Speed Vehicle Evolve | [경영진용](https://alohyomora.github.io/product-teardown-lab/reports/sve-audit/report.html) · [탈것 13종](https://alohyomora.github.io/product-teardown-lab/reports/sve-audit/vehicles.html) | [자료 검색](https://alohyomora.github.io/product-teardown-lab/reports/sve-audit/explorer.html) · [레벨별 비용](https://alohyomora.github.io/product-teardown-lab/reports/sve-audit/explorer.html#levels) |
-| Snipe For Animals | [경영진용](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/report.html) · [후속 검증 통합](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/integrated.html) · [후속 검증](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/followup.html) · [최종본](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/final.html) | [표·본문·출처](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all) |
+| Snipe For Animals | [웹 보고서](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/report.html) · [A1 후속 검증](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/report.html#a1-후속-검증) · [A2 역할별 검증 통합](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/report.html#a2-역할별-검증-통합) | [표·본문·출처](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all) |
 | +1 Speed Keyboard Escape | [경영진용](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html) · [첫 60초](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#sequence) · [성장 계산기](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#growth) | [자료 검색](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html) · [동접 검산](https://alohyomora.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html#refresh_hours) · [원자료와 검증 방법](reports/speed-keyboard-escape/) |
 
 ## +1 Speed Vehicle Evolve · Roblox 역기획
@@ -43,7 +43,7 @@
 
 ## Snipe For Animals · Roblox 역기획
 
-첫 포획에서 우리 배치, 반복 수입과 훈련을 거쳐 다음 구역에 진입하는 과정을 분석했습니다. 보고서 4편의 표 13개와 본문 문단, 인용 출처를 [데이터 탐색기](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all)에서 함께 검색할 수 있습니다.
+첫 포획에서 우리 배치, 반복 수입과 훈련을 거쳐 다음 구역에 진입하는 과정을 분석했습니다. 2026년 12월에 따로 냈던 네 편을 [보고서 한 편](reports/snipe-for-animals/report.md)으로 합쳤습니다. 표와 본문 문단, 인용 출처를 [데이터 탐색기](https://alohyomora.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all)에서 함께 검색할 수 있습니다.
 
 [경영진용 원문](reports/pm-488a3438-371b-49b7-b879-c03ab6a580f9.md) · [후속 검증 통합 원문](reports/pm-759fe574-1e48-4009-a5f0-6dfb64f2850d.md) · [후속 검증 원문](reports/pm-938ead75-5841-48d2-a7fb-eea830bb09a1.md) · [최종본 원문](reports/pm-59922590-2372-42f0-86bb-4c093bcc89db.md)
 

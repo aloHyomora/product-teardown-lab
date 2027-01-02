@@ -15,13 +15,16 @@ reports/my-game/
     first-play.webp
 ```
 
+- **목차는 [보고서 표준 양식](../prompts/03-report-template.md)을 따른다.** [검사](standard.py)가 빠진 절, 순서, 추가 분석의 구분선과 요청일을 확인하고 어긋나면 배포를 멈춘다. 맞춤 HTML을 포함한 모든 웹 보고서의 `h2` 목차를 마지막에 한 번 더 대조한다.
 - Markdown은 첫 줄에 `# 게임 이름`을 쓰고 본문에 `![첫 플레이](images/first-play.webp)`처럼 상대 경로로 이미지를 연결한다. 첫 문단과 `cover.jpg` 등 표지 이미지 또는 첫 로컬 이미지를 목록에 사용한다.
 - 기존 PM 형식인 `reports/pm-<id>.md`도 첫 줄이 `# 제목`이면 자동으로 추가한다. 공용 이미지는 `images/파일명`으로 연결한다. 같은 보고서를 두 형식에 중복 등록하지 않는다.
 - 웹 보고서가 이미 있다면 `report.html`을 올린다. 같은 폴더에 Markdown도 있으면 HTML을 우선한다. 웹 전용 파일은 같은 폴더와 `assets`, `data`, `images`, `figures`, `output`, `css`, `js`, `fonts` 아래에 둔다. 브라우저에서 직접 열 수 있는 상대 경로를 쓴다.
-- `explorer.html`이 있으면 그대로 게시한다. 없으면 보고서의 표, 문단, 외부 출처 및 게임 폴더 바로 아래와 `data/`의 UTF-8 CSV에서 검색·정렬 가능한 탐색기를 만든다. CSV에 머리글을 넣고 열 수를 맞춘다.
+- `explorer.html`이 있으면 그대로 게시한다. 없으면 보고서의 표, 문단, 외부 출처 및 게임 폴더 바로 아래와 `data/`의 UTF-8 CSV에서 검색·정렬 가능한 탐색기를 만든다. CSV에 머리글을 넣고 열 수를 맞춘다. 본문에서는 `explorer.html#file-<CSV 파일 이름>`으로 연결한다.
 - 작업 중에는 게임 폴더에 `.draft` 파일을 두거나 폴더 이름을 `_`로 시작한다. PM 단일 원고는 제목에 `초안`을 넣는다. 이 표시는 Pages 목록에서만 제외하며 공개 저장소에 푸시한 파일은 GitHub에서 볼 수 있다.
 
-기존 Road to Area 51, +1 Speed Vehicle Evolve, Snipe For Animals는 원래의 경로와 맞춤 화면을 유지한다. Road to Area 51의 웹 본문과 탐색기처럼 원본이 HTML에 내장된 경우 해당 HTML도 최신 내용으로 커밋한다.
+Road to Area 51, +1 Speed Vehicle Evolve, +1 Speed Keyboard Escape, One Armed Drivers는 맞춤 화면을 유지하면서 공통 목차를 쓴다. 원고를 고치면 HTML도 함께 갱신한다. Vehicle Evolve는 `reports/sve-audit/render.py`, Keyboard Escape와 One Armed Drivers는 각 폴더의 `render.py`를 실행한다. Road to Area 51의 `report.html`은 직접 고친다.
+
+Snipe For Animals는 `reports/snipe-for-animals/report.md` 한 편으로 합쳤다. 이전 주소 `integrated.html`, `followup.html`, `final.html`은 해당 부분으로 이동시킨다. 합치기 전의 `pm-*.md` 네 편은 기록으로 남기며 사이트에는 싣지 않는다.
 
 ## 오류 확인과 재배포
 

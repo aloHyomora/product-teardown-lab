@@ -14,7 +14,7 @@ A90,설정,설정 창이 떠 있음,A,01:30,[관찰] 영상,2027-01-01,https://w
 A96,재접근,"목표 12/20, 패드로 복귀",A,01:36,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=96s,report.html#첫-왕복
 A99,완료,"지갑 52, 목표 20/20",A,01:39,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=99s,report.html#첫-왕복
 A112,구매,"Spinning Kick 확인 버튼, 잔액 52",A,01:52,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=112s,report.html#첫-왕복
-A120,재출발,"지갑 32, 1 다음 R 안내와 BEST INCOME 보드",A,02:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=120s,report.html#시장과-이용자
+A120,재출발,"지갑 32, 1 다음 R 안내와 BEST INCOME 보드",A,02:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=120s,report.html#화면마다-기준이-다른-순위
 A150,재교전,"숲에서 너클 장착, R 자리에 4",A,02:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=150s,report.html#첫-왕복
 A210,귀환,HOME 문과 운반 중 G DROP,A,03:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=210s,report.html#귀환-동선
 A295,피격,"숲 전투, 지갑 426",A,04:55,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vcHj844vraI&t=295s,report.html#전투와-구조
@@ -51,7 +51,7 @@ B125,재사용,R 문자 복귀,B,02:05,[관찰] 영상,2027-01-01,https://www.yo
 B170,운반,사다리와 G DROP,B,02:50,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=170s,report.html#귀환-동선
 B190,수금,"2/6, 4.1/s, 패드 위 +4",B,03:10,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=190s,report.html#첫-왕복
 B540,시즌,"67/140, 일일 과제 귀환 3, 큰 얼음 4, KO 24",B,09:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=540s,report.html#시즌과-일일-과제
-B840,비교,광장 게시판 두 개와 얼음,B,14:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=840s,report.html#시장과-이용자
+B840,비교,광장 게시판 두 개와 얼음,B,14:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=840s,report.html#화면마다-기준이-다른-순위
 B1315,기절,노란 별과 타격 효과,B,21:55,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1315s,report.html#전투와-구조
 B1325,운반,큰 좀비를 끌며 귀환,B,22:05,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1325s,report.html#교체와-확장
 B1350,판매 전,"6/6, 52/s, Runner 5.3/s 판매가 318, 운반 23/s",B,22:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=Sa85b1yBf_o&t=1350s,report.html#교체와-확장
@@ -68,7 +68,7 @@ C172,빈칸,"7/8, 325/s, ×2 타이머",C,02:52,[관찰] 영상,2027-01-01,https
 C173,운반,"개체 47/s, G DROP",C,02:53,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=173s,report.html#교체와-확장
 C174,등록,"8/8, +475 XP, 개체 94/s, 총 325/s",C,02:54,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=174s,report.html#교체와-확장
 C175,갱신,"8/8, 419/s, 492/680 XP",C,02:55,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=175s,report.html#교체와-확장
-C180,서버,"People 패널에 Kills, Level, Money",C,03:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=180s,report.html#시장과-이용자
+C180,서버,"People 패널에 Kills, Level, Money",C,03:00,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=180s,report.html#화면마다-기준이-다른-순위
 C195,카타나,"Swift Assault 175K, I·II 점등",C,03:15,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=195s,report.html#무기와-환생
 C570,경고,대형 적과 발밑 붉은 부채꼴,C,09:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=570s,report.html#전투와-구조
 C690,교체 후보,"8/8, 448/s, Runner 11/s, Bruiser 110/s",C,11:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=vSXlWg0uKQE&t=690s,report.html#교체와-확장
@@ -87,7 +87,7 @@ D472,얼음,"광장 얼음 타격, 선물 46",D,07:52,[관찰] 영상,2027-01-01
 D473,전환,"산타 옆, 선물 51, 다시 보이는 얼음. 컷 경계",D,07:53,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=473s,report.html#시즌과-일일-과제
 D510,무기 후보,"Lv4, 너클 III, 세 무기 각 40K",D,08:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=510s,report.html#무기와-환생
 D575,지역 문,Lv4에 9레벨 부족. 환생 전까지 +1 또는 +5 판매,D,09:35,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=575s,report.html#유료-상품
-D630,기지 간판,"기지 위 54/s, 6/6 표시",D,10:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=630s,report.html#시장과-이용자
+D630,기지 간판,"기지 위 54/s, 6/6 표시",D,10:30,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=630s,report.html#화면마다-기준이-다른-순위
 D795,특전,"Triple Jump 보유, Zombie Throw 75K, Long Dash 200K",D,13:15,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=795s,report.html#무기와-환생
 D799,무기 후보,"Lv4, 너클 IV, 단검·대검 각 40K, 잔액 149K",D,13:19,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=799s,report.html#무기와-환생
 D801,무기 후보,"대검·카타나 각 40K, 도끼 160 Robux",D,13:21,[관찰] 영상,2027-01-01,https://www.youtube.com/watch?v=qCoko7b5M0w&t=801s,report.html#무기와-환생

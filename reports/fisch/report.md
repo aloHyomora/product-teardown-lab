@@ -16,7 +16,29 @@
 
 [Roblox 원작](https://www.roblox.com/games/16732694052/Fisch) · Fisching · 원작자 WoozyNate · Place 16732694052 · Universe 5750914919 · 2027년 1월 1일 한국 시각 조사 · [장면별 데이터](explorer.html#all?q=V03)
 
-## 첫 투척에서 첫 판매까지
+## 1. 게임 개요와 시장 성과
+
+### 시장 규모
+
+[확인] [Roblox 한국어 페이지](https://www.roblox.com/ko/games/16732694052/Fisch?placeId=16732694052&universeId=5750914919)의 조사 시점 색인에는 방문 54억 이상, 활성 158,921명, 서버 정원 20명, 업데이트 2026년 12월 31일이 표시됐다. [관찰] [Rolimon’s](https://www.rolimons.com/game/16732694052)는 방문 5,477,295,785회, 접속 166,342명, 긍정 평가 91.243%, 기록상 최고 동접 1,273,618명(2025년 10월 18일)을 표시했다. 관측 시각이 달라 동접 차이를 증감으로 해석할 수 없다.
+
+[추정] 첫 판매 배지 65,570,286건을 첫 방문 배지 126,634,018건으로 나누면 51.8%다. 서로 다른 때 들어온 계정의 누적 발급량을 비교한 값이다. 첫날 절반이 떠났다는 결론을 내리려면 가입 시점과 관찰 기간을 맞춘 기록이 필요하다.
+
+> **미조사** · 출시 이후 동접 추이와 최근 4주 증감. 위 수치는 한 시점의 기록이다.
+
+## 2. 핵심 재미와 반복 루프
+
+### 수집, 능력치, 경쟁이라는 세 목표
+
+![Moosewood의 물음표 실루엣과 Completed, Sparkling, Shiny 세 항목](images/journal.jpg)
+
+*그림 4 · [관찰] 도감의 기본 수집률과 반짝이는 특성 두 가지가 각각 0%다. 종을 처음 발견한 사람과 이미 모은 종의 다른 모습을 찾는 사람이 같은 장소를 이용할 수 있다. [MMO Rocks](https://mmorocks.com/games/fisch/beginners-guide/)*
+
+[확인] WoozyNate는 수집, 능력치, 경쟁을 서로 다른 최종 목표로 설명했다. 어종별 저항 특성은 추적 표식의 속도에 영향을 준다. 무게와 변이, 색을 조합해 같은 종에도 차이를 둔다. 공식 소개의 40만 가지 이상은 변형에 관한 표현이다. [개발자 인터뷰 · 2024년 11월](https://devforum.roblox.com/t/creator-spotlight-woozynate-makes-a-splash-with-fisch/3269481)
+
+## 3. 첫 플레이
+
+### 첫 투척에서 첫 판매까지
 
 ![Moosewood 부두 위 초록색 FISH HERE와 아래쪽 장착 화살표](images/dock.jpg)
 
@@ -41,13 +63,9 @@
 
 [해석] 판매하는 자리에서 다음 장비의 가격을 보면 방금 얻은 돈으로 무엇을 바꿀 수 있는지 알 수 있다. 반대로 첫 실패 때는 상점보다 놓친 순간의 위치를 보여주는 편이 유용할 수 있다. 두 영상은 숙련자가 시연한 편집본이다. 행 사이 시간을 신규 플레이어의 소요 시간으로 합치지 않았다.
 
-## 마지막 한 칸이 바꾸는 동선
+## 4. 화면·공간·연출
 
-![Moosewood의 물음표 실루엣과 Completed, Sparkling, Shiny 세 항목](images/journal.jpg)
-
-*그림 4 · [관찰] 도감의 기본 수집률과 반짝이는 특성 두 가지가 각각 0%다. 종을 처음 발견한 사람과 이미 모은 종의 다른 모습을 찾는 사람이 같은 장소를 이용할 수 있다. [MMO Rocks](https://mmorocks.com/games/fisch/beginners-guide/)*
-
-[확인] WoozyNate는 수집, 능력치, 경쟁을 서로 다른 최종 목표로 설명했다. 어종별 저항 특성은 추적 표식의 속도에 영향을 준다. 무게와 변이, 색을 조합해 같은 종에도 차이를 둔다. 공식 소개의 40만 가지 이상은 변형에 관한 표현이다. [개발자 인터뷰 · 2024년 11월](https://devforum.roblox.com/t/creator-spotlight-woozynate-makes-a-splash-with-fisch/3269481)
+### 마지막 한 칸이 바꾸는 동선
 
 [관찰] 초반에는 [레벨 5에 조선공과 대화](https://fischepedia.com/wiki/levels/)하고 [보유한 배를 호출](https://fisch.wiki/wiki/boats/)해 섬을 오갈 수 있다. 바다에 나가고 나면 같은 장소에 도착해도 행동에 따라 결과가 갈린다.
 
@@ -80,7 +98,9 @@
 
 [관찰] [Isonade](https://fischepedia.com/wiki/isonade/)와 [열쇠](https://fischepedia.com/wiki/the-depths-key/)의 입질 소리를 커뮤니티는 각각 종소리와 반짝이는 소리로 묘사한다. 영상의 큰 영문 자막과 진행자 얼굴은 편집 요소다. 원음과 편집음을 분리하지 못해 음색에 따른 유저 반응은 미확인이다.
 
-## 장비를 바꿀지 더 연습할지
+## 5. 성장과 경제
+
+### 장비를 바꿀지 더 연습할지
 
 [관찰] PC에서는 남겨둘 어획물을 우클릭해 즐겨찾기로 보호할 수 있다. 상인에게 나머지를 팔면 C$를 얻는다. 변이를 기대하며 감정하면 가치가 떨어질 수도 있다. [보관·판매](https://robloxden.com/game-codes/fisch/guides/how-to-store-fish) · [감정 가이드](https://beebom.com/fisch-appraisal-guide/)
 
@@ -97,7 +117,9 @@
 
 [해석] 장비 선택 화면에 지금 해결할 문제를 적는다. 자주 놓친다면 조작 폭을, 무게 제한에 걸렸다면 허용 중량을 먼저 보여준다. 드문 물고기가 나오지 않아도 숙련 과제를 통해 진도를 나갈 수 있어야 한다.
 
-## 돈을 쓰는 순간
+## 6. 수익화
+
+### 돈을 쓰는 순간
 
 ![상점 Gamepasses 탭의 원격 판매, 장식 찌, 경험치 배수, 감정 상품과 선물 아이콘](images/shop.png)
 
@@ -117,7 +139,33 @@
 >
 > [해석] 멀리 나갈수록 돌아오지 않고 파는 기능이 매력적이다. 하지만 첫 판매부터 원격 기능을 쓰면 상인 옆 장비를 발견할 기회도 사라진다. 첫 장비를 구경하기 전후로 나눠 귀환과 구매 행동을 봐야 한다.
 
-## 신년 이벤트에서 드러난 반복 비용
+## 7. 유저 이해
+
+### 친구, 성장 부담, 장기 이용자의 말
+
+[관찰] [친구 플레이 토론](https://www.reddit.com/r/FischRoblox/comments/1toyb52/is_fisch_more_fun_with_friends/)에는 복귀자가 도움을 받다가 나중에 친구를 돕게 된 경험과 각자 과제가 달라 흩어진 경험이 같이 나온다. [성장 부담 토론](https://www.reddit.com/r/FischRoblox/comments/1wj2fjd/fisch_is_becoming_more_about_grinding_than/)에서도 장비 교체에 지친 사람과 싼 낚싯대로 조개를 잡는 시간을 즐기는 사람이 공존한다.
+
+[관찰] [장기 이용자 한 명의 회고](https://www.reddit.com/r/FischRoblox/comments/1xcbibn/fisch_veteran_reviews_fisch_as_a_whole/)는 탐험과 협동을 높이 평가하면서, 돈벌이에 도움이 되던 변이가 장비 획득의 필수 조건이 된 점을 비판한다. 이 세 토론은 이탈 원인 후보를 찾는 표본이다. 전체 이용자의 선호 비율은 알 수 없다.
+
+> **미조사** · 유저 연령대와 숏폼에서 퍼진 장면. 아래 발언 표본으로는 나이를 알 수 없다.
+
+## 8. 소셜과 커뮤니티 운영
+
+### 혼자 쉬는 시간과 함께 경쟁하는 시간
+
+| 활동과 근거 | 참가와 시간 | 보상과 복귀 |
+|---|---|---|
+| [FischFright · 2024 개발자 회고](https://devforum.roblox.com/t/creator-spotlight-woozynate-makes-a-splash-with-fisch/3269481) | 무작위 위치의 재료가 30~60분 간격으로 등장했다고 설명했다. | 재료 탐색과 한정어 수집. 현재 이벤트에 이 간격을 적용할 근거는 없다. |
+| [Challenges · 2025년 5월](https://progameguides.com/roblox/fisch-hourly-challenges-guide-crate-reward-quest-more/) | Moosewood NPC에게 개인 과제 수락. 기사 사례는 Roslit에서 10마리다. | 보고 후 돈·XP·상자 등. 다음 수락 대기 15분이라는 설명은 제목의 Hourly와 다르다. |
+| [Angler · 개인](https://beebom.com/fisch-angler-quest-rewards/) | 지정 어종을 반복 납품한다. NPC 인근에 완료 건수 상위 50명이 표시된다. | 개인 기록과 다음 의뢰. 순위 자체의 보상과 서버 범위는 미확인이다. |
+| [Crew · 공동](https://progameguides.com/roblox/fisch-crew-system-guide-crew-house-challenges-more/) | 기존 크루에 가입하거나 50,000 C$로 창설한다. 일·주간 과제가 있다. | 미끼와 강화 유물 등을 얻고 크루 평점에 기여한다. 초기화 시각은 미확인이다. |
+| [2Hollis 공연 · 2026년 12월](https://progameguides.com/roblox/fisch-2hollis-pirouette-album-concert-timings-rewards-roblox/) | 한국 시각 6·7일 각각 02:15와 14:15 예정. 15분 전부터 포털 입장, 공연은 10~15분으로 공지됐다. | 찌와 칭호 등 분산 지급 안내. 공연장에서도 낚시가 가능했다는 공략이다. 실제 종료·복귀 시각은 미측정이다. |
+
+> **미조사** · Discord와 Roblox 그룹 운영, 코드 배포, 제작자의 공지 주기.
+
+## 9. 라이브 운영
+
+### 신년 이벤트에서 드러난 반복 비용
 
 [관찰] 2027년 신년 퀘스트에서 Boomer는 평소 물고기를 팔던 마을을 폭죽 재료를 찾는 장소로 바꾼다. [GAMES.GG · 1월 1일](https://games.gg/roblox/guides/fisch-new-year-quest-guide-all-6-launch-tubes-and-countdown-caster/)의 종료 안내는 한국 시각 **1월 10일 오전 2시**다. 개인 수행 시간과는 별개다.
 
@@ -139,25 +187,13 @@
 
 [해석] 이 차이는 남은 부품과 다음 섬을 알려줄 이유가 된다. 이미 옮겨 다니는 사람에게는 안내 효과가 작다. 그때는 중복 부품 교환처럼 실패가 누적돼도 전진할 수 있는 수단을 시험한다.
 
-## 혼자 쉬는 시간과 함께 경쟁하는 시간
+공연과 개인·공동 과제의 시간표는 [소셜과 커뮤니티 운영](#혼자-쉬는-시간과-함께-경쟁하는-시간)에 함께 정리했다.
 
-| 활동과 근거 | 참가와 시간 | 보상과 복귀 |
-|---|---|---|
-| [FischFright · 2024 개발자 회고](https://devforum.roblox.com/t/creator-spotlight-woozynate-makes-a-splash-with-fisch/3269481) | 무작위 위치의 재료가 30~60분 간격으로 등장했다고 설명했다. | 재료 탐색과 한정어 수집. 현재 이벤트에 이 간격을 적용할 근거는 없다. |
-| [Challenges · 2025년 5월](https://progameguides.com/roblox/fisch-hourly-challenges-guide-crate-reward-quest-more/) | Moosewood NPC에게 개인 과제 수락. 기사 사례는 Roslit에서 10마리다. | 보고 후 돈·XP·상자 등. 다음 수락 대기 15분이라는 설명은 제목의 Hourly와 다르다. |
-| [Angler · 개인](https://beebom.com/fisch-angler-quest-rewards/) | 지정 어종을 반복 납품한다. NPC 인근에 완료 건수 상위 50명이 표시된다. | 개인 기록과 다음 의뢰. 순위 자체의 보상과 서버 범위는 미확인이다. |
-| [Crew · 공동](https://progameguides.com/roblox/fisch-crew-system-guide-crew-house-challenges-more/) | 기존 크루에 가입하거나 50,000 C$로 창설한다. 일·주간 과제가 있다. | 미끼와 강화 유물 등을 얻고 크루 평점에 기여한다. 초기화 시각은 미확인이다. |
-| [2Hollis 공연 · 2026년 12월](https://progameguides.com/roblox/fisch-2hollis-pirouette-album-concert-timings-rewards-roblox/) | 한국 시각 6·7일 각각 02:15와 14:15 예정. 15분 전부터 포털 입장, 공연은 10~15분으로 공지됐다. | 찌와 칭호 등 분산 지급 안내. 공연장에서도 낚시가 가능했다는 공략이다. 실제 종료·복귀 시각은 미측정이다. |
+> **미조사** · 정기 업데이트 간격과 업데이트 전후의 동접 변화.
 
-[관찰] [친구 플레이 토론](https://www.reddit.com/r/FischRoblox/comments/1toyb52/is_fisch_more_fun_with_friends/)에는 복귀자가 도움을 받다가 나중에 친구를 돕게 된 경험과 각자 과제가 달라 흩어진 경험이 같이 나온다. [성장 부담 토론](https://www.reddit.com/r/FischRoblox/comments/1wj2fjd/fisch_is_becoming_more_about_grinding_than/)에서도 장비 교체에 지친 사람과 싼 낚싯대로 조개를 잡는 시간을 즐기는 사람이 공존한다.
+## 10. 경쟁작과 포지션
 
-[관찰] [장기 이용자 한 명의 회고](https://www.reddit.com/r/FischRoblox/comments/1xcbibn/fisch_veteran_reviews_fisch_as_a_whole/)는 탐험과 협동을 높이 평가하면서, 돈벌이에 도움이 되던 변이가 장비 획득의 필수 조건이 된 점을 비판한다. 이 세 토론은 이탈 원인 후보를 찾는 표본이다. 전체 이용자의 선호 비율은 알 수 없다.
-
-## 시장 규모와 경쟁작
-
-[확인] [Roblox 한국어 페이지](https://www.roblox.com/ko/games/16732694052/Fisch?placeId=16732694052&universeId=5750914919)의 조사 시점 색인에는 방문 54억 이상, 활성 158,921명, 서버 정원 20명, 업데이트 2026년 12월 31일이 표시됐다. [관찰] [Rolimon’s](https://www.rolimons.com/game/16732694052)는 방문 5,477,295,785회, 접속 166,342명, 긍정 평가 91.243%, 기록상 최고 동접 1,273,618명(2025년 10월 18일)을 표시했다. 관측 시각이 달라 동접 차이를 증감으로 해석할 수 없다.
-
-[추정] 첫 판매 배지 65,570,286건을 첫 방문 배지 126,634,018건으로 나누면 51.8%다. 서로 다른 때 들어온 계정의 누적 발급량을 비교한 값이다. 첫날 절반이 떠났다는 결론을 내리려면 가입 시점과 관찰 기간을 맞춘 기록이 필요하다.
+### 낚시 게임마다 손이 하는 일
 
 | 게임 | 공식 안내상 손이 하는 일 | 비교할 질문 |
 |---|---|---|
@@ -167,7 +203,9 @@
 
 [해석] 추적 조작은 경쟁작에도 있다. Fisch에서 주목할 차이는 특정 어종을 잡으려면 표식의 움직임을 익히는 일과 지도에서 올바른 장소를 찾는 일이 함께 필요하다는 점이다.
 
-## 개발 순서와 검증 기준
+## 11. 제작 시사점
+
+### 개발 순서와 검증 기준
 
 [해석] 첫 버전은 부두 하나, 조작 난도가 다른 어종, 중복 판매처, 다음 장소를 여는 작은 도감까지 만든다. 서버가 포획 결과를 한 번만 기록하고, 어획물 소유·종 발견·직접 포획·문 개방을 구분해 저장하도록 제안한다. 거래한 종, 팔아버린 열쇠, 해금 도중 재접속을 각각 시험한다. 이는 개발 제안이며 Fisch 내부 구현은 미확인이다.
 
@@ -181,6 +219,8 @@
 [해석] 1~3은 신규 계정별 무작위 배정으로 한 번에 한 요소씩 바꾼다. 기기와 첫 장비에 따라 결과를 분리한다. 실험 전 기준값과 최소 개선 폭을 정하고, 관찰 시간이 끝나지 않은 계정은 마감 후 포함한다. 주 지표가 개선돼도 첫 포획 성공률이나 다음 날 복귀율이 악화되면 확대를 멈춘다. 시간 창은 제안값이다.
 
 **적재 게임에 적용한다면** 평범한 상자도 항구 도감의 마지막 칸을 채우면 다음 목표물의 약점이 드러나도록 해 본다. 중복 상자는 기존처럼 별을 지급한다. 희귀 상자는 파괴를 앞당기는 보너스로 둔다. 같은 보상량에서 새 단서를 본 사람이 다음 발사까지 이어가는지, 적재 리듬이 끊기는지 함께 비교한다.
+
+---
 
 ## Reference
 

@@ -15,11 +15,28 @@
 *[QualifiedGames](https://www.roblox.com/games/118491569200856/One-Armed-Drivers) · [원본](https://tr.rbxcdn.com/180DAY-bcd006873aad48e4ffdd656557bdb7bf/768/432/Image/Jpeg/noFilter) · [VS21](explorer.html#screens/VS21) — 공식 홍보 이미지. 실제 주행 화면에는 위쪽에 거리와 현금이 더 표시된다.*
 
 <!-- contents -->
-**목차** · [한 손의 선택](#choice) · [첫 출발](#start) · [운전석](#controls) · [돈과 연료](#cash) · [정비소](#parts) · [사고와 수리](#damage) · [협동](#crew) · [재도전](#retry) · [해금과 결제](#shop) · [기록 경쟁](#goals) · [시장과 반응](#market) · [개발 실험](#test) · [Reference](#reference)
+**목차** · [1. 게임 개요와 시장 성과](#market) · [2. 핵심 재미와 반복 루프](#choice) · [3. 첫 플레이](#start) · [4. 화면·공간·연출](#controls) · [5. 성장과 경제](#cash) · [6. 수익화](#shop) · [7. 유저 이해](#audience) · [8. 소셜과 커뮤니티 운영](#crew) · [9. 라이브 운영](#live) · [10. 경쟁작과 포지션](#peers) · [11. 제작 시사점](#test) · [Reference](#reference)
 <!-- /contents -->
 
+## 1. 게임 개요와 시장 성과
+
+<a id="market"></a>
+### 동접 상승과 업데이트를 같은 이야기로 묶을 수 있을까
+
+[확인] 2027년 1월 1일 11:19 UTC, [Roblox 게임 정보](https://games.roblox.com/v1/games?universeIds=10785898290)에는 동시 접속 **30,093명**, 누적 방문 **15,878,357회**, 즐겨찾기 **224,184건**이 나타났다. [찬성 42,699표와 반대 1,882표](https://games.roblox.com/v1/games/votes?universeIds=10785898290) 중 찬성 비율은 95.78%다. 누적 방문으로 고유 이용자를, 투표로 전체 만족도를 추정하지 않았다. [조회 시각](explorer.html#facts/FT08) · [계산](explorer.html#facts/FT13)
+
+#### 같은 시각과 같은 구간은 서로 다른 신호를 준다
+
+[관찰] [Maven](https://rblxmaven.com/games/10785898290)의 12월 27일 10시부터 1월 1일 11시까지 30분 간격 243개 표본에서 최고는 **12월 30일 18시의 40,802명**이다. 매일 11시만 고르면 5,274명에서 28,660명까지 5.43배다. 마지막 하루의 11시도 전날보다 13.55% 높다. 그러나 새해 0시~11시를 전날 같은 시·분에 맞춘 23쌍에서는 11쌍만 늘었고 **증감률 중앙값은 −2.44%다.** [구간 최고](explorer.html#ccu/MV161) · [전날 11시](explorer.html#ccu/MV195) · [마지막 11시](explorer.html#ccu/MV243) · [23쌍 비교](explorer.html#ccu_compare/MC05)
+
+<!-- widget:market -->
+
+[관찰] [Rolimon’s](https://www.rolimons.com/game/118491569200856)의 10분 간격 102점과 같은 시·분 34쌍을 대조했다. 절대 차이를 Maven 값으로 나눈 비율은 중앙값 0.26%, 최대 2.12%다. 두 집계가 같은 원천을 쓸 수 있다. 표본이 비슷해도 상승 원인은 여전히 알 수 없다. [짝별 검산](explorer.html#overlap)
+
+## 2. 핵심 재미와 반복 루프
+
 <a id="choice"></a>
-## 지폐 한 장에 운전대를 놓을까
+### 지폐 한 장에 운전대를 놓을까
 
 [관찰] 두 사람이 눈길을 달린다. 하나는 운전대를 잡고 다른 하나는 가속 중이다. 초록 지폐가 날아든다. 핸들을 잡던 손이 올라간다. 다음 순간 앞유리가 깨진다. 이 짧은 영상을 본 시청자도 [그 돈을 잡을 가치가 있었는지 물었다](https://www.youtube.com/watch?v=4k8OSvATKzs&lc=UgyupgAdPoUsw4Hy7vZ4AaABAg).
 
@@ -32,7 +49,7 @@
 
 *itsprobablyjonny의 [32초 편집 영상](https://www.youtube.com/watch?v=4k8OSvATKzs)이다. 큰 자막과 지폐 묶음 그림은 편집 요소다. 실제 지갑 입금, 사고 원인과 충돌 순간 속도는 확인되지 않는다. [댓글 기록](explorer.html#reactions/RE15)*
 
-### 같은 1달러가 다음 선택을 바꾼다
+#### 같은 1달러가 다음 선택을 바꾼다
 
 [관찰] 긴 주행 영상에서는 그 돈의 쓸모를 확인할 수 있다. 운전자는 $4 중 $1로 주유했다. 펌프에서 거리계로 12m 더 간 정비소에서 $4짜리 오프로드 바퀴를 눌렀다. $3만 남아 있었다. **주유를 끝내자 바로 다음 선택지 하나가 닫혔다.** 이후 6,916m에서 다시 $4가 보이지만 정비소는 이미 벗어났다. [진입과 주유](explorer.html#ledger/TX07) · [거절된 거래](explorer.html#workshop/WS11) · [B 16:15](https://www.youtube.com/watch?v=ToEXiYLrpis&t=975s)
 
@@ -48,12 +65,101 @@
 
 [판독한 장면 343개](explorer.html#timeline) · [시스템 23개](explorer.html#systems) · [지갑과 연료 변화 15건](explorer.html#ledger)
 
+<a id="damage"></a>
+### 수리의 끝은 마지막 타격 뒤에 온다
+
+[관찰] 차에서 내리지 못한 두 순간에 문이 요구하는 행동이 달랐다. E의 2,308m에서는 주차 브레이크 표시가 있지만 속도계가 5여서 멈출 때까지 기다리라고 했다. 4,208m에서는 속도가 0인데도 주차 브레이크를 당기라고 했다. A에서는 차가 움직여 다시 탔다는 안내까지 나왔다. [E 05:47](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=347s) · [E 08:30](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=510s) · [A 04:45](https://www.youtube.com/watch?v=-zXf09vm5OA&t=285s)
+
+C는 4,378m에서 속도 0, 주차 브레이크 표시, 양쪽 하차 표시가 모두 보인다. 그런데도 무언가 문을 막고 있다는 안내가 뜬다. 실제로 무엇이 막았는지는 보이지 않는다. 하차 실패를 조사할 때 **아직 움직이는 차, 풀린 브레이크, 막힌 문**을 따로 세야 하는 이유다. [C 14:27](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=867s)
+
+![두 앞바퀴가 붉게 표시된 채 차를 고치라는 상단 경고와 왼쪽 문 옆 주차 브레이크 안내](images/e0510.jpg)
+
+*Jdrbxgamer · [E 08:30](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=510s) · [E0510](explorer.html#timeline/E0510) — 다음 큰 충돌이 치명적일 수 있다는 경고와 하차 조건이 함께 보인다.*
+
+![차 오른쪽 앞뒤 두 바퀴에 각각 붉은 숫자 9가 보이는 화면](images/broken-wheels-nine-hits.webp)
+
+*[AllThings.How](https://allthings.how/one-armed-drivers-beginner-guide/#how-to-repair-wheels) · [원본](https://static.allthings.how/wp-content/uploads/2027/01/one-armed-drivers-broken-wheels-nine-hits.webp) · [VS12](explorer.html#screens/VS12) — 한쪽 면 두 바퀴의 남은 수를 각각 표시한다. 첫 출발 때의 숫자 4와 구분한다.*
+
+[관찰] [초보 공략](https://allthings.how/one-armed-drivers-beginner-guide/#how-to-repair-wheels)은 휜 바퀴 4회와 파손 바퀴 9회를 구분한다. B에서는 처음 4→3, A에서는 빨간 9→노란 3이 보인다. E의 4,212m에서 한쪽에 보인 6과 4는 **서로 다른 두 바퀴에 남은 숫자**다. 뒷바퀴가 휘면 조향과 속도가 나빠진다는 문구도 나타난다. [B 00:07](https://www.youtube.com/watch?v=ToEXiYLrpis&t=7s) · [A 06:58](https://www.youtube.com/watch?v=-zXf09vm5OA&t=418s) · [A 07:00](https://www.youtube.com/watch?v=-zXf09vm5OA&t=420s) · [E 08:37](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=517s) · [E 08:40](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=520s)
+
+#### 2,521m에서 한쪽씩 고쳐 보기
+
+| E의 영상 시각 | 행동과 피드백 | 다음에 해야 할 일 |
+|---|---|---|
+| [E 06:29](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=389s) → [E 06:32](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=392s) | 두 앞바퀴 경고. 멈추고 왼쪽 문 밖으로 나온다. | 눈앞의 붉은 바퀴를 친다. |
+| [E 06:33](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=393s) → [E 06:35](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=395s) | 노란 3을 지나 정상색이 된다. 실내에는 오른쪽 빨강만 남는다. | 반대쪽 문을 연다. |
+| [E 06:37](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=397s) → [E 06:39](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=399s) | 반대쪽은 4가 보인다. 고치면 앞바퀴 복구와 강한 충돌을 다시 견딜 수 있다는 안내가 뜬다. | 다시 운전석으로 간다. |
+| [E 06:44](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=404s) | 후진 R, 잔액은 계속 $4다. | 도로 방향을 다시 맞춘다. |
+
+![왼쪽 앞바퀴 위 노란 숫자 3과 역주행 경고가 함께 보인다](images/e0393.jpg)
+
+*Jdrbxgamer · [E 06:33](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=393s) · [E0393](explorer.html#timeline/E0393) — 한쪽을 고치는 중이다. 같은 2,521m에서도 손과 경고 위치는 바뀐다.*
+
+![반대편에서 수리한 직후 두 앞바퀴가 복구됐다는 안내](images/e0399.jpg)
+
+*Jdrbxgamer · [E 06:39](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=399s) · [E0399](explorer.html#timeline/E0399) — 개별 바퀴 하나를 편 상태와 양쪽 완료 메시지를 구분할 수 있다.*
+
+![4,213m 운전석에서 양쪽 수리 완료 문구와 잔액 7달러가 보인다](images/e0528.jpg)
+
+*Jdrbxgamer · [E 08:48](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=528s) · [E0528](explorer.html#timeline/E0528) — 다른 수리 사례다. 이후 결과 화면은 4,287m 가드레일 충돌을 기록한다.*
+
+[관찰] 위 마지막 사진에서 불과 **74m 뒤**에 판이 끝났다. 속도계 73, 파손 화면, 결과의 충돌 속도 75km/h가 차례로 나온다. 중간에 몇 번 부딪혔는지와 치명상 기준은 모른다. [해석] 수리 성공률을 잴 때는 안내가 사라지는 순간, 차가 움직인 순간, 다시 사고가 난 시점을 따로 기록해야 한다. [E 08:52](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=532s) · [E 08:54](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=534s) · [정산 근거](explorer.html#finishes/FN07)
+
+<a id="retry"></a>
+### 사고는 한 번, 정산 숫자는 두 번 바뀐다
+
+[관찰] C는 9,216m에서 차량 사이에 접근한다. 다음 화면에서 유리가 갈라지고 색이 빠지면서 빨간 문구가 뜬다. 결과에는 로드스터와 시속 80km로 충돌했다고 적힌다. **8,841m는 집계 중 숫자였다.** 신기록 9,239m가 나타나고 흰색 +9티켓을 거쳐 금색 +18이 남는다. [C 25:31](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1531s) · [C 25:32](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1532s) · [C 25:34](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1534s) · [C 25:35](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1535s) · [C 25:40](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1540s)
+
+![9,239m 신기록과 금색 18티켓, 부활 24 Robux가 남은 포르투갈어 정산 화면](images/c1537.jpg)
+
+*GodenoTV · [C 25:37](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1537s) · [C1537](explorer.html#timeline/C1537) — 거리가 멈춘 뒤 수량도 확인했다. 앞선 흰색 +9는 더하지 않는다.*
+
+#### 첫 정산에서 살 수 있는 것이 없을 때
+
+![가드레일 충돌 후 신기록 1,904m와 금색 티켓 두 장, 재도전 버튼](images/e0200.jpg)
+
+*Jdrbxgamer · [E 03:20](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=200s) · [E0200](explorer.html#timeline/E0200) — 03:19의 흰색 +1이 03:20에는 +2로 바뀐다. 커서는 재도전 위에 있다.*
+
+![출발 전 상점의 잔액 두 장과 가격 다섯 장, 하단 건너뛰기 버튼](images/e0203.jpg)
+
+*Jdrbxgamer · [E 03:23](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=203s) · [E0203](explorer.html#timeline/E0203) — 이 화면의 최저가는 5장이다. 3장이 모자라고 커서는 건너뛰기 위에 있다.*
+
+E는 정산 후 영상 시각으로 9초 뒤에 이미 13m를 달리고 있다. 다음 결과는 4,287m·+8티켓이다. 로비의 개인 최고도 4,287m이고 잔액은 10장이다. 직전 2+8과 맞는다. [해석] 첫 보상이 작아도 다음 출발을 막지 않는 선택이 중요하다. 9초는 편집된 영상 간격이며 실제 로딩 시간은 알 수 없다. [E 03:29](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=209s) · [E 09:00](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=540s) · [E 09:15](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=555s)
+
+#### 거리만으로 티켓을 예측하면 틀리는 경우
+
+| 화면 | 종료 원인 | 거리 | 최종 표기 | 기존 기록과의 관계 |
+|---|---|---:|---:|---|
+| [A 09:59](explorer.html#finishes/FN01) | 해치백 83km/h | 1,861m | 금색 +2 | 최고 2,199m보다 짧음 |
+| [E 03:20](explorer.html#finishes/FN06) | 가드레일 97km/h | 1,904m | 금색 +2 | 신기록 |
+| [D 05:01](explorer.html#finishes/FN04) | 가드레일 71km/h | 1,919m | 흰색 +1 | 최고 7,490m보다 짧음 |
+| [D 03:00](explorer.html#finishes/FN03) | 스포츠카 89km/h | 2,630m | 흰색 +2 | 같은 최고 기록 |
+| [G 42:47](explorer.html#finishes/FN08) | 연료 소진 | 3,595m | 금색 +6 | 신기록 |
+| [E 09:00](explorer.html#finishes/FN07) | 가드레일 75km/h | 4,287m | 금색 +8 | 신기록 |
+| [D 09:50](explorer.html#finishes/FN05) | 협곡 추락 | 4,482m | 흰색 +4 | 최고 7,490m보다 짧음 |
+| [C 25:37](explorer.html#finishes/FN02) | 로드스터 80km/h | 9,239m | 금색 +18 | 신기록 |
+
+[추정] 이 여덟 건에서는 거리를 1,000m로 나눈 정수 몫에 흰색은 1, 금색은 2를 곱하면 수량과 맞는다. 그러나 흰색 세 건이 모두 D에 몰렸다. **1,904m에서 2장, 1,919m에서 1장**이고, A는 최고 기록에 못 미쳐도 금색이다. 거리만의 단일 공식이나 신기록 전용 보너스로 단정하기 어렵다. [공략의 1,815m 사진](https://allthings.how/one-armed-drivers-beginner-guide/#tickets-and-what-to-buy-first)은 흰색 +1 이후를 알 수 없어 여덟 건에서 뺐다.
+
+[미확인] 같은 계정과 같은 차량에서 999·1,000·1,001m 부근의 정산 전후 잔액을 얻고, 신규 최고 여부·방 인원·배수 표시·패스·빌드를 하나씩 바꿔야 한다. 사망 지점에서 되살아나는 유료 부활과 0m부터 다시 달리는 재시도도 나눠야 한다.
+
+#### 다시 도전하면 무엇이 남는가
+
+| 대상 | 확인한 변화 | 남은 질문 |
+|---|---|---|
+| 주행 상태 | D가 두 번 충돌하기 직전 각각 $3. 재시도 후 0m·$0·연료 100%가 보였다. [첫 충돌 전](explorer.html#prerun/PS01) · [재출발](explorer.html#prerun/PS09) · [둘째 충돌 전](explorer.html#prerun/PS10) · [재출발](explorer.html#prerun/PS12) | 연료 소진 뒤 $6가 남은 G에는 다음 판이 없다. [가이드](https://allthings.how/one-armed-drivers-beginner-guide/#gas-stations-and-money)와 [위키](https://one-armed-drivers.wiki/guides/fuel-guide/#running-out-of-fuel)의 설명이 다르다. |
+| 티켓과 최고 기록 | D는 12+1=13장, E는 로비 2+8=10장이다. [다음 상점](explorer.html#prerun/PS13) · [로비](explorer.html#prerun/PS28) | 재접속·다른 서버에서의 장기 보존은 미확인이다. |
+| 차에 단 부품 | C의 슬릭은 같은 주행 다음 정비소에서도 체크됐다. D의 조명·V6는 다음 출발에서 다시 5장으로 보였다. [슬릭](explorer.html#workshop/WS30) · [D 05:08](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=308s) · [D 05:10](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=310s) | 로비에서 얻은 해금 권리와 이번 차의 장착 기간은 따로 확인해야 한다. |
+| 함께 탄 사람 | D는 재도전 0/2가 1/2로 바뀌고 출발 전 상점에도 대기 1/2가 나타난다. [D 03:00](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=180s) · [D 03:01](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=181s) · [D 03:13](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=193s) | 통과 정족수·제한 시간·이탈자 처리는 미확인이다. |
+
+## 3. 첫 플레이
+
 <a id="start"></a>
-## 첫 목표는 고장 난 차를 움직이는 일이다
+### 첫 목표는 고장 난 차를 움직이는 일이다
 
 [확인] QualifiedGames의 [공식 소개](https://www.roblox.com/games/118491569200856/One-Armed-Drivers)는 교통을 피하고, 연료와 다음 주유소를 살피고, 차를 강화해 순위를 올리라고 한다. [관찰] 실제 주행 화면에서는 기어를 잡기 전에 문부터 찾게 하는 경우가 있다.
 
-### 로비에서 차에 타기까지
+#### 로비에서 차에 타기까지
 
 로비에서 왼쪽에는 티켓·상점·차·스킨, 아래에는 플레이 버튼이 있다. 차가 늘어선 출발 구역에는 방마다 현재 인원과 제한, 변속 방식과 타이머가 뜬다. 설정 중 1/4에서 1/3으로 바뀐 방에 친구들이 모이자 3/3과 시계 옆 숫자 2가 보였다. 다른 영상에서는 모집 뒤 설정 창을 다시 열어 혼자 출발했다. [로비 사진](explorer.html#screens/VS01) · [G 00:12](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=12s) · [G 00:16](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=16s) · [C 00:22](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=22s) · [C 00:34](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=34s)
 
@@ -77,7 +183,7 @@
 
 *GodenoTV · [C 00:32](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=32s) · [C0032](explorer.html#timeline/C0032) — GodenoTV 화면의 방 설정 부분. 나중의 개인 신기록과 순위 등재는 별개다.*
 
-### 길을 따라가다 멈추는 세 가지 이유
+#### 길을 따라가다 멈추는 세 가지 이유
 
 [해석] 연료를 채우거나 부품을 살 때, 바퀴를 고칠 때, 그리고 앞을 다시 볼 틈을 만들 때 차를 세운다. 살아서 정차한 동안은 다음 행동을 고를 수 있다. 치명적인 사고나 연료 소진 뒤에는 기록을 확인하고 다음 판에 무엇을 바꿀지 고른다.
 
@@ -85,8 +191,10 @@
 
 *분석 도식. [B 01:11](https://www.youtube.com/watch?v=ToEXiYLrpis&t=71s)의 주유소 진입, [B 15:15](https://www.youtube.com/watch?v=ToEXiYLrpis&t=915s)의 정비소, [E 06:39](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=399s)의 수리와 [E 03:23](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=203s)의 재출발을 엮었다. 지형과 정차 위치의 고정 순서를 뜻하지 않는다.*
 
+## 4. 화면·공간·연출
+
 <a id="controls"></a>
-## 손이 옮겨 갈 때마다 보지 못하는 곳이 생긴다
+### 손이 옮겨 갈 때마다 보지 못하는 곳이 생긴다
 
 [관찰] 도로와 거리계는 위, 조향은 왼쪽, 페달과 기어는 아래, 지폐 보관 위치는 오른쪽이다. 연료 노즐과 통은 조수석 앞 톱니 모양 입으로 간다. 지폐를 집을 때는 손과 화면 중심이 함께 오른쪽 아래로 이동한다. 돈을 넣고 곧바로 운전대로 돌아와도 진행 방향을 다시 읽어야 한다. [조작 주석 원본](explorer.html#screens/VS04) · [B 01:54](https://www.youtube.com/watch?v=ToEXiYLrpis&t=114s) · [B 01:58](https://www.youtube.com/watch?v=ToEXiYLrpis&t=118s)
 
@@ -94,7 +202,7 @@
 
 *분석 도식. [AllThings.How의 조작 설명](https://allthings.how/one-armed-drivers-beginner-guide/)과 [941m 정차 화면](explorer.html#screens/VS09)을 기준으로 그렸다. 화면 비율·조작 판정 범위는 재현하지 않았다.*
 
-### 눈은 길을, 벌은 계기를 가린다
+#### 눈은 길을, 벌은 계기를 가린다
 
 ![속도 0, 연료 57%의 눈 덮인 앞유리 뒤로 오른쪽의 쓰러진 나무와 왼쪽 트럭이 보이는 상황](images/fallen-tree-snowy-mountains.webp)
 
@@ -112,7 +220,7 @@
 
 *ItzVexo · [B 17:23](https://www.youtube.com/watch?v=ToEXiYLrpis&t=1043s) · [B1043](explorer.html#timeline/B1043) — 닦인 틈으로 도로가 보인다. 정지 사진 한 장으로 눈이 다시 차는 시간을 알 수 없다.*
 
-### 30초마다 보면 놓치는 것
+#### 30초마다 보면 놓치는 것
 
 [관찰] B의 18분 19초에서 00:15부터 30초 간격으로 37장을 골랐다. 목표와 정수 초가 다른 표본은 세 장으로 각각 1초 늦다. 손의 위치를 한 곳에만 분류하고 분류하지 못한 두 장도 분모에 넣었다. **37장 중 25장(67.6%)에서 손은 운전대나 페달에 있었다.** 각각 12장과 13장이다. 표본 번호가 홀수인 장면에서는 운전대가 8 대 5로 앞서고, 짝수인 장면에서는 페달이 8 대 4로 앞선다.
 
@@ -120,8 +228,10 @@
 
 지폐를 지갑에 넣는 동작은 이 표본에 한 번도 걸리지 않았다. 실제로는 01:56~01:58에 잔액이 바뀌고, 10:08~10:10에도 두 번의 변화가 보인다. [해석] 짧은 선택은 간격을 두고 뽑은 장면보다 사건 전후를 이어 볼 때 설명력이 커진다. 이 비율을 플레이 시간이나 클릭 점유율로 환산하지 않았다. [중앙 표본](explorer.html#samples/BT19) · [전체 집계](explorer.html#counts/BC01) · [홀수](explorer.html#counts/BC05) · [짝수](explorer.html#counts/BC06) · [두 번째 입금 구간](explorer.html#ledger/TX04)
 
+## 5. 성장과 경제
+
 <a id="cash"></a>
-## 차에 돈이 있어도 지갑은 비어 있다
+### 차에 돈이 있어도 지갑은 비어 있다
 
 [관찰] B는 272m에 이미 조수석 쪽에 지폐를 싣고 있다. 503m에서는 주유소 간판을 보고, 552m에서는 건물과 펌프 사이로 들어간다. 566m에 도착해 노즐을 집으려는데 **먼저 돈을 내라는 안내가 뜬다. 잔액은 $0이다.** [B 00:46](https://www.youtube.com/watch?v=ToEXiYLrpis&t=46s) · [B 01:11](https://www.youtube.com/watch?v=ToEXiYLrpis&t=71s) · [B 01:16](https://www.youtube.com/watch?v=ToEXiYLrpis&t=76s) · [B 01:45](https://www.youtube.com/watch?v=ToEXiYLrpis&t=105s)
 
@@ -129,7 +239,7 @@
 
 *[AllThings.How](https://allthings.how/one-armed-drivers-beginner-guide/#gas-stations-and-money) · [원본](https://static.allthings.how/wp-content/uploads/2027/01/one-armed-drivers-first-gas-station-entrance.webp) · [VS06](explorer.html#screens/VS06) — 이 사진에서는 355m에 우측 진입로가 보인다. B의 566m와 다른 사례다.*
 
-### 첫 보상은 어디에 나타나는가
+#### 첫 보상은 어디에 나타나는가
 
 ![조수석에서 꺼낸 지폐가 지갑 화살표 위에 있지만 상단 잔액이 0인 모습](images/b0116.jpg)
 
@@ -141,7 +251,7 @@
 
 [관찰] 이 구간은 **발견 → 잡기 → 넣기 → 입금 표시 → 조작 복귀**로 나뉜다. A도 2,199m, 연료 6%에서 지폐를 쥔 때는 $0이고 다음 화면에서 $1이 된다. [비공식 위키](https://one-armed-drivers.wiki/guides/upgrades-guide/)의 거리당 자동 획득 추측은 수입 계산에서 뺐다. 주행만으로 들어오는 돈의 유무와 액수는 별도 검증이 필요하다. [B 01:57](https://www.youtube.com/watch?v=ToEXiYLrpis&t=117s) · [A 06:45](https://www.youtube.com/watch?v=-zXf09vm5OA&t=405s) · [A 06:46](https://www.youtube.com/watch?v=-zXf09vm5OA&t=406s)
 
-### 같은 $1을 넣어도 늘어나는 연료는 달랐다
+#### 같은 $1을 넣어도 늘어나는 연료는 달랐다
 
 지폐를 슬롯에 넣으면 노즐을 잡으라는 문구와 주유기 쪽 100%가 나타난다. B의 차량 연료계는 그 뒤에도 93%였다. 노즐을 대시보드 입에 맞춰야 계기가 움직인다. 충전 중 배너와 계기의 값도 잠시 달라진다. 아래 계산은 모두 **차량 계기판**을 기준으로 했다. [B 02:20](https://www.youtube.com/watch?v=ToEXiYLrpis&t=140s) · [B 02:22](https://www.youtube.com/watch?v=ToEXiYLrpis&t=142s) · [B 02:23](https://www.youtube.com/watch?v=ToEXiYLrpis&t=143s)
 
@@ -162,7 +272,7 @@
 
 [해석] 93%에 넣은 $1과 49%에 넣은 $1은 그 자리에서 돌려받는 양이 다르다. 다음 주유소까지의 거리가 불확실하다면 미리 채우는 선택에는 보험의 가치도 있다. 이 네 건으로 리터당 가격이나 가장 이득인 주유 시점을 정할 수 없다.
 
-### 경품을 받아도 직접 먹여야 한다
+#### 경품을 받아도 직접 먹여야 한다
 
 [관찰] C의 618m 갓길 기계에서는 버튼을 누르고 그림이 멈출 때까지 기다린다. 연료통 그림이 가운데에 오면 손잡이를 당겨 연다. 02:38에는 사용 불가로 바뀌고, 02:41에는 손이 운전대로 돌아가며 조수석에 빨간 통이 보인다. 03:48에는 앞쪽 왼편에 점선과 기계가 보이고, 2,821m에서도 버튼에 손을 뻗는다. 일부 장면만으로 고정 간격이나 재사용 시간을 정할 수 없다. [C 02:31](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=151s) · [C 02:36](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=156s) · [C 02:41](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=161s) · [C 03:48](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=228s) · [C 10:18](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=618s)
 
@@ -180,7 +290,7 @@
 
 C의 07:27에는 잔액 $5, 연료 56%다. 07:28 안에서 통이 작아지고 계기 숫자가 56→61→73%로 바뀐다. 07:29에는 붉은 조각과 83%, 잔액 $5가 보인다. 07:31에는 85%와 $7이다. [추정] 통이 연료를 올렸다는 해석과 맞는다. 직전·직후 지폐도 정리했으므로 **$2 수입과 29%p 상승을 하나의 상품 효과로 묶지 않았다.** [같은 초의 변화](explorer.html#timeline/C0448) · [통을 넣은 구간](explorer.html#ledger/TX10) · [전체 정리 구간](explorer.html#ledger/TX11)
 
-### 쓸 곳을 지나면 $6도 연료가 되지 않는다
+#### 쓸 곳을 지나면 $6도 연료가 되지 않는다
 
 ![눈길에서 연료가 바닥났다는 경고와 속도 18, 현금 6달러가 표시된 조종석](images/g2559.jpg)
 
@@ -193,11 +303,11 @@ C의 07:27에는 잔액 $5, 연료 56%다. 07:28 안에서 통이 작아지고 �
 [관찰] G의 후반 차량은 두 페달과 H자 기어를 쓴다. 3,363m의 11%가 3,580m에서 1%로 줄고, 고갈 경고가 나타난 뒤에도 거리계가 4m 더 늘어난다. 속도 0에서 하차하고 정산으로 넘어간다. **현금은 $6 그대로였고 보상은 별도 줄의 티켓 6장**이다. 둘 사이의 환전이나 다음 판 현금 이월을 뒷받침하는 장면은 없다. [G 42:14](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2534s) · [G 42:37](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2557s) · [G 42:41](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2561s) · [G 42:43](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2563s) · [연료 소진 기록](explorer.html#finishes/FN08)
 
 <a id="parts"></a>
-## 정비소에서 다시 차 안을 보게 만드는 가격표
+### 정비소에서 다시 차 안을 보게 만드는 가격표
 
 [관찰] 주유기 옆 건물에 차를 넣고 정차하면 문으로 내려 강화를 보라는 안내가 뜬다. 외부 시점에서 부품을 바꾸면 먼저 차량 모양이 변한다. **장착 여부는 체크 위치, 장착 문구, 잔액을 함께 봐야 한다.** 잠긴 니트로도 차 뒤에 미리 보인다. [B 03:01](https://www.youtube.com/watch?v=ToEXiYLrpis&t=181s) · [B 15:15](https://www.youtube.com/watch?v=ToEXiYLrpis&t=915s) · [로비 해금 요구](explorer.html#workshop/WS13)
 
-### 잔액 부족 뒤에 갈린 두 선택
+#### 잔액 부족 뒤에 갈린 두 선택
 
 - **B는 떠났다.** $4에서 주유에 $1을 쓰고, $3으로 $4 바퀴를 눌러 거절당했다. 다른 부품을 둘러본 뒤 같은 $3으로 다시 탔다. [B 15:23](https://www.youtube.com/watch?v=ToEXiYLrpis&t=923s) · [B 15:36](https://www.youtube.com/watch?v=ToEXiYLrpis&t=936s)
 - **C는 차 안으로 돌아갔다.** 2,085m에서 $2로 $4 바퀴를 눌렀다. 조수석 쪽의 지폐와 통을 정리해 $7이 되자 $4 바퀴와 V6를 다시 둘러봤다. 최종 선택은 $6짜리 레이싱 슬릭이었다. 차에는 $1이 남았다. [C 07:16](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=436s) · [C 07:31](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=451s) · [C 07:36](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=456s) · [장착 확인](explorer.html#workshop/WS27)
@@ -214,7 +324,7 @@ C의 07:27에는 잔액 $5, 연료 56%다. 07:28 안에서 통이 작아지고 �
 
 [해석] B가 주유를 건너뛰었다면 표시 가격은 충족했을 것이다. 남은 연료로 얼마나 더 달렸을지, 그 부품을 샀을지는 알 수 없다. C의 사례가 주는 설계 단서는 더 구체적이다. **부족한 이유를 알면 지금 있는 장소에서 해결을 시도할 수 있다.**
 
-### 가격은 같아도 손을 덜어 주는 방식은 다르다
+#### 가격은 같아도 손을 덜어 주는 방식은 다르다
 
 | 장착 후보 | 현금 | 화면상 장점 | 부담 또는 한계 |
 |---|---|---|---|
@@ -227,7 +337,7 @@ C의 07:27에는 잔액 $5, 연료 56%다. 07:28 안에서 통이 작아지고 �
 
 *표의 효과는 정비소 설명에서 읽었다. 같은 노면·속도에서의 실제 물성은 측정하지 않았다. [거래와 미리보기 36건](explorer.html#workshop)*
 
-### 자동화가 남겨 놓은 일
+#### 자동화가 남겨 놓은 일
 
 [관찰] C는 4,792m에서 금색 타이어를 수리한다. 그 뒤 4,796m 정비소에도 슬릭이 장착된 채다. 앞선 구매와 거리계로 2,711m 차이다. $6을 들고 V6를 보다가 같은 가격의 와이퍼를 사서 $2가 남는다. 16:08에는 날이 올라간다. [C 15:42](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=942s) · [C 15:56](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=956s) · [C 15:58](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=958s) · [C 16:08](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=968s)
 
@@ -241,48 +351,78 @@ C의 07:27에는 잔액 $5, 연료 56%다. 07:28 안에서 통이 작아지고 �
 
 [해석] 와이퍼의 효용은 닦는 일을 얼마나 줄여서 조향으로 복귀할 틈을 주는지에 달렸다. C는 유리 → 운전대 → 제동 페달 → 유리로 손을 옮겼다. 와이퍼를 산 사람에게도 이 순서는 남았다. 완전 자동화 실험에서는 닦는 횟수와 함께 동승자가 맡을 일이 남는지도 살핀다. [C 23:59](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1439s) · [C 24:00](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1440s) · [C 24:03](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1443s) · [동시 작동](explorer.html#workshop/WS36)
 
-<a id="damage"></a>
-## 수리의 끝은 마지막 타격 뒤에 온다
+## 6. 수익화
 
-[관찰] 차에서 내리지 못한 두 순간에 문이 요구하는 행동이 달랐다. E의 2,308m에서는 주차 브레이크 표시가 있지만 속도계가 5여서 멈출 때까지 기다리라고 했다. 4,208m에서는 속도가 0인데도 주차 브레이크를 당기라고 했다. A에서는 차가 움직여 다시 탔다는 안내까지 나왔다. [E 05:47](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=347s) · [E 08:30](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=510s) · [A 04:45](https://www.youtube.com/watch?v=-zXf09vm5OA&t=285s)
+<a id="shop"></a>
+### 세 곳에서 파는 부품을 구별해야 한다
 
-C는 4,378m에서 속도 0, 주차 브레이크 표시, 양쪽 하차 표시가 모두 보인다. 그런데도 무언가 문을 막고 있다는 안내가 뜬다. 실제로 무엇이 막았는지는 보이지 않는다. 하차 실패를 조사할 때 **아직 움직이는 차, 풀린 브레이크, 막힌 문**을 따로 세야 하는 이유다. [C 14:27](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=867s)
+[관찰] 로비에서 업그레이드를 샀는데 주행 중 찾지 못했다는 댓글과, 출발할 때 살 권리가 열린다고 이해한 다른 사람의 댓글이 함께 있다. V8을 찾지 못했다는 별도 사례도 있다. 실제 미지급과 사용법 혼동은 원인을 따로 조사해야 한다. [V8 사례](explorer.html#reactions/RE07) · [로비 구매자](explorer.html#reactions/RE08) · [다른 이용자의 설명](explorer.html#reactions/RE09)
 
-![두 앞바퀴가 붉게 표시된 채 차를 고치라는 상단 경고와 왼쪽 문 옆 주차 브레이크 안내](images/e0510.jpg)
+| 장소 | 지불 수단 | 플레이어가 알고 싶은 것 | 판독 근거 |
+|---|---|---|---|
+| 로비 차고 | 티켓 | 어느 부품이 새로 열리는가 | Blown V8 30장, 제설판 15장, 니트로 25장. 세 종류 해금이 배지 조건이다. [Fully Upgraded](explorer.html#badges/BA12) |
+| 출발 전 상점 | 티켓, 추가 강화에 Robux | 이번 차에 지금 무엇을 달 수 있는가 | V6·스파이크·오프로드·슬릭·조명·와이퍼 각 5장 표본. 니트로와 제설판에는 잠금 표시. [첫 페이지](explorer.html#screens/VS14) · [둘째 페이지](explorer.html#screens/VS15) |
+| 도로 정비소 | 이번 주행의 현금 | 지금 가진 돈으로 어느 노면에 대비할까 | V6 $4, V8 $8, 슬릭 $6, 와이퍼 $4. 니트로에는 로비 해금 요구. [V6](explorer.html#workshop/WS14) · [V8](explorer.html#workshop/WS17) · [잠금](explorer.html#workshop/WS13) |
 
-*Jdrbxgamer · [E 08:30](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=510s) · [E0510](explorer.html#timeline/E0510) — 다음 큰 충돌이 치명적일 수 있다는 경고와 하차 조건이 함께 보인다.*
+![로비 차고의 엔진 30장, 제설판 15장, 니트로 25장과 녹색 차](images/garage-upgrades-prices.webp)
 
-![차 오른쪽 앞뒤 두 바퀴에 각각 붉은 숫자 9가 보이는 화면](images/broken-wheels-nine-hits.webp)
+*[AllThings.How](https://allthings.how/one-armed-drivers-badges/#fully-upgraded) · [원본](https://static.allthings.how/wp-content/uploads/2027/01/one-armed-drivers-garage-upgrades-prices.webp) · [VS16](explorer.html#screens/VS16) — 표시가 합계 70장. Blown V8과 도로에서 $8로 미리 본 V8은 이름도 단계도 다르다.*
 
-*[AllThings.How](https://allthings.how/one-armed-drivers-beginner-guide/#how-to-repair-wheels) · [원본](https://static.allthings.how/wp-content/uploads/2027/01/one-armed-drivers-broken-wheels-nine-hits.webp) · [VS12](explorer.html#screens/VS12) — 한쪽 면 두 바퀴의 남은 수를 각각 표시한다. 첫 출발 때의 숫자 4와 구분한다.*
+[추정] 로비 보드는 좋아요·즐겨찾기·그룹 가입 조건과 25장을 함께 보여 준다. 전부 받았다고 가정해도 세 부품 70장까지 **45장**이 더 필요하다. Blown V8만 목표로 하면 5장 부족하다. 지금 와이퍼에 5장을 먼저 쓰면 10장이 부족해진다. 보드 실제 지급이나 반복 수령은 확인하지 못했다. 티켓 수입의 차이가 커서 필요한 판 수는 고정하지 않았다. [보드 화면](explorer.html#screens/VS01) · [70−25 계산](explorer.html#economy/EC12) · [당장 쓰는 비용](explorer.html#economy/EC13)
 
-[관찰] [초보 공략](https://allthings.how/one-armed-drivers-beginner-guide/#how-to-repair-wheels)은 휜 바퀴 4회와 파손 바퀴 9회를 구분한다. B에서는 처음 4→3, A에서는 빨간 9→노란 3이 보인다. E의 4,212m에서 한쪽에 보인 6과 4는 **서로 다른 두 바퀴에 남은 숫자**다. 뒷바퀴가 휘면 조향과 속도가 나빠진다는 문구도 나타난다. [B 00:07](https://www.youtube.com/watch?v=ToEXiYLrpis&t=7s) · [A 06:58](https://www.youtube.com/watch?v=-zXf09vm5OA&t=418s) · [A 07:00](https://www.youtube.com/watch?v=-zXf09vm5OA&t=420s) · [E 08:37](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=517s) · [E 08:40](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=520s)
+#### 티켓이 남아도 Robux가 보이는 순간
 
-### 2,521m에서 한쪽씩 고쳐 보기
+[확인] [추가 강화 상품 설명](https://apis.roblox.com/developer-products/v1/developer-products/3750862261/details)은 티켓으로 강화를 두 번 한 뒤라고 명시한다. [관찰] D의 연속 재시도에서는 **잔액 부족**과 **강화 횟수**를 구분할 단서가 있다.
 
-| E의 영상 시각 | 행동과 피드백 | 다음에 해야 할 일 |
+1. 03:07에 22장. 조명에 장착 표시가 붙으며 17장, V6를 고른 뒤 12장이 남는다. 방금 5장이던 스파이크 바퀴가 V8과 함께 19 Robux로 바뀐다. [D 03:07](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=187s) · [D 03:09](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=189s) · [D 03:11](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=191s) · [D 03:13](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=193s)
+2. 1,919m에서 받은 1장을 더해 다음 상점은 13장이다. V6와 조명이 다시 5장이다. 이번 주행에 V6가 장착됐다는 알림이 뜰 때 화면 잔액은 13장 그대로다. 이어 V8은 10장이다. 선택 뒤 3장이 남고, 다음 엔진은 잠김, 스파이크 바퀴는 19 Robux다. [D 05:01](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=301s) · [D 05:08](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=308s) · [D 05:13](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=313s) · [D 05:15](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=315s) · [D 05:16](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=316s)
+3. E는 잔액이 2장뿐인데도 V6와 스파이크에 5장 가격이 남아 있다. 잔액이 모자라면 곧바로 Robux로 바뀐다는 설명과 맞지 않는다. [E 03:23](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=203s)
+
+![티켓 12장이 남았지만 V8과 스파이크 바퀴는 각각 19 Robux인 출발 전 상점](images/d0193.jpg)
+
+*Lutrius · [D 03:13](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=193s) · [D0193](explorer.html#timeline/D0193) — 앞서 5장씩 두 번 썼다. 다른 사람을 기다리는 1/2도 보인다.*
+
+![다음 재도전의 같은 출발 전 상점에서 V8에 10티켓, 스파이크에 5티켓이 표시된 모습](images/d0315.jpg)
+
+*Lutrius · [D 05:15](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=315s) · [D0315](explorer.html#timeline/D0315) — 이 판에는 V6 장착 알림과 함께 13장이 보인다. 개인별·차량별 구매 한도는 미확인이다.*
+
+[해석] 살 때 보여 줄 최소 정보는 **열리는 권리, 이번 판에 드는 돈, 지금 장착됐는지** 세 가지다. 예를 들어 로비에서는 다음 상점의 위치와 추가 비용 여부를, 출발 전에는 팀원이 이미 단 부품과 남은 티켓 구매 가능 횟수를 보여 준다. 정확한 한도와 계정 귀속을 검증한 뒤 적용할 제안이다.
+
+#### 판매 목록과 화면 가격을 나란히 보기
+
+[확인] 조사 시점의 공식 목록에는 [패스 두 종류](https://apis.roblox.com/game-passes/v1/universes/10785898290/game-passes?passView=Full&pageSize=100)와 [개발자 상품 아홉 종류](https://apis.roblox.com/developer-products/v2/universes/10785898290/developerproducts?limit=100)가 판매 중으로 표시됐다. 가격 단위는 Robux다.
+
+| 선택 순간 | 목록가 | 제공 내용과 검증 범위 |
+|---|---:|---|
+| [Fuel Tank](explorer.html#products/PR01) · [Repair Hammer](explorer.html#products/PR02) | 각 79 | API 효과 설명은 비었다. [공략](https://allthings.how/one-armed-drivers-upgrades/#cosmetics-and-game-passes)은 출발 때 통 지급, 한 바퀴 두 번 타격이라고 설명한다. 파손 두 개라면 9+9에서 2+2로 14타 절감 가정이다. 하차 시간은 남는다. |
+| [Revive](explorer.html#products/PR03) | 45 | 한 판 한 번 전원이 사망 지점에 복귀한다는 문구다. 연료와 깨끗한 유리, 차내 물건 유지가 명시됐다. 주유량·바퀴·기록 인정은 미확인이다. |
+| [Shop Upgrade 1](explorer.html#products/PR04)~[4](explorer.html#products/PR07) | 19 / 29 / 49 / 99 | 두 번 강화한 뒤의 상품이다. 영상에서 19를 봤다. 번호별 실제 노출 순서와 선택 품목은 미확인이다. |
+| [Toyoka Drifter Pack](explorer.html#products/PR08) | 199 | 드리프트 차량·Sakura 외장과 티켓 50장. 공략의 차량 단독 100티켓과 분리했다. 묶음으로 티켓 환율을 계산할 수 없다. |
+| [Gesture Pack](explorer.html#products/PR09) · [Winter Bundle](explorer.html#products/PR10) | 79 / 99 | 손짓 3개와 산타 장식·장갑이다. 겨울 묶음은 1월 1일까지로 표기됐지만 종료 시각이나 실제 구매 가능 여부는 확인되지 않는다. |
+| [Premium Case](explorer.html#products/PR11) | 59 | 장갑 10종 중 하나. 등급별 Rare 80%, Legendary 19%, ??? 1%다. 중복 보상은 8티켓이다. 각 장갑의 확률이나 중복률은 알 수 없다. |
+
+[관찰] 부활은 A·D·E·G에서 45, C에서 24였다. 수리 망치는 D 간판 79, C 간판 36이었다. Roblox에 [지역별 가격 제도](https://create.roblox.com/docs/production/monetization/regional-pricing)가 있지만 이 차이의 원인을 지역·할인·빌드 중 하나로 특정하지 못했다. 결제창에서 실제로 청구된 금액과 판매량은 미확인이다. [C 간판](explorer.html#prerun/PS32) · [D 00:06](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=6s) · [C 부활](explorer.html#finishes/FN02) · [D 부활](explorer.html#finishes/FN03)
+
+## 7. 유저 이해
+
+<a id="audience"></a>
+### 유입과 이탈을 어디서 확인할까
+
+[관찰] 영상 4편의 기본 정렬 첫 응답에서 원댓글 51건을 보고 사례 12건을 골랐다. 동승 반례와 지폐 선택을 찾기 위해 두 편의 원댓글 12건을 따로 살펴 세 건을 보탰다. 언어·게시자·노출 순서가 달라 빈도를 만족도나 발생률로 환산할 수 없다. 답글은 분모에서 제외했다. [영상별 표집](explorer.html#sampling) · [익명 요약 15건](explorer.html#reactions)
+
+| 관찰 | 검증하려는 해석 | 다음에 볼 행동 |
 |---|---|---|
-| [E 06:29](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=389s) → [E 06:32](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=392s) | 두 앞바퀴 경고. 멈추고 왼쪽 문 밖으로 나온다. | 눈앞의 붉은 바퀴를 친다. |
-| [E 06:33](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=393s) → [E 06:35](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=395s) | 노란 3을 지나 정상색이 된다. 실내에는 오른쪽 빨강만 남는다. | 반대쪽 문을 연다. |
-| [E 06:37](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=397s) → [E 06:39](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=399s) | 반대쪽은 4가 보인다. 고치면 앞바퀴 복구와 강한 충돌을 다시 견딜 수 있다는 안내가 뜬다. | 다시 운전석으로 간다. |
-| [E 06:44](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=404s) | 후진 R, 잔액은 계속 $4다. | 도로 방향을 다시 맞춘다. |
+| [직접 해 본 뒤 다른 사람의 영상을 찾았으나 못 찾음](explorer.html#reactions/RE10) | 게임이 영상 검색을 부를 수 있다. 영상에서 게임으로의 유입은 따로 봐야 한다. | 외부 유입 경로와 게임 안 공유 이후 합류를 구분한다. |
+| [이해했다는 말 직후의 사고](explorer.html#reactions/RE05) · [지폐의 가치 질문](explorer.html#reactions/RE15) | 선택 직전과 결과를 함께 보면 친구에게 설명하기 쉬울 수 있다. | 사고 화면에서 공유한 뒤 초대 수락, 실제 같은 차 출발까지 추적한다. |
+| [산 부품을 찾지 못함](explorer.html#reactions/RE08) · [새 차에서 물건을 버리기 어려움](explorer.html#reactions/RE06) | 이해하기 힘든 구매와 목표 지점에 닿지 않는 조작은 다른 이탈 원인이다. | 해금 뒤 장착까지 걸린 시간, 창문 재시도와 그 직후 종료를 따로 본다. |
+| [모래폭풍 제안](explorer.html#reactions/RE11) · [뜻이 불명확한 충돌 언급](explorer.html#reactions/RE12) | 커뮤니티에 제안과 모호한 표현이 함께 있다. | 개발자 공지와 장애 로그가 없으면 출시 기능이나 앱 오류로 집계하지 않는다. |
 
-![왼쪽 앞바퀴 위 노란 숫자 3과 역주행 경고가 함께 보인다](images/e0393.jpg)
+> **미조사** · 유저 연령대와 숏폼에서 퍼진 범위. 댓글 표본만으로는 나이와 전체 여론을 알 수 없다.
 
-*Jdrbxgamer · [E 06:33](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=393s) · [E0393](explorer.html#timeline/E0393) — 한쪽을 고치는 중이다. 같은 2,521m에서도 손과 경고 위치는 바뀐다.*
-
-![반대편에서 수리한 직후 두 앞바퀴가 복구됐다는 안내](images/e0399.jpg)
-
-*Jdrbxgamer · [E 06:39](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=399s) · [E0399](explorer.html#timeline/E0399) — 개별 바퀴 하나를 편 상태와 양쪽 완료 메시지를 구분할 수 있다.*
-
-![4,213m 운전석에서 양쪽 수리 완료 문구와 잔액 7달러가 보인다](images/e0528.jpg)
-
-*Jdrbxgamer · [E 08:48](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=528s) · [E0528](explorer.html#timeline/E0528) — 다른 수리 사례다. 이후 결과 화면은 4,287m 가드레일 충돌을 기록한다.*
-
-[관찰] 위 마지막 사진에서 불과 **74m 뒤**에 판이 끝났다. 속도계 73, 파손 화면, 결과의 충돌 속도 75km/h가 차례로 나온다. 중간에 몇 번 부딪혔는지와 치명상 기준은 모른다. [해석] 수리 성공률을 잴 때는 안내가 사라지는 순간, 차가 움직인 순간, 다시 사고가 난 시점을 따로 기록해야 한다. [E 08:52](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=532s) · [E 08:54](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=534s) · [정산 근거](explorer.html#finishes/FN07)
+## 8. 소셜과 커뮤니티 운영
 
 <a id="crew"></a>
-## 친구가 맡을 일은 주행 중에도 바뀐다
+### 친구가 맡을 일은 주행 중에도 바뀐다
 
 [관찰] D의 로비에서 중앙 방은 친구 전용 수동 2/2다. 옆방의 ‘수동+클러치’와 다르다. 출발 후 갈색 손은 주로 운전대를 잡고 흰 손은 페달을 맡는다. 중요한 장면은 역할이 바뀔 때 나온다. [D 00:13](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=13s) · [D 01:15](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=75s) · [D 01:45](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=105s)
 
@@ -305,7 +445,7 @@ C는 4,378m에서 속도 0, 주차 브레이크 표시, 양쪽 하차 표시가 
 
 [해석] ‘담당자가 정해진 뒤에는 다른 사람이 만지지 못한다’는 규칙은 위의 구조를 해칠 수 있다. 첫 1분에 누가 조향할지만 자율로 표시해 보고, 위기 때 다른 사람이 대신 잡을 여지를 남긴다. 같은 두 명이 **다음 판에도 같은 차에 탔는지**를 본다.
 
-### 어떤 순간을 다시 보여 주고 싶은가
+#### 어떤 순간을 다시 보여 주고 싶은가
 
 C 영상의 시청자는 운전에 익숙해졌다고 말한 직후의 사고를 웃긴 장면으로 꼽았다. 실제로 03:40에는 핸들, 03:42에는 가까워진 가드레일과 페달 쪽 손, 03:43에는 먼지와 양쪽 경고가 보인다. 03:55에는 직접 수리하고, 04:06에는 속도계에 8이 보인다. 04:16에는 거리계가 1,334m로 늘고 손은 운전대에 있다. [해석] 다 안다고 생각한 순간에 빗나가고도 스스로 만회할 수 있는 반전이 한 편의 이야기로 남는다. 발언은 댓글 요약이며 당시 조작 실수의 원인은 미확인이다. [시청자 지목](explorer.html#reactions/RE05) · [C 03:40](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=220s) · [C 03:42](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=222s) · [C 03:43](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=223s) · [C 03:55](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=235s) · [C 04:06](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=246s) · [C 04:16](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=256s)
 
@@ -313,105 +453,8 @@ C 영상의 시청자는 운전에 익숙해졌다고 말한 직후의 사고를
 
 [해석] 소리를 검증할 때는 먼저 연료와 바퀴 경고를 구별할 수 있는지 본다. 그다음에는 손이 지폐에 닿은 때와 실제 입금, 한쪽 수리와 양쪽 수리의 완료음을 달리해 본다. 도로를 보며 결과를 알아차리는지 확인하고, 음소거 조건에서도 위치와 숫자만으로 같은 판단이 가능한지 비교한다. [음향 판독 실험](explorer.html#experiments/EX08)
 
-<a id="retry"></a>
-## 사고는 한 번, 정산 숫자는 두 번 바뀐다
-
-[관찰] C는 9,216m에서 차량 사이에 접근한다. 다음 화면에서 유리가 갈라지고 색이 빠지면서 빨간 문구가 뜬다. 결과에는 로드스터와 시속 80km로 충돌했다고 적힌다. **8,841m는 집계 중 숫자였다.** 신기록 9,239m가 나타나고 흰색 +9티켓을 거쳐 금색 +18이 남는다. [C 25:31](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1531s) · [C 25:32](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1532s) · [C 25:34](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1534s) · [C 25:35](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1535s) · [C 25:40](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1540s)
-
-![9,239m 신기록과 금색 18티켓, 부활 24 Robux가 남은 포르투갈어 정산 화면](images/c1537.jpg)
-
-*GodenoTV · [C 25:37](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=1537s) · [C1537](explorer.html#timeline/C1537) — 거리가 멈춘 뒤 수량도 확인했다. 앞선 흰색 +9는 더하지 않는다.*
-
-### 첫 정산에서 살 수 있는 것이 없을 때
-
-![가드레일 충돌 후 신기록 1,904m와 금색 티켓 두 장, 재도전 버튼](images/e0200.jpg)
-
-*Jdrbxgamer · [E 03:20](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=200s) · [E0200](explorer.html#timeline/E0200) — 03:19의 흰색 +1이 03:20에는 +2로 바뀐다. 커서는 재도전 위에 있다.*
-
-![출발 전 상점의 잔액 두 장과 가격 다섯 장, 하단 건너뛰기 버튼](images/e0203.jpg)
-
-*Jdrbxgamer · [E 03:23](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=203s) · [E0203](explorer.html#timeline/E0203) — 이 화면의 최저가는 5장이다. 3장이 모자라고 커서는 건너뛰기 위에 있다.*
-
-E는 정산 후 영상 시각으로 9초 뒤에 이미 13m를 달리고 있다. 다음 결과는 4,287m·+8티켓이다. 로비의 개인 최고도 4,287m이고 잔액은 10장이다. 직전 2+8과 맞는다. [해석] 첫 보상이 작아도 다음 출발을 막지 않는 선택이 중요하다. 9초는 편집된 영상 간격이며 실제 로딩 시간은 알 수 없다. [E 03:29](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=209s) · [E 09:00](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=540s) · [E 09:15](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=555s)
-
-### 거리만으로 티켓을 예측하면 틀리는 경우
-
-| 화면 | 종료 원인 | 거리 | 최종 표기 | 기존 기록과의 관계 |
-|---|---|---:|---:|---|
-| [A 09:59](explorer.html#finishes/FN01) | 해치백 83km/h | 1,861m | 금색 +2 | 최고 2,199m보다 짧음 |
-| [E 03:20](explorer.html#finishes/FN06) | 가드레일 97km/h | 1,904m | 금색 +2 | 신기록 |
-| [D 05:01](explorer.html#finishes/FN04) | 가드레일 71km/h | 1,919m | 흰색 +1 | 최고 7,490m보다 짧음 |
-| [D 03:00](explorer.html#finishes/FN03) | 스포츠카 89km/h | 2,630m | 흰색 +2 | 같은 최고 기록 |
-| [G 42:47](explorer.html#finishes/FN08) | 연료 소진 | 3,595m | 금색 +6 | 신기록 |
-| [E 09:00](explorer.html#finishes/FN07) | 가드레일 75km/h | 4,287m | 금색 +8 | 신기록 |
-| [D 09:50](explorer.html#finishes/FN05) | 협곡 추락 | 4,482m | 흰색 +4 | 최고 7,490m보다 짧음 |
-| [C 25:37](explorer.html#finishes/FN02) | 로드스터 80km/h | 9,239m | 금색 +18 | 신기록 |
-
-[추정] 이 여덟 건에서는 거리를 1,000m로 나눈 정수 몫에 흰색은 1, 금색은 2를 곱하면 수량과 맞는다. 그러나 흰색 세 건이 모두 D에 몰렸다. **1,904m에서 2장, 1,919m에서 1장**이고, A는 최고 기록에 못 미쳐도 금색이다. 거리만의 단일 공식이나 신기록 전용 보너스로 단정하기 어렵다. [공략의 1,815m 사진](https://allthings.how/one-armed-drivers-beginner-guide/#tickets-and-what-to-buy-first)은 흰색 +1 이후를 알 수 없어 여덟 건에서 뺐다.
-
-[미확인] 같은 계정과 같은 차량에서 999·1,000·1,001m 부근의 정산 전후 잔액을 얻고, 신규 최고 여부·방 인원·배수 표시·패스·빌드를 하나씩 바꿔야 한다. 사망 지점에서 되살아나는 유료 부활과 0m부터 다시 달리는 재시도도 나눠야 한다.
-
-### 다시 도전하면 무엇이 남는가
-
-| 대상 | 확인한 변화 | 남은 질문 |
-|---|---|---|
-| 주행 상태 | D가 두 번 충돌하기 직전 각각 $3. 재시도 후 0m·$0·연료 100%가 보였다. [첫 충돌 전](explorer.html#prerun/PS01) · [재출발](explorer.html#prerun/PS09) · [둘째 충돌 전](explorer.html#prerun/PS10) · [재출발](explorer.html#prerun/PS12) | 연료 소진 뒤 $6가 남은 G에는 다음 판이 없다. [가이드](https://allthings.how/one-armed-drivers-beginner-guide/#gas-stations-and-money)와 [위키](https://one-armed-drivers.wiki/guides/fuel-guide/#running-out-of-fuel)의 설명이 다르다. |
-| 티켓과 최고 기록 | D는 12+1=13장, E는 로비 2+8=10장이다. [다음 상점](explorer.html#prerun/PS13) · [로비](explorer.html#prerun/PS28) | 재접속·다른 서버에서의 장기 보존은 미확인이다. |
-| 차에 단 부품 | C의 슬릭은 같은 주행 다음 정비소에서도 체크됐다. D의 조명·V6는 다음 출발에서 다시 5장으로 보였다. [슬릭](explorer.html#workshop/WS30) · [D 05:08](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=308s) · [D 05:10](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=310s) | 로비에서 얻은 해금 권리와 이번 차의 장착 기간은 따로 확인해야 한다. |
-| 함께 탄 사람 | D는 재도전 0/2가 1/2로 바뀌고 출발 전 상점에도 대기 1/2가 나타난다. [D 03:00](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=180s) · [D 03:01](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=181s) · [D 03:13](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=193s) | 통과 정족수·제한 시간·이탈자 처리는 미확인이다. |
-
-<a id="shop"></a>
-## 세 곳에서 파는 부품을 구별해야 한다
-
-[관찰] 로비에서 업그레이드를 샀는데 주행 중 찾지 못했다는 댓글과, 출발할 때 살 권리가 열린다고 이해한 다른 사람의 댓글이 함께 있다. V8을 찾지 못했다는 별도 사례도 있다. 실제 미지급과 사용법 혼동은 원인을 따로 조사해야 한다. [V8 사례](explorer.html#reactions/RE07) · [로비 구매자](explorer.html#reactions/RE08) · [다른 이용자의 설명](explorer.html#reactions/RE09)
-
-| 장소 | 지불 수단 | 플레이어가 알고 싶은 것 | 판독 근거 |
-|---|---|---|---|
-| 로비 차고 | 티켓 | 어느 부품이 새로 열리는가 | Blown V8 30장, 제설판 15장, 니트로 25장. 세 종류 해금이 배지 조건이다. [Fully Upgraded](explorer.html#badges/BA12) |
-| 출발 전 상점 | 티켓, 추가 강화에 Robux | 이번 차에 지금 무엇을 달 수 있는가 | V6·스파이크·오프로드·슬릭·조명·와이퍼 각 5장 표본. 니트로와 제설판에는 잠금 표시. [첫 페이지](explorer.html#screens/VS14) · [둘째 페이지](explorer.html#screens/VS15) |
-| 도로 정비소 | 이번 주행의 현금 | 지금 가진 돈으로 어느 노면에 대비할까 | V6 $4, V8 $8, 슬릭 $6, 와이퍼 $4. 니트로에는 로비 해금 요구. [V6](explorer.html#workshop/WS14) · [V8](explorer.html#workshop/WS17) · [잠금](explorer.html#workshop/WS13) |
-
-![로비 차고의 엔진 30장, 제설판 15장, 니트로 25장과 녹색 차](images/garage-upgrades-prices.webp)
-
-*[AllThings.How](https://allthings.how/one-armed-drivers-badges/#fully-upgraded) · [원본](https://static.allthings.how/wp-content/uploads/2027/01/one-armed-drivers-garage-upgrades-prices.webp) · [VS16](explorer.html#screens/VS16) — 표시가 합계 70장. Blown V8과 도로에서 $8로 미리 본 V8은 이름도 단계도 다르다.*
-
-[추정] 로비 보드는 좋아요·즐겨찾기·그룹 가입 조건과 25장을 함께 보여 준다. 전부 받았다고 가정해도 세 부품 70장까지 **45장**이 더 필요하다. Blown V8만 목표로 하면 5장 부족하다. 지금 와이퍼에 5장을 먼저 쓰면 10장이 부족해진다. 보드 실제 지급이나 반복 수령은 확인하지 못했다. 티켓 수입의 차이가 커서 필요한 판 수는 고정하지 않았다. [보드 화면](explorer.html#screens/VS01) · [70−25 계산](explorer.html#economy/EC12) · [당장 쓰는 비용](explorer.html#economy/EC13)
-
-### 티켓이 남아도 Robux가 보이는 순간
-
-[확인] [추가 강화 상품 설명](https://apis.roblox.com/developer-products/v1/developer-products/3750862261/details)은 티켓으로 강화를 두 번 한 뒤라고 명시한다. [관찰] D의 연속 재시도에서는 **잔액 부족**과 **강화 횟수**를 구분할 단서가 있다.
-
-1. 03:07에 22장. 조명에 장착 표시가 붙으며 17장, V6를 고른 뒤 12장이 남는다. 방금 5장이던 스파이크 바퀴가 V8과 함께 19 Robux로 바뀐다. [D 03:07](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=187s) · [D 03:09](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=189s) · [D 03:11](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=191s) · [D 03:13](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=193s)
-2. 1,919m에서 받은 1장을 더해 다음 상점은 13장이다. V6와 조명이 다시 5장이다. 이번 주행에 V6가 장착됐다는 알림이 뜰 때 화면 잔액은 13장 그대로다. 이어 V8은 10장이다. 선택 뒤 3장이 남고, 다음 엔진은 잠김, 스파이크 바퀴는 19 Robux다. [D 05:01](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=301s) · [D 05:08](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=308s) · [D 05:13](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=313s) · [D 05:15](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=315s) · [D 05:16](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=316s)
-3. E는 잔액이 2장뿐인데도 V6와 스파이크에 5장 가격이 남아 있다. 잔액이 모자라면 곧바로 Robux로 바뀐다는 설명과 맞지 않는다. [E 03:23](https://www.youtube.com/watch?v=OTQiv8nlXt0&t=203s)
-
-![티켓 12장이 남았지만 V8과 스파이크 바퀴는 각각 19 Robux인 출발 전 상점](images/d0193.jpg)
-
-*Lutrius · [D 03:13](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=193s) · [D0193](explorer.html#timeline/D0193) — 앞서 5장씩 두 번 썼다. 다른 사람을 기다리는 1/2도 보인다.*
-
-![다음 재도전의 같은 출발 전 상점에서 V8에 10티켓, 스파이크에 5티켓이 표시된 모습](images/d0315.jpg)
-
-*Lutrius · [D 05:15](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=315s) · [D0315](explorer.html#timeline/D0315) — 이 판에는 V6 장착 알림과 함께 13장이 보인다. 개인별·차량별 구매 한도는 미확인이다.*
-
-[해석] 살 때 보여 줄 최소 정보는 **열리는 권리, 이번 판에 드는 돈, 지금 장착됐는지** 세 가지다. 예를 들어 로비에서는 다음 상점의 위치와 추가 비용 여부를, 출발 전에는 팀원이 이미 단 부품과 남은 티켓 구매 가능 횟수를 보여 준다. 정확한 한도와 계정 귀속을 검증한 뒤 적용할 제안이다.
-
-### 판매 목록과 화면 가격을 나란히 보기
-
-[확인] 조사 시점의 공식 목록에는 [패스 두 종류](https://apis.roblox.com/game-passes/v1/universes/10785898290/game-passes?passView=Full&pageSize=100)와 [개발자 상품 아홉 종류](https://apis.roblox.com/developer-products/v2/universes/10785898290/developerproducts?limit=100)가 판매 중으로 표시됐다. 가격 단위는 Robux다.
-
-| 선택 순간 | 목록가 | 제공 내용과 검증 범위 |
-|---|---:|---|
-| [Fuel Tank](explorer.html#products/PR01) · [Repair Hammer](explorer.html#products/PR02) | 각 79 | API 효과 설명은 비었다. [공략](https://allthings.how/one-armed-drivers-upgrades/#cosmetics-and-game-passes)은 출발 때 통 지급, 한 바퀴 두 번 타격이라고 설명한다. 파손 두 개라면 9+9에서 2+2로 14타 절감 가정이다. 하차 시간은 남는다. |
-| [Revive](explorer.html#products/PR03) | 45 | 한 판 한 번 전원이 사망 지점에 복귀한다는 문구다. 연료와 깨끗한 유리, 차내 물건 유지가 명시됐다. 주유량·바퀴·기록 인정은 미확인이다. |
-| [Shop Upgrade 1](explorer.html#products/PR04)~[4](explorer.html#products/PR07) | 19 / 29 / 49 / 99 | 두 번 강화한 뒤의 상품이다. 영상에서 19를 봤다. 번호별 실제 노출 순서와 선택 품목은 미확인이다. |
-| [Toyoka Drifter Pack](explorer.html#products/PR08) | 199 | 드리프트 차량·Sakura 외장과 티켓 50장. 공략의 차량 단독 100티켓과 분리했다. 묶음으로 티켓 환율을 계산할 수 없다. |
-| [Gesture Pack](explorer.html#products/PR09) · [Winter Bundle](explorer.html#products/PR10) | 79 / 99 | 손짓 3개와 산타 장식·장갑이다. 겨울 묶음은 1월 1일까지로 표기됐지만 종료 시각이나 실제 구매 가능 여부는 확인되지 않는다. |
-| [Premium Case](explorer.html#products/PR11) | 59 | 장갑 10종 중 하나. 등급별 Rare 80%, Legendary 19%, ??? 1%다. 중복 보상은 8티켓이다. 각 장갑의 확률이나 중복률은 알 수 없다. |
-
-[관찰] 부활은 A·D·E·G에서 45, C에서 24였다. 수리 망치는 D 간판 79, C 간판 36이었다. Roblox에 [지역별 가격 제도](https://create.roblox.com/docs/production/monetization/regional-pricing)가 있지만 이 차이의 원인을 지역·할인·빌드 중 하나로 특정하지 못했다. 결제창에서 실제로 청구된 금액과 판매량은 미확인이다. [C 간판](explorer.html#prerun/PS32) · [D 00:06](https://www.youtube.com/watch?v=Arzx8kYWrU0&t=6s) · [C 부활](explorer.html#finishes/FN02) · [D 부활](explorer.html#finishes/FN03)
-
 <a id="goals"></a>
-## 개인 최고, 순위, 배지는 다른 목표다
+### 개인 최고, 순위, 배지는 다른 목표다
 
 [관찰] 출발 구역 옆 나무 보드는 최고 거리를 자동·수동·수동+클러치로 나눈다. 자동 보드에는 SOLO·DUO·TRIO·SQUAD 탭이 보인다. 클러치 보드는 세 칸으로 보이고 방 설정에는 2인 이상이 적혀 있다. 다른 탭을 눌러 실제 집계가 분리되는지 확인하지 못했다. [G 00:06](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=6s) · [G 00:08](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=8s) · [C 00:12](https://www.youtube.com/watch?v=HDI4R7vLcLY&t=12s)
 
@@ -423,7 +466,7 @@ E는 정산 후 영상 시각으로 9초 뒤에 이미 13m를 달리고 있다. 
 - **다른 사람과의 비교**는 로비 명찰과 순위판으로 가능하다. 0m와 9,110m가 나란히 보이는 사진도 있다. 친구 전용 입장과 친구 순위는 구분해야 한다. 전 세계·서버·친구 중 집계 범위, 갱신 주기, 등수 보상, 부활 후 인정 여부는 미확인이다. [로비 명찰](explorer.html#screens/VS01) · [순위 근거](explorer.html#systems/SY23)
 - **개별 목표**는 달리는 중에도 드러난다. G는 거리계 3,517m에서 오른쪽 아래 3,500m 배지 알림이 보였다. 이후 3,591m에서 연료 고갈 경고가 보였고 3,595m에 멈췄다. 지급이 정확히 17m 늦었다고 해석하지 않았다. [G 42:28](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2548s) · [G 42:47](https://www.youtube.com/watch?v=QHQq9xvEQ8Y&t=2567s)
 
-### 10,000m부터 다음 표시까지 5,000m
+#### 10,000m부터 다음 표시까지 5,000m
 
 [확인] [공식 배지 15종](https://badges.roblox.com/v1/universes/10785898290/badges?limit=100&sortOrder=Asc) 중 한 판 거리 배지는 8개다. 8,500→10,000m는 1,500m 차이지만 이후에는 5,000m씩 늘어난다. C의 마지막 9,239m를 대입하면 다음 거리 조건까지 **761m**다. 그 사용자의 실제 목표나 25,000m 이후의 종점은 확인하지 못했다.
 
@@ -444,19 +487,11 @@ E는 정산 후 영상 시각으로 9초 뒤에 이미 13m를 달리고 있다. 
 
 거리 외에도 첫 탑승·첫 충돌, 차고 세 강화 해금, 최고 속도, 협곡 낙석 사망, 사막 비밀 장식 발견이 있다. [해석] 최고 기록 경신이 멀게 느껴지는 구간에서는 다른 방식으로 한 판의 목적을 세울 수 있다. 실제로 후반 플레이어가 장식 때문에 돌아왔는지는 별도 조사해야 한다. [첫 충돌](explorer.html#badges/BA03) · [최고 속도](explorer.html#badges/BA13) · [낙석](explorer.html#badges/BA14) · [사막 장식](explorer.html#badges/BA15)
 
-<a id="market"></a>
-## 동접 상승과 업데이트를 같은 이야기로 묶을 수 있을까
+> **미조사** · Discord 운영과 코드 배포. 그룹 공지는 조회 당시 항목이 없었고 로그인이 필요한 게시판은 제외했다.
 
-[확인] 2027년 1월 1일 11:19 UTC, [Roblox 게임 정보](https://games.roblox.com/v1/games?universeIds=10785898290)에는 동시 접속 **30,093명**, 누적 방문 **15,878,357회**, 즐겨찾기 **224,184건**이 나타났다. [찬성 42,699표와 반대 1,882표](https://games.roblox.com/v1/games/votes?universeIds=10785898290) 중 찬성 비율은 95.78%다. 누적 방문으로 고유 이용자를, 투표로 전체 만족도를 추정하지 않았다. [조회 시각](explorer.html#facts/FT08) · [계산](explorer.html#facts/FT13)
+## 9. 라이브 운영
 
-### 같은 시각과 같은 구간은 서로 다른 신호를 준다
-
-[관찰] [Maven](https://rblxmaven.com/games/10785898290)의 12월 27일 10시부터 1월 1일 11시까지 30분 간격 243개 표본에서 최고는 **12월 30일 18시의 40,802명**이다. 매일 11시만 고르면 5,274명에서 28,660명까지 5.43배다. 마지막 하루의 11시도 전날보다 13.55% 높다. 그러나 새해 0시~11시를 전날 같은 시·분에 맞춘 23쌍에서는 11쌍만 늘었고 **증감률 중앙값은 −2.44%다.** [구간 최고](explorer.html#ccu/MV161) · [전날 11시](explorer.html#ccu/MV195) · [마지막 11시](explorer.html#ccu/MV243) · [23쌍 비교](explorer.html#ccu_compare/MC05)
-
-<!-- widget:market -->
-
-[관찰] [Rolimon’s](https://www.rolimons.com/game/118491569200856)의 10분 간격 102점과 같은 시·분 34쌍을 대조했다. 절대 차이를 Maven 값으로 나눈 비율은 중앙값 0.26%, 최대 2.12%다. 두 집계가 같은 원천을 쓸 수 있다. 표본이 비슷해도 상승 원인은 여전히 알 수 없다. [짝별 검산](explorer.html#overlap)
-
+<a id="live"></a>
 ### 공지 시간과 도로에서 일어난 사건
 
 | 공개 자료 | UTC 일정 | 무엇을 확인했나 |
@@ -470,6 +505,9 @@ E는 정산 후 영상 시각으로 9초 뒤에 이미 13m를 달리고 있다. 
 
 구간 최고점은 도로 사건 공지 기록이 만들어진 **뒤**, 예정 시작보다 **약 25시간 앞**에 있었다. 31일 19시와 20시 가까운 표본은 36,181→34,358명(−5.04%)이다. 두 표본 모두 공식 경계보다 약 15초 이르다. 전날 같은 구간도 38,451→37,697명(−1.96%)이었다. 최신 수정 시각은 31일 19:11:31로 일정 안에 있지만 실제 접속자가 받은 빌드, 연말 효과와 노출면을 통제하지 못했다. [해석] 이 기록만으로 패치의 흥행이나 실패를 판정할 수 없다. [31일 19시](explorer.html#ccu/MV211) · [31일 20시](explorer.html#ccu/MV213) · [전날 19시](explorer.html#ccu/MV163) · [전날 20시](explorer.html#ccu/MV165)
 
+## 10. 경쟁작과 포지션
+
+<a id="peers"></a>
 ### 같은 차에 모이게 만드는 세 가지 방식
 
 [확인] Roblox 세 작품은 [11:26:08 UTC 한 번의 조회](https://games.roblox.com/v1/games?universeIds=10785898290%2C10261324687%2C10776816185)로 묶었다. 앞의 11:19와 시점이 다르다. Enviro-Bear 2000은 개발자가 직접 영감을 받았다고 밝힌 비교작이다.
@@ -483,31 +521,22 @@ E는 정산 후 영상 시각으로 9초 뒤에 이미 13m를 달리고 있다. 
 
 *공식 소개와 설계 해석을 분리한 [비교 자료](explorer.html#peers)다. 조회 순간의 규모로 특정 기능의 우열을 판정하지 않는다.*
 
-### 유입과 이탈을 어디서 확인할까
-
-[관찰] 영상 4편의 기본 정렬 첫 응답에서 원댓글 51건을 보고 사례 12건을 골랐다. 동승 반례와 지폐 선택을 찾기 위해 두 편의 원댓글 12건을 따로 살펴 세 건을 보탰다. 언어·게시자·노출 순서가 달라 빈도를 만족도나 발생률로 환산할 수 없다. 답글은 분모에서 제외했다. [영상별 표집](explorer.html#sampling) · [익명 요약 15건](explorer.html#reactions)
-
-| 관찰 | 검증하려는 해석 | 다음에 볼 행동 |
-|---|---|---|
-| [직접 해 본 뒤 다른 사람의 영상을 찾았으나 못 찾음](explorer.html#reactions/RE10) | 게임이 영상 검색을 부를 수 있다. 영상에서 게임으로의 유입은 따로 봐야 한다. | 외부 유입 경로와 게임 안 공유 이후 합류를 구분한다. |
-| [이해했다는 말 직후의 사고](explorer.html#reactions/RE05) · [지폐의 가치 질문](explorer.html#reactions/RE15) | 선택 직전과 결과를 함께 보면 친구에게 설명하기 쉬울 수 있다. | 사고 화면에서 공유한 뒤 초대 수락, 실제 같은 차 출발까지 추적한다. |
-| [산 부품을 찾지 못함](explorer.html#reactions/RE08) · [새 차에서 물건을 버리기 어려움](explorer.html#reactions/RE06) | 이해하기 힘든 구매와 목표 지점에 닿지 않는 조작은 다른 이탈 원인이다. | 해금 뒤 장착까지 걸린 시간, 창문 재시도와 그 직후 종료를 따로 본다. |
-| [모래폭풍 제안](explorer.html#reactions/RE11) · [뜻이 불명확한 충돌 언급](explorer.html#reactions/RE12) | 커뮤니티에 제안과 모호한 표현이 함께 있다. | 개발자 공지와 장애 로그가 없으면 출시 기능이나 앱 오류로 집계하지 않는다. |
+## 11. 제작 시사점
 
 <a id="test"></a>
-## 첫 개발 범위와 중단 기준
+### 첫 개발 범위와 중단 기준
 
 > **핵심 인사이트 · 결론**
 >
 > [해석] 첫 시제품은 다음 판에서 바꿔 볼 행동을 플레이어가 한 문장으로 말할 수 있어야 한다. “돈은 멈추고 줍자”와 “이번엔 네가 핸들을 잡아 줘”는 검증할 만한 답이다. “산 바퀴가 어디 있지?”는 고쳐야 할 문제다.
 
-### 먼저 만들 것
+#### 먼저 만들 것
 
 **한 대, 한 구간, 한 번의 재도전부터 본다.** 커브와 맞은편 차량, 눈, 바닥으로 떨어지는 지폐를 먼저 둔다. 주유기와 정비소가 있는 곳도 하나 둔다. 한쪽을 고쳐도 반대쪽이 남는 수리, 원인과 최고 기록을 남기는 정산, 건너뛸 수 있는 출발 전 선택을 연결한다. 혼자서 한 번, 둘이서 한 번 해 보면 같은 방해물이 각자에게 어떤 일이 되는지 비교할 수 있다.
 
 **첫 실패 후 같은 팀의 두 번째 출발률**을 핵심 지표로 제안한다. 첫 무료 재도전이 가능한 결과를 본 방 전체를 분모로 두고, 60초 안에 원래 탑승자 전원이 같은 차로 새 판을 시작해 10m 이상 전진한 방을 센다. 1인은 같은 계정으로 본다. 로비 복귀·이탈·부활을 별도 결과로 남기며, 그 선택을 했다는 이유로 분모에서 빼지 않는다. 재시도 버튼을 누른 방만 보면 상점과 대기 중에 사라지는 사람을 놓친다.
 
-### 비교 실험할 것
+#### 비교 실험할 것
 
 | 차례 | 바꿀 것 | 성공을 읽는 방법 | 멈추거나 바꿀 때 |
 |---|---|---|---|
@@ -518,7 +547,7 @@ E는 정산 후 영상 시각으로 9초 뒤에 이미 13m를 달리고 있다. 
 
 첫 실험부터 모두 섞지 않는다. 기기와 인원·변속·보조 설정·친구 여부로 나눈다. 주행 실험은 방 단위로, 로비의 첫 해금 실험은 계정 단위로 배정한다. 첫 정차 도달 전 이탈과 로딩 실패도 따로 기록한다. 5초·60초·10m는 제안한 측정 기준이다. 기준선과 허용할 손실 폭을 정한 뒤 필요한 방 수와 관찰 기간을 미리 정한다. 결과가 불분명하면 기존 방식을 유지한다.
 
-### 보류할 것
+#### 보류할 것
 
 - **전면 자동화**는 수리·지폐·시야 중 어느 손동작이 재미를 만드는지 확인한 뒤 결정한다. 같은 노면과 교통 조건에서 보조의 유무를 비교한다. [조향 실험](explorer.html#experiments/EX01)
 - **유료 부활 확대와 통합 순위**는 무결제 신기록의 인정 범위, 부활 표식, 팀 동의 방식을 확인할 때까지 보류한다. [기록 분리](explorer.html#experiments/EX09)

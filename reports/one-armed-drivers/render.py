@@ -4,6 +4,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import sys
 from collections import Counter
 from datetime import datetime
 from html import escape as esc
@@ -14,24 +15,33 @@ from markdown_it import MarkdownIt
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT.parents[1] / 'pages'))
+import standard  # noqa: E402
+
 TITLE = 'One Armed Drivers [ALPHA]'
 HOME = '../../'
 GUIDE = {
     'verdict': '핵심 판단',
+    'market': '동시 접속 추이',
     'choice': '한 손의 선택',
+    'damage': '사고와 수리',
+    'retry': '정산과 재도전',
     'start': '첫 출발',
     'controls': '운전석과 시야',
     'cash': '지폐와 연료',
     'parts': '도로 정비소',
-    'damage': '사고와 수리',
-    'crew': '동승과 역할 교대',
-    'retry': '정산과 재도전',
     'shop': '해금과 결제',
+    'audience': '이용자 반응',
+    'crew': '동승과 역할 교대',
     'goals': '기록과 배지',
-    'market': '시장과 이용자 반응',
+    'live': '공지와 도로 사건',
+    'peers': '비교작',
     'test': '개발 순서와 실험',
     'reference': 'Reference',
 }
+# The shared table of contents (pages/standard.py) and the first chapter of each section.
+PARTS = dict(zip(['market', 'choice', 'start', 'controls', 'cash', 'shop', 'audience', 'crew', 'live', 'peers', 'test'],
+                 standard.NUMBERED, strict=True))
 # Columns selected for the compact table. All other columns are in the detail pane.
 SECTIONS = {
     '주행과 행동': [
@@ -207,6 +217,8 @@ def tag_labels(text):
 def nav_markup():
     links = []
     for n,(key,name) in enumerate(GUIDE.items()):
+        if key in PARTS:
+            links.append(f'<b class="group">{PARTS[key]}</b>')
         links.append(f'<a href="#{key}"><span>{n:02d}</span>{name}</a>')
     return '<nav class="chapter-links" aria-label="목차">' + ''.join(links) + '</nav>'
 
@@ -349,7 +361,8 @@ def market(data):
 def chapter(key, n, markup, data):
     tree = md_tree(markup)
     first = tree[0]
-    assert first.tag == 'h2'
+    level = 'h2' if key == 'reference' else 'h3'
+    assert first.tag == level
     title = clean(first)
     widgets = {'hands': hands, 'badges': badge_map, 'market':market, 'budget':budget}
     body = []
@@ -377,16 +390,21 @@ def chapter(key, n, markup, data):
             body.append(write_html(el))
     body.append(figures(pictures))
     prose = tag_labels('\n'.join(body))
-    return f'''<section id="{key}" class="chapter">
+    part = ''
+    if key in PARTS:
+        anchor = re.sub(r'[^\w -]', '', PARTS[key]).replace(' ', '-')
+        part = f'<h2 class="part" id="{anchor}">{PARTS[key]}</h2>\n'
+    return f'''{part}<section id="{key}" class="chapter">
 <div class="chapter-index"><span>{n:02d}</span>{GUIDE[key] if key != "reference" else "조사 방법과 출처"}</div>
-<h2>{esc(title)}</h2>
+<{level} class="title">{esc(title)}</{level}>
 {prose}</section>'''
 
 
 def report(data):
     source = (ROOT/'report.md').read_text(encoding='utf-8')
     intro, rest = re.split(r'<!-- contents -->.*?<!-- /contents -->',source,flags=re.S)
-    parts = re.split(r'<a id="([a-z]+)"></a>\s*',rest)[1:]
+    standard.validate(md_tree(source), 'one-armed-drivers')
+    parts = re.split(r'<a id="([a-z]+)"></a>\s*',re.sub(r'(?m)^## \d.*\n','',rest))[1:]
     assert parts[::2] == list(GUIDE)[1:]
     chapters = [chapter(key,n,markup,data) for n,(key,markup)
                 in enumerate(zip(parts[::2],parts[1::2],strict=True),1)]

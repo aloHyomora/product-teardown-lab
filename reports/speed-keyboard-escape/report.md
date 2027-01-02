@@ -18,7 +18,9 @@
 
 SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · 조사일 2026년 12월 31일 한국 시간. [공식 게임](https://www.roblox.com/games/95082159892680/1-Speed-Keyboard-Escape-Candy-Chocolate) · [영상별 계정과 버전](explorer.html#videos) · [14시 기준 재계산](explorer.html#refresh) · [같은 길 네 번의 기록](explorer.html#traversal) · [질문 40개](explorer.html#questions)
 
-## 무엇이 사람을 모았고 무엇이 남았나
+## 1. 게임 개요와 시장 성과
+
+### 무엇이 사람을 모았고 무엇이 남았나
 
 [공식 자료] [장소에 연결된 경험](https://apis.roblox.com/universes/v1/places/95082159892680/universe)과 [Roblox 게임 정보](https://games.roblox.com/v1/games?universeIds=9584852943)에서 제작 그룹 1074557114와 시작 장소를 대조했다. 조사 당시 제목은 **+1 Speed Keyboard Escape | Candy & Chocolate**다. 참고 통계의 두 주소를 분리해 [Bloxdex](https://bloxdex.gg/games/1-speed-keyboard-escape-candy-chocolate)와 [Rolimon’s](https://www.rolimons.com/game/95082159892680)를 따로 계산했다.
 
@@ -40,7 +42,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [계산] 불규칙한 마지막 11시 30분 표본 한 건과 사이트의 29일 요약값을 제외했다. 720개 시각은 중복과 결측이 없다. 주간 변화는 최근 평균을 직전 평균으로 나눠 1을 뺀 값이다. **일요일을 전부 빼도 평균 14,315명**이다. 공식 세 행사 각 24시간을 제외하면 15,617명, 네 일요일 03~05시 12개 값만 빼면 15,117명이다. 1만 명 이상이라는 판정은 유지된다. 이 계산으로 행사 후 배율, 친구 초대, 추천과 광고 효과까지 제거할 수는 없다. [제외 조건 5가지](explorer.html#market_summary/MS13O)
 
-## 최초 확산과 7월 정점을 가르는 증거
+### 최초 확산과 7월 정점을 가르는 증거
 
 ![월별 동접과 평일 중앙값](images/arc.png)
 
@@ -62,7 +64,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [분석 가설] **처음 보게 되는 이유, 들어와 뛰는 이유, 같은 시각에 돌아오는 이유를 나눠야 한다.** [BFM Tech](https://www.bfmtv.com/tech/gaming/jeu-developpe-en-quelques-mois-millions-de-dollars-a-la-cle-comment-le-studio-secret-verse-compte-faire-de-roblox-un-tremplin-pour-rivaliser-avec-ubisoft_AV-202610160147.html)는 Twitch와 TikTok의 방송 후원에 게임 효과를 연결한 제작진의 설명을 전했다. [K 00:07](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=7s) 에 이미 방송 연동 버튼이 있다. [제작사](https://secretverse-studio.com/)는 Medal 클립 공유 보상도 소개한다. 광고를 쓰지 않았다는 보도는 집행 원장으로 검증되지 않았다. 유입원별 노출·입장·두 번째 주행을 연결한 기록이 있어야 외부 방송과 플랫폼 추천의 기여분을 나눌 수 있다.
 
-## 12월의 하락은 행사 뒤에 더 컸다
+### 12월의 하락은 행사 뒤에 더 컸다
 
 ![두 일요일의 정시 접속자 수와 행사 후 평균](images/weekend.png)
 
@@ -83,7 +85,9 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [계산] 11시를 경계로 20일과 27일 각각 24시간의 차이가 두 주의 168시간 동접 합계 차이 중 **61.74%**를 차지한다. 그 시간을 뺀 144시간도 5.61% 줄었다. [분석 가설] 월드가 열린 주에 도전할 거리가 더 많았거나 연말 활동 시간과 보상 마감이 달랐을 수 있다. 두 행사만으로 패치 효과를 정할 수 없다. 8월부터 이어진 평일 약세는 별도로 설명해야 한다. 행사 직후 자발적으로 일반 코스를 다시 달린 비율과 다음 날 같은 이용자의 재접속을 확인해야 한다. [감소분 계산](explorer.html#market_facts/MF27) · [행사 밖의 144시간](explorer.html#market_summary/MS15O)
 
-## 첫 10초와 첫 10분을 잇는 선택
+## 2. 핵심 재미와 반복 루프
+
+### 첫 10초와 첫 10분을 잇는 선택
 
 ![성장과 귀환의 순환](images/loop.png)
 
@@ -105,7 +109,46 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 |몇 차례 주행|모을까, 살까, 환생할까|승리 잔고와 배율이 재출발 후 지급량을 바꾼다.|모두 같은 속도로 반복하면 돌아간 길의 차이가 작아진다.|
 |여러 세션|이번 주에는 어디까지 갈까|월드, 기록, 수집과 예고 일정이 다른 종료 기준을 준다.|상한에 닿은 이용자에게 목표가 부족해진다. 실제 복귀 효과는 미확인이다.|
 
-## 첫 화면부터 60초, 그리고 30분
+### 어느 순간에 멈출지 선택하는 게임
+
+![첫 문 아래의 세 방향](images/k-04700.jpg)
+
+*실제 화면 · Ktarus Roblox [K 00:47](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=47s) · 첫 문 아래의 세 방향 · 정면은 권장 레벨 8, 오른쪽은 +1승, 왼쪽은 훈련대다. 주행하면서 다음 목표와 지금 받을 액수를 비교할 수 있다.*
+
+[영상 관찰] 월드 안에서는 번호와 권장 레벨, 다음 문, 타이머와 정산판이 방향을 알려 준다. 관측한 K와 M의 기본 화면에는 끝까지 남은 미터나 모든 사람을 표시한 거리 막대가 없다. 현재 문을 넘으면 다음 표지와 보상판이 드러난다. 속도가 높아지면 같은 경로를 통과하기 쉬워질 수 있다. **현재 속도만 올리면 별도 지름길이 생긴다는 증거는 없다.**
+
+|실제 선택과 결과|결과를 본 시간|그 선택이 만드는 다음 질문|
+|---|---|---|
+|[K 00:51](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=51s) 권장치 앞 정지 → [K 00:54](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=54s) 제자리 훈련|약 3초 뒤 훈련, 경과 59.10초에 다음 레벨|권장 8을 맞출까, 화살표 뒤 길을 먼저 볼까|
+|[K 02:57](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=177s) 돌아서기 → [K 02:58.75](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=178s) 승리|약 1.75초|새 잔고에서 회당 얼마를 받나|
+|[M 01:13](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=73s) 마지막 판 살피기 → [M 01:15.75](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=75s) 정산|2.75초 뒤 +150승, 1.50초 더 지나 +50|주행에 계속 쓸까, 트레일을 살까|
+|[K 04:27](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=267s) 다리 뒤 판 선택 → [K 04:29.50](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=269s) 귀환|2.50초 뒤 +100승|모은 120승과 높은 레벨로 다음 판을 어떻게 시작할까|
+|[K 04:41](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=281s) 환생 → [K 04:41.25](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=281s) Lv1|0.25초 뒤 초기화, 약 4초 뒤 +225|먼 곳까지 다시 가기 전 한 번 더 환생할까|
+
+[선택 38건](explorer.html#design_choices)의 시간은 판단 가능한 화면 사이의 간격이다. 자동 주행을 켜는 선택은 확인하지 못했다. 메뉴 확인과 훈련이 동시에 되는 사례는 있다. 첫 1분에 K에서 한 번 나타난 정산판이 M에서는 일곱 번 나온다. **쉬운 달리기라도 이미 빠른 이용자에게는 더 많은 선택이 생길 수 있다.** 영상 편집과 경험 차이를 통제한 빈도 비교는 아니다.
+
+**더 가는 편이 이득이려면**
+
+[계산] A승을 지금 받을 수 있고 다음 판은 B승이라고 하자. 지금까지 T초가 걸렸고 한 구간에 Δ초가 더 든다. 다음 판 성공 확률을 p, 실패 시 정산을 0으로 놓으면 지금의 초당 A/T보다 pB/(T+Δ)가 커야 한다. 반복할 때 출발과 실패 복귀 비용, 남은 경험치의 가치가 같다는 단순화다.
+
+|판의 선택|시간을 무시한 성공률 경계|추가 시간 20%일 때|현재 판에만 연속 보너스 50%가 있을 때, 추가 시간 0|
+|---|---:|---:|---:|
+|[3 → 10승](explorer.html#stage-balance/ST-11-02)|30%|36%|45%|
+|[20 → 50승](explorer.html#stage-balance/ST-11-04)|40%|48%|60%|
+|[100 → 150승](explorer.html#stage-balance/ST-11-06)|66.7%|80%|100%|
+|[300 → 500승](explorer.html#stage-balance/ST-11-08)|60%|72%|90%|
+
+[D 05:16](https://www.youtube.com/watch?v=UERNrFVAIOA&t=316s) 에서 +10%가 보이고 [D 06:15](https://www.youtube.com/watch?v=UERNrFVAIOA&t=375s) 에서는 +50%가 보인다. 같은 판을 죽거나 순간이동하지 않고 반복하라는 안내가 있다. 100에 50%를 더하면 다음 판의 150과 같다. 이때 한 구간을 더 달리려면 경험치, 새 기록, 더 먼 다음 판처럼 별도 이득이 필요하다. [월드별 판 68개](explorer.html#stage-balance)에서 외부 공략만 있는 행과 실제 표지를 분리했다.
+
+![월드 4 당시 마지막 벽과 +2.6B승](images/s-63100.jpg)
+
+*실제 화면 · 소멸 [S 10:31](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=631s) · 월드 4 당시 마지막 벽과 +2.6B승 · 다음 주를 예고하는 글자가 전진을 막는다. 정산 직후에는 +5.2B가 뜬다.*
+
+[K 22:17](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=1337s) 의 +150K와 [S 10:34](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=634s) 의 +5.2B는 서로 다른 시기와 월드의 종점이다. 한 번 끝내고 나갈 곳도 있고, 정산·기록·다음 업데이트를 기다리는 이유도 있다. 첫 승리 전 K에서 이미 4번 레벨이 오르고 K가 훈련에 머문다는 것은 목적지 없이도 **짧은 성취**가 가능하다는 증거다. 목적지가 없는 상태로 몇 세션을 버틸지는 알 수 없다.
+
+## 3. 첫 플레이
+
+### 첫 화면부터 60초, 그리고 30분
 
 [영상 관찰] 5월 14일 공개된 K에서 0초는 검은 화면이고 **영상 1.00초가 첫 판독 기준**이다. 0승·Lv1·0/100·현재 12가 보인다. 처음 만든 계정인지, 로딩과 최초 카메라를 잘랐는지는 모른다. 아래 시간표는 이 화면에서 지난 영상 시간이다. 원영상 링크는 소수점 바로 앞 정수초로 열린다.
 
@@ -151,7 +194,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 |[MB 00:00](https://www.youtube.com/watch?v=lLIdpktgHwc&t=0s) ~ [MB 00:50](https://www.youtube.com/watch?v=lLIdpktgHwc&t=50s)|이미 44/100과 XP ×2. 8초 2레벨, 39→50초 사이 첫 1승이 보인다.|0에서 8초 만에 승급했다는 해석은 성립하지 않는다.|
 |[B3 00:03](https://www.youtube.com/watch?v=GLFWUehZY58&t=3s) ~ [B3 00:27](https://www.youtube.com/watch?v=GLFWUehZY58&t=27s)|0/100에서 나무 과제 앞 3/100이 유지되고 달력 1/25가 보인다.|첫 목표가 반드시 달리기일 필요는 없다. [B2 00:01](https://www.youtube.com/watch?v=ZkP3-SFcXtI&t=1s) 은 Lv58·5.01K승으로 신규 비교에서 뺐다.|
 
-## 같은 1분에 생기는 보상과 판단의 횟수
+### 같은 1분에 생기는 보상과 판단의 횟수
 
 ![1초 증가량과 일곱 번의 갈림길](images/rewards.png)
 
@@ -184,7 +227,134 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [분석 가설] 신발 숫자는 움직임 확인, 레벨업은 다음 도전의 허가, 정산은 한 번의 결정을 마치는 역할이 강하다. 이를 한 종류의 보상으로 모두 더하면 어떤 기능이 행동을 바꿨는지 놓친다. [K 00:25.10](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=25s) 의 배너가 약 0.35~0.45영상초 보이는 동안에도 달리기는 계속된다. [MO 00:07.50](https://www.youtube.com/watch?v=fsykg_OPZf4&t=7s) 에서는 레벨과 +2승, 황금 키 공지가 겹친다. 각각의 시각 보상을 늘릴수록 정면의 다음 발판은 읽기 어려워질 수 있다.
 
-## +1은 어떻게 실제 속도가 되는가
+## 4. 화면·공간·연출
+
+### 왜 하필 키보드인가
+
+![계단에서 낮아진 C와 M](images/k-04200.jpg)
+
+*실제 화면 · Ktarus Roblox [K 00:42](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) · 계단에서 낮아진 C와 M · B와 A를 잇는 선보다 글자 중심이 각각 15·14px 아래에 있다. 오른쪽 줄에는 같은 글자가 다시 나온다.*
+
+[영상 관찰] [K 00:40](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=40s) 캐릭터 발 부근에서 글자 중심 간격은 한 칸 93.1px, 몸 너비는 104px다. 몸 하나가 약 1.12칸을 덮는다. 두 초 뒤 위에서 내려보면 한 칸이 68.5px이고, 밝은 윗면은 약 47~48px, 경계는 22~23px다. 둥근 모서리와 어두운 옆면으로 단차가 읽힌다. 화면 투영값이므로 실제 게임 공간의 길이나 충돌 폭으로 바꿀 수 없다. [몸과 발판](explorer.html#visual_route/VR04) · [간격 판독](explorer.html#visual_route/VR08)
+
+**한 줄은 K Q I B C M A Z E Z C다.** 실제 영문 자판의 비대칭 배열이나 철자를 맞힐 필요가 없다. 반복되는 문자와 밝은 윗면이 간격을 재는 눈금처럼 보인다. [K 00:42.38](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) 에서 [K 00:42.50](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) 사이 다음 단의 K·G도 내려간다. 자음이나 특정 문자에 따른 점수 차이, 개별 키의 고유 효과, 모든 접촉에서의 색 변화, 키 자체의 재질 속성은 미확인이다.
+
+![멈출 때 몸 오른쪽 K 아래의 F와 E](images/k-05064.jpg)
+
+*실제 화면 · Ktarus Roblox [K 00:50.64](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=50s) · 멈출 때 몸 오른쪽 K 아래의 F와 E · 바로 옆 R·A·V 열을 대조 기준으로 삼았다.*
+
+![F와 E가 다시 윗줄에 가까워진 순간](images/k-05125.jpg)
+
+*실제 화면 · Ktarus Roblox [K 00:51.25](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=51s) · F와 E가 다시 윗줄에 가까워진 순간 · 414 Speed와 67/152는 바뀌지 않았다. 아래쪽 영문 자막은 영상에 들어간 설명이다.*
+
+![두 열의 세로 간격을 비교한 16개 시점](images/keycaps.png)
+
+*두 열의 세로 간격을 비교한 16개 시점 · [글자 좌표와 산식](explorer.html#visual_keys/KC01). 610ms는 관측 구간이다. 전체 애니메이션 길이는 모른다.*
+
+[영상 관찰] [K 00:50.38](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=50s) 새 숫자가 없다가 50.42초에 +1이 읽힌다. 50.46초까지 하단 누계는 413, 50.48초에 414가 된다. 51초에는 같은 숫자의 잔상이 보이고 51.12초에 사라진다. 이 한 건에서 글자가 보이는 시간은 약 0.58~0.74영상초다. **누계가 멈춘 뒤에도 0.6초 동안 바닥 모양이 달라졌다.** 밟기, 글자, 수치 갱신, 복귀는 각각 다른 신호다. [숫자 수명](explorer.html#fx_layers/FX27) · [키 복귀](explorer.html#fx_layers/FX28)
+
+|가설과 판단|지지 장면|반례와 판별 방법|
+|---|---|---|
+|A · 친숙함이 최초 관심을 만든다. 신뢰 낮음|[K 00:42](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) 근접 화면은 키보드라고 바로 부를 단서가 많다.|[S 09:35](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=575s) 원거리에서는 길과 트레일이 더 크다. 같은 장면의 문자키·무문자 블록 소재를 같은 노출군에 배정해 진입률과 30초 이탈을 함께 본다.|
+|B · 누르는 반응이 재미를 만든다. 시각 중간, 소리 낮음|[K 00:50.64](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=50s) 멈추고도 키가 올라온다.|[MO 00:18.25](https://www.youtube.com/watch?v=fsykg_OPZf4&t=18s) 훈련대에서는 키가 지나가지 않아도 성장한다. 동일 코스로 눌림과 소리를 각각 켜고 꺼 자발적 재이동을 비교한다.|
+|C · 격자가 속도와 리듬을 보인다. 신뢰 중간|[K 00:40.75](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=40s) 까지 0.75초에 약 5행이 지나간다.|수치는 같은 동안 3만 오른다. 대비가 같은 줄무늬 도로와 비교해 속도 상하 판단 정확도와 착지 오차를 잰다.|
+|D · 성장과 정산이 남으면 평면에서도 반복한다. 신뢰 중간|[M 00:23](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s) 정지 훈련과 메뉴 탐색을 함께 한다. 다른 +1 게임도 주행·정산을 쓴다.|[L 1:33:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5600s) 에는 차지한 키마다 색과 팀 점수가 있다. 타일 제거 시 점유 단위 자체를 바꿔야 한다. 평면에서도 두 번째 정산을 하는지 본다.|
+
+[분석 가설] **평면 도로로 바꾸더라도** 경사, 점프, 이동을 통한 성장과 정산판을 보존하면 기록 단축과 경로 선택은 남는다. 잃는 것은 눌린 자리가 다시 솟는 모습, 밟을 간격을 가늠하는 표식, 타건음을 납득시키는 소재다. 일반 키의 복귀와 시간제 다리의 소멸도 따로 봐야 한다. [K 04:01.75](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=241s) 다리에서는 키가 사라진 뒤 실제 낙하가 뒤따른다.
+
+### 들리는 리듬은 어디까지 게임 소리인가
+
+![달리고 멈추는 동안의 중·고역 신호](images/sound.png)
+
+*달리고 멈추는 동안의 중·고역 신호 · [상황별 요약](explorer.html#sound/AV01)과 [0.1초 집계](explorer.html#sound_bins). 녹음 콘텐츠 자체는 포함하지 않았다.*
+
+[계산] 공개 영상의 재생 신호를 브라우저에서 주파수별로 집계했다. 1,024점 변환으로 약 11ms마다 읽은 대역별 세기에서 0.1초마다 최고치를 뽑았다. 800~4,000Hz 또는 4,000~12,000Hz가 분석기 기준 −55dB 이상이면 한 칸을 센다. 실제 귀에 닿는 음압, 음표의 높이, 키를 누른 횟수를 뜻하지 않는다.
+
+|영상|전진과 정지|알 수 있는 것|
+|---|---|---|
+|[Q 00:03](https://www.youtube.com/watch?v=csFRqb9vF34&t=3s) 게임 캡처|주행 3~7초에 40/40칸. [Q 00:11.50](https://www.youtube.com/watch?v=csFRqb9vF34&t=11s) 및 [Q 00:16](https://www.youtube.com/watch?v=csFRqb9vF34&t=16s) 의 정지 두 구간 0/32칸. [Q 00:18](https://www.youtube.com/watch?v=csFRqb9vF34&t=18s) 재출발은 7/20칸|같은 영상에서 움직임에 따라 강약이 바뀐다. 다시 움직여도 매번 같은 세기는 아니다.|
+|[X 00:00.10](https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s) 두 번째 캡처|대기 2/9칸, [X 00:01.50](https://www.youtube.com/watch?v=bZ-DekfE44U&t=1s) 주행 19/30칸, [X 00:14](https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s) 낙하 전후 7/20칸|진행과 함께 신호가 늘지만 다른 캐릭터 소리와 구분되지 않는다.|
+|[M 00:23](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s) 기존 계정|훈련·메뉴 중 70/70칸. 주행 전후 60/60칸씩|배경음과 혼합된 소리를 모두 타건으로 세면 과대 평가한다.|
+
+[미확인] **가장 설득력 있는 청각 단서는 달리다가 설 때 함께 약해지는 소리다.** K는 배경음악을 명시했고, D와 S는 말소리와 편집이 섞이며 L은 방송이다. [Soundpacks 해제 85 Robux](explorer.html#products/P005)는 소리 선택에 상품 가치가 부여됐다는 단서다. 어느 효과음이 원본인지, 속도 상승과 함께 피치가 변하는지, ASMR 같은 편안함이 실제로 반복에 기여하는지는 확인되지 않았다.
+
+[분석 가설] 원본의 배경음·인물 이동·키 접촉·성공음을 각자 끌 수 있을 때 같은 속도에서 접촉음만 끈 조건을 비교한다. 첫 점프 실패 뒤 재출발, 소리 끄기, 60초 내 이동시간, 직접 물은 만족도를 나눠 본다. 소리를 켰을 때만 반복이 늘어도 타건이 필수라는 결론에는 음소거 상태와 모바일의 재현이 필요하다.
+
+### 화면에서 길과 상품이 경쟁하는 순간
+
+![5월 가로 화면의 주행](images/k-04000.jpg)
+
+*실제 화면 · Ktarus Roblox [K 00:40](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=40s) · 5월 가로 화면의 주행 · 가운데 인물과 오른쪽 신발, 전방의 다음 표지, 양옆의 메뉴와 아래의 긴 성장 막대를 읽는다.*
+
+![7월 터치 화면의 Lv55 이용자](images/mo-00000.jpg)
+
+*실제 화면 · Mobile Game Walkthroughs [MO 00:00](https://www.youtube.com/watch?v=fsykg_OPZf4&t=0s) · 7월 터치 화면의 Lv55 이용자 · 좌하단 스틱과 우하단 점프 원이 있다. 캐릭터 뒤로 파란 띠가 따라온다.*
+
+![두 주행 화면의 구성도](images/hud.png)
+
+*두 주행 화면의 구성도 · [외접 좌표 132개](explorer.html#visual_boxes/BX014)에서 동일 비율로 복원했다. 화면 전체와 사진 속 조작 영역을 구분했다.*
+
+[계산] 버튼마다 눈에 보이는 바깥 사각형을 잡고 겹친 영역을 한 번만 합산했다. 가격은 Robux와 금액이 함께 보인 버튼, 판매 접점은 가격에 속도 묶음·상점 등 판매로 가는 버튼을 더한 넓이다. 터치 화면은 양쪽 검은 띠를 각 64px 뺐다. [화면 15장과 분모](explorer.html#visual_hud)
+
+|표본|가격 명시|판매 접점|아바타 몸체|해석|
+|---|---:|---:|---:|---|
+|[K 00:40](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=40s) 가로 1280×720|2.13%|6.12%|1.78%|몸은 높이 158px, 신발 숫자 무리는 화면의 0.27%다. 정면 통로는 비어 있다.|
+|[K 00:42](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) 같은 현재 18|2.13%|6.12%|1.35%|계단 위로 내려다보자 몸 높이가 126px로 변한다. 자동 시야각 확대를 확정할 수 없다.|
+|[MO 00:00](https://www.youtube.com/watch?v=fsykg_OPZf4&t=0s) 터치 1152×720|1.61%|6.61%|2.69%|가상 스틱은 98×98px, 점프는 125×125px다. 실제로 눌리는 범위는 불명이다.|
+|[K 04:03](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=243s) 사망 직후|2.13%|7.25%|6.82%|상단에 부활이 더해진다. 이 비율은 결제창 전체 면적과 다르다.|
+
+경계를 3px씩 좁히고 넓히면 K 주행은 5.40~6.87%, MO는 5.74~7.53%다. 오차 범위가 겹치며 시기와 계정도 다르다. K는 키보드·마우스를 쓰는 PC 화면으로 추정했다. 기기는 확정할 수 없다. 최초 1~121초를 10초 간격으로 본 K의 **13장 모두**에서 오른쪽 배율과 아래 세 속도 묶음이 보인다. 13장은 노출 시간이나 클릭 수의 대용치가 아니다.
+
+![신발, 레벨업, +2승, 황금 키 공지의 중첩](images/mo-00750.jpg)
+
+*실제 화면 · Mobile Game Walkthroughs [MO 00:07.50](https://www.youtube.com/watch?v=fsykg_OPZf4&t=7s) · 신발, 레벨업, +2승, 황금 키 공지의 중첩 · 동시에 나타나면 다음 선택의 결과가 무엇 때문인지 읽기 어려워진다.*
+
+![월간 VIP 설명을 덮은 용암 경고](images/s-60000.jpg)
+
+*실제 화면 · 소멸 [S 10:00](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=600s) · 월간 VIP 설명을 덮은 용암 경고 · 창 본체가 화면의 43.40%를 덮는다. 카운트가 3에서 1로 바뀌는 동안 창이 계속 보인다.*
+
+[영상 관찰] [K 04:41](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=281s) 환생창은 32.52%, [S 01:41](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=101s) 부활 선택창은 29.58%, [S 03:17](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=197s) 결제 확인창은 9.71%다. [S 10:02](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=602s) 까지 이어진 경고와 상품 설명을 동시에 읽기가 어렵다. 상점이 시간을 멈추는지, 이 사람에게 사고가 났는지는 미확인이다.
+
+**고속의 대가** · [S 09:35](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=575s) 보라색 광원과 흰 궤적은 움직인 방향을 보여 주지만 앞의 갈색 착지를 덮을 수도 있다. [S 09:51](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=591s) 에서는 화면 상당 부분을 갈색 면이 가린다. 카메라 충돌·연출·편집을 구분할 수 없다. 격자가 지나가는 속도와 벽의 상대 이동, 팔과 다리의 달리기 자세, 트레일과 반짝이는 효과는 보인다. 자동 FOV, 영상에 별도로 생긴 잔상과 게임 내 모션 블러의 강도는 미확인이다. [고속 구간](explorer.html#visual_route/VR29) · [위치와 색·수명·행동 28건](explorer.html#fx_layers)
+
+### 여섯 월드에서 바뀌는 규칙과 반복하는 모양
+
+![첫 월드의 공간과 선택지](images/map.png)
+
+*첫 월드의 공간과 선택지 · [첫 분기](explorer.html#visual_route/VR12)와 [공식 장소 11곳](explorer.html#places). 실제 지도 축척과 내부 배치 파일은 공개되지 않았다.*
+
+[공식 자료] [유니버스 내 장소 목록](https://develop.roblox.com/v1/universes/9584852943/places?sortOrder=Asc&limit=100)에는 월드 외에도 거래 허브·테스트 명칭과 할로윈 장소가 있다. 공개 장소명이 곧 현재 입장 가능한 콘텐츠를 의미하지는 않는다. 아래는 갤럭시 G와 월드 W를 나눠 영상에서 대응시킨 여섯 경로다. 시간은 메뉴·실패·편집이 섞인 표본 구간의 길이다.
+
+|장소와 입구 단서|겉으로 달라지는 것|바뀌는 조작과 제작 부담|영상 창|
+|---|---|---|---|
+|[G1 W1](explorer.html#visual_worlds/VW01) · 기본 진입|분홍 키, 초콜릿 길, 사탕 벽|계단·추격·사라지는 다리. 첫 정산·복귀의 기준이 된다.|[WP 00:00](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=0s) ~ 02:09 · 129초|
+|[G1 W2](explorer.html#visual_worlds/VW02) · 메뉴 120|갈색과 분홍이 갈린 키, 구체와 녹색 지대|틈을 건너며 추격 예고에서 안전 구역까지 뛴다. 충돌과 시작 조건 검수가 필요하다.|[WP 02:26](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=146s) ~ 06:18 · 232초|
+|[G1 W3](explorer.html#visual_worlds/VW03) · 400 또는 320|야간 배경, 외곽선과 공중 섬|벽이 막힌 통로와 열린 다리를 오간다. 발판 폭과 시야가 난도를 좌우한다.|[WP 06:36](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=396s) ~ 09:10 · 154초|
+|[G1 W4](explorer.html#visual_worlds/VW04) · 540|결정, 동굴과 분홍 위험면|5구간 권장 626, 8구간 690. 착지할 섬과 상승 효과를 구분해야 한다.|[S 09:10](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=550s) ~ 10:34 · 84초|
+|[G2 W1](explorer.html#visual_worlds/VW05) · 레벨 문구 미판독|캐러멜·화이트 초콜릿, 빵과 팝콘|옆면 주행, 수직 화살표, 경고선과 보스 예고. 18구간은 145 권장이다.|[S 01:38](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=98s) ~ 05:00 · 202초|
+|[G2 W2](explorer.html#visual_worlds/VW06) · 120|하늘의 행성, 벽과 점프 글자|벽을 떠나 방향을 바꾼다. 10구간 권장 420, 14번 강화대 800B가 보인다.|[S 05:14](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=314s) ~ 07:41 · 147초|
+
+![12월 18일 공개 영상의 월드 목록](images/wp-13300.jpg)
+
+*실제 화면 · Christie Poh [WP 02:13](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=133s) · 12월 18일 공개 영상의 월드 목록 · 월드 3은 Lv400으로 표시되며 이 화면에 월드 4는 보이지 않는다.*
+
+![12월 20일 방송 후반의 월드 목록](images/l-935000.jpg)
+
+*실제 화면 · ViewSIM [L 2:35:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=9350s) · 12월 20일 방송 후반의 월드 목록 · 월드 3은 Lv320, 월드 4는 Lv540이다. 관측 시점이 다른 규칙이다.*
+
+[영상 관찰] [L 1:55:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6950s) 에서는 이미 고레벨인데 앞 월드 최종 구간 통과를 요구하는 잠금이 보였다. [S 01:37](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=97s) 에서도 320·540이 보인다. 5월 K의 월드 2 문은 권장 140이지만 12월 WP의 이동 메뉴는 120이다. **권장 수치, 이동 메뉴의 레벨 조건, 이전 구간 완료 조건은 구분해야 한다.** 공개일은 변경이 처음 적용된 날을 알려 주지 않는다. [잠금과 현재 위치](explorer.html#visual_worlds/VW07) · [초월과의 관계 미확인](explorer.html#design_save/GP16)
+
+![G2 W2 옆면과 위쪽 JUMP 화살표](images/s-41300.jpg)
+
+*실제 화면 · 소멸 [S 06:53](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=413s) · G2 W2 옆면과 위쪽 JUMP 화살표 · 배경을 바꿔도 익숙한 문자 바닥이 이어지지만 진입과 이탈 동작은 다르다.*
+
+[계산] 문자 바닥·두 가지 색·구간명·권장 레벨·노란 정산판을 정해 여섯 경로에서 판독했다. 다섯 경로에서 5/5, G2 W2에서 4/5를 읽었다. 이곳은 선택한 입구에서 노란 판의 글자가 잘 보이지 않았다. **30개 확인 기회 중 29개에서 공통 모양이 반복됐다.** 소스 파일을 얼마나 재사용했는지, 개발비를 얼마나 아꼈는지는 알 수 없다.
+
+[분석 가설] 바닥과 벽의 색, 주변 사탕과 빵만 바꾸면 새 지역을 알아보기 쉽다. 다시 배우는 행동은 추격의 예고, 점프해야 하는 벽, 사라지는 시간과 위험면에서 나온다. [B2 00:03](https://www.youtube.com/watch?v=ZkP3-SFcXtI&t=3s) 의 눈밭과 [B1 00:39](https://www.youtube.com/watch?v=OaGwWIIciJo&t=39s) 의 나무는 계절 목표를 덧붙인다. [L 1:09:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4190s) 선물 포장이나 [L 1:33:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5600s) 팀별 타일 점유는 시간·상태·점수를 추가로 맞춰야 한다. [WP 06:36](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=396s) 이후 숙련자가 154영상초에 끝 표지까지 가는 사례는 장식 교체만으로 오래 머물게 할 수 있을지 의문을 준다. 평균 소모 시간은 미확인이다.
+
+## 5. 성장과 경제
+
+### +1은 어떻게 실제 속도가 되는가
 
 [영상 관찰] [K 00:07.40](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=7s) 의 +1은 아래 경험치 막대에 먼저 들어간다. 몸이 당장 13으로 달리는 장면은 없다. [K 00:15.70](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=15s) 누계가 100에 이르는 경계에서 현재 속도가 12에서 14로 뛴다. **얼마나 자주 받는지, 한 번에 얼마를 받는지, 얼마나 빨리 달리는지**를 따로 계산해야 한다.
 
@@ -219,7 +389,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 같은 86에서 훈련은 초당 **7.86회분**, 평지에서는 **7.83회분**이다. 6초 동안 +4로 188을, +50으로 약 2,350을 받으면 각각 47회분이다. 후자는 축약 표시로 ±10의 오차가 있다. 이 정도 자료로는 한 걸음의 정의를 정할 수 없다. [21개 관측창](explorer.html#rates) · [이동 조건 21개와 판별 실험](explorer.html#motion)
 
-## 레벨 곡선과 환생 뒤 37초의 검산
+### 레벨 곡선과 환생 뒤 37초의 검산
 
 ![레벨별 요구량과 두 월드의 현재 속도](images/levels.png)
 
@@ -264,7 +434,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [계산] 4~7초씩 구간을 달리 나눈 [대안과 오차](explorer.html#cadence_models/CF04)도 남겼다. 분모가 속도에 따라 줄어드는 식은 약 193에서 분모가 0이 되므로 300까지 쓸 수 없다. 속도·레벨·경과 시간이 함께 증가했다. 이들 중 원인을 가리려면 같은 레벨에서 속도만 조정하고, 훈련과 이동을 번갈아야 한다.
 
-## 같은 시간에 훈련을 택하면 어디까지 가는가
+### 같은 시간에 훈련을 택하면 어디까지 가는가
 
 ![빨간 훈련대의 ×100 표기](images/r-18000.jpg)
 
@@ -284,44 +454,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 실제 K는 편집·훈련·정산의 영향으로 첫 1분에 510을 벌었다. 위 어느 무료 유형과도 맞지 않는다. 100배로 10분을 버는 극단 예도 레벨은 43에 그친다. 유료 이용자의 실측 분포나 가격별 가치로 읽을 수 없다. **30분·1시간·3시간·10시간은 계산을 보류했다.** 속도별 지급 간격과 재투자, 행사 배율, 환생 시점, 유휴 종료와 월드 이동을 관측한 연속 표본이 필요하다.
 
-## 어느 순간에 멈출지 선택하는 게임
-
-![첫 문 아래의 세 방향](images/k-04700.jpg)
-
-*실제 화면 · Ktarus Roblox [K 00:47](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=47s) · 첫 문 아래의 세 방향 · 정면은 권장 레벨 8, 오른쪽은 +1승, 왼쪽은 훈련대다. 주행하면서 다음 목표와 지금 받을 액수를 비교할 수 있다.*
-
-[영상 관찰] 월드 안에서는 번호와 권장 레벨, 다음 문, 타이머와 정산판이 방향을 알려 준다. 관측한 K와 M의 기본 화면에는 끝까지 남은 미터나 모든 사람을 표시한 거리 막대가 없다. 현재 문을 넘으면 다음 표지와 보상판이 드러난다. 속도가 높아지면 같은 경로를 통과하기 쉬워질 수 있다. **현재 속도만 올리면 별도 지름길이 생긴다는 증거는 없다.**
-
-|실제 선택과 결과|결과를 본 시간|그 선택이 만드는 다음 질문|
-|---|---|---|
-|[K 00:51](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=51s) 권장치 앞 정지 → [K 00:54](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=54s) 제자리 훈련|약 3초 뒤 훈련, 경과 59.10초에 다음 레벨|권장 8을 맞출까, 화살표 뒤 길을 먼저 볼까|
-|[K 02:57](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=177s) 돌아서기 → [K 02:58.75](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=178s) 승리|약 1.75초|새 잔고에서 회당 얼마를 받나|
-|[M 01:13](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=73s) 마지막 판 살피기 → [M 01:15.75](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=75s) 정산|2.75초 뒤 +150승, 1.50초 더 지나 +50|주행에 계속 쓸까, 트레일을 살까|
-|[K 04:27](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=267s) 다리 뒤 판 선택 → [K 04:29.50](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=269s) 귀환|2.50초 뒤 +100승|모은 120승과 높은 레벨로 다음 판을 어떻게 시작할까|
-|[K 04:41](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=281s) 환생 → [K 04:41.25](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=281s) Lv1|0.25초 뒤 초기화, 약 4초 뒤 +225|먼 곳까지 다시 가기 전 한 번 더 환생할까|
-
-[선택 38건](explorer.html#design_choices)의 시간은 판단 가능한 화면 사이의 간격이다. 자동 주행을 켜는 선택은 확인하지 못했다. 메뉴 확인과 훈련이 동시에 되는 사례는 있다. 첫 1분에 K에서 한 번 나타난 정산판이 M에서는 일곱 번 나온다. **쉬운 달리기라도 이미 빠른 이용자에게는 더 많은 선택이 생길 수 있다.** 영상 편집과 경험 차이를 통제한 빈도 비교는 아니다.
-
-**더 가는 편이 이득이려면**
-
-[계산] A승을 지금 받을 수 있고 다음 판은 B승이라고 하자. 지금까지 T초가 걸렸고 한 구간에 Δ초가 더 든다. 다음 판 성공 확률을 p, 실패 시 정산을 0으로 놓으면 지금의 초당 A/T보다 pB/(T+Δ)가 커야 한다. 반복할 때 출발과 실패 복귀 비용, 남은 경험치의 가치가 같다는 단순화다.
-
-|판의 선택|시간을 무시한 성공률 경계|추가 시간 20%일 때|현재 판에만 연속 보너스 50%가 있을 때, 추가 시간 0|
-|---|---:|---:|---:|
-|[3 → 10승](explorer.html#stage-balance/ST-11-02)|30%|36%|45%|
-|[20 → 50승](explorer.html#stage-balance/ST-11-04)|40%|48%|60%|
-|[100 → 150승](explorer.html#stage-balance/ST-11-06)|66.7%|80%|100%|
-|[300 → 500승](explorer.html#stage-balance/ST-11-08)|60%|72%|90%|
-
-[D 05:16](https://www.youtube.com/watch?v=UERNrFVAIOA&t=316s) 에서 +10%가 보이고 [D 06:15](https://www.youtube.com/watch?v=UERNrFVAIOA&t=375s) 에서는 +50%가 보인다. 같은 판을 죽거나 순간이동하지 않고 반복하라는 안내가 있다. 100에 50%를 더하면 다음 판의 150과 같다. 이때 한 구간을 더 달리려면 경험치, 새 기록, 더 먼 다음 판처럼 별도 이득이 필요하다. [월드별 판 68개](explorer.html#stage-balance)에서 외부 공략만 있는 행과 실제 표지를 분리했다.
-
-![월드 4 당시 마지막 벽과 +2.6B승](images/s-63100.jpg)
-
-*실제 화면 · 소멸 [S 10:31](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=631s) · 월드 4 당시 마지막 벽과 +2.6B승 · 다음 주를 예고하는 글자가 전진을 막는다. 정산 직후에는 +5.2B가 뜬다.*
-
-[K 22:17](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=1337s) 의 +150K와 [S 10:34](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=634s) 의 +5.2B는 서로 다른 시기와 월드의 종점이다. 한 번 끝내고 나갈 곳도 있고, 정산·기록·다음 업데이트를 기다리는 이유도 있다. 첫 승리 전 K에서 이미 4번 레벨이 오르고 K가 훈련에 머문다는 것은 목적지 없이도 **짧은 성취**가 가능하다는 증거다. 목적지가 없는 상태로 몇 세션을 버틸지는 알 수 없다.
-
-## 실패에 남는 것과 환생으로 지우는 것
+### 실패에 남는 것과 환생으로 지우는 것
 
 > **핵심 인사이트 · 결론**
 >
@@ -376,130 +509,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [분석 가설] 사망의 대가는 다음 판을 놓치고 다시 달리는 시간 정도가 적절해 보인다. 시간 비용을 줄일 때 재시도까지 걸린 시간, 같은 장애물의 두 번째 통과율, 직후 이탈을 함께 측정해야 한다. 첫 세션의 반복이 먼저 성립하므로 장기 환생 사다리의 필요성은 별도로 판단한다.
 
-## 왜 하필 키보드인가
-
-![계단에서 낮아진 C와 M](images/k-04200.jpg)
-
-*실제 화면 · Ktarus Roblox [K 00:42](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) · 계단에서 낮아진 C와 M · B와 A를 잇는 선보다 글자 중심이 각각 15·14px 아래에 있다. 오른쪽 줄에는 같은 글자가 다시 나온다.*
-
-[영상 관찰] [K 00:40](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=40s) 캐릭터 발 부근에서 글자 중심 간격은 한 칸 93.1px, 몸 너비는 104px다. 몸 하나가 약 1.12칸을 덮는다. 두 초 뒤 위에서 내려보면 한 칸이 68.5px이고, 밝은 윗면은 약 47~48px, 경계는 22~23px다. 둥근 모서리와 어두운 옆면으로 단차가 읽힌다. 화면 투영값이므로 실제 게임 공간의 길이나 충돌 폭으로 바꿀 수 없다. [몸과 발판](explorer.html#visual_route/VR04) · [간격 판독](explorer.html#visual_route/VR08)
-
-**한 줄은 K Q I B C M A Z E Z C다.** 실제 영문 자판의 비대칭 배열이나 철자를 맞힐 필요가 없다. 반복되는 문자와 밝은 윗면이 간격을 재는 눈금처럼 보인다. [K 00:42.38](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) 에서 [K 00:42.50](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) 사이 다음 단의 K·G도 내려간다. 자음이나 특정 문자에 따른 점수 차이, 개별 키의 고유 효과, 모든 접촉에서의 색 변화, 키 자체의 재질 속성은 미확인이다.
-
-![멈출 때 몸 오른쪽 K 아래의 F와 E](images/k-05064.jpg)
-
-*실제 화면 · Ktarus Roblox [K 00:50.64](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=50s) · 멈출 때 몸 오른쪽 K 아래의 F와 E · 바로 옆 R·A·V 열을 대조 기준으로 삼았다.*
-
-![F와 E가 다시 윗줄에 가까워진 순간](images/k-05125.jpg)
-
-*실제 화면 · Ktarus Roblox [K 00:51.25](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=51s) · F와 E가 다시 윗줄에 가까워진 순간 · 414 Speed와 67/152는 바뀌지 않았다. 아래쪽 영문 자막은 영상에 들어간 설명이다.*
-
-![두 열의 세로 간격을 비교한 16개 시점](images/keycaps.png)
-
-*두 열의 세로 간격을 비교한 16개 시점 · [글자 좌표와 산식](explorer.html#visual_keys/KC01). 610ms는 관측 구간이다. 전체 애니메이션 길이는 모른다.*
-
-[영상 관찰] [K 00:50.38](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=50s) 새 숫자가 없다가 50.42초에 +1이 읽힌다. 50.46초까지 하단 누계는 413, 50.48초에 414가 된다. 51초에는 같은 숫자의 잔상이 보이고 51.12초에 사라진다. 이 한 건에서 글자가 보이는 시간은 약 0.58~0.74영상초다. **누계가 멈춘 뒤에도 0.6초 동안 바닥 모양이 달라졌다.** 밟기, 글자, 수치 갱신, 복귀는 각각 다른 신호다. [숫자 수명](explorer.html#fx_layers/FX27) · [키 복귀](explorer.html#fx_layers/FX28)
-
-|가설과 판단|지지 장면|반례와 판별 방법|
-|---|---|---|
-|A · 친숙함이 최초 관심을 만든다. 신뢰 낮음|[K 00:42](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) 근접 화면은 키보드라고 바로 부를 단서가 많다.|[S 09:35](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=575s) 원거리에서는 길과 트레일이 더 크다. 같은 장면의 문자키·무문자 블록 소재를 같은 노출군에 배정해 진입률과 30초 이탈을 함께 본다.|
-|B · 누르는 반응이 재미를 만든다. 시각 중간, 소리 낮음|[K 00:50.64](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=50s) 멈추고도 키가 올라온다.|[MO 00:18.25](https://www.youtube.com/watch?v=fsykg_OPZf4&t=18s) 훈련대에서는 키가 지나가지 않아도 성장한다. 동일 코스로 눌림과 소리를 각각 켜고 꺼 자발적 재이동을 비교한다.|
-|C · 격자가 속도와 리듬을 보인다. 신뢰 중간|[K 00:40.75](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=40s) 까지 0.75초에 약 5행이 지나간다.|수치는 같은 동안 3만 오른다. 대비가 같은 줄무늬 도로와 비교해 속도 상하 판단 정확도와 착지 오차를 잰다.|
-|D · 성장과 정산이 남으면 평면에서도 반복한다. 신뢰 중간|[M 00:23](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s) 정지 훈련과 메뉴 탐색을 함께 한다. 다른 +1 게임도 주행·정산을 쓴다.|[L 1:33:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5600s) 에는 차지한 키마다 색과 팀 점수가 있다. 타일 제거 시 점유 단위 자체를 바꿔야 한다. 평면에서도 두 번째 정산을 하는지 본다.|
-
-[분석 가설] **평면 도로로 바꾸더라도** 경사, 점프, 이동을 통한 성장과 정산판을 보존하면 기록 단축과 경로 선택은 남는다. 잃는 것은 눌린 자리가 다시 솟는 모습, 밟을 간격을 가늠하는 표식, 타건음을 납득시키는 소재다. 일반 키의 복귀와 시간제 다리의 소멸도 따로 봐야 한다. [K 04:01.75](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=241s) 다리에서는 키가 사라진 뒤 실제 낙하가 뒤따른다.
-
-## 들리는 리듬은 어디까지 게임 소리인가
-
-![달리고 멈추는 동안의 중·고역 신호](images/sound.png)
-
-*달리고 멈추는 동안의 중·고역 신호 · [상황별 요약](explorer.html#sound/AV01)과 [0.1초 집계](explorer.html#sound_bins). 녹음 콘텐츠 자체는 포함하지 않았다.*
-
-[계산] 공개 영상의 재생 신호를 브라우저에서 주파수별로 집계했다. 1,024점 변환으로 약 11ms마다 읽은 대역별 세기에서 0.1초마다 최고치를 뽑았다. 800~4,000Hz 또는 4,000~12,000Hz가 분석기 기준 −55dB 이상이면 한 칸을 센다. 실제 귀에 닿는 음압, 음표의 높이, 키를 누른 횟수를 뜻하지 않는다.
-
-|영상|전진과 정지|알 수 있는 것|
-|---|---|---|
-|[Q 00:03](https://www.youtube.com/watch?v=csFRqb9vF34&t=3s) 게임 캡처|주행 3~7초에 40/40칸. [Q 00:11.50](https://www.youtube.com/watch?v=csFRqb9vF34&t=11s) 및 [Q 00:16](https://www.youtube.com/watch?v=csFRqb9vF34&t=16s) 의 정지 두 구간 0/32칸. [Q 00:18](https://www.youtube.com/watch?v=csFRqb9vF34&t=18s) 재출발은 7/20칸|같은 영상에서 움직임에 따라 강약이 바뀐다. 다시 움직여도 매번 같은 세기는 아니다.|
-|[X 00:00.10](https://www.youtube.com/watch?v=bZ-DekfE44U&t=0s) 두 번째 캡처|대기 2/9칸, [X 00:01.50](https://www.youtube.com/watch?v=bZ-DekfE44U&t=1s) 주행 19/30칸, [X 00:14](https://www.youtube.com/watch?v=bZ-DekfE44U&t=14s) 낙하 전후 7/20칸|진행과 함께 신호가 늘지만 다른 캐릭터 소리와 구분되지 않는다.|
-|[M 00:23](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=23s) 기존 계정|훈련·메뉴 중 70/70칸. 주행 전후 60/60칸씩|배경음과 혼합된 소리를 모두 타건으로 세면 과대 평가한다.|
-
-[미확인] **가장 설득력 있는 청각 단서는 달리다가 설 때 함께 약해지는 소리다.** K는 배경음악을 명시했고, D와 S는 말소리와 편집이 섞이며 L은 방송이다. [Soundpacks 해제 85 Robux](explorer.html#products/P005)는 소리 선택에 상품 가치가 부여됐다는 단서다. 어느 효과음이 원본인지, 속도 상승과 함께 피치가 변하는지, ASMR 같은 편안함이 실제로 반복에 기여하는지는 확인되지 않았다.
-
-[분석 가설] 원본의 배경음·인물 이동·키 접촉·성공음을 각자 끌 수 있을 때 같은 속도에서 접촉음만 끈 조건을 비교한다. 첫 점프 실패 뒤 재출발, 소리 끄기, 60초 내 이동시간, 직접 물은 만족도를 나눠 본다. 소리를 켰을 때만 반복이 늘어도 타건이 필수라는 결론에는 음소거 상태와 모바일의 재현이 필요하다.
-
-## 화면에서 길과 상품이 경쟁하는 순간
-
-![5월 가로 화면의 주행](images/k-04000.jpg)
-
-*실제 화면 · Ktarus Roblox [K 00:40](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=40s) · 5월 가로 화면의 주행 · 가운데 인물과 오른쪽 신발, 전방의 다음 표지, 양옆의 메뉴와 아래의 긴 성장 막대를 읽는다.*
-
-![7월 터치 화면의 Lv55 이용자](images/mo-00000.jpg)
-
-*실제 화면 · Mobile Game Walkthroughs [MO 00:00](https://www.youtube.com/watch?v=fsykg_OPZf4&t=0s) · 7월 터치 화면의 Lv55 이용자 · 좌하단 스틱과 우하단 점프 원이 있다. 캐릭터 뒤로 파란 띠가 따라온다.*
-
-![두 주행 화면의 구성도](images/hud.png)
-
-*두 주행 화면의 구성도 · [외접 좌표 132개](explorer.html#visual_boxes/BX014)에서 동일 비율로 복원했다. 화면 전체와 사진 속 조작 영역을 구분했다.*
-
-[계산] 버튼마다 눈에 보이는 바깥 사각형을 잡고 겹친 영역을 한 번만 합산했다. 가격은 Robux와 금액이 함께 보인 버튼, 판매 접점은 가격에 속도 묶음·상점 등 판매로 가는 버튼을 더한 넓이다. 터치 화면은 양쪽 검은 띠를 각 64px 뺐다. [화면 15장과 분모](explorer.html#visual_hud)
-
-|표본|가격 명시|판매 접점|아바타 몸체|해석|
-|---|---:|---:|---:|---|
-|[K 00:40](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=40s) 가로 1280×720|2.13%|6.12%|1.78%|몸은 높이 158px, 신발 숫자 무리는 화면의 0.27%다. 정면 통로는 비어 있다.|
-|[K 00:42](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=42s) 같은 현재 18|2.13%|6.12%|1.35%|계단 위로 내려다보자 몸 높이가 126px로 변한다. 자동 시야각 확대를 확정할 수 없다.|
-|[MO 00:00](https://www.youtube.com/watch?v=fsykg_OPZf4&t=0s) 터치 1152×720|1.61%|6.61%|2.69%|가상 스틱은 98×98px, 점프는 125×125px다. 실제로 눌리는 범위는 불명이다.|
-|[K 04:03](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=243s) 사망 직후|2.13%|7.25%|6.82%|상단에 부활이 더해진다. 이 비율은 결제창 전체 면적과 다르다.|
-
-경계를 3px씩 좁히고 넓히면 K 주행은 5.40~6.87%, MO는 5.74~7.53%다. 오차 범위가 겹치며 시기와 계정도 다르다. K는 키보드·마우스를 쓰는 PC 화면으로 추정했다. 기기는 확정할 수 없다. 최초 1~121초를 10초 간격으로 본 K의 **13장 모두**에서 오른쪽 배율과 아래 세 속도 묶음이 보인다. 13장은 노출 시간이나 클릭 수의 대용치가 아니다.
-
-![신발, 레벨업, +2승, 황금 키 공지의 중첩](images/mo-00750.jpg)
-
-*실제 화면 · Mobile Game Walkthroughs [MO 00:07.50](https://www.youtube.com/watch?v=fsykg_OPZf4&t=7s) · 신발, 레벨업, +2승, 황금 키 공지의 중첩 · 동시에 나타나면 다음 선택의 결과가 무엇 때문인지 읽기 어려워진다.*
-
-![월간 VIP 설명을 덮은 용암 경고](images/s-60000.jpg)
-
-*실제 화면 · 소멸 [S 10:00](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=600s) · 월간 VIP 설명을 덮은 용암 경고 · 창 본체가 화면의 43.40%를 덮는다. 카운트가 3에서 1로 바뀌는 동안 창이 계속 보인다.*
-
-[영상 관찰] [K 04:41](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=281s) 환생창은 32.52%, [S 01:41](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=101s) 부활 선택창은 29.58%, [S 03:17](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=197s) 결제 확인창은 9.71%다. [S 10:02](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=602s) 까지 이어진 경고와 상품 설명을 동시에 읽기가 어렵다. 상점이 시간을 멈추는지, 이 사람에게 사고가 났는지는 미확인이다.
-
-**고속의 대가** · [S 09:35](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=575s) 보라색 광원과 흰 궤적은 움직인 방향을 보여 주지만 앞의 갈색 착지를 덮을 수도 있다. [S 09:51](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=591s) 에서는 화면 상당 부분을 갈색 면이 가린다. 카메라 충돌·연출·편집을 구분할 수 없다. 격자가 지나가는 속도와 벽의 상대 이동, 팔과 다리의 달리기 자세, 트레일과 반짝이는 효과는 보인다. 자동 FOV, 영상에 별도로 생긴 잔상과 게임 내 모션 블러의 강도는 미확인이다. [고속 구간](explorer.html#visual_route/VR29) · [위치와 색·수명·행동 28건](explorer.html#fx_layers)
-
-## 여섯 월드에서 바뀌는 규칙과 반복하는 모양
-
-![첫 월드의 공간과 선택지](images/map.png)
-
-*첫 월드의 공간과 선택지 · [첫 분기](explorer.html#visual_route/VR12)와 [공식 장소 11곳](explorer.html#places). 실제 지도 축척과 내부 배치 파일은 공개되지 않았다.*
-
-[공식 자료] [유니버스 내 장소 목록](https://develop.roblox.com/v1/universes/9584852943/places?sortOrder=Asc&limit=100)에는 월드 외에도 거래 허브·테스트 명칭과 할로윈 장소가 있다. 공개 장소명이 곧 현재 입장 가능한 콘텐츠를 의미하지는 않는다. 아래는 갤럭시 G와 월드 W를 나눠 영상에서 대응시킨 여섯 경로다. 시간은 메뉴·실패·편집이 섞인 표본 구간의 길이다.
-
-|장소와 입구 단서|겉으로 달라지는 것|바뀌는 조작과 제작 부담|영상 창|
-|---|---|---|---|
-|[G1 W1](explorer.html#visual_worlds/VW01) · 기본 진입|분홍 키, 초콜릿 길, 사탕 벽|계단·추격·사라지는 다리. 첫 정산·복귀의 기준이 된다.|[WP 00:00](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=0s) ~ 02:09 · 129초|
-|[G1 W2](explorer.html#visual_worlds/VW02) · 메뉴 120|갈색과 분홍이 갈린 키, 구체와 녹색 지대|틈을 건너며 추격 예고에서 안전 구역까지 뛴다. 충돌과 시작 조건 검수가 필요하다.|[WP 02:26](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=146s) ~ 06:18 · 232초|
-|[G1 W3](explorer.html#visual_worlds/VW03) · 400 또는 320|야간 배경, 외곽선과 공중 섬|벽이 막힌 통로와 열린 다리를 오간다. 발판 폭과 시야가 난도를 좌우한다.|[WP 06:36](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=396s) ~ 09:10 · 154초|
-|[G1 W4](explorer.html#visual_worlds/VW04) · 540|결정, 동굴과 분홍 위험면|5구간 권장 626, 8구간 690. 착지할 섬과 상승 효과를 구분해야 한다.|[S 09:10](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=550s) ~ 10:34 · 84초|
-|[G2 W1](explorer.html#visual_worlds/VW05) · 레벨 문구 미판독|캐러멜·화이트 초콜릿, 빵과 팝콘|옆면 주행, 수직 화살표, 경고선과 보스 예고. 18구간은 145 권장이다.|[S 01:38](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=98s) ~ 05:00 · 202초|
-|[G2 W2](explorer.html#visual_worlds/VW06) · 120|하늘의 행성, 벽과 점프 글자|벽을 떠나 방향을 바꾼다. 10구간 권장 420, 14번 강화대 800B가 보인다.|[S 05:14](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=314s) ~ 07:41 · 147초|
-
-![12월 18일 공개 영상의 월드 목록](images/wp-13300.jpg)
-
-*실제 화면 · Christie Poh [WP 02:13](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=133s) · 12월 18일 공개 영상의 월드 목록 · 월드 3은 Lv400으로 표시되며 이 화면에 월드 4는 보이지 않는다.*
-
-![12월 20일 방송 후반의 월드 목록](images/l-935000.jpg)
-
-*실제 화면 · ViewSIM [L 2:35:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=9350s) · 12월 20일 방송 후반의 월드 목록 · 월드 3은 Lv320, 월드 4는 Lv540이다. 관측 시점이 다른 규칙이다.*
-
-[영상 관찰] [L 1:55:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6950s) 에서는 이미 고레벨인데 앞 월드 최종 구간 통과를 요구하는 잠금이 보였다. [S 01:37](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=97s) 에서도 320·540이 보인다. 5월 K의 월드 2 문은 권장 140이지만 12월 WP의 이동 메뉴는 120이다. **권장 수치, 이동 메뉴의 레벨 조건, 이전 구간 완료 조건은 구분해야 한다.** 공개일은 변경이 처음 적용된 날을 알려 주지 않는다. [잠금과 현재 위치](explorer.html#visual_worlds/VW07) · [초월과의 관계 미확인](explorer.html#design_save/GP16)
-
-![G2 W2 옆면과 위쪽 JUMP 화살표](images/s-41300.jpg)
-
-*실제 화면 · 소멸 [S 06:53](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=413s) · G2 W2 옆면과 위쪽 JUMP 화살표 · 배경을 바꿔도 익숙한 문자 바닥이 이어지지만 진입과 이탈 동작은 다르다.*
-
-[계산] 문자 바닥·두 가지 색·구간명·권장 레벨·노란 정산판을 정해 여섯 경로에서 판독했다. 다섯 경로에서 5/5, G2 W2에서 4/5를 읽었다. 이곳은 선택한 입구에서 노란 판의 글자가 잘 보이지 않았다. **30개 확인 기회 중 29개에서 공통 모양이 반복됐다.** 소스 파일을 얼마나 재사용했는지, 개발비를 얼마나 아꼈는지는 알 수 없다.
-
-[분석 가설] 바닥과 벽의 색, 주변 사탕과 빵만 바꾸면 새 지역을 알아보기 쉽다. 다시 배우는 행동은 추격의 예고, 점프해야 하는 벽, 사라지는 시간과 위험면에서 나온다. [B2 00:03](https://www.youtube.com/watch?v=ZkP3-SFcXtI&t=3s) 의 눈밭과 [B1 00:39](https://www.youtube.com/watch?v=OaGwWIIciJo&t=39s) 의 나무는 계절 목표를 덧붙인다. [L 1:09:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4190s) 선물 포장이나 [L 1:33:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5600s) 팀별 타일 점유는 시간·상태·점수를 추가로 맞춰야 한다. [WP 06:36](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=396s) 이후 숙련자가 154영상초에 끝 표지까지 가는 사례는 장식 교체만으로 오래 머물게 할 수 있을지 의문을 준다. 평균 소모 시간은 미확인이다.
-
-## 장비를 샀는데 왜 한 번에 덜 받았나
+### 장비를 샀는데 왜 한 번에 덜 받았나
 
 ![Speed와 승리, 장비의 흐름](images/economy.png)
 
@@ -543,7 +553,31 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 **지름길의 가치** · [K 20:42.50](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=1242s) 14구간 이동으로 50,000승을 쓰고 [K 20:46.50](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=1246s) 100,000승을 받아 잔고가 3M → 2.95M → 3.05M으로 변했다. 실패 환급이 없다면 이 선택의 기대 순액은 `100,000 × 성공 확률 − 50,000`이다. 성공률이 절반을 넘어야 순이득이다. 표지 50,000만 받는다면 성공해도 본전이다. 실제 환급·성공률과 다른 경로의 기회비용은 미확인이다. [구간별 이동과 스킵 비용](explorer.html#teleport/TP14)
 
-## 성장 시간을 파는 방식과 실제 가격
+### 후반에는 배율을 읽는 일도 과제가 된다
+
+![40레벨 트레일의 스킨 탭](images/l-401000.jpg)
+
+*실제 화면 · ViewSIM [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) · 40레벨 트레일의 스킨 탭 · 예전에 샀거나 선물 받은 트레일을 외형이나 배율로 계속 쓸 수 있다는 안내와 Infinity 활성 표시가 보인다.*
+
+[영상 관찰] [K 13:32](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=812s) 의 Rainbow는 승리 100,000 또는 249 Robux다. 지금 [유사명 패스](explorer.html#products/P050)는 판매가 꺼져 있다. [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) 옛 지급분을 다시 장착할 수 있다는 안내는 판매 중단이 보유분 사용 중단을 뜻하지 않을 수 있음을 보여 준다. 12월에는 트레일·오라의 40단계 성장과 스킨이 구분된다. [L 58:40](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3520s) ~ [L 59:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3550s) 오라 Lv22에서 39까지 승리 비용 17건을 더하면 11.4195T다. 잔액 576.28T → 564.86T의 차이 11.42T와 맞는다. [단계별 구입과 효율](explorer.html#equipment)
+
+- 같은 17단계의 화면상 즉시 획득 버튼은 96 × 8 + 144 × 9 = 2,064 Robux다. 공개 유사 상품 기준가로는 119 × 8 + 179 × 9 = 2,563이다. 실제 지출액이나 승리의 현금 환율로 환산할 수 없다.
+- 같은 Lunar Lv30이 [L 58:57](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3537s) 에는 35B승과 ×70K, [S 01:05](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=65s) 에는 300B승과 ×20K다. 요구액 8.57배와 표시 배율 71.43% 감소가 동시에 보인다. 계정과 날짜가 달라 밸런스 변경의 원인은 확정할 수 없다. [두 가격의 비교](explorer.html#bm-costs/BM-C50)
+- [R 01:03](https://www.youtube.com/watch?v=c_ksWt_bxao&t=63s) 에는 장비의 남은 수와 시간이 같이 보인다. 재고를 기다릴지, 상위 장비를 살지 고르게 한다. 이 장면을 근거로 모든 상점에 같은 재고 제한을 적용할 수 없다.
+
+![월간 VIP의 +20%와 240 Robux](images/s-60500.jpg)
+
+*실제 화면 · 소멸 [S 10:05](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=605s) · 월간 VIP의 +20%와 240 Robux · 트레일·오라·훈련대·아이템·승리 다섯 항목이 보인다. 영상 확대 장면이라 화면 점유율 계산에서는 제외했다.*
+
+[계산] [L 1:43:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6200s) 상세 화면의 환생 ×5.85Sx, 트레일 ×6M, 부스트 ×8.19K, 장비 +11,602.4%, 붐박스 ×2, 친구 ×1.1, 초월 ×128, 오라 ×24M을 곱했다. 8.19K를 8,192로 가정할 때 ×227.413316Td로 화면의 ×227.41Td와 근접하다. VIP 20%를 마지막에 다시 곱하면 약 20% 넘친다. [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) 트레일 5M, [L 59:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3550s) 오라 목표 20M에 각각 1.2를 곱한 6M과 24M이 상세 표시와 맞는다. 다른 시점의 장착이라 **개별 항목에 이미 포함됐을 가능성**만 남긴다. [단위와 식](explorer.html#bm-costs/BM-C57) · [장비 대조](explorer.html#bm-costs/BM-C59)
+
+[영상 관찰] [L 1:05:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3920s) 의 합산 ×62.02Td, [L 1:06:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3990s) 의 Omega ×20M, [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) 의 Infinity ×5M, [L 1:07:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4030s) 의 합산 ×15.51Td를 순서대로 보면 장비 수치가 4분의 1이 되는 동안 전체도 약 4분의 1로 줄었다. 562.36T승, 현재 300, 행사 XP ×50은 같다. 다른 모든 계수나 장착 입력 자체가 보인 것은 아니다. 상위 배율을 보유해도 어떤 스킨을 활성화하느냐에 따라 실제 성장이 달라질 수 있다.
+
+[미확인] [월간 구독](https://create.roblox.com/docs/production/monetization/subscriptions)은 영상에서만 가격을 읽었다. 해당 경험 구독 API는 비로그인 조회가 제한돼 패스·개발자 상품 319건에 넣지 않았다. 성장 보너스 20% 하나만 적용되는 같은 목표라면 필요한 활동 시간 감소는 1 − 1/1.2 = 약 16.7%다.
+
+## 6. 수익화
+
+### 성장 시간을 파는 방식과 실제 가격
 
 [공식 자료] 12월 31일 12:29 한국 시간 [패스 목록](https://apis.roblox.com/game-passes/v1/universes/9584852943/game-passes?passView=Full&pageSize=100)과 [개발자 상품 목록](https://apis.roblox.com/developer-products/v2/universes/9584852943/developerproducts?limit=100)의 마지막 페이지까지 대조했다. **등록 319건 중 판매 표시 236건**이다. 패스 18/65, 개발자 상품 218/254다. 판매명에 Gift가 붙은 62건을 빼면 174건이다. 이 중복을 걸러도 기능 수나 동시에 보이는 상품 수를 알 수는 없다.
 
@@ -571,83 +605,9 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 **배율을 사도 남는 목표** · [R 03:00](https://www.youtube.com/watch?v=c_ksWt_bxao&t=180s) 빨간 훈련대에서 한 번 +8.24Qa, [R 03:10](https://www.youtube.com/watch?v=c_ksWt_bxao&t=190s) 길 위에선 +82.43T다. 계산 후보는 각각 8.2432Qa와 82.432T다. 두 장면 모두 현재 300이다. 훈련은 빨라지지만 구간 통과와 정산·수집·다른 월드 선택은 남는다. [J 00:27](https://www.youtube.com/watch?v=slXFhigk4qk&t=27s) 무과금 표방 도전과 K의 초기 1분은 **첫 움직임과 레벨업을 결제 없이 경험할 수 있다는 정황**이다. 전 기간 무과금 이력, 매출, 구매 전환은 알 수 없다.
 
-## 후반에는 배율을 읽는 일도 과제가 된다
+## 7. 유저 이해
 
-![40레벨 트레일의 스킨 탭](images/l-401000.jpg)
-
-*실제 화면 · ViewSIM [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) · 40레벨 트레일의 스킨 탭 · 예전에 샀거나 선물 받은 트레일을 외형이나 배율로 계속 쓸 수 있다는 안내와 Infinity 활성 표시가 보인다.*
-
-[영상 관찰] [K 13:32](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=812s) 의 Rainbow는 승리 100,000 또는 249 Robux다. 지금 [유사명 패스](explorer.html#products/P050)는 판매가 꺼져 있다. [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) 옛 지급분을 다시 장착할 수 있다는 안내는 판매 중단이 보유분 사용 중단을 뜻하지 않을 수 있음을 보여 준다. 12월에는 트레일·오라의 40단계 성장과 스킨이 구분된다. [L 58:40](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3520s) ~ [L 59:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3550s) 오라 Lv22에서 39까지 승리 비용 17건을 더하면 11.4195T다. 잔액 576.28T → 564.86T의 차이 11.42T와 맞는다. [단계별 구입과 효율](explorer.html#equipment)
-
-- 같은 17단계의 화면상 즉시 획득 버튼은 96 × 8 + 144 × 9 = 2,064 Robux다. 공개 유사 상품 기준가로는 119 × 8 + 179 × 9 = 2,563이다. 실제 지출액이나 승리의 현금 환율로 환산할 수 없다.
-- 같은 Lunar Lv30이 [L 58:57](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3537s) 에는 35B승과 ×70K, [S 01:05](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=65s) 에는 300B승과 ×20K다. 요구액 8.57배와 표시 배율 71.43% 감소가 동시에 보인다. 계정과 날짜가 달라 밸런스 변경의 원인은 확정할 수 없다. [두 가격의 비교](explorer.html#bm-costs/BM-C50)
-- [R 01:03](https://www.youtube.com/watch?v=c_ksWt_bxao&t=63s) 에는 장비의 남은 수와 시간이 같이 보인다. 재고를 기다릴지, 상위 장비를 살지 고르게 한다. 이 장면을 근거로 모든 상점에 같은 재고 제한을 적용할 수 없다.
-
-![월간 VIP의 +20%와 240 Robux](images/s-60500.jpg)
-
-*실제 화면 · 소멸 [S 10:05](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=605s) · 월간 VIP의 +20%와 240 Robux · 트레일·오라·훈련대·아이템·승리 다섯 항목이 보인다. 영상 확대 장면이라 화면 점유율 계산에서는 제외했다.*
-
-[계산] [L 1:43:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6200s) 상세 화면의 환생 ×5.85Sx, 트레일 ×6M, 부스트 ×8.19K, 장비 +11,602.4%, 붐박스 ×2, 친구 ×1.1, 초월 ×128, 오라 ×24M을 곱했다. 8.19K를 8,192로 가정할 때 ×227.413316Td로 화면의 ×227.41Td와 근접하다. VIP 20%를 마지막에 다시 곱하면 약 20% 넘친다. [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) 트레일 5M, [L 59:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3550s) 오라 목표 20M에 각각 1.2를 곱한 6M과 24M이 상세 표시와 맞는다. 다른 시점의 장착이라 **개별 항목에 이미 포함됐을 가능성**만 남긴다. [단위와 식](explorer.html#bm-costs/BM-C57) · [장비 대조](explorer.html#bm-costs/BM-C59)
-
-[영상 관찰] [L 1:05:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3920s) 의 합산 ×62.02Td, [L 1:06:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3990s) 의 Omega ×20M, [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) 의 Infinity ×5M, [L 1:07:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4030s) 의 합산 ×15.51Td를 순서대로 보면 장비 수치가 4분의 1이 되는 동안 전체도 약 4분의 1로 줄었다. 562.36T승, 현재 300, 행사 XP ×50은 같다. 다른 모든 계수나 장착 입력 자체가 보인 것은 아니다. 상위 배율을 보유해도 어떤 스킨을 활성화하느냐에 따라 실제 성장이 달라질 수 있다.
-
-[미확인] [월간 구독](https://create.roblox.com/docs/production/monetization/subscriptions)은 영상에서만 가격을 읽었다. 해당 경험 구독 API는 비로그인 조회가 제한돼 패스·개발자 상품 319건에 넣지 않았다. 성장 보너스 20% 하나만 적용되는 같은 목표라면 필요한 활동 시간 감소는 1 − 1/1.2 = 약 16.7%다.
-
-## 혼자 달리다가 다른 사람을 의식하는 순간
-
-![겨울 허브의 양쪽 순위판과 시작점](images/s-05500.jpg)
-
-*실제 화면 · 소멸 [S 00:55](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=55s) · 겨울 허브의 양쪽 순위판과 시작점 · 좌측 메뉴와 상단 시즌 과업, 중앙 1구간 표지, 좌우 지급 단계를 함께 볼 수 있다.*
-
-[영상 관찰] 같이 달리는 사람은 속도를 판단하는 기준이 된다. [X 00:01.50](https://www.youtube.com/watch?v=bZ-DekfE44U&t=1s) 여러 캐릭터가 모인 곳에서 한 인물이 궤적을 남기며 치고 나간다. [M 00:32.50](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s) 통로에도 타인이 있다. 서버 인원이 꼭 같아야 진행되는 길이나 추월 보너스는 확인하지 못했다. [S 00:55](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=55s) 허브의 TOP LEVEL·TOP WINS, [M 00:17](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=17s) 근처 TOP SPEED와 별도로 행사 중 팀 점수가 있다. 서버 전용·전체 공용·시즌 초기화 여부나 버튼으로 여는 대결의 매칭 방식은 미확인이다.
-
-**친구 효과와 연속 보너스는 분모가 다르다.** [D 06:05](https://www.youtube.com/watch?v=UERNrFVAIOA&t=365s) 에서 [D 06:15](https://www.youtube.com/watch?v=UERNrFVAIOA&t=375s) 사이 연속 정산은 +30%에서 +50%, 표시 속도는 96에서 104로 올랐는데 회당 +225는 +206으로 작아졌다. 친구 표시가 +20%에서 +10%로 줄었다. 기본량 50 × 장비 1.5 × 환생 2.5에 각각 1.2와 1.1을 곱하면 225와 206.25다. 인원당 보너스와 상한은 모른다. [첫 화면](explorer.html#bm-formula/BM-F23) · [10초 뒤](explorer.html#bm-formula/BM-F24)
-
-|돌아올 이유|확인한 범위|끊길 수 있는 지점|
-|---|---|---|
-|초대와 대결|[MO 00:00](https://www.youtube.com/watch?v=fsykg_OPZf4&t=0s) 상단 Invite와 Medal, [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) 오른쪽 Versus|버튼을 본 사람이 실제로 친구를 데려왔는지, 대결 뒤 다시 뛰었는지 알 수 없다.|
-|거래와 장비|[WP 02:44](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=164s) 요청 팝업, [S 01:31](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=91s) 이동 메뉴, [거래 허브 등록](explorer.html#places/PL05)|제안 변경·수수료·확정 시점과 성사 여부는 미확인이다. 교환 결과를 과대평가하면 성장 경로를 잘못 읽는다.|
-|숨은 수집|[SecretVerse의 Chibi 안내](https://www.youtube.com/shorts/OEoSzElfmJU)와 [L 1:54:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6890s) 장비 목록|장비 보유량은 보인다. 기간이 지난 장식이 상설 도감 점수로 이어지는지는 모른다.|
-|퀘스트와 업적|[B3 00:00](https://www.youtube.com/watch?v=GLFWUehZY58&t=0s) 겨울 과제, [S 08:33](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=513s) 선물·일일·퀘스트, [Builderman 배지](explorer.html#badges/BA10)|일일과 기간제의 완료 조건·갱신 시각은 분리되지 않는다. 배지 수여만으로 실제 과제 단계는 모른다.|
-|달력과 출석|[S 00:35](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=35s) 25칸, [B2 00:27](https://www.youtube.com/watch?v=ZkP3-SFcXtI&t=27s) 겨울 공간과 달력|하루 한 번만 열리는지, 놓친 날을 복구하는지, 연중 제도인지는 미확인이다.|
-|접속 유지|[S 08:34](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=514s) 12칸 중 두 칸 수령, +30B승. 마지막까지 5시간 53분 11초|남은 간격이 5·10·15·20·30·45·45·90·90분으로 벌어진다. 자리 비움 인정 여부나 원래 접속 시작 시각은 불명이다.|
-
-![플레이 시간 보상판의 열두 칸](images/s-51400.jpg)
-
-*실제 화면 · 소멸 [S 08:34](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=514s) · 플레이 시간 보상판의 열두 칸 · 직전 701.09T승에서 701.12T승으로 바뀐 차이와 +30B 알림은 일치한다. [칸별 보상과 남은 시간](explorer.html#time-rewards)*
-
-[공식 자료] [배지 10종](https://badges.roblox.com/v1/universes/9584852943/badges?limit=100&sortOrder=Asc)에서 12월 31일 12:29:16 기준 Welcome 367,035,700건, 첫 환생 156,088,117건이다. [계산] 두 누적 수여 건수의 비는 42.527%, 최근 하루 85,786 ÷ 194,884는 44.019%다. 하루 전 들어온 사람이 오늘 환생할 수 있다. **첫날 환생 전환율이나 재방문율을 이 비율로 계산할 수 없다.** [집계 분모](explorer.html#bm-costs/BM-C46)
-
-## 관리자 행사는 언제 시작하고 언제 끝나는가
-
-![등록 일정과 생방송 관측의 세 가지 시간](images/live.png)
-
-*등록 일정과 생방송 관측의 세 가지 시간 · [40개 진행 기록](explorer.html#fx_live)과 [공식 시작 시각](explorer.html#market_events/ME28). 관측 시각은 분 단위로 잘랐다.*
-
-[공식 자료] [World 4 Galaxy 1 + AA](https://www.roblox.com/events/4985923725173064240)는 11월 15일 등록돼 12월 20일 04:00:59부터 24시간으로 잡혔다. 전주와 다음 주에도 일요일 같은 시각대에 관리자 행사 일정이 있다. [L 00:00](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=0s) 의 상단 예고와 방송 시계가 대기를 유도한다. 공개 방송의 시작 03:02:13에 재생 시간을 더하면 [L 57:54](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3474s) 의 카운터 0은 약 04:00:07이다. 등록보다 52초 빠르다. 방송 지연과 시작 화면의 차이가 있어 전 서버의 실제 개방·입장 마감은 특정할 수 없다.
-
-|영상의 순서|화면과 입력|보상과 해석|
-|---|---|---|
-|[L 57:53](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3473s) ~ [L 1:00:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3630s)|특별 훈련대 5분 ×5 XP, 업데이트 40분, 네 활동 중 투표|대기자에게 다음 활동의 선택지를 준다. 최다 득표가 실제 활동을 정하는지 모른다.|
-|[L 1:01:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3680s) ~ [L 1:02:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3750s)|팀별로 승리를 벌라는 안내, 22M 대 30M|개인 예상 0과 팀 총량을 따로 보여 준다.|
-|[L 1:08:35](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4115s) ~ [L 1:16:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4610s)|선물 구출, 포장과 전달, 색 분류, 요정 추격, 폭탄 피하기|[L 1:14:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4450s) +100M 승리 표시. 장비·이동·초월에 쓰는 단위다. 실제 잔고는 큰 단위로 축약됐다.|
-|[L 1:29:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5350s) ~ [L 1:33:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5600s)|Turf War에서 문자 키를 밟아 색칠. 남은 38초에 빨강 53%, 8초에 파랑 53%|결과는 빨강 4,776개 대 파랑 4,970개다. 개인 1,652키와 최종 점유 면적은 같은 지표가 아니다.|
-|[L 1:41:40](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6100s) ~ [L 1:43:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6200s)|숨바꼭질에서 술래와 역할을 바꾼다.|표시 인원 11+12와 31일 서버 정원 22가 맞지 않는다. 집계·판본이 달라 서버 규모 추정에서 제외했다.|
-|[L 1:59:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=7160s) ~ [L 2:00:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=7230s)|마지막 팀 점수판이 사라지고 감사와 다음 주 예고, 5시간 효과 공지|방송 카운터 0부터 인사까지 62분 16초다. 5시간을 전부 지켜본 기록은 없다.|
-
-![포장 동작과 TAP 버튼](images/l-420000.jpg)
-
-*실제 화면 · ViewSIM [L 1:10:00](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4200s) · 포장 동작과 TAP 버튼 · Lv961인데도 현재 속도는 30이다. 상단 선물 막대 33/1,000은 30초 뒤 725/1,000이 된다.*
-
-![파랑 51%와 빨강 49%로 끝난 영역전](images/l-560000.jpg)
-
-*실제 화면 · ViewSIM [L 1:33:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5600s) · 파랑 51%와 빨강 49%로 끝난 영역전 · 4,970 ÷ 9,746으로 파랑 비율이 재현된다. 빨강과 파랑은 여기서 게임 상태를 나타낸다.*
-
-[영상 관찰] [L 1:43:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6200s) 중앙에는 환생 13, 다른 표시에는 32와 ×5.85Sx가 함께 보인다. 서로 다른 시점의 알림을 한 시점의 보상처럼 더하면 성장량을 과대 평가한다. [L 2:00:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=7230s) 안내는 속도 ×10이지만 우하단은 Admin XP ×10, 실제 현재 표시는 300이다. [L 2:18:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=8300s) 까지 남은 시간이 4:59:42에서 4:41:52로 줄고 월드 4 구간이 다시 화면에 들어온다. [배너 시차](explorer.html#fx_live/FL32) · [행사 후 17분 50초](explorer.html#fx_live/FL39)
-
-[외부 통계] [20일 정시 표본](explorer.html#market_windows/MW03)은 03시 61,704명 → 04시 222,277명 → 05시 95,747명 → 06시 26,458명이다. 시작 24~47시간 평균은 16,235명, 직전 24시간 평균은 19,444명이다. [분석 가설] 행사는 같은 시각에 사람을 모으는 데 강하다. 출석, 고정 훈련, 행사 후 경험치, 자발적 재도전을 분리해 기록해야 평상시 게임이 실제로 누구를 붙들었는지 알 수 있다.
-
-## 세로 영상 한 컷이 알려 주는 규칙과 숨기는 규칙
+### 세로 영상 한 컷이 알려 주는 규칙과 숨기는 규칙
 
 ![실패 직전 붉은 0.20초](images/k-24150.jpg)
 
@@ -687,7 +647,71 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [분석 가설] 공식 커뮤니티의 공개 토론 30개는 **Discord가 자동 요약한 글**을 재분류했다. 12월 31일 12:34 첫 화면 20건과 다음 화면의 선택 10건이다. [연속 알림을 끄고 싶다는 4인 토론](explorer.html#market_community/MC19), [월드 재잠금 관련 42인 토론](explorer.html#market_community/MC20), [일정이 남았는데 과제가 사라졌다는 제보](explorer.html#market_community/MC01)가 있었다. [배율이 필요하다](explorer.html#market_community/MC13)는 반응과 [고환생에서 속도 보너스는 아쉽다](explorer.html#market_community/MC27)는 반응도 공존한다. 참여자는 중복될 수 있고 토론 인원은 동의자 수와 다르다. 오류와 운영 시각은 실제 서버별 기록으로 확인해야 한다.
 
-## 17개 대조작이 보여 주는 성공의 필요조건
+> **미조사** · 유저 연령대와 TikTok 원게시물의 조회수·댓글.
+
+## 8. 소셜과 커뮤니티 운영
+
+### 혼자 달리다가 다른 사람을 의식하는 순간
+
+![겨울 허브의 양쪽 순위판과 시작점](images/s-05500.jpg)
+
+*실제 화면 · 소멸 [S 00:55](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=55s) · 겨울 허브의 양쪽 순위판과 시작점 · 좌측 메뉴와 상단 시즌 과업, 중앙 1구간 표지, 좌우 지급 단계를 함께 볼 수 있다.*
+
+[영상 관찰] 같이 달리는 사람은 속도를 판단하는 기준이 된다. [X 00:01.50](https://www.youtube.com/watch?v=bZ-DekfE44U&t=1s) 여러 캐릭터가 모인 곳에서 한 인물이 궤적을 남기며 치고 나간다. [M 00:32.50](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=32s) 통로에도 타인이 있다. 서버 인원이 꼭 같아야 진행되는 길이나 추월 보너스는 확인하지 못했다. [S 00:55](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=55s) 허브의 TOP LEVEL·TOP WINS, [M 00:17](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=17s) 근처 TOP SPEED와 별도로 행사 중 팀 점수가 있다. 서버 전용·전체 공용·시즌 초기화 여부나 버튼으로 여는 대결의 매칭 방식은 미확인이다.
+
+**친구 효과와 연속 보너스는 분모가 다르다.** [D 06:05](https://www.youtube.com/watch?v=UERNrFVAIOA&t=365s) 에서 [D 06:15](https://www.youtube.com/watch?v=UERNrFVAIOA&t=375s) 사이 연속 정산은 +30%에서 +50%, 표시 속도는 96에서 104로 올랐는데 회당 +225는 +206으로 작아졌다. 친구 표시가 +20%에서 +10%로 줄었다. 기본량 50 × 장비 1.5 × 환생 2.5에 각각 1.2와 1.1을 곱하면 225와 206.25다. 인원당 보너스와 상한은 모른다. [첫 화면](explorer.html#bm-formula/BM-F23) · [10초 뒤](explorer.html#bm-formula/BM-F24)
+
+|돌아올 이유|확인한 범위|끊길 수 있는 지점|
+|---|---|---|
+|초대와 대결|[MO 00:00](https://www.youtube.com/watch?v=fsykg_OPZf4&t=0s) 상단 Invite와 Medal, [L 1:06:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4010s) 오른쪽 Versus|버튼을 본 사람이 실제로 친구를 데려왔는지, 대결 뒤 다시 뛰었는지 알 수 없다.|
+|거래와 장비|[WP 02:44](https://www.youtube.com/watch?v=y4WqmW4-7HM&t=164s) 요청 팝업, [S 01:31](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=91s) 이동 메뉴, [거래 허브 등록](explorer.html#places/PL05)|제안 변경·수수료·확정 시점과 성사 여부는 미확인이다. 교환 결과를 과대평가하면 성장 경로를 잘못 읽는다.|
+|숨은 수집|[SecretVerse의 Chibi 안내](https://www.youtube.com/shorts/OEoSzElfmJU)와 [L 1:54:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6890s) 장비 목록|장비 보유량은 보인다. 기간이 지난 장식이 상설 도감 점수로 이어지는지는 모른다.|
+|퀘스트와 업적|[B3 00:00](https://www.youtube.com/watch?v=GLFWUehZY58&t=0s) 겨울 과제, [S 08:33](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=513s) 선물·일일·퀘스트, [Builderman 배지](explorer.html#badges/BA10)|일일과 기간제의 완료 조건·갱신 시각은 분리되지 않는다. 배지 수여만으로 실제 과제 단계는 모른다.|
+|달력과 출석|[S 00:35](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=35s) 25칸, [B2 00:27](https://www.youtube.com/watch?v=ZkP3-SFcXtI&t=27s) 겨울 공간과 달력|하루 한 번만 열리는지, 놓친 날을 복구하는지, 연중 제도인지는 미확인이다.|
+|접속 유지|[S 08:34](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=514s) 12칸 중 두 칸 수령, +30B승. 마지막까지 5시간 53분 11초|남은 간격이 5·10·15·20·30·45·45·90·90분으로 벌어진다. 자리 비움 인정 여부나 원래 접속 시작 시각은 불명이다.|
+
+![플레이 시간 보상판의 열두 칸](images/s-51400.jpg)
+
+*실제 화면 · 소멸 [S 08:34](https://www.youtube.com/watch?v=jh0fw4L1pmI&t=514s) · 플레이 시간 보상판의 열두 칸 · 직전 701.09T승에서 701.12T승으로 바뀐 차이와 +30B 알림은 일치한다. [칸별 보상과 남은 시간](explorer.html#time-rewards)*
+
+[공식 자료] [배지 10종](https://badges.roblox.com/v1/universes/9584852943/badges?limit=100&sortOrder=Asc)에서 12월 31일 12:29:16 기준 Welcome 367,035,700건, 첫 환생 156,088,117건이다. [계산] 두 누적 수여 건수의 비는 42.527%, 최근 하루 85,786 ÷ 194,884는 44.019%다. 하루 전 들어온 사람이 오늘 환생할 수 있다. **첫날 환생 전환율이나 재방문율을 이 비율로 계산할 수 없다.** [집계 분모](explorer.html#bm-costs/BM-C46)
+
+> **미조사** · Discord 공지 방식, Roblox 그룹 운영, 코드 배포. 공식 커뮤니티 토론은 자동 요약만 읽었다.
+
+## 9. 라이브 운영
+
+### 관리자 행사는 언제 시작하고 언제 끝나는가
+
+![등록 일정과 생방송 관측의 세 가지 시간](images/live.png)
+
+*등록 일정과 생방송 관측의 세 가지 시간 · [40개 진행 기록](explorer.html#fx_live)과 [공식 시작 시각](explorer.html#market_events/ME28). 관측 시각은 분 단위로 잘랐다.*
+
+[공식 자료] [World 4 Galaxy 1 + AA](https://www.roblox.com/events/4985923725173064240)는 11월 15일 등록돼 12월 20일 04:00:59부터 24시간으로 잡혔다. 전주와 다음 주에도 일요일 같은 시각대에 관리자 행사 일정이 있다. [L 00:00](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=0s) 의 상단 예고와 방송 시계가 대기를 유도한다. 공개 방송의 시작 03:02:13에 재생 시간을 더하면 [L 57:54](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3474s) 의 카운터 0은 약 04:00:07이다. 등록보다 52초 빠르다. 방송 지연과 시작 화면의 차이가 있어 전 서버의 실제 개방·입장 마감은 특정할 수 없다.
+
+|영상의 순서|화면과 입력|보상과 해석|
+|---|---|---|
+|[L 57:53](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3473s) ~ [L 1:00:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3630s)|특별 훈련대 5분 ×5 XP, 업데이트 40분, 네 활동 중 투표|대기자에게 다음 활동의 선택지를 준다. 최다 득표가 실제 활동을 정하는지 모른다.|
+|[L 1:01:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3680s) ~ [L 1:02:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=3750s)|팀별로 승리를 벌라는 안내, 22M 대 30M|개인 예상 0과 팀 총량을 따로 보여 준다.|
+|[L 1:08:35](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4115s) ~ [L 1:16:50](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4610s)|선물 구출, 포장과 전달, 색 분류, 요정 추격, 폭탄 피하기|[L 1:14:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4450s) +100M 승리 표시. 장비·이동·초월에 쓰는 단위다. 실제 잔고는 큰 단위로 축약됐다.|
+|[L 1:29:10](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5350s) ~ [L 1:33:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5600s)|Turf War에서 문자 키를 밟아 색칠. 남은 38초에 빨강 53%, 8초에 파랑 53%|결과는 빨강 4,776개 대 파랑 4,970개다. 개인 1,652키와 최종 점유 면적은 같은 지표가 아니다.|
+|[L 1:41:40](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6100s) ~ [L 1:43:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6200s)|숨바꼭질에서 술래와 역할을 바꾼다.|표시 인원 11+12와 31일 서버 정원 22가 맞지 않는다. 집계·판본이 달라 서버 규모 추정에서 제외했다.|
+|[L 1:59:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=7160s) ~ [L 2:00:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=7230s)|마지막 팀 점수판이 사라지고 감사와 다음 주 예고, 5시간 효과 공지|방송 카운터 0부터 인사까지 62분 16초다. 5시간을 전부 지켜본 기록은 없다.|
+
+![포장 동작과 TAP 버튼](images/l-420000.jpg)
+
+*실제 화면 · ViewSIM [L 1:10:00](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=4200s) · 포장 동작과 TAP 버튼 · Lv961인데도 현재 속도는 30이다. 상단 선물 막대 33/1,000은 30초 뒤 725/1,000이 된다.*
+
+![파랑 51%와 빨강 49%로 끝난 영역전](images/l-560000.jpg)
+
+*실제 화면 · ViewSIM [L 1:33:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=5600s) · 파랑 51%와 빨강 49%로 끝난 영역전 · 4,970 ÷ 9,746으로 파랑 비율이 재현된다. 빨강과 파랑은 여기서 게임 상태를 나타낸다.*
+
+[영상 관찰] [L 1:43:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=6200s) 중앙에는 환생 13, 다른 표시에는 32와 ×5.85Sx가 함께 보인다. 서로 다른 시점의 알림을 한 시점의 보상처럼 더하면 성장량을 과대 평가한다. [L 2:00:30](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=7230s) 안내는 속도 ×10이지만 우하단은 Admin XP ×10, 실제 현재 표시는 300이다. [L 2:18:20](https://www.youtube.com/watch?v=lX3Knv2hnlI&t=8300s) 까지 남은 시간이 4:59:42에서 4:41:52로 줄고 월드 4 구간이 다시 화면에 들어온다. [배너 시차](explorer.html#fx_live/FL32) · [행사 후 17분 50초](explorer.html#fx_live/FL39)
+
+[외부 통계] [20일 정시 표본](explorer.html#market_windows/MW03)은 03시 61,704명 → 04시 222,277명 → 05시 95,747명 → 06시 26,458명이다. 시작 24~47시간 평균은 16,235명, 직전 24시간 평균은 19,444명이다. [분석 가설] 행사는 같은 시각에 사람을 모으는 데 강하다. 출석, 고정 훈련, 행사 후 경험치, 자발적 재도전을 분리해 기록해야 평상시 게임이 실제로 누구를 붙들었는지 알 수 있다.
+
+## 10. 경쟁작과 포지션
+
+### 17개 대조작이 보여 주는 성공의 필요조건
 
 ![같은 시각의 7월과 12월 중앙값](images/peer.png)
 
@@ -740,7 +764,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [분석 가설] [본작은 1월 생성](explorer.html#peer_sources/K00), Slime은 5월, Vehicle은 6월 생성이다. 4월 중순 이미 가속이 시작돼 후발 사례보다 먼저 이용자·영상·행사 일정을 쌓을 기회가 있었다. 장르 최초였는지는 미확인이다. 7월 인기 영상은 이미 4~6월에 커진 게임을 다뤘으므로 그 조회수로 최초 확산을 설명할 수 없다.
 
-## Vehicle Evolve가 더 빨리 보여 준 것도 있다
+### Vehicle Evolve가 더 빨리 보여 준 것도 있다
 
 ![Keyboard의 영상 30초](images/k-03000.jpg)
 
@@ -787,7 +811,9 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 |6. 첫 30초가 두 게임의 격차를 만들었다|K는 첫 경계를 직접 넘지만 Fv의 첫 레벨은 일일 보상이 앞당긴다. Fv가 30초 레벨은 더 높다.|낮음. 첫 입력·보너스 조건과 광고 유입을 맞춰 10분 활동과 다음 날 복귀를 비교한다.|
 |7. 외부 유입이 주된 원인이다|방송 참여 장치, 행사와 업데이트 빈도 차이가 있다. 반면 일요일 전체를 빼도 K00은 S다.|비중 미확인. 추천·광고·방송별 노출과 입장 후 재방문을 잇고 행사 전 추세가 비슷한 게임과 대조한다.|
 
-## 50개 기능에서 처음에 남길 10개
+## 11. 제작 시사점
+
+### 50개 기능에서 처음에 남길 10개
 
 ![최소 구성과 첫 확장 실험](images/minimum.png)
 
@@ -823,7 +849,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 **기술적으로 먼저 깨뜨려 볼 조건** · 높은 속도에서 작은 판을 건너뛰는 현상, 기기별 프레임 차이, 사라진 다리의 화면과 실패 판정 시차, 정산·사망이 같은 순간인 경우, 환생 중 장비 변경, 큰 수의 축약과 잔고 차감 표시, 복귀 직후 중복 정산이다. 실제 버그로 단정할 근거는 없다. 이 중 판정과 표시가 어긋나면 실패를 자기 실수로 받아들이기 어렵다.
 
-## 반복을 설명하는 열 가지와 반복을 깨는 열 가지
+### 반복을 설명하는 열 가지와 반복을 깨는 열 가지
 
 ![한 세션에서 보이는 반복의 단서와 중단 위험](images/risk.png)
 
@@ -846,7 +872,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 **디렉터 관점에서 유지할 결정**은 사망과 환생의 대가를 분리한 점이다. 손을 떼고 싶어질 첫 실패가 다음 시도를 준비하는 시간이 된다. **가장 아쉬운 결정**은 강화 뒤 회당 획득량이 얼마가 되는지 바로 비교하기 어렵다는 점이다. 장비의 ×1.5가 더 적게 받는 결과로 이어지면 이용자는 규칙을 오해하기 쉽다. 실제 [유저 질문](explorer.html#comments/YC11)과 [D 05:25](https://www.youtube.com/watch?v=UERNrFVAIOA&t=325s) 의 변화가 맞물린다.
 
-## 가장 먼저 틀렸는지 확인할 가설
+### 가장 먼저 틀렸는지 확인할 가설
 
 ![허브에서 보이는 +50](images/m-07725.jpg)
 
@@ -870,7 +896,7 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 [계산] 예를 들어 재진입이 40%에서 45%로 변하는 차이를 보겠다고 **가정**하면, 독립 두 집단·양측 5%·검정력 80%의 정규근사에서 집단당 올림해 1,532명이다. 평균 비율을 0.425로 두고 `(1.96 × √(2 × 0.425 × 0.575) + 0.84 × √(0.4 × 0.6 + 0.45 × 0.55))² ÷ 0.05²`로 계산했다. 원작의 실측값이나 성공 기준이 아니다. 실제 기준선과 최소 유의미 차이, 서버 내 상관, 여러 조건·지표 수에 맞춰 다시 산정한다. 신뢰구간이 넓어 차이를 못 찾은 경우를 동등하다고 판정하지 않는다.
 
-## 핵심 질문 40개에 대한 답
+### 핵심 질문 40개에 대한 답
 
 ![+150승과 유지된 현재 속도 86](images/m-07575.jpg)
 
@@ -1118,25 +1144,6 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 
 *판단 신뢰 중 · 복귀 거리와 단가 예고를 따로 바꿔 각각의 행동 변화를 확인한다.*
 
-## 검증 결과와 남아 있는 불확실성
-
-![첫 레벨업 직전의 99/100](images/k-01566.jpg)
-
-*실제 화면 · Ktarus Roblox [K 00:15.66](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=15s) · 첫 레벨업 직전의 99/100 · 바로 다음 15.70초의 0/115와 함께 봐야 정지와 레벨 변화가 구분된다. [전후 판독 기록](explorer.html#design_first/GF06)*
-
-**대상 재확인** · 95082159892680은 [유니버스 9584852943](https://apis.roblox.com/universes/v1/places/95082159892680/universe), [SecretVerse Studio](https://games.roblox.com/v1/games?universeIds=9584852943)의 시작 장소다. 제외 요청된 [81245647985532](https://apis.roblox.com/universes/v1/places/81245647985532/universe)는 [9831440772, XSpeed Games](https://games.roblox.com/v1/games?universeIds=9831440772)다. 기존 Vehicle 시장 부록의 해당 비교행을 제외했고, 비교작 17개도 각각 장소 연결과 게임의 시작 장소·제작자를 다시 맞췄다.
-
-|검증 범위|대조 결과와 보완|
-|---|---|
-|시장|최초 Bloxdex 720개 정시와 Rolimon’s 2,625점의 시각·수치를 원자료와 대조했다. 별도 14시 검산창은 양쪽 모두 720시간이다. 장기 표본 1,176개 중 5월 14일 21시, 6월 2일 03시와 4일 09시가 없다.|
-|관측량|K 1~61초, M 23~83초의 게이지 122장을 다시 읽었다. [M 01:11](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=71s) 은 1.31K다. 초별 수치와 연출 판독 두 표를 고쳤다. K 첫 실패는 242.88초, 인물 복귀는 243.62초로 좁혔다.|
-|성장|K의 71개 요구량·현재 표시와 바닥 경계 40개 표본을 재판독했다. 타 채널 7개 요구량, 251단계·20개 단기 조건의 계산, M 환생 뒤 38개 시점을 다시 계산했다. 빈도 모형은 추정으로 남겼다.|
-|상품|공식 319개 Product ID의 가격·판매 상태를 대조했다. 옛 영상의 표지를 나중에 생긴 ID와 동일하다고 두지 않았다. 훈련·장비 산식 29건과 오라 17회 합계를 재검산했다.|
-|버전과 반례|갤럭시 2의 18구간 권장은 145다. 입구 +1M을 완료액으로 옮기지 않았다. 월드 3의 400과 320, 관리자·월드별 상한, 종료와 재접속은 각각 분리했다.|
-|자료 접근|직접 플레이 0회, 직접 결제 0회다. 독립 시험 계정이 없어 공개 게임 정보, 영상과 공개 반응을 사용했다. 로그인·개인 계정 설정 변경을 하지 않았다.|
-
-**해석을 바꿀 자료** · 첫 조작부터 다음 날까지 같은 이용자를 따라간 기록, 광고·추천·방송의 노출과 신규 진입, 실제 결제 창을 본 계정별 상품 ID, 월드별 수동 속도 설정과 재접속 전후 상태, 효과음 단독 조건이다. 입장과 이탈, 체감과 편집, 행사 참여와 평상시 활동을 분리해야 가장 강한 설명이 달라지는지 알 수 있다.
-
 ## Reference
 
 ![Roblox 게임 화면의 제목과 인증된 제작 그룹](images/m-00200.jpg)
@@ -1156,3 +1163,22 @@ SecretVerse Studio · Roblox · Place 95082159892680 · Universe 9584852943 · �
 |원본 데이터|[모든 표와 개별 CSV](explorer.html) · [마감 기준 시간별 수치](data/refresh_hours.csv) · [11시 기준 원자료](data/market_hours.csv) · [성장 모형](data/curve.csv) · [상품 등록표](data/products.csv) · [질문 40개](data/questions.csv) · [출처별 열람 확인](explorer.html#link_status). URL이 열리는 것과 주장이 참인 것은 따로 검증했다.|
 
 **표기** · [직접 검증]은 독립 계정의 실제 플레이에만 쓴다. 이번 보고서에는 그 방식으로 확인한 결과가 없다. [영상 관찰]은 원영상에서 읽은 표본이다. 댓글·토론은 사용자 반응으로 구별했다. [공식 자료]는 Roblox와 제작진 공개 정보, [외부 통계]는 통계 사이트의 표본, [계산]은 공개값을 가공한 수치, [분석 가설]은 설계 해석과 조건부 모형, [미확인]은 판정 보류다. 공략과 보도에는 별도 출처를 달았다. 실제 화면과 직접 그린 분석 도식은 캡션에서 구분했다.
+
+### 검증 결과와 남아 있는 불확실성
+
+![첫 레벨업 직전의 99/100](images/k-01566.jpg)
+
+*실제 화면 · Ktarus Roblox [K 00:15.66](https://www.youtube.com/watch?v=3txzMPLzyQ8&t=15s) · 첫 레벨업 직전의 99/100 · 바로 다음 15.70초의 0/115와 함께 봐야 정지와 레벨 변화가 구분된다. [전후 판독 기록](explorer.html#design_first/GF06)*
+
+**대상 재확인** · 95082159892680은 [유니버스 9584852943](https://apis.roblox.com/universes/v1/places/95082159892680/universe), [SecretVerse Studio](https://games.roblox.com/v1/games?universeIds=9584852943)의 시작 장소다. 제외 요청된 [81245647985532](https://apis.roblox.com/universes/v1/places/81245647985532/universe)는 [9831440772, XSpeed Games](https://games.roblox.com/v1/games?universeIds=9831440772)다. 기존 Vehicle 시장 부록의 해당 비교행을 제외했고, 비교작 17개도 각각 장소 연결과 게임의 시작 장소·제작자를 다시 맞췄다.
+
+|검증 범위|대조 결과와 보완|
+|---|---|
+|시장|최초 Bloxdex 720개 정시와 Rolimon’s 2,625점의 시각·수치를 원자료와 대조했다. 별도 14시 검산창은 양쪽 모두 720시간이다. 장기 표본 1,176개 중 5월 14일 21시, 6월 2일 03시와 4일 09시가 없다.|
+|관측량|K 1~61초, M 23~83초의 게이지 122장을 다시 읽었다. [M 01:11](https://www.youtube.com/watch?v=ZEiqFSoWoo0&t=71s) 은 1.31K다. 초별 수치와 연출 판독 두 표를 고쳤다. K 첫 실패는 242.88초, 인물 복귀는 243.62초로 좁혔다.|
+|성장|K의 71개 요구량·현재 표시와 바닥 경계 40개 표본을 재판독했다. 타 채널 7개 요구량, 251단계·20개 단기 조건의 계산, M 환생 뒤 38개 시점을 다시 계산했다. 빈도 모형은 추정으로 남겼다.|
+|상품|공식 319개 Product ID의 가격·판매 상태를 대조했다. 옛 영상의 표지를 나중에 생긴 ID와 동일하다고 두지 않았다. 훈련·장비 산식 29건과 오라 17회 합계를 재검산했다.|
+|버전과 반례|갤럭시 2의 18구간 권장은 145다. 입구 +1M을 완료액으로 옮기지 않았다. 월드 3의 400과 320, 관리자·월드별 상한, 종료와 재접속은 각각 분리했다.|
+|자료 접근|직접 플레이 0회, 직접 결제 0회다. 독립 시험 계정이 없어 공개 게임 정보, 영상과 공개 반응을 사용했다. 로그인·개인 계정 설정 변경을 하지 않았다.|
+
+**해석을 바꿀 자료** · 첫 조작부터 다음 날까지 같은 이용자를 따라간 기록, 광고·추천·방송의 노출과 신규 진입, 실제 결제 창을 본 계정별 상품 ID, 월드별 수동 속도 설정과 재접속 전후 상태, 효과음 단독 조건이다. 입장과 이탈, 체감과 편집, 행사 참여와 평상시 활동을 분리해야 가장 강한 설명이 달라지는지 알 수 있다.

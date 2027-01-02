@@ -112,3 +112,11 @@ button:disabled{opacity:.5;cursor:default}
 .prose img[src^="https"]{aspect-ratio:16/9;object-fit:contain;width:100%}
 .grid td img{aspect-ratio:16/9;object-fit:contain}
 .issue{display:grid;height:100%;place-items:center;background:var(--ink);color:#97ecd7;letter-spacing:.13em;font-weight:750}.cover:has(.issue){text-decoration:none}
+.prose h4{margin:28px 0 8px;font-size:17px}
+.prose h5{margin:24px 0 6px;font-size:16px;color:var(--muted)}
+.rail .group{display:block;padding:14px 12px 4px;font-size:12px;letter-spacing:.06em;color:var(--accent)}
+.rail small{white-space:nowrap;font-size:11px;color:#a14317}
+.rail hr{border:0;border-top:1px solid var(--line);margin:12px}
+.prose hr{border:0;border-top:3px double var(--accent);margin:72px 0 0}
+.prose hr+h2{border-top:0;margin-top:20px}
+.prose hr+h3{margin-top:22px;font-size:23px;letter-spacing:-.04em;line-height:1.4}

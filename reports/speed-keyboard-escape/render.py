@@ -8,6 +8,7 @@ visible data columns (index zero, the ID, is always shown), and a reading note.
 import csv
 import json
 import re
+import sys
 from collections import Counter
 from html import escape
 from pathlib import Path
@@ -18,24 +19,25 @@ from markdown_it import MarkdownIt
 from PIL import Image
 
 HOME = Path(__file__).resolve().parent
+sys.path.insert(0, str(HOME.parents[1] / 'pages'))
+import standard  # noqa: E402
+
 NAME = '+1 Speed Keyboard Escape'
-GROUPS = {
-    1: '시장과 흥행', 4: '첫 플레이', 7: '성장과 선택', 12: '키보드와 월드',
-    16: '경제와 상품', 19: '소셜과 라이브', 22: '경쟁작', 24: '개발 판단', 27: '질문과 검증'
-}
 SECTIONS = [
-    ('overview', '핵심 결론'),
-    ('market', '시장 등급과 동접'), ('history', '최초 확산과 정점'), ('decline', '행사 전후의 변화'),
-    ('loop', '핵심 루프'), ('first', '첫 60초부터 30분'), ('feedback', '보상 주기와 감정'),
+    ('overview', '핵심 결론'), ('market', '시장 등급과 동접'), ('history', '최초 확산과 정점'),
+    ('decline', '행사 전후의 변화'), ('loop', '핵심 루프'), ('choices', '정산과 전진'),
+    ('first', '첫 60초부터 30분'), ('feedback', '보상 주기와 감정'), ('keyboard', '키의 눌림과 복귀'),
+    ('audio', '타건과 음향'), ('hud', 'PC와 터치 화면'), ('worlds', '월드와 공간'),
     ('motion', '이동과 +1의 의미'), ('levels', '레벨과 지급 공식'), ('simulation', '성장 계산기'),
-    ('choices', '정산과 전진'), ('reset', '실패와 초기화'),
-    ('keyboard', '키의 눌림과 복귀'), ('audio', '타건과 음향'), ('hud', 'PC와 터치 화면'),
-    ('worlds', '월드와 공간'), ('wallet', '승리 잔고 계산기'), ('pricing', '판매와 무료 선택'),
-    ('equipment', '후반 장비와 배율'), ('social', '소셜과 재방문'), ('live', '관리자 행사'),
-    ('shorts', '숏폼 장면 10선'), ('peers', '비교작 17개'), ('vehicle', 'Vehicle Evolve'),
+    ('reset', '실패와 초기화'), ('wallet', '승리 잔고 계산기'), ('equipment', '후반 장비와 배율'),
+    ('pricing', '판매와 무료 선택'), ('shorts', '숏폼 장면 10선'), ('social', '소셜과 재방문'),
+    ('live', '관리자 행사'), ('peers', '비교작 17개'), ('vehicle', 'Vehicle Evolve'),
     ('minimum', '핵심 기능 20%'), ('risks', '성공과 위험 요인'), ('experiments', '가설과 검증 지표'),
-    ('questions', '핵심 질문 40개'), ('qa', 'QA 결과와 한계'), ('reference', 'Reference')
+    ('questions', '핵심 질문 40개'), ('reference', 'Reference'), ('qa', 'QA 결과와 한계')
 ]
+# The shared table of contents (pages/standard.py) by the position of its first chapter.
+PARTS = dict(zip([1, 4, 6, 8, 12, 18, 19, 20, 21, 22, 24], standard.NUMBERED, strict=True))
+REFERENCE = [key for key, _ in SECTIONS].index('reference')
 
 
 def pack(obj):
@@ -116,6 +118,7 @@ def load_report(tables):
     doc = html.fragment_fromstring(MarkdownIt('commonmark', {'html': False}).enable('table').render(src),
                                    create_parent='article')
     assert doc[0].text == NAME
+    standard.validate(doc, NAME)
     for a in doc.xpath('.//a'):
         path = a.get('href')
         url = urlsplit(path)
@@ -185,18 +188,22 @@ def load_report(tables):
         doc.replace(p, frame)
     chunks = [[]]
     for el in doc:
-        if el.tag == 'h2':
+        if el.tag == 'h2' and el.text != standard.REFERENCE:
+            continue  # report() adds the shared section headings
+        if el.tag in ('h2', 'h3'):
             chunks.append([])
         chunks[-1].append(el)
-    assert len(chunks) == len(SECTIONS) and chunks[-1][0].text == 'Reference'
+    assert len(chunks) == len(SECTIONS) and chunks[REFERENCE][0].text == standard.REFERENCE
     return chunks, locations
 
 
 def menu():
     out = ['<a href="#overview" class="overview-link">핵심 결론</a>']
     for i, (key, name) in enumerate(SECTIONS[1:], 1):
-        if i in GROUPS:
-            out.append(f'<div class="group">{GROUPS[i]}</div>')
+        if i in PARTS:
+            out.append(f'<div class="group">{PARTS[i]}</div>')
+        if i == REFERENCE:
+            out.append('<div class="group">출처와 검증</div>')
         out.append(f'<a href="#{key}"><small>{i:02}</small>{name}</a>')
     return '<aside id="nav"><nav aria-label="보고서 목차">' + '\n'.join(out) + '</nav></aside>'
 
@@ -209,7 +216,7 @@ def intro(ch):
         '다단계 초월, 장비 종류 확대와 대형 행사'
     ]
     decisions = ''.join(f'<li><b>{label}</b><span>{s}</span></li>' for label, s in
-                        zip(['먼저 만들 것', '비교할 것', '근거 전까지 보류'], short))
+                        zip(['먼저 만들 것', '비교 실험할 것', '보류할 것'], short))
     return f'''<section class="intro" id="overview"><div class="wrap">
 <div class="hero">
 <div class="opening"><div class="overline">ROBLOX <i></i> SECRETVERSE STUDIO <i></i> 2026.12.31</div>
@@ -276,7 +283,7 @@ WALLET = '''
 <p class="foot">D의 장면에서 환생 ×2와 친구 ×1.2를 고정하고 기본 지급량에 곱했다. 잔고에서 500을 빼고 장비를 처음 끼는 경우다. 다음 정산까지 거리와 필요한 시간은 빠져 있다. <a href="explorer.html#upgrades/UP05">잔액별 표지</a></p></div>'''
 
 # Insertions come after the first N source blocks, excluding the section heading.
-PANELS = {1: (2, MARKET), 5: (2, TIMELINE), 9: (3, SIMULATION), 16: (9, WALLET)}
+PANELS = {'market': (2, MARKET), 'first': (2, TIMELINE), 'simulation': (3, SIMULATION), 'wallet': (9, WALLET)}
 
 
 def questions(nodes, tables):
@@ -294,10 +301,10 @@ def questions(nodes, tables):
     return '\n'.join(out)
 
 
-def body_blocks(nodes, i, tables):
-    if i == 27:
+def body_blocks(nodes, key, tables):
+    if key == 'questions':
         return questions(nodes, tables)
-    after, panel = PANELS.get(i, (0, ''))
+    after, panel = PANELS.get(key, (0, ''))
     blocks = []
     j = 0
     while j < len(nodes):
@@ -328,12 +335,16 @@ def report(tables):
     content = ['<main id="main">', intro(chunks[0]), '<div class="wrap layout">', menu(), '<article>']
     for i, chunk in enumerate(chunks[1:], 1):
         key = SECTIONS[i][0]
-        if i in GROUPS:
-            group = GROUPS[i]
+        if i in PARTS:
+            group = PARTS[i]
+            anchor = re.sub(r'[^\w -]', '', group).replace(' ', '-')
+            content.append(f'<h2 class="part" id="{anchor}">{group}</h2>')
+        elif i == REFERENCE:
+            group = '출처와 검증'
         content.append(f'''<section id="{key}" class="chapter">
 <div class="kicker"><a href="#{key}" aria-label="{i}절 링크">{i:02}</a> {group}</div>
 {markup(chunk[0])}
-{body_blocks(chunk[1:], i, tables)}
+{body_blocks(chunk[1:], key, tables)}
 </section>''')
     content.append('''</article></div></main><footer><div class="wrap"><a href="#top">맨 위로 ↑</a>
 <a href="explorer.html">전체 데이터 탐색기 ↗</a></div></footer>''')

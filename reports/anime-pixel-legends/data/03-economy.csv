@@ -28,9 +28,9 @@ E26,월드 보스,누적 피해 5000000,2,가방,도주·상위 보너스 제외
 E27,월드 보스,누적 피해 25000000,3,가방,도주·상위 보너스 제외,W,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-world-boss/,report.html#순위와-돌아올-시점
 E28,월드 보스,누적 피해 100000000,4,가방,도주·상위 보너스 제외,W,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-world-boss/,report.html#순위와-돌아올-시점
 E29,월드 보스,누적 피해 250000000,5,가방,도주·상위 보너스 제외,W,[관찰],2027-01-01,https://allthings.how/anime-pixel-legends-world-boss/,report.html#순위와-돌아올-시점
-E30,시장,동시 접속,1112147,명,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
-E31,시장,누적 방문,492433119,회,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
-E32,시장,최고 동접,1533711,명,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
-E33,시장,평균 플레이,152.58,분,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
-E34,시장,추천,286428,표,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
-E35,시장,비추천,23136,표,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#시장과-이탈-신호
+E30,시장,동시 접속,1112147,명,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#조사-시점의-시장-규모
+E31,시장,누적 방문,492433119,회,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#조사-시점의-시장-규모
+E32,시장,최고 동접,1533711,명,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#조사-시점의-시장-규모
+E33,시장,평균 플레이,152.58,분,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#조사-시점의-시장-규모
+E34,시장,추천,286428,표,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#조사-시점의-시장-규모
+E35,시장,비추천,23136,표,시점 표시값,M,[관찰],2027-01-01,https://www.rolimons.com/game/127888232241302,report.html#조사-시점의-시장-규모

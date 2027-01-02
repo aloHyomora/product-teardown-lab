@@ -11,6 +11,7 @@ from urllib.parse import quote, unquote, urlsplit
 from lxml import html, etree
 from markdown_it import MarkdownIt
 import community
+import standard
 
 HERE = Path(__file__).resolve().parent
 REPORTS = HERE.parent / 'reports'
@@ -22,12 +23,11 @@ SVE = 'sve-audit'
 SNIPE = 'snipe-for-animals'
 reactions = community.read_rows(community.SOURCE)
 md = MarkdownIt('commonmark', {'html': False}).enable('table').enable('strikethrough')
-editions = [
-    ('report', '경영진용 역기획', '488a3438', ['첫 버전의 결정', '실험 판정 기준']),
-    ('integrated', '후속 검증 통합', '759fe574', ['포획 후 행동', '비교 화면과 반응']),
-    ('followup', '후속 검증', '938ead75', ['채택 기준', '공개 장면 검증', '시즌 활동']),
-    ('final', '최종 역기획', '59922590', ['구현 순서', '영상 시각', '지출 사례', '기록 범위', '검증 우선순위', '역할별 가설'])
-]
+EDITIONS = {
+    'integrated': 'report.html#a2-역할별-검증-통합',
+    'followup': 'report.html#a1-후속-검증',
+    'final': 'report.html#첫-프로토타입의-범위',
+}
 sve_labels = {
     'vehicles':'탈것 13종', 'onboarding':'첫 플레이', 'reset':'초기화와 보존', 'levels':'레벨별 성장 비용',
     'walk':'속도 설정 잔차', 'ABC':'성장 구조 비교', 'systems':'시스템 평가', 'experiments':'비교 실험',
@@ -76,64 +76,29 @@ def explorer(folder, title, tables, note):
     put(WEB/folder/'explorer.html', frame(title+' · 데이터 탐색기', content, '<a href="report.html">웹 보고서</a>', script))
     print(folder, len(tables), 'datasets',sum(len(t['rows']) for t in tables.values()),'rows')
 
-def document(folder, stem, title, tree, toc='', subtitle=''):
+def document(folder, stem, title, tree, toc='', subtitle='', nav=None):
     for table in tree.xpath('.//table'):
         wrapper = html.Element('div', {'class':'scroll', 'tabindex':'0'})
         table.addnext(wrapper)
         wrapper.append(table)
-    nav = ''
+    links = ''
     for i, h in enumerate(tree.xpath('.//h2'), 1):
         if not h.get('id'):
             h.set('id', f's{i}')
-        nav += f"""<a href="#{escape(h.get('id'))}">{escape(plain(h))}</a>"""
+        links += f"""<a href="#{escape(h.get('id'))}">{escape(plain(h))}</a>"""
+    nav = nav or links
     content = f'''<main class="reader"><aside class="rail">{toc}<details open><summary>이 문서의 목차</summary>{nav}</details></aside>
 <article class="prose">{subtitle}{render(tree)}<a href="#" class="up">맨 위로 ↑</a></article></main>'''
     tools = ('<a href="report.html">웹 보고서</a>' if stem!='report' else '')+'<a href="explorer.html">데이터 탐색기</a>'
     put(WEB/folder/(stem+'.html'), frame(title, content, tools, '<script src="../../reader.js"></script>'))
 
 def snipe():
-    tables = {}
-    sources, passages = [], []
-    for stem, edition, prefix, labels in editions:
-        path, = REPORTS.glob('pm-'+prefix+'*.md')
-        tree = html.fragment_fromstring(markdown(path.read_text()), create_parent='div')
-        title = plain(tree.find('h1'))
-        toc = '<strong>Snipe For Animals</strong>'+''.join(
-            f'<a href="{slug}.html"'+(' aria-current="page"' if slug==stem else '')+f'>{name}</a>'
-            for slug, name, *_ in editions)
-        section = ''
-        for i, el in enumerate(list(tree),1):
-            if el.tag=='h2':
-                section = plain(el)
-                continue
-            if el.tag=='h1':
-                continue
-            el.set('id', f'p{i}')
-            goto = f'{stem}.html#p{i}'
-            if plain(el) and el.tag!='table':
-                passages.append([edition, section, plain(el), goto])
-            for a in el.xpath('.//a[@href]'):
-                sources.append([edition, section, plain(a), a.get('href'), goto])
-        for i, table in enumerate(tree.xpath('.//table'),1):
-            label = labels[i-1] if i<=len(labels) else f'표 {i}'
-            key = f'{stem}-{i}'
-            header = [plain(c) for c in table.xpath('.//th')]
-            rows = [[plain(c) for c in tr.xpath('./td')]+[f"{stem}.html#{table.get('id')}"] for tr in table.xpath('.//tbody/tr')]
-            tables[key] = dict(label=label+' · '+edition, headers=header+['본문'], rows=rows)
-            link = html.Element('a', {'href':'explorer.html#'+key,'class':'tableLink'})
-            link.text = '이 표 탐색하기 →'
-            table.addnext(link)
-        for image in tree.xpath('.//img'):
-            src = image.get('src')
-            image.set('loading','lazy')
-            if src.startswith('images/'):
-                image.set('src', '../'+src)
-            else:
-                assert src.startswith('https://')
-        document(SNIPE, stem, title, tree, toc, '<div class="label">SNIPE FOR ANIMALS &nbsp; / &nbsp; '+edition+'</div>')
-    tables['sources'] = dict(label='인용 출처',headers=['보고서','절','인용 내용','외부 출처','본문'],rows=sources)
-    tables['text'] = dict(label='본문 문단',headers=['보고서','절','본문 내용','위치'],rows=passages)
-    explorer(SNIPE,'Snipe For Animals',tables,f'보고서 {len(editions)}편의 표 {len(tables)-2}개와 인용 출처, 본문 문단을 검색합니다. 같은 근거가 여러 보고서에서 인용될 수 있습니다.')
+    """One report in the shared reader. Addresses of the earlier editions lead to their new place."""
+    new_report(SNIPE, REPORTS/SNIPE/'report.md', 3)
+    for stem, target in EDITIONS.items():
+        put(WEB/SNIPE/(stem+'.html'), f'''<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url={target}"><title>Snipe For Animals · Product Teardown Lab</title></head>
+<body><p><a href="{target}">보고서 한 편으로 합쳤습니다. 해당 부분으로 이동합니다.</a></p></body></html>''')
 
 def speed_links(s):
     def replace(m):
@@ -147,7 +112,7 @@ def speed_links(s):
             href = 'explorer.html#'+href[:-4]
         elif href.endswith('.md'):
             href = href[:-3]+'.html'
-        elif href.startswith('raw/') or href.endswith(('.png','.json')):
+        elif href.startswith('raw/') or href.endswith(('.png','.json','.py')):
             href = REPO+('/tree/' if href.endswith('/') else '/blob/')+'main/reports/sve-audit/'+href
         return f'href="{href}"'
     return re.sub(r'href="(?!http|#)([^"]+)"', replace, s)
@@ -182,26 +147,8 @@ def road():
     src, dst = REPORTS/ROAD, WEB/ROAD
     for name in ['figures','data','output/pdf']:
         shutil.copytree(src/name,dst/name)
-    imgs = {p.read_bytes():p for p in (src/'figures').iterdir() if p.suffix in ('.jpg','.svg')}
-    def external(m):
-        p = imgs[base64.b64decode(m[1])]
-        if p.suffix=='.jpg':
-            key = p.stem
-            w,h = dims[key]
-        else:
-            w,h = etree.parse(str(p)).getroot().get('viewBox').split()[-2:]
-        return f'<img loading="lazy" width="{w}" height="{h}" src="figures/{p.name}"'
-    import PIL.Image
-    dims={}
-    for p in imgs.values():
-        if p.suffix=='.jpg':
-            with PIL.Image.open(p) as image:
-                dims[p.stem]=image.size
     home = '<a href="../../" style="font-size:14px;font-weight:650">← 전체 보고서</a>'
     page = (src/'report.html').read_text()
-    page, count = re.subn(r'<img src="data:image/[^;]+;base64,([^"]+)"', external, page)
-    assert count>0, "No Road to Area 51 images found"
-    page = page.replace('loading="lazy"', 'fetchpriority="high"', 1)
     page = page.replace('<aside class="shell">','<aside class="shell">'+home)
     put(dst/'report.html',page)
     page = (src/'explorer.html').read_text()
@@ -213,7 +160,8 @@ def road():
 ASSETS = {'.jpg','.jpeg','.webp','.png','.gif','.svg','.avif','.pdf','.css',
           '.js','.json','.csv','.woff','.woff2','.mp4','.webm'}
 RESERVED = {ROAD, SVE, SNIPE, 'images'}
-LEGACY_PM = [x[2] for x in editions] + ['5e6201ea']
+# Manuscripts published elsewhere: 5e6201ea from sve-audit/, the others merged into snipe-for-animals/.
+PAIRED_PM = ('5e6201ea', '488a3438', '59922590', '938ead75', '759fe574')
 
 def discover():
     for folder in sorted(REPORTS.iterdir()):
@@ -227,7 +175,7 @@ def discover():
                 yield folder.name, path
                 break
     for path in sorted(REPORTS.glob('pm-*.md')):
-        if any(path.stem.startswith('pm-'+key) for key in LEGACY_PM):
+        if any(path.stem.startswith('pm-'+key) for key in PAIRED_PM):
             continue
         raw = path.read_text(encoding='utf-8-sig').lstrip()
         if not raw.startswith('# ') or re.search(r'(?i)초안|미완성|\bdraft\b', raw.splitlines()[0]+' '+path.stem):
@@ -274,8 +222,9 @@ def attach_files(tree, path):
 def collect(tree, folder, md_source):
     tables, text, sources = {}, [], []
     section = ''
-    for i, node in enumerate(tree.xpath('.//h2|.//h3|.//p|.//li[not(p)]|.//table'), 1):
-        if node.tag in ('h2','h3'):
+    levels = ('h2','h3','h4','h5') if md_source else ('h2','h3')
+    for i, node in enumerate(tree.xpath('|'.join('.//'+h for h in levels)+'|.//p|.//li[not(p)]|.//table'), 1):
+        if node.tag in levels:
             section = plain(node)
             continue
         if not plain(node):
@@ -313,7 +262,8 @@ def collect(tree, folder, md_source):
             header,*rows = (row for row in csv.reader(f) if row)
         if any(len(row)!=len(header) for row in rows):
             raise ValueError(f'Inconsistent CSV columns in {path}')
-        tables['csv-'+str(len(tables)+1)] = dict(label=path.relative_to(src).as_posix(),headers=header,rows=rows)
+        key = standard.dataset_key(path,src) if md_source else 'csv-'+str(len(tables)+1)
+        tables[key] = dict(label=path.relative_to(src).as_posix(),headers=header,rows=rows)
     if sources:
         tables['sources']=dict(label='인용 출처', headers=['내용','링크'],rows=sources)
     if text or not tables:
@@ -323,7 +273,7 @@ def collect(tree, folder, md_source):
 def new_report(folder, path, number):
     if not re.fullmatch(r'[\w-][\w.-]*', folder):
         raise ValueError(f'Use a URL-friendly report folder name: {folder}')
-    if (WEB/folder/'report.html').exists() or folder in RESERVED:
+    if (WEB/folder/'report.html').exists() or folder in RESERVED-{SNIPE}:
         raise ValueError(f'Duplicate report destination: {folder}')
     raw=path.read_text(encoding='utf-8-sig')
     is_md=path.suffix=='.md'
@@ -332,7 +282,7 @@ def new_report(folder, path, number):
     if is_md:
         tree=html.fragment_fromstring(markdown(raw),create_parent='div')
         seen=set()
-        for i, h in enumerate(tree.xpath('.//h1|.//h2|.//h3|.//h4'),1):
+        for i, h in enumerate(tree.xpath('.//h1|.//h2|.//h3|.//h4|.//h5'),1):
             slug=re.sub(r'[^\w -]','',plain(h).lower()).replace(' ','-') or f's{i}'
             key=slug
             n=1
@@ -342,6 +292,8 @@ def new_report(folder, path, number):
             seen.add(key)
             h.set('id',key)
         attach_files(tree,path)
+        if is_md:
+            standard.validate(tree,folder)
     else:
         tree=html.document_fromstring(raw,parser=html.HTMLParser(huge_tree=True))
         # HTML exports may reuse the PM team's shared screenshot directory.
@@ -358,9 +310,12 @@ def new_report(folder, path, number):
     summary=summary[:100]+'…' if len(summary)>100 else summary
     if not (WEB/folder/'explorer.html').exists():
         tables=collect(tree,folder,is_md)
+        if is_md:
+            standard.check_dataset_links(tree,tables,folder)
         explorer(folder,escape(title),tables,'보고서에서 추출한 자료를 검색합니다.')
     if is_md:
-        document(folder,'report',title,tree,'<strong>'+escape(title)+'</strong>')
+        document(folder,'report',title,tree,'<strong>'+escape(title)+'</strong>',
+                 nav=standard.navigation(tree))
     else:
         put(WEB/folder/'report.html',raw)
     root='reports/'+quote(folder)+'/'
@@ -381,7 +336,7 @@ def new_report(folder, path, number):
 def library():
     template=(HERE/'index.html').read_text()
     cards=[new_report(folder,path,i) for i,(folder,path) in enumerate(discover(),4)]
-    result=template.replace('{{games}}',str(3+len(cards))).replace('{{reports}}',str(2+len(editions)+len(cards)))
+    result=template.replace('{{games}}',str(3+len(cards))).replace('{{reports}}',str(3+len(cards)))
     put(OUT/'index.html',result.replace('<!-- additional reports -->','\n'.join(cards)))
     print(f'Published {len(cards)} additional reports')
 
@@ -406,6 +361,8 @@ def check():
                     links.append((dest,unquote(prop.fragment)))
     for dest,frag in links:
         assert frag in ids[dest],(dest,frag)
+    for path in sorted(WEB.glob('*/report.html')):
+        standard.check_page(path)
     print('Checked',len(ids),'pages and',len(links),'static anchors')
 
 if __name__=='__main__':

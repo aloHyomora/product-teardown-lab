@@ -8,6 +8,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import standard
 import study
 
 samples = study.read()
@@ -15,10 +16,9 @@ HERE = Path(__file__).resolve().parent
 SOURCE = HERE/'reactions.csv'
 FIELDS = ['ID','경로','게임','날짜','날짜 기준','자료','근거','주제','반응','관찰','해석','검증 지표','원문']
 # Custom readers already have curated comment tables with stable, linked record IDs.
-CUSTOM = {'one-armed-drivers': ('market','reactions'),
+CUSTOM = {'one-armed-drivers': ('audience','reactions'),
           'speed-keyboard-escape': ('shorts','comments'),
           'road-to-area-51': ('c22','community')}
-SNIPE = 'snipe-for-animals'
 
 
 def read_rows(path):
@@ -82,7 +82,7 @@ def add_to_reader(path, slug, rows):
         slot = '<aside class="shell">'
         page = insert_once(page, slot, slot+'<a href="../../community.html?game=road-to-area-51">유저 반응 비교 ↗</a>')
         page = insert_once(page,'</head>',css+'</head>')
-        pos = page.index('</h2>',page.index('id="c22"'))+5
+        pos = page.index('</h3>',page.index('id="c22"'))+5
         block = study.section(samples[slug])
         page = page[:pos]+'<div class="voices road-study">'+block+'</div>'+page[pos:]
     else:
@@ -100,14 +100,12 @@ def add_to_reader(path, slug, rows):
             end = page.index('</a>',page.index(link))+4
             page = page[:end]+'<a href="#community">유저 반응과 행동 패턴</a>'+page[end:]
         elif slug == 'sve-audit':
-            page = insert_once(page,'<h2 id="s16">',block+'<h2 id="s16">')
+            slot = f'<h2 id="{standard.AFTER_AUDIENCE}">'
+            page = insert_once(page,slot,block+slot)
             page = insert_once(page,'</nav>','<a href="report.html#community">유저 반응과 행동 패턴</a></nav>')
         else:
-            # Put the observations immediately before the closing design decisions.
-            headings = list(re.finditer(r'<h2 id="[^"]+">',page))
-            pos = headings[-2].start()
-            page = page[:pos]+block+page[pos:]
-            page = insert_once(page,'<details open>', '<a href="#community">유저 반응과 행동 패턴</a><details open>')
+            slot = f'<h2 id="{standard.AFTER_AUDIENCE}">'
+            page = insert_once(page,slot,block+slot)
     path.write_text(page,encoding='utf-8')
 
 
@@ -135,9 +133,6 @@ def publish(out, groups):
             else:
                 page = insert_once(page,'</h1>','</h1>'+link)
             path.write_text(page,encoding='utf-8')
-        if slug == SNIPE:
-            for name in ['integrated','followup','final']:
-                add_to_reader(root/(name+'.html'),slug,rows)
         records.extend(rows)
     for name in ('community.css','community.js'):
         shutil.copyfile(HERE/name, out/name)

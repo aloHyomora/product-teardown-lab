@@ -4,15 +4,25 @@
 
 | 결정 | 첫 버전에서 확인할 행동 |
 | --- | --- |
-| **먼저 만든다** | 한 마리의 요청을 읽고 해결한 뒤, 다 키운 그 펫으로 얻은 경험치를 두 번째 펫에 써 본다. |
-| **비교한다** | 중복 펫을 얻었을 때 보유 수만 보여 주는 경우와 합성까지 남은 수·보존할 속성까지 보여 주는 경우를 비교한다. |
-| **보류한다** | 공개 거래소와 친구 요청 보상. 직접 기르는 재미와 거래 안전을 검증한 뒤 판단한다. |
+| **먼저 만들 것** | 한 마리의 요청을 읽고 해결한 뒤, 다 키운 그 펫으로 얻은 경험치를 두 번째 펫에 써 본다. |
+| **비교 실험할 것** | 중복 펫을 얻었을 때 보유 수만 보여 주는 경우와 합성까지 남은 수·보존할 속성까지 보여 주는 경우를 비교한다. |
+| **보류할 것** | 공개 거래소와 친구 요청 보상. 직접 기르는 재미와 거래 안전을 검증한 뒤 판단한다. |
 
 [우정 규칙](https://upliftgames.zendesk.com/hc/en-us/articles/39521550936468-Friendship-Bar) · [다른 펫에 물약 쓰기](https://www.playadopt.me/news/birthday-magic-notes) · [거래 중 장착 제한](https://www.playadopt.me/news/trading-hub-notes) · [개발팀이 밝힌 친구 요청 부작용](https://about.roblox.com/newsroom/2026/08/optimize-testing-live-updates-roblox-analytics-experimentation-platform)
 
 [Roblox에서 보기](https://www.roblox.com/games/920587237/Adopt-Me) · Uplift Games · Place 920587237 · Universe 383310974 · 2027년 1월 1일 한국 기준 조사
 
-## 한 마리에서 다음 목표로
+## 1. 게임 개요와 시장 성과
+
+### 누적 방문
+
+[확인] 2025년 8월 1일 제작사는 누적 방문 400억을 기념했고 2026년 8월 24일 Roblox는 444억을 언급했다. [관찰] 조사 중 열람한 Rolimon’s는 약 460.8억을 표시했다. 집계 시각이 불명확해 증가 속도를 계산하지 않았다. 누적 방문은 한 사람이 여러 번 들어온 횟수도 포함하므로 고유 이용자나 잔존율은 알 수 없다. [400억](https://www.playadopt.me/news/wagon-and-trading-servers) · [444억과 개발자 인터뷰](https://about.roblox.com/newsroom/2026/08/optimize-testing-live-updates-roblox-analytics-experimentation-platform) · [통계 페이지](https://www.rolimons.com/game/920587237) · [운영 기록](data/06-live.csv)
+
+> **미조사** · 동시 접속 추이와 최근 4주 증감.
+
+## 2. 핵심 재미와 반복 루프
+
+### 한 마리에서 다음 목표로
 
 [해석] 첫 펫을 다 키운 날이 가장 좋은 설계 시험대다. 새 펫만 성장한다면 가장 마음에 드는 펫을 가방에 넣는 편이 유리하다. Adopt Me!에서는 성체와 계속 보내는 시간도 **다음 펫에 쓸 수 있는 보상**이 된다. 같은 종이 또 나오면 상황이 바뀐다. 키워서 합칠지, 다른 사람이 원하는지 알아볼지, 바로 방생할지 고른다.
 
@@ -24,7 +34,9 @@
 
 **[해석] 같은 30회라도 선택이 달라진다.** 평소라면 새 펫을 직접 돌볼 때와 비슷한 성장량을 나중에 옮길 수 있다. 대신 물약을 받기 전까지 기다리고, 그동안 마음에 드는 펫과의 우정 기록을 쌓는다. 이 선택이 실제 복귀를 늘리는지는 알려지지 않았다.
 
-## 첫 알과 다음 구매
+## 3. 첫 플레이
+
+### 첫 알과 다음 구매
 
 [관찰] 외부 공략은 처음 받은 무료 Starter Egg에 기본 돌봄 세 번을 완료하면 개나 고양이가 나온다고 설명한다. 2026년 가이드 두 편은 알 부화, 알 구매, 과제판 과제 완료에 각각 **한 번만 받는 Guide 보상 355 Bucks**를 소개한다. 공략끼리 같은 자료를 인용했을 수 있다. 신규 계정에서 어느 목표가 먼저 열리는지는 미확인이다. [첫 알](https://www.gamersberg.com/adopt-me/wiki/eggs/starter-egg) · [10월 공략](https://dzikshop.pl/blog/adopt-me-poradnik-dla-poczatkujacych) · [12월 공략](https://gamerguidebooks.com/blog/roblox-adopt-me-how-to-get-bucks-fast/)
 
@@ -38,7 +50,9 @@
 
 [추정] 두 과제의 조건과 수령 순서가 맞으면 첫 부화 뒤 추가 돌봄 수입 없이 두 번 구매할 수 있다. **두 번째 구매부터 반복 보상이 끊기는 지점**을 따로 봐야 한다. 첫 알이 과제에서 제외되거나 보상 수령을 놓치면 이 계산은 성립하지 않는다. [Cracked Egg 가격](https://www.gamersberg.com/adopt-me/wiki/eggs/cracked-egg) · [장면별 기록](data/01-play.csv)
 
-## 집에서 섬까지
+## 4. 화면·공간·연출
+
+### 집에서 섬까지
 
 ![펫 중심에 펼쳐진 식사와 이동 요청, 양옆에 배치한 조작](images/focus.png)
 
@@ -58,7 +72,7 @@
 
 [확인] 집 앞 Pet Pen에는 기본 네 마리를 맡길 수 있다. 도입 당시 접속 중에는 시간당 800 XP, 미접속 중에는 200 XP였다. 한 단계가 오르면 다시 방문해야 성장하고, 우정은 오르지 않는다. [해석] 보관한 펫은 다음 방문 이유를 만들고, 함께 다니는 성체는 직접 돌볼 이유를 남긴다. [Pen 도입](https://www.playadopt.me/news/pet-pen-and-pet-releaser-features-notes) · [다섯 번째 칸](https://www.playadopt.me/news/active-needs-notes)
 
-## 돌봄과 합성 장면
+### 돌봄과 합성 장면
 
 [관찰] 서로 다른 제작자 영상 세 편에서 아래 시점의 화면을 직접 확인했다. A는 두 마리를 동반한 안내 영상이고 B와 C는 2025년 동굴 개편 무렵의 편집 영상이다. 초보자의 실제 경과 시간은 계산하지 않았다.
 
@@ -72,7 +86,9 @@
 
 [미확인] A의 20초 간격 안에 지급 여부는 확인되지 않았다. B의 배치 표시부터 공개까지 38초, 공개부터 메뉴까지 17초는 영상 시각 차이다. 최초 조작 가능 시점과 강제 대기 시간은 별도 계측이 필요하다. [A의 붉은 강조선](https://www.youtube.com/watch?v=8_o1yHffHss&t=437s)과 [B의 삽입 영상](https://www.youtube.com/watch?v=pkjw3vBXOq8&t=108s)은 편집 요소로 분류했다. 원음과 추가 효과음을 분리할 수 없어 소리의 출처·길이는 판정하지 않았다.
 
-## 네 마리의 비용
+## 5. 성장과 경제
+
+### 네 마리의 비용
 
 [확인] 같은 종의 성체 네 마리를 네온 한 마리로 합친다. 같은 종의 다 자란 네온 네 마리를 합치면 메가 네온이 된다. 처음부터 직접 모으면 기본 개체가 16마리 필요하고 네온으로 만든 뒤에도 성장 단계가 남는다. [공식 합성 안내](https://upliftgames.zendesk.com/hc/en-us/articles/39521502096660-Neon-Making)
 
@@ -86,7 +102,7 @@
 
 [추정] 2025년 9월 성장표의 기본 요청 1회분을 100 XP로 환산했다. 부화 직후 개체 네 마리에 필요한 양은 전설이 일반의 7.32배다. 전설 한 마리는 마지막 두 구간에 127/183, 약 69.4%가 몰린다. 첫 세 단계를 넘어도 남은 양이 더 많다. 주니어부터 단계마다 남은 XP를 보이는 실험이 유효하다. 획득·부화, 배율, 물약, 병행 성장과 대기 시간은 제외했다. [성장표 원본](https://cdn.sanity.io/images/d4ypzn9i/production/adcdc04dfbc9bf5cd843d6078082ab93a95c2d1e-1080x1080.png?w=700) · [공식 공지](https://www.playadopt.me/news/pet-pen-and-pet-releaser-features-notes) · [구간별 CSV](data/03-growth.csv)
 
-### 중복을 바로 방생할까
+#### 중복을 바로 방생할까
 
 [확인] 2026년 2월 방생은 7분을 기다리던 방식에서 바로 티켓을 받는 방식으로 바뀌었다. 기본 알은 400장, 크리스털 알은 4,000장이다. 4월에는 장난감과 유모차 등도 티켓으로 교환할 수 있게 됐다. [방생 개편](https://www.playadopt.me/news/pet-releaser-changes-notes) · [아이템 교환](https://www.playadopt.me/news/seans-sale-and-item-releaser-notes) · [등급별 티켓](data/04-tickets.csv)
 
@@ -97,11 +113,43 @@
 
 [해석] 비행·탑승 옵션이 없고 방생 가능한 경우다. 첫 합성의 티켓 배수는 5배인데 두 번째는 1.25배다. 절대 차이는 오히려 두 번째가 더 크다. 메가까지 가는 이유를 설명하려면 티켓만 보지 말고 **완성 뒤 실제로 데리고 다니거나 전시하는지** 확인해야 한다. 거래 시세와 방생 티켓의 교환 비율은 알 수 없다.
 
-### 합성하기 전에 알려야 할 손실
+#### 합성하기 전에 알려야 할 손실
 
 [확인] 합성하면 비행·탑승 능력과 완료한 우정 레벨은 이어진다. 절반씩 찬 게이지 둘은 한 레벨로 합쳐지지 않는다. 새 네온이 다 자라면 합산한 레벨을 볼 수 있다. 잠금은 먼저 해제해야 한다. 거래 불가 개체를 섞으면 결과도 거래할 수 없다. 다른 사람에게 거래하면 우정은 0이 되며 돌려받아도 복구되지 않는다. [합성](https://upliftgames.zendesk.com/hc/en-us/articles/39521502096660-Neon-Making) · [우정 보존](https://upliftgames.zendesk.com/hc/en-us/articles/39521550936468-Friendship-Bar) · [잠금과 거래 제한](https://www.playadopt.me/news/new-weather-needs)
 
-## 거래와 집의 가치
+### 돌봄과 직업으로 버는 재화
+
+[확인] 2025년 도움말 기준으로 수면 8, 식사·음료 10, 샤워 12, 캠핑 15 Bucks다. 낮에 직업을 택하면 분당 15, 최대 50 Bucks를 벌지만 일하는 동안에는 돌봄을 할 수 없다. 돌봄과 직업은 10분 합산 250 Bucks 한도를 공유하고 과제판 등 일부 수입은 제외된다. 계정 실험에 따라 값이 다를 수 있다. [수입과 한도](https://upliftgames.zendesk.com/hc/en-us/articles/39559905397908-Making-Bucks)
+
+[추정] Nursery의 750 Bucks 테마 알을 식사 보상만으로 산다면 75회분이다. 배고픔이 언제 돌아오는지와 동시 요청을 고려하지 않은 가격 비교다. 부족한 금액을 채우면 기존 구매 단계로 돌아갈 수 있다. 무료 경로에선 다른 활동을 고르고 유료 경로에선 잔액을 채우는 지점이 만난다. [알과 가구](https://upliftgames.zendesk.com/hc/en-us/articles/39562225995924-Where-can-I-spend-my-Bucks) · [구매 흐름 변경](https://www.playadopt.me/news/new-weather-needs)
+
+## 6. 수익화
+
+### 재화와 상품
+
+| ID | 구매를 고민하는 순간 | 공개 당시 선택지 | 기준 |
+| --- | --- | --- | --- |
+| E05 | 출석을 놓칠 것 같다 | 하루 별 1개. 5개로 24시간 보호, 14개로 Royal Fairytale Egg, 28개로 Gemstone Egg | [2026.09](https://www.playadopt.me/news/new-star-rewards) |
+| E07 | 집 앞 네 칸이 찼다 | Pen 다섯 번째 칸 295 Robux | [2025.11](https://www.playadopt.me/news/active-needs-notes) |
+| E08 | 매월 혜택과 출석 보호가 필요하다 | 게임 상점의 Pets Plus 월 299 Robux, 구독 중 보호 | [2026.04](https://www.playadopt.me/news/sugarfest-choccybunny-patch-notes) · [출석 FAQ](https://upliftgames.zendesk.com/hc/en-us/articles/39533852927892-Daily-Streak-FAQ) |
+| E09 | 전설 펫 한 마리의 나이를 바로 올린다 | 당시 한 주만 Super 물약 18,300 XP에 225 Robux. 네 병 900 Robux에 펫 가격은 별도 | [2026.05](https://www.playadopt.me/news/new-weather-needs) |
+| E10 | 세 번째 매물을 올린다 | 기본 동시 두 건, 건당 100 Bucks. 추가 한 칸 49 Robux | [2026.07](https://www.playadopt.me/news/trading-hub-notes) |
+| E11 | 색을 바꿔 전시한다 | 일반 페인트 500~5,000 Bucks. 신규 메가 네온 색 일곱 종 각 49 Robux | [2026.11](https://www.playadopt.me/news/quality-of-life-improvements) |
+| E12 | 상점에서 수입 배율을 산다 | 2배 Bucks 물약 27 Robux. 별 보상의 2배 XP·Bucks 물약과 구분 | [2026.11](https://www.playadopt.me/news/quality-of-life-improvements) |
+
+[해석] 별 14개를 가진 사람이 5개를 보호에 쓰면 28개까지 필요한 접속 일수가 14일에서 19일로 늘어난다. 다른 수입과 소비가 없을 때다. 출석을 지키는 비용을 다음 알의 지연 일수로도 보여 줄 필요가 있다. 표는 공지가 기준이다. 조사일 실결제 가격·전환율은 미확인이다. [가격 차이 안내](https://upliftgames.zendesk.com/hc/en-us/articles/39531955767188-Premium-Purchases) · [경제와 상품 CSV](data/05-shop.csv)
+
+## 7. 유저 이해
+
+### 보상과 희소성을 두고 갈린 반응
+
+[관찰] 첫 주 토론에는 져도 보상받아 만족했다는 댓글이 있다. 다른 이용자는 허브에서 메가 펫을 쉽게 보게 되자 키울 동기가 줄었고, 숨바꼭질 한 판과 스케이트 뒤 Pen만 확인하고 종료한다고 썼다. 성탄 이후에는 사진 촬영을 계속 남겨 달라는 의견과 상자 중복에 대한 불만이 함께 보였다. 자발적으로 참여한 두 토론의 사례다. [첫 주 토론](https://www.reddit.com/r/AdoptMeRBX/comments/1yh14k2/are_you_enjoying_christmas_in_adm_so_far/) · [성탄 이후 토론](https://www.reddit.com/r/AdoptMeRBX/comments/1yty8kq/whats_the_consensus_on_this_years_christmas_event/)
+
+> **미조사** · 유저 연령대와 숏폼에서 실제로 퍼진 장면. 위 발언만으로는 나이를 알 수 없다.
+
+## 8. 소셜과 커뮤니티 운영
+
+### 거래와 집의 가치
 
 [확인] 프로필은 원하는 물건과 보유한 물건을 나눠 보여 준다. 저널에서는 종별 보유 수를 읽고, 배운 재주를 프로필과 집 전시대의 포즈로 쓴다. 상대의 목표를 이해하는 데 전체 순위가 없어도 된다. 할로윈 공지에 등장한 Leaderboard는 110 Bucks 가구 목록에 있다. 이번 조사에서 상시 전 서버 육성 등수와 보상은 확인하지 못했다. [프로필](https://www.playadopt.me/news/profiles) · [저널과 포즈](https://www.playadopt.me/news/quality-of-life-improvements) · [할로윈 가구](https://www.playadopt.me/news/halloween-stitches-spotlight-notes)
 
@@ -125,25 +173,11 @@
 
 [확인] 집을 두 채 이상 가진 유저는 대상 집을 공개하고 방문자는 실내를 살핀 뒤 펫 등으로 값을 제안한다. VIP 집과 집끼리의 교환은 제외된다. 주인이 집을 수정하면 거래는 취소되고 전시된 펫은 집과 함께 넘어가지 않는다. 인수한 기존 가구의 처분액은 0 Bucks다. [해석] 꾸미기 시간이 다른 이용자에게 가치 있는 결과물이 되지만 가구를 다시 팔아 현금화하는 경로는 제한된다. [거래 조건과 예외](https://upliftgames.zendesk.com/hc/en-us/articles/39521788449044-House-Trading)
 
-## 재화와 상품
+> **미조사** · Discord와 Roblox 그룹 운영, 코드 배포, 제작자의 공지 주기.
 
-[확인] 2025년 도움말 기준으로 수면 8, 식사·음료 10, 샤워 12, 캠핑 15 Bucks다. 낮에 직업을 택하면 분당 15, 최대 50 Bucks를 벌지만 일하는 동안에는 돌봄을 할 수 없다. 돌봄과 직업은 10분 합산 250 Bucks 한도를 공유하고 과제판 등 일부 수입은 제외된다. 계정 실험에 따라 값이 다를 수 있다. [수입과 한도](https://upliftgames.zendesk.com/hc/en-us/articles/39559905397908-Making-Bucks)
+## 9. 라이브 운영
 
-[추정] Nursery의 750 Bucks 테마 알을 식사 보상만으로 산다면 75회분이다. 배고픔이 언제 돌아오는지와 동시 요청을 고려하지 않은 가격 비교다. 부족한 금액을 채우면 기존 구매 단계로 돌아갈 수 있다. 무료 경로에선 다른 활동을 고르고 유료 경로에선 잔액을 채우는 지점이 만난다. [알과 가구](https://upliftgames.zendesk.com/hc/en-us/articles/39562225995924-Where-can-I-spend-my-Bucks) · [구매 흐름 변경](https://www.playadopt.me/news/new-weather-needs)
-
-| ID | 구매를 고민하는 순간 | 공개 당시 선택지 | 기준 |
-| --- | --- | --- | --- |
-| E05 | 출석을 놓칠 것 같다 | 하루 별 1개. 5개로 24시간 보호, 14개로 Royal Fairytale Egg, 28개로 Gemstone Egg | [2026.09](https://www.playadopt.me/news/new-star-rewards) |
-| E07 | 집 앞 네 칸이 찼다 | Pen 다섯 번째 칸 295 Robux | [2025.11](https://www.playadopt.me/news/active-needs-notes) |
-| E08 | 매월 혜택과 출석 보호가 필요하다 | 게임 상점의 Pets Plus 월 299 Robux, 구독 중 보호 | [2026.04](https://www.playadopt.me/news/sugarfest-choccybunny-patch-notes) · [출석 FAQ](https://upliftgames.zendesk.com/hc/en-us/articles/39533852927892-Daily-Streak-FAQ) |
-| E09 | 전설 펫 한 마리의 나이를 바로 올린다 | 당시 한 주만 Super 물약 18,300 XP에 225 Robux. 네 병 900 Robux에 펫 가격은 별도 | [2026.05](https://www.playadopt.me/news/new-weather-needs) |
-| E10 | 세 번째 매물을 올린다 | 기본 동시 두 건, 건당 100 Bucks. 추가 한 칸 49 Robux | [2026.07](https://www.playadopt.me/news/trading-hub-notes) |
-| E11 | 색을 바꿔 전시한다 | 일반 페인트 500~5,000 Bucks. 신규 메가 네온 색 일곱 종 각 49 Robux | [2026.11](https://www.playadopt.me/news/quality-of-life-improvements) |
-| E12 | 상점에서 수입 배율을 산다 | 2배 Bucks 물약 27 Robux. 별 보상의 2배 XP·Bucks 물약과 구분 | [2026.11](https://www.playadopt.me/news/quality-of-life-improvements) |
-
-[해석] 별 14개를 가진 사람이 5개를 보호에 쓰면 28개까지 필요한 접속 일수가 14일에서 19일로 늘어난다. 다른 수입과 소비가 없을 때다. 출석을 지키는 비용을 다음 알의 지연 일수로도 보여 줄 필요가 있다. 표는 공지가 기준이다. 조사일 실결제 가격·전환율은 미확인이다. [가격 차이 안내](https://upliftgames.zendesk.com/hc/en-us/articles/39531955767188-Premium-Purchases) · [경제와 상품 CSV](data/05-shop.csv)
-
-## 시즌과 시장
+### 겨울 시즌에 이어지는 활동
 
 [확인] 2026년 겨울에는 주마다 다른 행동이 같은 시즌 재화인 진저브레드로 이어졌다. 섬의 종 위에 표시되는 다음 날씨·업데이트 등까지의 카운트다운과 개별 미니게임 대기열은 구분해야 한다. [카운트다운 공지](https://www.playadopt.me/news/new-weather-needs)
 
@@ -156,9 +190,9 @@
 
 [미확인] 공지별 도입일만으로 반복 주기를 정할 수 없다. 각 게임의 입장 가능 시간과 실제 한 판 길이, 승패별 지급량 및 종료 뒤 돌봄 복귀율은 별도 관찰 대상이다. 두 번 이상 입장 공지를 기록하고 시작·종료·첫 일반 요청 완료 시각 및 그 사이의 잔액 변동을 분리한다.
 
-[관찰] 첫 주 토론에는 져도 보상받아 만족했다는 댓글이 있다. 다른 이용자는 허브에서 메가 펫을 쉽게 보게 되자 키울 동기가 줄었고, 숨바꼭질 한 판과 스케이트 뒤 Pen만 확인하고 종료한다고 썼다. 성탄 이후에는 사진 촬영을 계속 남겨 달라는 의견과 상자 중복에 대한 불만이 함께 보였다. 자발적으로 참여한 두 토론의 사례다. [첫 주 토론](https://www.reddit.com/r/AdoptMeRBX/comments/1yh14k2/are_you_enjoying_christmas_in_adm_so_far/) · [성탄 이후 토론](https://www.reddit.com/r/AdoptMeRBX/comments/1yty8kq/whats_the_consensus_on_this_years_christmas_event/)
+> **미조사** · 평소 업데이트 간격과 업데이트 전후의 동접 변화.
 
-[확인] 2025년 8월 1일 제작사는 누적 방문 400억을 기념했고 2026년 8월 24일 Roblox는 444억을 언급했다. [관찰] 조사 중 열람한 Rolimon’s는 약 460.8억을 표시했다. 집계 시각이 불명확해 증가 속도를 계산하지 않았다. 누적 방문은 한 사람이 여러 번 들어온 횟수도 포함하므로 고유 이용자나 잔존율은 알 수 없다. [400억](https://www.playadopt.me/news/wagon-and-trading-servers) · [444억과 개발자 인터뷰](https://about.roblox.com/newsroom/2026/08/optimize-testing-live-updates-roblox-analytics-experimentation-platform) · [통계 페이지](https://www.rolimons.com/game/920587237) · [운영 기록](data/06-live.csv)
+## 10. 경쟁작과 포지션
 
 ### 다른 게임에서 같은 수집은 무엇이 되는가
 
@@ -168,7 +202,9 @@
 | [Brookhaven RP의 새해 소개](https://www.roblox.com/games/4924922222/Brookhaven-RP) | 집 파티와 새해 행사에 모여 역할을 나눈다 | 친구의 집에 들어온 뒤 같이 한 행동을 본다 |
 | [Adopt Me! 프로필](https://www.playadopt.me/news/profiles) | 키워 온 펫의 포즈와 원하는 교환품을 보여 준다 | 보유 수가 적어도 한 마리를 골라 전시하는지 본다 |
 
-## 개발 순서와 검증
+## 11. 제작 시사점
+
+### 개발 순서와 검증
 
 > **핵심 인사이트 · 거래가 늘었을 때 직접 키우는 사람이 줄었는지도 확인한다.**
 
@@ -184,6 +220,8 @@
 | 4 · 거래 | 잠금·취소·확정 기록·신고를 갖춘 뒤 서버 단위로 매물 검색 비교 | 대상 이용자 중 체결자와 직접 합성한 사람의 비율을 각각 측정. 신고·거절·공개 서버 이탈이 늘면 확대 보류 |
 
 **실패를 재현할 때** 요청을 열고 가방을 닫은 사람, 먹이 사용을 시작한 사람, 실제로 완료한 사람을 나눈다. 보상 지급은 같은 요청 ID로 한 번만 기록하고, 중간 재접속과 두 번 누르기를 시험한다. 거래는 등록 중 장착과 교환을 동시에 시도해 중복 소유가 생기지 않는지 확인한다. 이는 개발 검증 제안이다.
+
+---
 
 ## Reference
 

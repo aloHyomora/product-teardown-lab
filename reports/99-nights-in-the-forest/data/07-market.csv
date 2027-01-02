@@ -1,9 +1,9 @@
 ID,지표,값,단위,기준,검증,출처,조사일_KST,본문
-M01,방문,31282015854,회,누적,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#운영과-시장
-M02,동시 접속,254723,명,색인 시점,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#운영과-시장
-M03,최고 동시 접속,14153173,명,2025-10-04,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#운영과-시장
-M04,찬성,5714763,표,누적,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#운영과-시장
-M05,반대,596260,표,누적,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#운영과-시장
-M06,찬성률,90.552,%,투표 기준,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#운영과-시장
-M07,평균 플레이,15.99,분,산식 미공개,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#운영과-시장
-M08,즐겨찾기,10770589,건,색인 시점,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#운영과-시장
+M01,방문,31282015854,회,누적,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#출시와-시장-규모
+M02,동시 접속,254723,명,색인 시점,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#출시와-시장-규모
+M03,최고 동시 접속,14153173,명,2025-10-04,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#출시와-시장-규모
+M04,찬성,5714763,표,누적,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#출시와-시장-규모
+M05,반대,596260,표,누적,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#출시와-시장-규모
+M06,찬성률,90.552,%,투표 기준,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#출시와-시장-규모
+M07,평균 플레이,15.99,분,산식 미공개,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#첫-15분에-남길-성과
+M08,즐겨찾기,10770589,건,색인 시점,[관찰] 집계,https://www.rolimons.com/game/79546208627805,2027-01-01,report.html#출시와-시장-규모

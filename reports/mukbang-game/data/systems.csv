@@ -1,17 +1,17 @@
 ID,구분,행동과 결과,해석과 한계,검증,출처,조사일_KST,본문
 S01,기본 기능,의자와 카메라 조절 및 합동 먹방,녹화 파일 자동 배포 여부 미확인,[확인],https://www.roblox.com/games/74188431054457/Mukbang-Game,2027-01-01,report.html#다음-한-상을-차리는-이유
-S02,주문,태블릿에 음식 추가 후 Place Order,일반 메뉴와 Premium 구분,[관찰],https://bloxodes.com/wiki/mukbang-game/foods,2027-01-01,report.html#다음-한-상을-차리는-이유
-S03,배치,인벤토리에서 골라 식탁 클릭,11월 유저 글. 모든 모드에 적용 여부 미확인,[관찰],https://newgame.co.jp/metaverse/en/roblox/74188431054457/mukbang-game/,2027-01-01,report.html#다음-한-상을-차리는-이유
-S04,촬영,WASD 이동 Q 상승 E 하강 H 조작부 토글,PC 가이드,[관찰],https://bloxodes.com/wiki/mukbang-game,2027-01-01,report.html#다음-한-상을-차리는-이유
-S05,정리,벨을 누르고 확인하면 잔여 음식 제거,재접속과 별도,[관찰],https://bloxodes.com/wiki/mukbang-game/foods,2027-01-01,report.html#다음-한-상을-차리는-이유
+S02,주문,태블릿에 음식 추가 후 Place Order,일반 메뉴와 Premium 구분,[관찰],https://bloxodes.com/wiki/mukbang-game/foods,2027-01-01,report.html#주문-뒤에-어디를-눌러야-할까
+S03,배치,인벤토리에서 골라 식탁 클릭,11월 유저 글. 모든 모드에 적용 여부 미확인,[관찰],https://newgame.co.jp/metaverse/en/roblox/74188431054457/mukbang-game/,2027-01-01,report.html#주문-뒤에-어디를-눌러야-할까
+S04,촬영,WASD 이동 Q 상승 E 하강 H 조작부 토글,PC 가이드,[관찰],https://bloxodes.com/wiki/mukbang-game,2027-01-01,report.html#식탁-정리와-카메라-조작
+S05,정리,벨을 누르고 확인하면 잔여 음식 제거,재접속과 별도,[관찰],https://bloxodes.com/wiki/mukbang-game/foods,2027-01-01,report.html#식탁-정리와-카메라-조작
 S06,공간,무료 모텔과 3인 부스 및 수족관,부스 이용 조건 별도,[관찰],https://bloxodes.com/wiki/mukbang-game/places,2027-01-01,report.html#다음-한-상을-차리는-이유
-S07,Bites,치킨 조각당 2입과 초밥 1입,8월 자료. 초당 효율 불명,[관찰],https://www.ldplayer.net/blog/roblox-mukbang-game-guide.html?n=63897716,2027-01-01,report.html#다음-한-상을-차리는-이유
-S08,Cash,체류 보상 설명,지급 주기 미확인,[관찰],https://www.ldplayer.net/blog/roblox-mukbang-game-guide.html?n=63897716,2027-01-01,report.html#다음-한-상을-차리는-이유
-S09,교환,Bites 환전 제보,환율 및 차감 미확인,[관찰],https://newgame.co.jp/metaverse/en/roblox/74188431054457/mukbang-game/,2027-01-01,report.html#다음-한-상을-차리는-이유
-S10,소비,편의점에서 컵라면 또는 컵떡볶이 구매,일반 식탁과 별도,[관찰],https://bloxodes.com/wiki/mukbang-game/foods,2027-01-01,report.html#다음-한-상을-차리는-이유
-S11,의상,11월 19일 복장 자동 복구 안내,잔액 보존 여부와 별개,[관찰],https://playtimestats.com/updates/mukbang-game,2027-01-01,report.html#다음-한-상을-차리는-이유
-S12,집,12월 19일 가구와 창밖 풍경 설정,파티 공간으로도 활용,[관찰],https://playtimestats.com/updates/mukbang-game,2027-01-01,report.html#다음-한-상을-차리는-이유
-S13,도우미,12월 28일 무료 게시판과 예산 한도,기존 가구 공유는 별도 권한,[관찰],https://playtimestats.com/updates/mukbang-game,2027-01-01,report.html#다음-한-상을-차리는-이유
-S14,함께 먹기,모임 선택 후 무료 입장,유료 주최와 구분,[관찰],https://playtimestats.com/events/mukbang-game,2027-01-01,report.html#다음-한-상을-차리는-이유
-S15,이용자 반응,상차림에 대한 관심과 합석 문의,검색 색인 표본,[관찰],https://www.reddit.com/r/roblox/comments/1w41vt0,2027-01-01,report.html#다음-한-상을-차리는-이유
-S16,소리,효과음 호평과 거부감,검색 색인 표본,[관찰],https://www.reddit.com/r/roblox/comments/1ua8pa4,2027-01-01,report.html#다음-한-상을-차리는-이유
+S07,Bites,치킨 조각당 2입과 초밥 1입,8월 자료. 초당 효율 불명,[관찰],https://www.ldplayer.net/blog/roblox-mukbang-game-guide.html?n=63897716,2027-01-01,report.html#한입과-현금은-언제-늘어날까
+S08,Cash,체류 보상 설명,지급 주기 미확인,[관찰],https://www.ldplayer.net/blog/roblox-mukbang-game-guide.html?n=63897716,2027-01-01,report.html#한입과-현금은-언제-늘어날까
+S09,교환,Bites 환전 제보,환율 및 차감 미확인,[관찰],https://newgame.co.jp/metaverse/en/roblox/74188431054457/mukbang-game/,2027-01-01,report.html#한입과-현금은-언제-늘어날까
+S10,소비,편의점에서 컵라면 또는 컵떡볶이 구매,일반 식탁과 별도,[관찰],https://bloxodes.com/wiki/mukbang-game/foods,2027-01-01,report.html#한입과-현금은-언제-늘어날까
+S11,의상,11월 19일 복장 자동 복구 안내,잔액 보존 여부와 별개,[관찰],https://playtimestats.com/updates/mukbang-game,2027-01-01,report.html#함께-꾸민-집이-모임-장소가-되기까지
+S12,집,12월 19일 가구와 창밖 풍경 설정,파티 공간으로도 활용,[관찰],https://playtimestats.com/updates/mukbang-game,2027-01-01,report.html#함께-꾸민-집이-모임-장소가-되기까지
+S13,도우미,12월 28일 무료 게시판과 예산 한도,기존 가구 공유는 별도 권한,[관찰],https://playtimestats.com/updates/mukbang-game,2027-01-01,report.html#함께-꾸민-집이-모임-장소가-되기까지
+S14,함께 먹기,모임 선택 후 무료 입장,유료 주최와 구분,[관찰],https://playtimestats.com/events/mukbang-game,2027-01-01,report.html#파티와-계절-행사
+S15,이용자 반응,상차림에 대한 관심과 합석 문의,검색 색인 표본,[관찰],https://www.reddit.com/r/roblox/comments/1w41vt0,2027-01-01,report.html#상차림과-씹는-소리에-대한-반응
+S16,소리,효과음 호평과 거부감,검색 색인 표본,[관찰],https://www.reddit.com/r/roblox/comments/1ua8pa4,2027-01-01,report.html#상차림과-씹는-소리에-대한-반응

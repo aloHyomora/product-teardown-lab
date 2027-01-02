@@ -112,10 +112,12 @@ blockquote p:first-child {font-size:.89rem;color:var(--teal);margin-bottom:6px}
 #nav a.overview-link {font-weight:740}
 .chapter {padding:clamp(22px,3.5vw,53px);background:white;border:1px solid #dde7e7;border-radius:16px;box-shadow:var(--shadow)}
 .chapter+.chapter {margin-top:28px}
+.part {margin:54px 0 20px;padding:14px 20px;border-radius:12px;background:#102639;color:#fff;font-size:clamp(1.2rem,1.7vw,1.5rem);letter-spacing:-.02em;scroll-margin-top:calc(var(--bar) + 16px)}
+article>.part:first-child {margin-top:0}
 .chapter>:not(:first-child) {margin-top:1.18rem}
 .chapter .kicker {display:flex;align-items:center;gap:11px;font-weight:680;color:var(--teal);font-size:.89rem}
 .chapter .kicker a {border-radius:6px;background:var(--teal);color:white;padding:1px 8px;text-decoration:none}
-.chapter h2 {font-size:clamp(1.55rem,2.2vw,2.06rem);line-height:1.34;margin-top:10px;letter-spacing:-.038em;text-wrap:balance}
+.chapter>:is(h2,h3) {font-size:clamp(1.55rem,2.2vw,2.06rem);line-height:1.34;margin-top:10px;letter-spacing:-.038em;text-wrap:balance}
 .chapter p, .chapter ul {line-height:1.87;font-size:1.055rem}
 .chapter ul {padding-left:1.45em}
 .chapter li+li {margin-top:.42em}
@@ -364,7 +366,7 @@ input[type=range] {min-height:28px}
   .chapter+.chapter {margin-top:13px}
   .chapter p, .chapter ul {font-size:1rem;line-height:1.82}
   .chapter .kicker {font-size:.83rem}
-  .chapter h2 {font-size:1.45rem}
+  .chapter>:is(h2,h3) {font-size:1.45rem}
   .chapter ul {padding-left:1.25rem}
   .chapter table {font-size:.86rem;line-height:1.68}
   .chapter th, .chapter td {padding:9px}

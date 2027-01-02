@@ -1,16 +1,16 @@
 ID,지표,수치,단위,조회_UTC,상태,출처,본문
-playing,playing,215872,명,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games?universeIds=601130232,report.html#시장과-유저
-visits,visits,4905923969,회,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games?universeIds=601130232,report.html#시장과-유저
-favoritedCount,favoritedCount,6674637,건,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games?universeIds=601130232,report.html#시장과-유저
-maxPlayers,maxPlayers,6,명,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games?universeIds=601130232,report.html#시장과-유저
-upVotes,upVotes,3118870,표,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games/votes?universeIds=601130232,report.html#시장과-유저
-downVotes,downVotes,140968,표,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games/votes?universeIds=601130232,report.html#시장과-유저
-2129046049145373,Hive Combo Grandmaster,41,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장과-유저
-1676101355948473,Hive Combo Master,4930,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장과-유저
-269090762204844,Hive Combo Ace,50977,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장과-유저
-2389833899589074,Hive Combo Hotshot,136112,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장과-유저
-1599730014801648,Hive Combo Cadet,405898,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장과-유저
-1749468648,1 Million Honey,19734991,누적 지급 건,2027-01-01 11:40,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Asc,report.html#시장과-유저
-1749519033,10 Million Honey,11502348,누적 지급 건,2027-01-01 11:40,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Asc,report.html#시장과-유저
-1749523673,100 Million Honey,5913915,누적 지급 건,2027-01-01 11:40,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Asc,report.html#시장과-유저
-1749534539,1 Billion Honey,3289439,누적 지급 건,2027-01-01 11:40,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Asc,report.html#시장과-유저
+playing,playing,215872,명,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games?universeIds=601130232,report.html#시장-규모와-공식-지표
+visits,visits,4905923969,회,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games?universeIds=601130232,report.html#시장-규모와-공식-지표
+favoritedCount,favoritedCount,6674637,건,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games?universeIds=601130232,report.html#시장-규모와-공식-지표
+maxPlayers,maxPlayers,6,명,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games?universeIds=601130232,report.html#시장-규모와-공식-지표
+upVotes,upVotes,3118870,표,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games/votes?universeIds=601130232,report.html#시장-규모와-공식-지표
+downVotes,downVotes,140968,표,2027-01-01 11:40:44,확인,https://games.roblox.com/v1/games/votes?universeIds=601130232,report.html#시장-규모와-공식-지표
+2129046049145373,Hive Combo Grandmaster,41,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장-규모와-공식-지표
+1676101355948473,Hive Combo Master,4930,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장-규모와-공식-지표
+269090762204844,Hive Combo Ace,50977,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장-규모와-공식-지표
+2389833899589074,Hive Combo Hotshot,136112,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장-규모와-공식-지표
+1599730014801648,Hive Combo Cadet,405898,누적 지급 건,2027-01-01 11:41,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Desc,report.html#시장-규모와-공식-지표
+1749468648,1 Million Honey,19734991,누적 지급 건,2027-01-01 11:40,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Asc,report.html#시장-규모와-공식-지표
+1749519033,10 Million Honey,11502348,누적 지급 건,2027-01-01 11:40,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Asc,report.html#시장-규모와-공식-지표
+1749523673,100 Million Honey,5913915,누적 지급 건,2027-01-01 11:40,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Asc,report.html#시장-규모와-공식-지표
+1749534539,1 Billion Honey,3289439,누적 지급 건,2027-01-01 11:40,확인,https://badges.roblox.com/v1/universes/601130232/badges?limit=100&sortOrder=Asc,report.html#시장-규모와-공식-지표

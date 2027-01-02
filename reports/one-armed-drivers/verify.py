@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 from lxml import html
 from PIL import Image
 
-from render import ROOT, GUIDE, TITLE, build, datasets, records, md_tree
+from render import ROOT, GUIDE, PARTS, TITLE, build, datasets, records, md_tree
 
 
 def mmss(seconds):
@@ -34,7 +34,7 @@ class ReportTest(unittest.TestCase):
             self.assertTrue(self.pages[filename] == markup, f'Run render.py to update {filename}')
         self.assertTrue(json.loads(self.explorer.get_element_by_id('tables').text) == self.data)
         self.assertEqual(self.report.find('.//h1').text_content(), TITLE)
-        self.assertEqual(self.report.findall('.//h2')[-1].text_content(), 'Reference')
+        self.assertEqual([h.text_content() for h in self.report.findall('.//h2')], list(PARTS.values()) + ['Reference'])
         self.assertNotIn('**', self.report.find('.//article').text_content())
         self.assertEqual(self.report.xpath('//section/@id'), list(GUIDE))
         for tree in (self.report, self.explorer):
