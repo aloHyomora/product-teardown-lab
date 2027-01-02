@@ -1,0 +1,76 @@
+ID,구분,이름,단계,금액_게임 현금,효과,화면에 적힌 성능,해금 조건,본 영상,영상 시각,검증 상태,출처,조사일_KST
+GC001,손 도구,Beach Scoop,1,20,파는 속도와 범위,"2.2 kg/s, 한 번 0.7 kg",첫 도구,V1,0:30,[관찰],https://www.youtube.com/watch?v=U3R5D42zcAo&t=30s,2027-01-02
+GC002,손 도구,Garden Trowel,2,150,파는 속도와 범위,"5.5 kg/s, 한 번 1.8 kg",앞 도구 구입,V2,0:30,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=30s,2027-01-02
+GC003,손 도구,Shovel,3,900,파는 속도와 범위. 삽이 필요한 자리 해금,"25.5 kg/s, 한 번 10.2 kg (외부 글, 강화 포함)",앞 도구 구입,V2,0:30,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=30s,2027-01-02
+GC004,손 도구,Scarab Scoop,4,5000,파는 속도와 범위,"83.4 kg/s, 한 번 35.0 kg (시청자 강화 포함)",앞 도구 구입,V4,5:10,[관찰],https://www.youtube.com/watch?v=nJozfNEnNkg&t=310s,2027-01-02
+GC005,손 도구,Genie Lamp Vac,5,50000,파는 속도와 범위,"207.9 kg/s, 한 번 62.4 kg (시청자 강화 포함)",앞 도구 구입,V2,13:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=790s,2027-01-02
+GC006,손 도구,Djinn Jar Pack,6,300000,파는 속도와 범위,"835.0 kg/s, 한 번 250.5 kg (시청자 강화 포함)",앞 도구 구입,V1,17:10,[관찰],https://www.youtube.com/watch?v=U3R5D42zcAo&t=1030s,2027-01-02
+GC007,손 도구,Sandstorm Blaster,7,1800000,파는 속도와 범위. 젖은 모래(Wet) 해금,"2,083 kg/s, 한 번 625.2 kg (시청자 강화 포함)",앞 도구 구입,V1,20:40,[관찰],https://www.youtube.com/watch?v=U3R5D42zcAo&t=1240s,2027-01-02
+GC008,탑승 기계,Magic Carpet Sweeper,1,9000000,타고 몰며 판다. 적재함이 따로 있다,"수입 $4,098/s, Wet 52.0 kg/s, 적재 $1.5M (V2의 보너스 포함)",Sandstorm Blaster 구입,V2,1:11:00,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=4260s,2027-01-02
+GC009,탑승 기계,Camel Loader,2,18000000,타고 몰며 판다. 적재함이 따로 있다,"수입 $10,236/s, Wet 130.0 kg/s, 적재 $1.8M (V2의 보너스 포함)",앞 기계 구입,V2,1:26:48,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=5208s,2027-01-02
+GC010,탑승 기계,Sphinx Dozer,3,30000000,타고 몰며 판다. 적재함이 따로 있다. 단단한 껍질(Hard Crust) 해금,"수입 $33,515/s, Hard 13.5 kg/s, 적재 $4.9M (V2의 보너스 포함)",앞 기계 구입,V2,1:31:53,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=5513s,2027-01-02
+GC011,탑승 기계,Scorpion Excavator,4,145000000,타고 몰며 판다. 적재함이 따로 있다,"수입 $84,048/s, Hard 34.0 kg/s, 적재 $12M (V2의 보너스 포함)",앞 기계 구입,V2,1:53:25,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=6805s,2027-01-02
+GC012,탑승 기계,Visitor Saucer,5,220000000,타고 몰며 판다. 적재함이 따로 있다,"수입 $210,366/s, Hard 85.0 kg/s, 적재 $27M (V2의 보너스 포함)",앞 기계 구입,V2,1:56:33,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=6993s,2027-01-02
+GC013,탑승 기계,Great Sandworm,6,700000000,타고 몰며 판다. 적재함이 따로 있다,"수입 $1,049,839/s, Hard 424.2 kg/s, 적재 $143M (V2의 보너스 포함)",앞 기계 구입,V2,2:10:30,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=7830s,2027-01-02
+GC014,업그레이드,Bag Size,1,10,+20 kg,합계 60 kg,앞 단계,V1,1:00,[관찰],https://www.youtube.com/watch?v=U3R5D42zcAo&t=60s,2027-01-02
+GC015,업그레이드,Bag Size,2,50,+100 kg,합계 160 kg,앞 단계,V4,1:05,[관찰],https://www.youtube.com/watch?v=nJozfNEnNkg&t=65s,2027-01-02
+GC016,업그레이드,Bag Size,3,250,+90 kg,합계 250 kg,앞 단계,V3,2:50,[관찰],https://www.youtube.com/watch?v=H5HsESOx1DA&t=170s,2027-01-02
+GC017,업그레이드,Bag Size,4,1200,+150 kg,합계 400 kg,앞 단계,V2,3:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=190s,2027-01-02
+GC018,업그레이드,Bag Size,5,4000,+200 kg,합계 600 kg,앞 단계,V4,4:02,[관찰],https://www.youtube.com/watch?v=nJozfNEnNkg&t=242s,2027-01-02
+GC019,업그레이드,Bag Size,6,9000,+400 kg,"합계 1,000 kg",앞 단계,V2,11:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=670s,2027-01-02
+GC020,업그레이드,Bag Size,7,25000,+600 kg,"합계 1,600 kg",앞 단계,V2,22:30,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=1350s,2027-01-02
+GC021,업그레이드,Bag Size,8,60000,+900 kg,"합계 2,500 kg",앞 단계,V2,29:20,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=1760s,2027-01-02
+GC022,업그레이드,Bag Size,9,미확인,"+1,000 kg","합계 3,500 kg",앞 단계,V2,41:10,[미확인],https://www.youtube.com/watch?v=nPeB6fargkU&t=2470s,2027-01-02
+GC023,업그레이드,Bag Size,10,350000,"+1,500 kg","합계 5,000 kg",앞 단계,V2,44:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=2650s,2027-01-02
+GC024,업그레이드,Payout,1,40,+25%,합계 +25%,앞 단계,V2,0:48,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=48s,2027-01-02
+GC025,업그레이드,Payout,2,200,+25%,합계 +50%,앞 단계,V2,2:55,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=175s,2027-01-02
+GC026,업그레이드,Payout,3,800,+25%,합계 +75%,앞 단계,V2,3:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=190s,2027-01-02
+GC027,업그레이드,Payout,4,2500,+25%,합계 +100%,앞 단계,V2,11:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=670s,2027-01-02
+GC028,업그레이드,Payout,5,8000,+25%,합계 +125%,앞 단계,V2,14:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=850s,2027-01-02
+GC029,업그레이드,Tool Power,1,30,+15%,합계 +15%,앞 단계,V2,0:48,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=48s,2027-01-02
+GC030,업그레이드,Tool Power,2,120,+15%,합계 +30%,앞 단계,V2,3:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=190s,2027-01-02
+GC031,업그레이드,Tool Power,3,500,+15%,합계 +45%,앞 단계,V4,4:02,[관찰],https://www.youtube.com/watch?v=nJozfNEnNkg&t=242s,2027-01-02
+GC032,업그레이드,Tool Power,4,2000,+15%,합계 +60%,앞 단계,V2,11:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=670s,2027-01-02
+GC033,업그레이드,Tool Power,5,6000,+15%,합계 +75%,앞 단계,V2,22:30,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=1350s,2027-01-02
+GC034,업그레이드,Tool Width,1,30,+10%,합계 +10%,앞 단계,V2,0:48,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=48s,2027-01-02
+GC035,업그레이드,Tool Width,2,120,+10%,합계 +20%,앞 단계,V2,3:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=190s,2027-01-02
+GC036,업그레이드,Tool Width,3,500,+10%,합계 +30%,앞 단계,V4,4:02,[관찰],https://www.youtube.com/watch?v=nJozfNEnNkg&t=242s,2027-01-02
+GC037,업그레이드,Tool Width,4,2000,+10%,합계 +40%,앞 단계,V2,11:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=670s,2027-01-02
+GC038,업그레이드,Tool Width,5,6000,+10%,합계 +50%,앞 단계,V2,22:30,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=1350s,2027-01-02
+GC039,업그레이드,Walk Speed,1,500,+10%,합계 +10%,앞 단계,V2,0:48,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=48s,2027-01-02
+GC040,업그레이드,Walk Speed,2,3000,+15%,합계 +25%,앞 단계,V2,11:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=670s,2027-01-02
+GC041,업그레이드,Walk Speed,3,15000,+15%,합계 +40%,앞 단계,V2,14:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=850s,2027-01-02
+GC042,업그레이드,Walk Speed,4,80000,+15%,합계 +55%,앞 단계,V4,10:00,[관찰],https://www.youtube.com/watch?v=nJozfNEnNkg&t=600s,2027-01-02
+GC043,업그레이드,Walk Speed,5,400000,+20%,합계 +75%,앞 단계,V2,44:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=2650s,2027-01-02
+GC044,스카라브(자동 일꾼),일꾼 자리,3,600,일꾼 1마리 추가,40 kg씩 운반,,V4,3:20,[관찰],https://allthings.how/dig-the-desert-tools-and-upgrades-prices-and-dig-rates/,2027-01-02
+GC045,스카라브(자동 일꾼),일꾼 자리,4,4000,일꾼 1마리 추가,40 kg씩 운반,앞 자리,V2,4:40,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=280s,2027-01-02
+GC046,스카라브(자동 일꾼),일꾼 자리,5,20000,일꾼 1마리 추가,40 kg씩 운반,앞 자리,V2,31:50,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=1910s,2027-01-02
+GC047,스카라브(자동 일꾼),일꾼 자리,6,100000,일꾼 1마리 추가,40 kg씩 운반,앞 자리,V2,32:10,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=1930s,2027-01-02
+GC048,스카라브(자동 일꾼),Bronze Digger 강화(한 마리),1,3000,Loose·Packed 가능,60 kg씩 운반,,V2,4:40,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=280s,2027-01-02
+GC049,스카라브(자동 일꾼),Jade Rhino 강화(한 마리),2,150000,Wet까지 가능,300 kg씩 운반,Sandstorm Blaster,V2,54:40,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=3280s,2027-01-02
+GC050,스카라브(자동 일꾼),Sun Scarab 강화(한 마리),3,3000000,모든 모래 가능,300 kg씩 운반,Sphinx Dozer,V2,1:32:05,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=5525s,2027-01-02
+GC051,스카라브(자동 일꾼),Star Scarab 강화(한 마리),4,미확인,모든 모래 가능. 최고 단계,600 kg씩 운반,Scorpion Excavator,V2,2:07:50,[미확인],https://www.youtube.com/watch?v=nPeB6fargkU&t=7670s,2027-01-02
+GC052,수집기와 공장,Bronze Collector,1,50000,48 studs 안의 Loose·Packed를 빨아 관으로 판다,"한 사람 6대, 서버 12대",,V4,14:05,[관찰],https://www.youtube.com/watch?v=nJozfNEnNkg&t=845s,2027-01-02
+GC053,수집기와 공장,Bronze Collector,3,120000,같음,,2대 설치,V2,38:00,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=2280s,2027-01-02
+GC054,수집기와 공장,Bronze Collector,4,180000,같음,,3대 설치,V2,38:20,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=2300s,2027-01-02
+GC055,수집기와 공장,Bronze Collector,6,400000,같음,6대를 모두 놓은 뒤 남은 표시값이라 6번째 가격으로 추정,5대 설치,V2,45:40,[추정],https://www.youtube.com/watch?v=nPeB6fargkU&t=2740s,2027-01-02
+GC056,수집기와 공장,Sifter,1,1000000,효과 [미확인],1대,Magic Carpet Sweeper,V4,11:20,[관찰],https://www.youtube.com/watch?v=nJozfNEnNkg&t=680s,2027-01-02
+GC057,수집기와 공장,Glass Kiln,1,3000000,모래 절반을 유리로 녹인다. 유리는 3배 값,1대,Magic Carpet Sweeper,V4,11:20,[관찰],https://www.youtube.com/watch?v=nJozfNEnNkg&t=680s,2027-01-02
+GC058,수집기와 공장,Sun Engine,1,400000000,수집기와 스카라브가 3배 빨리 판다,1대,Great Sandworm,V2,2:46:50,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=10010s,2027-01-02
+GC059,한 번 받는 보상(수입),첫 Small Chest,,150,Garden Trowel 가격과 같다,,,V3,2:25,[관찰],https://www.youtube.com/watch?v=H5HsESOx1DA&t=145s,2027-01-02
+GC060,한 번 받는 보상(수입),Sun Temple,,5000,Scarab Scoop 가격과 같다,,,V2,12:38,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=758s,2027-01-02
+GC061,한 번 받는 보상(수입),Buried Oasis,,150000,다음 도구 Sandstorm Blaster의 8%,,,V2,43:54,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=2634s,2027-01-02
+GC062,한 번 받는 보상(수입),Grand Chest,,9000000,다음 기계 Sphinx Dozer의 30%,,,V2,1:31:20,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=5480s,2027-01-02
+GC063,한 번 받는 보상(수입),Grand Chest,,44000000,다음 기계 Scorpion Excavator의 30%,,,V2,1:52:50,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=6770s,2027-01-02
+GC064,한 번 받는 보상(수입),Lost City Gate,,75000000,다음 기계 Great Sandworm의 11%,,,V2,1:59:00,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=7140s,2027-01-02
+GC065,한 번 받는 보상(수입),Hard Crust 전부 비움,,117299790,더 살 기계가 없다,,,V2,3:01:42,[관찰],https://www.youtube.com/watch?v=nPeB6fargkU&t=10902s,2027-01-02
+GC066,북극 손 도구,Candy Cane Scoop,1,20,사막의 첫 도구와 값과 성능이 같다,"2.2 kg/s, 한 번 0.7 kg",첫 도구,V5,1:30,[관찰],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=90s,2027-01-02
+GC067,북극 손 도구,Gingerbread Spade,2,150,사막의 둘째 도구와 값과 성능이 같다,"5.5 kg/s, 한 번 1.8 kg",앞 도구 구입,V5,2:00,[관찰],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=120s,2027-01-02
+GC068,북극 탑승 기계,Reindeer Snowmobile,1,9000000,사막의 첫 기계와 값이 같다,"수입 5,464/s, Ice Crust 156.1 kg/s, 적재 20,000 kg",마지막 손 도구 구입,V5,2:30,[관찰],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=150s,2027-01-02
+GC069,북극 손 도구,Snow Pusher,3,900,작은 목록 글자에서 읽은 값,,앞 도구 구입,V5,2:00,[추정],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=120s,2027-01-02
+GC070,북극 손 도구,Nutcracker Pick,4,5000,작은 목록 글자에서 읽은 값,,앞 도구 구입,V5,2:00,[추정],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=120s,2027-01-02
+GC071,북극 손 도구,Hand Snowblower,5,50000,작은 목록 글자에서 읽은 값,,앞 도구 구입,V5,2:00,[추정],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=120s,2027-01-02
+GC072,북극 탑승 기계,Gingerbread Plow Truck,2,20000000,작은 목록 글자에서 읽은 값,,앞 도구 구입,V5,2:30,[추정],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=150s,2027-01-02
+GC073,북극 탑승 기계,Penguin Snowcat,3,45000000,작은 목록 글자에서 읽은 값,,앞 도구 구입,V5,2:30,[추정],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=150s,2027-01-02
+GC074,북극 탑승 기계,Snowman Blower,4,120000000,작은 목록 글자에서 읽은 값,,앞 도구 구입,V5,2:30,[추정],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=150s,2027-01-02
+GC075,북극 탑승 기계,Toy Factory Crawler,5,190000000,작은 목록 글자에서 읽은 값,,앞 도구 구입,V5,2:30,[추정],https://www.youtube.com/watch?v=R_sZLkkH7Y8&t=150s,2027-01-02

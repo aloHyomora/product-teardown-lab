@@ -1,0 +1,21 @@
+ID,날짜_UTC,구분,이름,내용,코드 보상,검증 상태,출처,조사일_KST
+UP001,2026-11-17,출시,게임 생성,Universe 생성 시각 20:03 UTC,,[확인],https://games.roblox.com/v1/games?universeIds=10777397124,2027-01-02
+UP002,2026-11-28,기능,Archetype 뽑기,뽑기 관련 개발자 상품이 처음 등록된 날. 기능 공개일로 추정,,[추정],store.csv ST016~ST019,2027-01-02
+UP003,2026-12-04,새 월드,North Pole,이벤트 12-04 16:00~12-06 16:00 UTC. 등록은 시작 약 3일 전. 참가 표시 132명,,[확인],https://www.roblox.com/events/2370180567412114187,2027-01-02
+UP004,2026-12-08,기능,Sandstorm,서버 전체에 모래폭풍을 부르는 상품이 등록된 날. 기능 공개일로 추정,,[추정],store.csv ST028,2027-01-02
+UP005,2026-12-12,새 월드,Bone Canyon,"이벤트 12-12 16:00~12-13 16:00 UTC. 일주일 사냥과 그 주 한정 보상, 당일 코드를 예고. 참가 표시 4490명",,[확인],https://www.roblox.com/events/2956952319022989873,2027-01-02
+UP006,2026-12-15,버전,새 버전 1개,02:31 UTC,,[관찰],https://rocensus.com/games/10777397124,2027-01-02
+UP007,2026-12-17,버전,새 버전 1개,03:32 UTC,,[관찰],https://rocensus.com/games/10777397124,2027-01-02
+UP008,2026-12-19,버전,새 버전 3개,마지막 18:49 UTC,,[관찰],https://rocensus.com/games/10777397124,2027-01-02
+UP009,2026-12-21,버전,새 버전 2개,마지막 17:12 UTC. 17:24 UTC에 제목의 [UPD]를 뗌. 같은 날 Starter Tool·Next Tool 상품 등록(store.csv ST029·ST030),,[관찰],https://rocensus.com/games/10777397124,2027-01-02
+UP010,2026-12-22,버전,새 버전 1개,16:21 UTC,,[관찰],https://rocensus.com/games/10777397124,2027-01-02
+UP011,2026-12-23,버전,새 버전 3개,마지막 22:31 UTC,,[관찰],https://rocensus.com/games/10777397124,2027-01-02
+UP012,2026-12-26,새 월드,Mars,이벤트 12-26 16:00~12-27 16:00 UTC. 등록은 시작 약 3일 전. 참가 표시 4745명. 16:08 UTC에 제목을 [MARS]로 바꿈. 이날 새 버전 4개,,[확인],https://www.roblox.com/events/8567242349239992892,2027-01-02
+UP013,2027-01-01,버전,새 버전 2개,마지막 22:41 UTC. 바뀐 내용은 미확인,,[관찰],https://rocensus.com/games/10777397124,2027-01-02
+UP014,,코드,WELCOME,이름으로 보아 환영 코드,유물 점수 10 + 2x Cash 15분,[관찰],https://www.ggrecon.com/guides/dig-the-desert-codes/,2027-01-02
+UP015,,코드,5KLIKES,좋아요 5천 기념,유물 점수 150 + 2x Dig 30분,[관찰],https://www.ggrecon.com/guides/dig-the-desert-codes/,2027-01-02
+UP016,,코드,NORTHPOLE,North Pole 월드 이름. 12-13 영상에 언급됨,유물 점수 200 + 2x Dig 30분 (SuperCheats는 150점으로 적음),[관찰],https://www.ggrecon.com/guides/dig-the-desert-codes/ ; https://www.supercheats.com/dig-the-desert-codes,2027-01-02
+UP017,,코드,1MVISITS,방문 100만 기념,유물 점수 250 + 2x Cash 60분 (Beebom은 2x Dig로 적음),[관찰],https://www.ggrecon.com/guides/dig-the-desert-codes/ ; https://beebom.com/dig-the-desert-codes/,2027-01-02
+UP018,,코드,BONECANYON,Bone Canyon 월드 이름,유물 점수 300 + 2x Dig 60분,[관찰],https://www.ggrecon.com/guides/dig-the-desert-codes/,2027-01-02
+UP019,,코드,5MVISITS,방문 500만 기념. 12-27 목록에 새 코드로 표시. 방문 500만은 12-25 11시 UTC대에 넘김,유물 점수 300 + 2x Cash 60분,[관찰],https://www.ggrecon.com/guides/dig-the-desert-codes/ ; https://www.supercheats.com/dig-the-desert-codes,2027-01-02
+UP020,,코드,MARS,Mars 월드 이름. 12-27 목록에 새 코드로 표시,유물 점수 300 + 2x Dig 60분,[관찰],https://www.ggrecon.com/guides/dig-the-desert-codes/ ; https://www.supercheats.com/dig-the-desert-codes,2027-01-02
