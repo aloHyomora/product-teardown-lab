@@ -31,7 +31,7 @@ EDITIONS = {
 sve_labels = {
     'vehicles':'탈것 13종', 'onboarding':'첫 플레이', 'reset':'초기화와 보존', 'levels':'레벨별 성장 비용',
     'walk':'속도 설정 잔차', 'ABC':'성장 구조 비교', 'systems':'시스템 평가', 'experiments':'비교 실험',
-    'bm-audit':'판매 상품', 'market-peers':'시장과 비교 게임',
+    'bm-audit':'판매 상품', 'market-peers':'시장과 비교 게임', 'community-ops':'연령대와 커뮤니티 운영',
     **{'read-'+k:'영상 '+k+' 재판독' for k in 'RFSD'},
     'delta-76':'재판독 차이', 'prior-review':'선행 주장 검증', 'images':'본문 이미지', 'links':'외부 링크 점검',
     'game-levels':'선행 자료 · 레벨', 'game-states':'선행 자료 · 상태', 'bm-checks':'선행 자료 · 승리'

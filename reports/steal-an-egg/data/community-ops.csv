@@ -1,0 +1,64 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a1-유저-연령대와-커뮤니티-운영
+OP05,연령,2027-01-02,이 게임의 유저 나이,나이를 직접 밝힌 자료를 찾지 못함,,,[미확인],https://www.roblox.com/games/107778070777162,영어 웹 검색 기준. 로그인 뒤 자료와 비공개 대시보드는 보지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/107778070777162,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · and Collect Rare Pets,그룹 회원 수,137755792,명,[확인],https://www.roblox.com/communities/825735094,누적 회원이며 지금 활동하는 인원이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,Discord(공식) · Steal an Egg · 서버 ID 1536773161868198028,굿즈 공식몰 playsae.com이 같은 서버(초대 S9y7aJ5JxQ)를 연결. 서버 개설 2026-08-11로 게임 출시 뒤,689968,명,[확인],https://discord.gg/eggs,공식 API 직접 조회; 공식몰 링크 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP10,채널,2027-01-02,Discord(팬·공식 자칭) · Steal An Egg · 1443642055216595139,공식 연결 근거 없음. 서버 개설 2025-11-27로 게임 생성(2026-07-25)보다 8개월 앞섬. Pocket Tactics가 이 주소를 안내,347446,명,[확인],https://discord.gg/stealaegg,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP11,채널,2027-01-02,Discord(팬·공식 자칭) · Steal An Egg Official · 707752881134108723,공식 연결 근거 없음. 서버 개설 2020-05-07. 소개문이 검색어 나열,44609,명,[확인],https://discord.gg/stealanegg,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP12,채널,2027-01-02,X · @StealAnEggRblx,playsae.com 바닥글 링크,,,[미확인],https://x.com/StealAnEggRblx,계정 연결만 원문 직접 열람; 게시물 접근 실패,report.html#a1-유저-연령대와-커뮤니티-운영
+OP13,채널,2027-01-02,YouTube · Do Big (@dobigstudios),"playsae.com 링크와 채널 소개문이 서로 맞음. 소개문은 Steal a Brainrot, Grow a Garden, Steal an Egg을 담당작으로 적음",,,[확인],https://www.youtube.com/channel/UCT4o0-Ihohn8CKzPO7Ss6hw,원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP14,채널,2027-01-02,공식 사이트 · Steal An Egg 공식몰(Epic Drops 운영 표기),"게임 Place 107778070777162로 직접 연결, 공식 사이트로 표기, Roblox Approved Merchant 표시. Roblox 쪽에서 되짚는 링크는 확인 못함",,,[확인],https://playsae.com/,원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP15,채널,2027-01-02,Reddit · r/StealAnEggRoblox,운영 주체 확인 못함,,,[미확인],https://www.reddit.com/r/StealAnEggRoblox/,접근 실패,report.html#a1-유저-연령대와-커뮤니티-운영
+OP16,행사,2026-08-23 00:00,ADMIN ABUSE!? + New Zone,등록 4일 전,367362,알림 신청,[확인],https://www.roblox.com/events/4073678192131572359,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP17,행사,2026-08-30 00:00,MONSTERS ARE COMING...,등록 5일 전,5276801,알림 신청,[확인],https://www.roblox.com/events/4700307205033952014,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP18,행사,2026-09-06 00:00,⚠️ RIFTS ARE OPENING… ⚠️,등록 5일 전,13387603,알림 신청,[확인],https://www.roblox.com/events/2255520309497168470,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP19,행사,2026-09-13 00:00,☀️ ANGELS VS DEMONS 🔥,등록 7일 전,17594083,알림 신청,[확인],https://www.roblox.com/events/3414543093809152598,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP20,행사,2026-09-20 00:00,🕸️ SAMMY IS COMING 🕸️,등록 5일 전,19266625,알림 신청,[확인],https://www.roblox.com/events/1731613937834787497,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP21,행사,2026-09-27 00:00,DR. SCRAMBLE’S REVENGE 🧪,등록 7일 전,20966569,알림 신청,[확인],https://www.roblox.com/events/6472065313709097739,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP22,행사,2026-10-04 00:00,NEW BIOME IS COMING...,등록 7일 전,17687595,알림 신청,[확인],https://www.roblox.com/events/965562444665717388,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP23,행사,2026-10-11 00:00,Mounts are coming! 🐾,등록 7일 전,17391030,알림 신청,[확인],https://www.roblox.com/events/752499920631628450,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP24,행사,2026-10-18 00:00,Halloween Dimension🎃,등록 7일 전,16655969,알림 신청,[확인],https://www.roblox.com/events/2469722483213861487,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP25,행사,2026-10-25 00:00,Halloween PART 2,등록 7일 전,12116646,알림 신청,[확인],https://www.roblox.com/events/3079544932537598621,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP26,행사,2026-11-01 00:00,SAE: Jonas Brothers LIVE!,등록 7일 전,13249325,알림 신청,[확인],https://www.roblox.com/events/3914977301300904532,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP27,행사,2026-11-08 01:00,🛸NEW ALIEN BIOME,등록 7일 전,15814226,알림 신청,[확인],https://www.roblox.com/events/4549553723768177202,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP28,행사,2026-11-15 00:00,Black Market Dealer!,등록 5일 전,10656889,알림 신청,[확인],https://www.roblox.com/events/4694194470221120266,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP29,행사,2026-11-22 00:00,🦃 TURKEY TAKEOVER! 🦃,등록 7일 전,13202211,알림 신청,[확인],https://www.roblox.com/events/5497198185256452756,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP30,행사,2026-11-29 00:00,Frozen Awakening,등록 7일 전,11858665,알림 신청,[확인],https://www.roblox.com/events/2681290392827200143,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP31,행사,2026-12-06 00:00,🌨️ A Strange Chill,등록 6일 전,11399981,알림 신청,[확인],https://www.roblox.com/events/5136215816397783676,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP32,행사,2026-12-13 00:00,🎄 WRATH OF KRAMPUS,등록 7일 전,11293207,알림 신청,[확인],https://www.roblox.com/events/2224579986505990925,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP33,행사,2026-12-20 00:00,Krampus Is Coming,등록 7일 전,9619749,알림 신청,[확인],https://www.roblox.com/events/7933354412345524838,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP34,행사,2026-12-25 00:00,Christmas Admin Abuse #1,등록 5일 전,8030485,알림 신청,[확인],https://www.roblox.com/events/5054695509929886348,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP35,행사,2026-12-25 10:00,Christmas Admin Abuse #1,등록 9시간 전,1948960,알림 신청,[확인],https://www.roblox.com/events/144810960482337363,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP36,행사,2026-12-26 00:00,Krampus Final Showdown,등록 6일 전,4746647,알림 신청,[확인],https://www.roblox.com/events/7039678073853313655,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP37,행사,2026-12-27 00:00,Christmas Admin Abuse #3,등록 7일 전,6106932,알림 신청,[확인],https://www.roblox.com/events/1941541929177186935,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP38,행사,2027-01-02 00:00,NEW YEARS PARTY 🥳,등록 39시간 전,5552327,알림 신청,[확인],https://www.roblox.com/events/8803422334424842903,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP39,행사,2027-01-03 00:00,New Biome is Coming!,등록 8일 전 · 조회 시점에 시작 전,8529970,알림 신청,[확인],https://www.roblox.com/events/6799094475846189650,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP40,공지,2026-12-20 01:18,🎄Christmas UPDATE!🎄,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP41,공지,2026-12-16 15:45,TRADING IS COMING!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP42,공지,2026-12-06 01:10,🐺 UPDATE 16 - GUNNER THE BOUNTY HUNTER!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP43,공지,2026-11-29 00:59,❄️ UPDATE 15 IS LIVE! NEW BIOME,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP44,공지,2026-11-15 01:15,⚡ UPDATE 13 IS LIVE!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP45,공지,2026-11-10 05:32,ALIEN PLANET BIOME!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP46,공지,2026-11-01 01:32,🛸 UPDATE 10.5! - UPDATE IS HERE!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP47,공지,2026-10-25 01:40,🎃 UPDATE 10: HALLOWEEN PART 2 IS HERE! 👑,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP48,공지,2026-10-18 01:33,🎃 HALLOWEEN IS HERE! 👻,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP49,공지,2026-10-11 01:40,Mounts release! - #Update-8,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP50,공지,2026-09-20 00:54,🧪 UPDATE #5 IS LIVE! Dr. Scramble has arrived!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP51,공지,2026-09-13 02:09,😇🔥 UPDATE #4 - ANGELS VS DEMONS! 🔥😈,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP52,공지,2026-09-06 01:30,🌀 UPDATE #3 - RIFTS ARE OPENING! 🌀,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP53,공지,2026-08-30 01:23,🦖 UPDATE #2 IS LIVE!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP54,공지,2026-08-25 06:24,Game Update,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/825735094,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP55,코드,입력칸 2026-12-05,(무료 코드 없음),없음. 상점 맨 아래 입력칸만 있음 · 해당 없음 · 종료: 해당 없음,,,[관찰],https://eggping.com/codes,코드를 직접 입력하지 않음. 원문 직접 열람. Pocket Tactics와 PCGamesN(12-23)은 입력칸이 없다고 적어 옛 정보로 판단,report.html#a1-유저-연령대와-커뮤니티-운영
+OP56,코드,2026-12 중순 이전,(인형 구매자 개인 코드),Gingerbread Dragon 펫 · 공식몰 예약 구매 뒤 이메일 · 종료: 1회용. 웹에서 등록하면 24시간 안에 접속해야 함,,,[관찰],https://playsae.com/,"코드를 직접 입력하지 않음. 원문 직접 열람. 유료 29.99달러, 환불 불가 표기",report.html#a1-유저-연령대와-커뮤니티-운영
+OP57,운영,2026-08 (22일 업데이트 1 이전),거래 위험,복제 펫이 늘자 유저끼리 주던 선물 기능을 껐다.,,,[관찰],https://wotpack.ru/en/treyd-v-ukradi-yaytso-mozhno-li-obmenivatsya-pitomtsami/,원문 직접 열람. 공략 매체 1곳,report.html#a1-유저-연령대와-커뮤니티-운영
+OP58,운영,2026-08-24,접속 중단 공지,게임이 내려간 날 21:24 UTC에 소유자가 그룹에 글을 올려 중단 사실과 Roblox와 협의 중임을 알렸다. 이유는 적지 않았다. 반응: 중단 전에 훈련대의 짧은 영상 피드를 비판하는 반응이 퍼졌다.,,,[확인],https://groups.roblox.com/v1/groups/825735094/announcements,공식 API 직접 조회; 반응은 GamesRadar 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP59,운영,2026-08-25,플랫폼 규제,Roblox가 영상 피드 시청에 보상을 거는 게임을 Kids·Select에서 막았다. 게임은 피드를 뺀 채 돌아왔다. Roblox 공지는 이 게임 이름을 적지 않았다. 반응: 개발자 포럼과 매체 댓글에서 환영하는 반응이 소개됐다.,,,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-new-restrictions-on-reward-driven-media-feeds/4829188,원문 직접 열람; 복귀는 TechSpot·eGamers 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP60,운영,2026-12-05,코드 기능,상점 아래에 코드 입력칸을 넣었지만 무료 코드는 내지 않았다. 반응: 다른 알 게임의 코드를 섞은 가짜 목록이 퍼졌다.,,,[확인],https://www.gamsgo.com/blog/steal-an-egg-codes,원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP61,운영,2026-12-16~18,예고와 연기,"16일 그룹에 주말 거래 도입을 알렸다가 18일 Discord에서 연기했다. 행사 제목에서도 거래를 뺐다. 그룹 공지에는 연기 글이 없다. 반응: 거래를 기대하고 접속한 유저가 있었고, Reddit에는 계정 판매와 중개인 글이 같이 보였다고 한다.",,,[관찰],https://timesaver.gg/blog/steal-an-egg-trading,원문 직접 열람(Discord 원문은 팬 위키를 거친 인용); 16일 글은 공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP62,운영,2026-12-24~26,명절 편성,사흘 연속 관리자 행사를 열고 일정을 19일에 한꺼번에 알렸다.,,,[확인],https://groups.roblox.com/v1/groups/825735094/announcements,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP63,운영,2026-12-30 무렵,부정행위,확인된 공식 발표는 없다. 팬 서버에서는 의심 계정을 따로 모은 서버로 보낸다는 말이 나왔다. 반응: 이의 제기 방법이 없다는 불만과 자동 사냥이 희귀 펫을 쓸어 간다는 불만이 있었다.,,,[미확인],https://discord.com/topics/1517934060293460140,원문 직접 열람. 팬 서버 대화의 자동 요약이라 사실 여부는 미확인,report.html#a1-유저-연령대와-커뮤니티-운영

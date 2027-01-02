@@ -1,0 +1,40 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a7-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a7-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a7-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a7-유저-연령대와-커뮤니티-운영
+OP05,연령,2027-01-02,이 게임의 유저 나이,나이를 직접 밝힌 자료를 찾지 못함,,,[미확인],https://www.roblox.com/games/113191753203169,영어 웹 검색 기준. 로그인 뒤 자료와 비공개 대시보드는 보지 않음,report.html#a7-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Mild · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/113191753203169,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a7-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a7-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · Sushi Deluxe Studios,그룹 회원 수,2229762,명,[확인],https://www.roblox.com/communities/819859458,누적 회원이며 지금 활동하는 인원이 아님,report.html#a7-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,Discord · CALAMITY (서버 생성 2026-10-27),공식을 자처하는 Trello가 유일한 본 서버로 지정. Beebom·Khel Now·Dexerto FR도 같은 서버로 연결. Discord 인증 표시 없음. 게임 설명과 그룹 공지에는 링크 없음,305746,명,[확인],https://discord.gg/calamitygame,1차 원문 직접 확인(초대 API). 공식성은 간접 근거,report.html#a7-유저-연령대와-커뮤니티-운영
+OP10,채널,2027-01-02,Discord(비공식 추정) · Roblox Calamity Official (서버 생성 2023-12-23),이름은 공식이나 근거 없음. Trello의 공식 링크 목록에 없고 게임보다 약 3년 먼저 만들어진 서버,354168,명,[확인],https://discord.gg/calamityrblx,1차 원문 직접 확인(초대 API). 비공식·사칭 여부는 추정,report.html#a7-유저-연령대와-커뮤니티-운영
+OP11,채널,2027-01-02,Discord(비공식 추정) · CALAMITY Roblox Discord | Official (서버 생성 2026-06-19),이름은 공식이나 근거 없음. Trello의 공식 링크 목록에 없음. 일부 코드 기사가 공식으로 소개(검색 요약),150723,명,[확인],https://discord.gg/robloxcalamity,1차 원문 직접 확인(초대 API). 비공식·사칭 여부는 추정,report.html#a7-유저-연령대와-커뮤니티-운영
+OP12,채널,2027-01-02,Discord(지원) · Calamity 지원 서버,Trello가 질문·신고용 공식 서버로 안내. 안내된 초대는 만료 응답,,,[관찰],https://trello.com/c/QYLOYA2Z,초대 만료(API 확인),report.html#a7-유저-연령대와-커뮤니티-운영
+OP13,채널,2027-01-02,Trello · Calamity Official,보드가 공식이라고 밝힘. All Things How는 2026-12-29 기준 게임 페이지·메뉴·그룹 어디에도 Trello 링크가 없다고 기록해 공식성에 상충이 있음,,,[확인],https://trello.com/b/K8NvypWm/calamity-official,1차 원문 직접 확인. 공식성 상충,report.html#a7-유저-연령대와-커뮤니티-운영
+OP14,행사,2027-01-03 07:30,UPDATE 1,등록 4일 전 · 조회 시점에 시작 전,527466,알림 신청,[확인],https://www.roblox.com/events/1121955702464709392,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP15,공지,2027-01-01 15:28,Happy New Year’s!! 🎉,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP16,공지,2026-10-19 14:42,New Horror Game!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP17,공지,2026-09-28 05:12,We just released a new game!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP18,공지,2026-09-08 02:49,New Game Alert!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP19,공지,2026-08-08 20:50,New Game Alert!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP20,공지,2026-07-15 09:46,New Update For Complex Furnishings!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP21,공지,2026-07-14 06:06,Upcoming Update!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP22,공지,2026-07-09 11:38,We just released a new game!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP23,공지,2026-06-02 11:07,Notice,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP24,공지,2026-05-03 11:03,New Game!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP25,공지,2026-04-22 14:52,New Game!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP26,공지,2026-03-25 09:10,Shinjuku Part 1,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP27,공지,2026-03-09 07:21,Update,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP28,공지,2026-03-07 01:34,Jujutsu Kaisen Incremental Update,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP29,공지,2026-03-05 15:24,Jujutsu Kaisen Incremental,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP30,공지,2026-03-04 04:36,Culling Games pt2 today!!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/819859458,삭제된 글은 셀 수 없음. 한국 시각,report.html#a7-유저-연령대와-커뮤니티-운영
+OP31,코드,해당 없음,(코드 기능 없음),해당 없음 · 제목 화면·M 메뉴·설정 6개 구역·휴대전화 앱에 입력창이 없다고 확인된 기록 · 종료: 해당 없음,,,[관찰],https://allthings.how/calamity-roblox-codes/,코드를 직접 입력하지 않음. 제3자 원문 직접 확인 2곳(2027-01-01),report.html#a7-유저-연령대와-커뮤니티-운영
+OP32,운영,2026-06-02,커뮤니티 이전,그룹을 새 거점으로 정하고 매달 한 작품 이상 내겠다고 공지. 이전 작품 팬에게 개편을 기다려 달라고 안내 반응: 공지 반응 합계 586개(조회 시점),,,[확인],https://groups.roblox.com/v1/groups/819859458,1차 원문 직접 확인(공식 API),report.html#a7-유저-연령대와-커뮤니티-운영
+OP33,운영,2026-10-27,출시 전 모집,전용 Discord 서버 생성. 유료 선공개 약 7주 전이다. 서버 ID에서 계산한 날짜,,,[확인],https://discord.gg/calamitygame,1차 원문 직접 확인(계산),report.html#a7-유저-연령대와-커뮤니티-운영
+OP34,운영,2026-12-16,유료 선공개,유료 선공개 시작. 직후 800에서 400 로벅스로 인하됐다는 보도,,,[미확인],https://bo3.gg/games/articles/calamity-early-access,검색 요약만 확인,report.html#a7-유저-연령대와-커뮤니티-운영
+OP35,운영,2026-12-21,사칭 대응,Trello 맨 앞에 지정된 Discord만 쓰라는 경고와 공식 링크 목록 게시. 팀원 사칭 금지도 적음 반응: 공식을 내세운 다른 서버 두 곳이 1월 2일에도 운영 중,,,[확인],https://trello.com/c/vej4qFeX,1차 원문 직접 확인,report.html#a7-유저-연령대와-커뮤니티-운영
+OP36,운영,2026-12-22,장애 보상,Roblox 심사로 게임이 잠시 내려간 뒤 무료 재추첨 80회와 선공개 기간 연장 보도,,,[미확인],https://bo3.gg/games/articles/calamity-early-access,검색 요약만 확인(본문 접근 실패),report.html#a7-유저-연령대와-커뮤니티-운영
+OP37,운영,2026-12-22,패치 기록,"Trello 변경 기록에 기술 조정, 무기 강화 초기화 오류 수정, 모바일·컨트롤러 화면 개선 게시",,,[확인],https://trello.com/c/IMBQxCZl,1차 원문 직접 확인,report.html#a7-유저-연령대와-커뮤니티-운영
+OP38,운영,2026-12-30,업데이트 예고,UPDATE 1을 사흘 앞서 이벤트로 등록. 내용은 새 콘텐츠라고만 표시,,,[확인],https://www.roblox.com/events/1121955702464709392,1차 원문 직접 확인(공식 API),report.html#a7-유저-연령대와-커뮤니티-운영
+OP39,운영,2027-01-01,그룹 공지,"새해 인사와 감사 게시. 수집된 최근 공지 10건 중 이 게임을 언급한 첫 글이다. 출시·장애 공지는 그룹에 없음 반응: 공지 반응 합계 7,052개(조회 시점)",,,[확인],https://groups.roblox.com/v1/groups/819859458,1차 원문 직접 확인(공식 API),report.html#a7-유저-연령대와-커뮤니티-운영

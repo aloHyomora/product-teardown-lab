@@ -1,0 +1,21 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a1-유저-연령대와-커뮤니티-운영
+OP05,연령,2027-01-02,이 게임의 유저 나이,나이를 직접 밝힌 자료를 찾지 못함,,,[미확인],https://www.roblox.com/games/117954458043621,영어 웹 검색 기준. 로그인 뒤 자료와 비공개 대시보드는 보지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Mild · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/117954458043621,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · 2CCU ClassMates,그룹 회원 수,1276709,명,[확인],https://www.roblox.com/communities/574542910,누적 회원이며 지금 활동하는 인원이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,Discord · Don't Get Kicked! (서버 생성 2026-12-21),서버 소개가 공식 서버라고 적음. Beebom·TechWiser가 공식으로 연결. Dexerto는 2026-12-30 공식 서버가 없다고 적어 상충. Discord 인증 표시 없음,1777,명,[확인],https://discord.gg/kicked,1차 원문 직접 확인(초대 API). 공식성 상충,report.html#a1-유저-연령대와-커뮤니티-운영
+OP10,행사,2026-12-28 02:00,New Boxes Feature !,등록 44시간 전,82,알림 신청,[확인],https://www.roblox.com/events/8738489580432523895,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP11,행사,2027-01-02 09:00,Giant Hall Weekend,등록 2일 전,9231,알림 신청,[확인],https://www.roblox.com/events/7332453622466347658,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP12,코드,2027-01-01(등재),4MVISITS,현금(금액 미확인) · 미확인(Discord 코드 채널로 추정) · 종료: 사용 가능으로 표시,,,[관찰],https://techwiser.com/dont-get-kicked-codes/,코드를 직접 입력하지 않음. 제3자 원문 직접 확인 1곳. 둘째 독립 자료 없음. All Things How는 1월 1일 게임 페이지와 그룹에 새 코드가 없다고 기록,report.html#a1-유저-연령대와-커뮤니티-운영
+OP13,코드,2026-12-30 이전,KICKME,$125 · 미확인 · 종료: 사용 가능(12월 31일 입력 기록),,,[관찰],https://www.ggrecon.com/guides/dont-get-kicked-codes/,코드를 직접 입력하지 않음. 제3자 원문 직접 확인 2곳,report.html#a1-유저-연령대와-커뮤니티-운영
+OP14,코드,2026-12-25,CHRISTMAS,$300 · Roblox 그룹 공지(재인용) · 종료: 사용 가능(12월 31일 입력 기록),,,[관찰],https://allthings.how/dont-get-kicked-codes/,코드를 직접 입력하지 않음. 제3자 원문 직접 확인 2곳. 공식 API의 그룹 공지는 0건,report.html#a1-유저-연령대와-커뮤니티-운영
+OP15,코드,2026-12-27 이전,WELCOME,$75 · 공식 게임 설명란 · 종료: 사용 가능(12월 30일 입력 기록),,,[관찰],https://www.roblox.com/games/117954458043621/Dont-Get-Kicked,코드를 직접 입력하지 않음. 1차 원문 직접 확인 + 제3자 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP16,운영,2026-12-21,출시 직후 모집,"경험 생성 다음 날 Discord 서버 생성. 서버 ID에서 계산한 날짜 반응: 1월 2일 1,777명으로 그룹 회원 127만 명에 비해 작음",,,[확인],https://discord.gg/kicked,1차 원문 직접 확인(계산),report.html#a1-유저-연령대와-커뮤니티-운영
+OP17,운영,2026-12-25,코드 배포,Roblox 그룹에 CHRISTMAS 코드 게시 반응: 12월 31일까지 입력 성공 기록,,,[관찰],https://allthings.how/dont-get-kicked-codes/,제3자 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP18,운영,2026-12-25,업데이트 예고,상자 기능을 이틀 앞서 이벤트로 등록. 12월 27일 17시 UTC부터 1시간,,,[확인],https://www.roblox.com/events/8738489580432523895,1차 원문 직접 확인(공식 API),report.html#a1-유저-연령대와-커뮤니티-운영
+OP19,운영,2026-12-30,참여 보상 확인,게임 좋아요와 그룹 가입에 비눗방울 장난을 주는 선물 버튼이 기록됨. 도입일은 미확인,,,[관찰],https://beebom.com/dont-get-kicked-codes/,제3자 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP20,운영,2026-12-30,행사 예고,1월 2일부터 48시간 여는 대강당 행사를 이틀 앞서 등록,,,[확인],https://www.roblox.com/events/7332453622466347658,1차 원문 직접 확인(공식 API),report.html#a1-유저-연령대와-커뮤니티-운영

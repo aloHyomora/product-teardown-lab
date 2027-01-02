@@ -1,0 +1,32 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a1-유저-연령대와-커뮤니티-운영
+OP05,연령,2026년,호주 18세 이상 플레이 시간 순위,1위,1,위,[관찰],https://www.digitalreviews.net/news/industry-news/australia-most-played-roblox-games-2026/,호주 한정. 이용 시간 기준이며 이 게임 안의 성인 비율이 아님. 호주 전체 순위는 4위,report.html#a1-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Moderate · 9세 미만 Kids 계정은 이용할 수 없는 등급,,,[확인],https://www.roblox.com/games/142823291,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · Murder Mystery,그룹 회원 수,4793063,명,[확인],https://www.roblox.com/communities/1030692,누적 회원이며 지금 활동하는 인원이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,Discord · Murder Mystery 2,서버 소개문이 공식 커뮤니티라고 밝힘. Pocket Tactics와 All Things How의 공식 링크(pnpbbtZ)가 같은 서버,626319,명,[관찰],https://discord.gg/murdermystery2,직접 확인(Discord API). 공식성은 자기소개와 2개 매체 기준,report.html#a1-유저-연령대와-커뮤니티-운영
+OP10,채널,2027-01-02,Discord(팬) · Magnificent Murderers,짧은 주소 mm2를 쓰지만 팬 거래 서버로 소개됨,87832,명,[확인],https://discord.gg/mm2,직접 확인(Discord API),report.html#a1-유저-연령대와-커뮤니티-운영
+OP11,채널,2027-01-02,Discord(팬) · MM2 Trading & Values,제작자 이름을 주소로 쓰지만 거래 커뮤니티로 소개됨. 공식 근거 없음,20003,명,[확인],https://discord.gg/nikilis,직접 확인(Discord API),report.html#a1-유저-연령대와-커뮤니티-운영
+OP12,채널,2027-01-02,X · @nikilisrbx,Pocket Tactics가 제작자 계정으로 안내,,,[미확인],https://x.com/nikilisrbx,접근 실패: 비로그인 요청은 화면 껍데기만 반환해 게시물을 읽지 못함,report.html#a1-유저-연령대와-커뮤니티-운영
+OP13,채널,2027-01-02,YouTube · Nikilis,채널 페이지에 MM2 게임 링크가 있음,,,[미확인],https://www.youtube.com/@Nikilis,직접 확인(채널 존재). 활동 여부 미확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP14,행사,2026-07-24 06:00,Summer 2026,등록 25시간 전,982964,알림 신청,[확인],https://www.roblox.com/events/2246431876220846708,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP15,행사,2026-10-19 04:00,Halloween 2026,등록 19시간 전,598637,알림 신청,[확인],https://www.roblox.com/events/7505344944098378506,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP16,행사,2026-12-19 05:00,Christmas 2026,등록 3시간 전,85566,알림 신청,[확인],https://www.roblox.com/events/2703420835546399367,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP17,코드,미확인,(현재 유효 코드 없음),보관함의 입력 칸은 남아 있다고 안내. 과거에는 Discord와 제작자 X,,,[관찰],https://www.pockettactics.com/murder-mystery-2/codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP18,코드,미확인,COMB4T2,Combat II 칼 · 미확인 · 종료: 만료,,,[관찰],https://allthings.how/murder-mystery-2-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP19,코드,미확인,PR1SM,Prism 칼 · 미확인 · 종료: 만료,,,[관찰],https://allthings.how/murder-mystery-2-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP20,코드,미확인,AL3X,Alex 칼 · 미확인 · 종료: 만료,,,[관찰],https://allthings.how/murder-mystery-2-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP21,코드,미확인,C0RL,Corl 칼 · 미확인 · 종료: 만료,,,[관찰],https://allthings.how/murder-mystery-2-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP22,코드,미확인,D3NIS,Denis 칼 · 미확인 · 종료: 만료,,,[관찰],https://allthings.how/murder-mystery-2-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP23,코드,미확인,SK3TCH,Sketchy 칼 · 미확인 · 종료: 만료,,,[관찰],https://allthings.how/murder-mystery-2-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP24,코드,미확인,SUB0,Sub 칼 · 미확인 · 종료: 만료,,,[관찰],https://allthings.how/murder-mystery-2-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP25,코드,미확인,HW2017,호박 펫 · 미확인 · 종료: 만료,,,[관찰],https://allthings.how/murder-mystery-2-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP26,운영,2017,복제 사고,칼이 대량 복제되자 거래를 잠시 닫았다. 반응: Corrupt 등은 값이 회복됐지만 일부 칼은 회복하지 못했다는 설명,,,[관찰],https://rowatcher.com/news/murder-mystery-2-trading-guide-2026-how-the-knife-economy-works,직접 확인(2차 자료). 1개 자료,report.html#a1-유저-연령대와-커뮤니티-운영
+OP27,운영,2021-12-28,거래 제한,복제를 막으려고 레벨 10부터 거래하게 했다.,,,[관찰],https://mm2wiki.org/wiki/trading/,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP28,운영,2022-01,거래 악용,교환할 수 없는 효과와 라디오를 거래 창에 올려 상대를 속이는 악용이 퍼졌다. 반응: 받은 사람에게는 물건이 들어오지 않음. 제작자 공지는 못 찾음,,,[관찰],https://mm2wiki.org/wiki/trading/,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP29,운영,2026-10-22~30,시즌 시세 급락,핼러윈 칼 Embersickle의 비공식 시세가 8일 동안 250에서 80으로 내렸다. 반응: 첫 주에 산 사람이 손해를 볼 수 있음,,,[관찰],https://timesaver.gg/blog/mm2-scams,직접 확인(2차 자료). 아이템 판매처 자료,report.html#a1-유저-연령대와-커뮤니티-운영
+OP30,운영,2026-11-27 확인,사기와 복구,"계정 탈취, 마지막 순간 바꿔치기, 가짜 중개인 등 10가지 수법이 정리됐다. 반응: 수락한 거래를 되돌리는 공식 절차는 찾지 못했다는 설명",,,[관찰],https://timesaver.gg/blog/mm2-scams,직접 확인(2차 자료). 아이템 판매처 자료,report.html#a1-유저-연령대와-커뮤니티-운영
+OP31,운영,2026-12-18,시즌 공지,크리스마스 행사를 공식 이벤트로 등록했다. 2026년 공식 이벤트는 시즌 4건뿐이다.,,,[확인],https://www.roblox.com/games/142823291,직접 확인(공식),report.html#a1-유저-연령대와-커뮤니티-운영

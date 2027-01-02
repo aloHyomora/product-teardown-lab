@@ -106,7 +106,7 @@ blockquote p:first-child {font-size:.89rem;color:var(--teal);margin-bottom:6px}
   scrollbar-width:thin;overscroll-behavior:contain}
 #nav .group {padding:17px 12px 4px;color:var(--muted);font-size:.76rem;font-weight:750}
 #nav a {display:flex;align-items:center;gap:10px;min-height:34px;text-decoration:none;color:#264959;font-size:.9rem;border-radius:7px;padding:4px 10px}
-#nav a small {font-size:.74rem;color:#5e747c}
+#nav a small {flex:none;font-size:.74rem;color:#5e747c}
 #nav a:hover {background:#e6efec}
 #nav a[aria-current] {background:#d6eee7;color:#005247;font-weight:730}
 #nav a.overview-link {font-weight:740}

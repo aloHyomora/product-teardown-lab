@@ -1,0 +1,56 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a1-유저-연령대와-커뮤니티-운영
+OP05,연령,2027-01-02,이 게임의 유저 나이,나이를 직접 밝힌 자료를 찾지 못함,,,[미확인],https://www.roblox.com/games/86473586185495,영어 웹 검색 기준. 로그인 뒤 자료와 비공개 대시보드는 보지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/86473586185495,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · CloudyHouse Studio,그룹 회원 수,839924,명,[확인],https://www.roblox.com/communities/53272871,누적 회원이며 지금 활동하는 인원이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,Discord(공식 유력) · Chop a Tree and Grow an Egg · 1576877261209206834,서버 소개문이 공식 커뮤니티로 표기하고 서로 다른 매체 6곳이 같은 초대를 안내. 개설 2026-11-30. 게임 페이지의 소셜 링크는 로그인 필요로 직접 대조 못함,51285,명,[확인],https://discord.com/invite/JcaRBhhFWg,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP10,채널,2027-01-02,Discord(무관·소형) · Chop a Tree and Grow an Egg · 1586098655553654927,공식 근거 없음. 짧은 주소만 선점,25,명,[확인],https://discord.gg/chopatree,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP11,행사,2026-12-05 22:00,🔥ADMIN ABUSE,등록 24시간 전,2806,알림 신청,[확인],https://www.roblox.com/events/4766336270817428068,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP12,행사,2026-12-12 22:00,The Arrival of the Titans,등록 3일 전,18053,알림 신청,[확인],https://www.roblox.com/events/7903856595881296500,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP13,행사,2026-12-20 00:00,???,등록 5일 전,376932,알림 신청,[확인],https://www.roblox.com/events/9019336556252627613,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP14,행사,2026-12-24 22:00,Christmas Admin Abuse #1,등록 42시간 전,379640,알림 신청,[확인],https://www.roblox.com/events/7840575794020745807,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP15,행사,2026-12-25 22:00,CHRISTMAS UPDATE,등록 7일 전,479681,알림 신청,[확인],https://www.roblox.com/events/3022711051530666597,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP16,행사,2026-12-26 22:00,Christmas Admin Abuse #3,등록 4일 전,422154,알림 신청,[확인],https://www.roblox.com/events/170642369557955122,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP17,행사,2027-01-02 22:00,NEXT UPDATE!,등록 7일 전 · 조회 시점에 시작 전,658499,알림 신청,[확인],https://www.roblox.com/events/828854510605697671,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP18,공지,2026-12-20 00:10,🎄 THE CHRISTMAS UPDATE IS LIVE! 🎄,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP19,공지,2026-12-13 22:02,🛠️ PATCH #1,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP20,공지,2026-12-12 21:56,🥚UPDATE 14: THE GIANT EGG RETURNS!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP21,공지,2026-12-10 07:04,Fall of the Titan,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP22,공지,2026-12-07 20:41,🍫 MINOR UPDATE #2 IS OUT! 🥚,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP23,공지,2026-12-05 21:51,🌋 UPDATE 13 IS LIVE! 🌋,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP24,공지,2026-12-05 18:53,☄️ GIANT EGG EVENT - TODAY! 🥚,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP25,공지,2026-12-05 04:28,🔥 FIRST ADMIN ABUSE + HUGE UPDATE 🔥,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP26,공지,2026-11-30 23:17,🎄 UPDATE 12: CHRISTMAS IS HERE! 🎅,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP27,공지,2026-11-28 00:15,📢 CHOP A TREE AND GROW AN EGG — UPDATE 11 🥚🐉,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP28,공지,2026-11-23 20:39,🪓 UPDATE 10 IS HERE! 🪓,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP29,공지,2026-11-18 19:19,💎 UPDATE 9 IS HERE! 💎,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP30,공지,2026-11-17 01:55,🎉 UPDATE #8 IS HERE! 🎉,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP31,공지,2026-11-14 18:17,UPDATE #7 👥🗺️,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP32,공지,2026-11-13 22:02,UPDATE #6 🐾🏅,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP33,공지,2026-11-13 01:32,UPDATE #5 🥚🍎,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP34,공지,2026-11-11 18:46,🌳 UPDATE #4 🥚,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP35,공지,2026-11-09 16:35,🌌 UPDATE #2: CELESTIAL 🌌,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP36,공지,2026-11-07 18:56,📢 GROW AN EGG — UPDATE #1 🥚🌳,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP37,공지,2026-11-06 17:59,🥚 GROW AN EGG IS LIVE! 🥚,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/53272871,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP38,코드,2026-12-19,CHRISTMAS,"힘 3배 + 캐시 3배, 10분 · 그룹 공지 · 종료: 01-01 기준 유효로 게재",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP39,코드,2026-12-13,BOB,"힘 5배 + 캐시 2배, 20분 · 그룹 공지 · 종료: 01-01 기준 유효로 게재",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람. Dexerto는 10분으로 적어 공지와 다름,report.html#a1-유저-연령대와-커뮤니티-운영
+OP40,코드,2026-12-12,GIANTEGG,"훈련(힘) 2배 + 캐시 2배, 10분 · 그룹 공지 · 종료: 01-01 기준 유효로 게재",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP41,코드,2026-12-07,CHOCOTRADE,"훈련(힘) 2배 + 캐시 2배, 10분 (+초콜릿 10개는 매체 기재) · 그룹 공지 · 종료: 01-01 기준 유효로 게재",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP42,코드,2026-12-07 이전,200FRUITS,"훈련(힘) 2배 + 캐시 2배, 10분 + 초콜릿 25개 · 그룹 공지는 유효 사실만 언급, 첫 공개 경로 미확인 · 종료: 01-01 기준 유효로 게재",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP43,코드,2026-12-05,METEOR,"훈련(힘) 2배 + 캐시 2배, 10분 · 그룹 공지 · 종료: 01-01 기준 유효로 게재",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP44,코드,2026-11-30,SANTA,"훈련(힘) 2배 + 캐시 2배, 10분 · 그룹 공지 · 종료: 01-01 기준 유효로 게재",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP45,코드,2026-11-27,UPDATE11,"훈련(힘) 2배 + 캐시 2배, 10분 · 그룹 공지 · 종료: 만료로 게재(날짜 미상)",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람. 만료 여부는 매체끼리 엇갈림,report.html#a1-유저-연령대와-커뮤니티-운영
+OP46,코드,2026-11-23,UPDATE10,"훈련(힘) 2배 + 캐시 2배, 10분 · 그룹 공지 · 종료: 만료로 게재(날짜 미상)",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP47,코드,2026-11-18,UPDATE9,"훈련(힘) 2배 + 캐시 2배, 10분 · 그룹 공지 · 종료: 만료로 게재(날짜 미상)",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP48,코드,2026-11-16,UPDATE8,"힘 2배 + 캐시 2배, 10분(매체 기재) · 그룹 공지 · 종료: 만료로 게재(날짜 미상)",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영
+OP49,코드,2026-11-13,UPDATE6,"훈련(힘) 2배 + 캐시 2배, 10분 · 그룹 공지 · 종료: 만료로 게재(날짜 미상)",,,[관찰],https://groups.roblox.com/v1/groups/53272871/announcements,코드를 직접 입력하지 않음. 원문 직접 열람. 공지에서 찾은 첫 코드,report.html#a1-유저-연령대와-커뮤니티-운영
+OP50,운영,2026-11-06~12-19,공지 주기,44일 동안 그룹 공지 20건을 올렸다. 업데이트 번호와 코드를 같은 글에 묶었다.,,,[확인],https://groups.roblox.com/v1/groups/53272871/announcements,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP51,운영,2026-12-05,공동 행사,모든 서버가 알 하나를 함께 채우는 첫 관리자 행사를 열었다. 시각을 세 시간대로 적고 먼저 나간 사람의 보상도 안내했다.,,,[확인],https://groups.roblox.com/v1/groups/53272871/announcements,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP52,운영,2026-12-07,버그·부정행위,과일 복제 버그를 고치고 거래 안전과 부정행위 방지를 강화했다고 알렸다.,,,[확인],https://groups.roblox.com/v1/groups/53272871/announcements,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP53,운영,2026-12-13,의견 반영,희귀 펫 알림을 전용 채팅 탭으로 옮기며 유저 투표 결과라고 밝혔다. 실수 구매를 막는 확인 단계도 넣었다. 반응: 투표 원문은 확인 못함,,,[확인],https://groups.roblox.com/v1/groups/53272871/announcements,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP54,운영,2026-12-19,안내 불일치,그룹 공지는 크리스마스 행사가 1월 2일에 끝난다고 적었고 게임 설명은 1월 7일이라고 적었다.,,,[확인],https://groups.roblox.com/v1/groups/53272871/announcements,공식 API 직접 조회,report.html#a1-유저-연령대와-커뮤니티-운영
+OP55,운영,2026-12-27,현금 거래,제작사와 무관한 업체가 게임 재화와 아이템을 현금으로 판다. 제작사의 대응은 찾지 못했다.,,,[확인],https://timesaver.gg/blog/chop-a-tree-and-grow-an-egg-codes,원문 직접 열람,report.html#a1-유저-연령대와-커뮤니티-운영

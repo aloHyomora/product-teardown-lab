@@ -1,0 +1,32 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a1-유저-연령대와-커뮤니티-운영
+OP05,연령,2027-01-02,이 게임의 유저 나이,나이를 직접 밝힌 자료를 찾지 못함,,,[미확인],https://www.roblox.com/games/111608858745844,영어 웹 검색 기준. 로그인 뒤 자료와 비공개 대시보드는 보지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/111608858745844,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · Thrift Alchemy,그룹 회원 수,4123016,명,[확인],https://www.roblox.com/communities/783933330,누적 회원이며 지금 활동하는 인원이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,TikTok · @strelitxzia,"프로필에 게임 개발자라고 쓰고 그룹 소유자와 같은 Roblox 계정명을 적음. 동영상 26개, 좋아요 59만 6,500개",3807,명,[확인],https://www.tiktok.com/@strelitxzia,1차 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP10,채널,2027-01-02,Discord(비공식 추정) · Thrift Off Roblox (서버 생성 2026-12-22),공식 근거 없음. 서버 이름에 서버 호스팅 광고 문구가 있고 소개가 검색어 나열에 가까움. Destructoid는 공식 Discord가 없다고 소개(검색 요약),12874,명,[확인],https://discord.gg/thriftoff,1차 원문 직접 확인(초대 API). 비공식 여부는 추정,report.html#a1-유저-연령대와-커뮤니티-운영
+OP11,채널,2027-01-02,팬 위키 · Thrift Off Wiki,팬 사이트. 개발자가 패치 노트를 내지 않는다며 화면과 상점 변화를 대신 기록,,,[관찰],https://thriftoff.wiki/updates/,1차 원문 직접 확인(팬 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP12,행사,2026-12-20 04:00,WEEKLY CONTESTS!,등록 9일 전,63811,알림 신청,[확인],https://www.roblox.com/events/6690769675952980735,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP13,행사,2026-12-31 01:00,DUO MODE! 👯,등록 3일 전,445425,알림 신청,[확인],https://www.roblox.com/events/8297986218539483787,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP14,공지,2027-01-01 09:00,Happy New Year! 🎆 ✨,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/783933330,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP15,공지,2026-12-30 09:33,What's New and Coming✨,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/783933330,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP16,공지,2026-12-25 09:44,New Code! 💵🎄,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/783933330,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP17,공지,2026-12-21 07:09,A little thank you 💗,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/783933330,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP18,공지,2026-12-13 08:37,Thrift Off Release!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/783933330,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP19,코드,2027-01-01,HAPPY2027,"현금 2,027 · Roblox 그룹 공지 · 종료: 2027-01-07 종료 예정(영국 시각)",,,[관찰],https://groups.roblox.com/v1/groups/783933330,코드를 직접 입력하지 않음. 1차 원문 직접 확인(공식 API 공지) + 제3자 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP20,코드,2027-01-01,GOLDENHOUR,금색 파티 의상 3점 · Roblox 그룹 공지 · 종료: 2027-01-07 종료 예정(영국 시각),,,[관찰],https://groups.roblox.com/v1/groups/783933330,코드를 직접 입력하지 않음. 1차 원문 직접 확인(공식 API 공지) + 제3자 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP21,코드,2027-01-01,3WEEKS,"딸기 케이크 가방, 현금 1,000 · Roblox 그룹 공지 · 종료: 2027-01-07 종료 예정(영국 시각)",,,[관찰],https://groups.roblox.com/v1/groups/783933330,코드를 직접 입력하지 않음. 1차 원문 직접 확인(공식 API 공지) + 제3자 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP22,코드,2027-01-01,MIDNIGHT,개인 재입고 1회 · Roblox 그룹 공지 · 종료: 만료(2027-01-01 하루 한정),,,[관찰],https://groups.roblox.com/v1/groups/783933330,코드를 직접 입력하지 않음. 1차 원문 직접 확인(공식 API 공지) + 제3자 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP23,코드,2026-12-25,MERRYTHRIFT,"현금 2,000, 한정 의상 4점 · Roblox 그룹 공지, 게임 안 새 소식 창 · 종료: 종료일 미공개. 12월 30일 입력 기록",,,[관찰],https://groups.roblox.com/v1/groups/783933330,코드를 직접 입력하지 않음. 1차 원문 직접 확인(공식 API 공지) + 제3자 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP24,운영,2026-12-12,첫 공지,"소유자가 출시 인사와 함께 원하는 옷을 물음. 코드는 없음 반응: 공지 반응 합계 3,579개(조회 시점)",,,[확인],https://groups.roblox.com/v1/groups/783933330,1차 원문 직접 확인(공식 API),report.html#a1-유저-연령대와-커뮤니티-운영
+OP25,운영,2026-12-20,제안 반영,"감사 글에서 기본 라운드 4분, 6분 Pro 서버, 의상 추가를 알림. 더 다양한 스타일을 원하는 의견도 직접 언급 반응: 공지 반응 합계 18,964개(조회 시점)",,,[확인],https://groups.roblox.com/v1/groups/783933330,1차 원문 직접 확인(공식 API),report.html#a1-유저-연령대와-커뮤니티-운영
+OP26,운영,2026-12-25,첫 코드·투표,"첫 공지 12일 뒤 첫 코드와 다음 대회 주제 투표를 함께 게시 반응: 공지 반응 합계 18,873개. 팬 위키 기준 투표 약 4만 8,000표",,,[관찰],https://groups.roblox.com/v1/groups/783933330,1차 원문 직접 확인(공식 API). 투표 수는 제3자 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP27,운영,2026-12-25,가격 변경,"현금 2배 상품이 199에서 299, 399 로벅스로 오름. 공지 여부는 확인하지 못함 반응: 반발 자료를 찾지 못함",,,[관찰],https://thriftoff.wiki/updates/,제3자 원문 직접 확인(팬 위키),report.html#a1-유저-연령대와-커뮤니티-운영
+OP28,운영,2026-12-26,유사작 등장,"설명 문구 구성이 비슷한 Furniture Thrift Off! 생성. 제작사의 대응은 찾지 못함 반응: 1월 2일 동접 60명, 누적 방문 5만 2,079회",,,[확인],https://games.roblox.com/v1/games?universeIds=10794829873,1차 원문 직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP29,운영,2026-12-30,신고·제재,"무례하거나 혐오적인 작품 신고 도입. 제재 이의를 포럼에 쓰지 말라고 강하게 안내 반응: 공지 반응 합계 16,743개(조회 시점)",,,[확인],https://groups.roblox.com/v1/groups/783933330,1차 원문 직접 확인(공식 API),report.html#a1-유저-연령대와-커뮤니티-운영
+OP30,운영,2026-12-30,버그 대응,휴대전화에서 옷이 보이지 않는 문제를 고치는 중이라고 공지. 해결 완료 글은 찾지 못함,,,[확인],https://groups.roblox.com/v1/groups/783933330,1차 원문 직접 확인(공식 API),report.html#a1-유저-연령대와-커뮤니티-운영
+OP31,운영,2027-01-01,코드·예고,"3주 기념 코드 4개를 종료일과 함께 게시하고 토요일 Elite 서버와 찜 목록을 예고 반응: 공지 반응 합계 14,877개(조회 시점)",,,[확인],https://groups.roblox.com/v1/groups/783933330,1차 원문 직접 확인(공식 API),report.html#a1-유저-연령대와-커뮤니티-운영

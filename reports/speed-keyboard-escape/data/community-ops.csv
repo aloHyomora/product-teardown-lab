@@ -1,0 +1,51 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#ops
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#ops
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#ops
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#ops
+OP05,연령,2026-10-16,제작사 발언 · 9~15세 비율,운영 책임자가 이용자의 30%가 9~15세라고 말함,30,%,[관찰],https://www.bfmtv.com/tech/gaming/jeu-developpe-en-quelques-mois-millions-de-dollars-a-la-cle-comment-le-studio-secret-verse-compte-faire-de-roblox-un-tremplin-pour-rivaliser-avec-ubisoft_AV-202610160147.html,집계 기간과 산출 방법을 공개하지 않음,report.html#ops
+OP06,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/95082159892680,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#ops
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#ops
+OP08,채널,2027-01-02,Roblox 그룹 · SecretVerse Studio,그룹 회원 수,145614062,명,[확인],https://www.roblox.com/communities/1074557114,누적 회원이며 지금 활동하는 인원이 아님,report.html#ops
+OP09,채널,2027-01-02,Discord(공식) · SecretVerse Studio - OFFICIAL +1 Speed Keyboard Escape Candy and Chocolate · 1440096030346576085,서버 소개가 제작사 공식 서버로 표기. 게임 안 코드가 이 서버의 #social-code에서 나온다고 Beebom·PC Gamer·Roblox Den이 일치. 개설 2025-11-17로 게임보다 앞선 제작사 서버,569441,명,[확인],https://discord.gg/secretverse,공식 API 직접 조회,report.html#ops
+OP10,채널,2027-01-02,X · @SecretVerseRBX,공식 Discord 공개 소개 페이지에 연결된 계정,,,[미확인],https://x.com/SecretVerseRBX,계정 연결만 원문 직접 열람; 게시물 접근 실패,report.html#ops
+OP11,채널,2027-01-02,TikTok(공식 여부 미확인) · SecretVerse Studio (@secretversestudio),소개란에 공식 Discord를 적었지만 제작사 쪽에서 이 계정을 잇는 링크를 찾지 못함. 영상 6편,11,명,[확인],https://www.tiktok.com/@secretversestudio,원문 직접 열람,report.html#ops
+OP12,행사,2026-11-01 03:00,Headless Horseman,등록 29시간 전,595460,알림 신청,[확인],https://www.roblox.com/events/5937029394894815819,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP13,행사,2026-11-01 03:00,HALLOWEEN FINAL,등록 69일 전,6989529,알림 신청,[확인],https://www.roblox.com/events/3128473467830272560,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP14,행사,2026-11-08 03:00,Galaxy 2 World 2,등록 104일 전,7032894,알림 신청,[확인],https://www.roblox.com/events/8163951466265051750,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP15,행사,2026-11-08 03:00,Galaxy 2 World 2,등록 7일 전,409258,알림 신청,[확인],https://www.roblox.com/events/5101679961782223466,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP16,행사,2026-11-15 04:00,ADMIN ABUSE + UPDATE,등록 7일 전,919106,알림 신청,[확인],https://www.roblox.com/events/7126452936022033040,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP17,행사,2026-11-27 04:00,THANKSGIVING ADMIN ABUSE!,등록 8일 전,367752,알림 신청,[확인],https://www.roblox.com/events/6846853948345811595,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP18,행사,2026-12-13 04:00,Admin Abuse + Update,등록 6일 전,732029,알림 신청,[확인],https://www.roblox.com/events/7751015864671011430,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP19,행사,2026-12-20 04:00,World 4 Galaxy 1 + AA,등록 35일 전,1167152,알림 신청,[확인],https://www.roblox.com/events/4985923725173064240,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP20,행사,2026-12-27 04:00,Admin Abuse + Update,등록 5일 전,587368,알림 신청,[확인],https://www.roblox.com/events/8806965698046853901,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP21,행사,2027-01-03 04:00,Admin Abuse + Update,등록 7일 전 · 조회 시점에 시작 전,587395,알림 신청,[확인],https://www.roblox.com/events/267475336246198833,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP22,공지,2026-10-04 04:29,Halloween! 🎃,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP23,공지,2026-08-29 22:14,GALAXY 2 IS OPENING IN FEW HOURS!,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP24,공지,2026-08-16 07:59,TRADING UPDATE 🤝,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP25,공지,2026-08-16 07:59,TRADING UPDATE 🤝,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP26,공지,2026-07-25 09:10,LESS THAN 24 HOURS BEFORE BBNO$ CONCERT,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP27,공지,2026-07-23 21:08,🎶 bbno$ World & Concert 🎶,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP28,공지,2026-06-14 07:09,13/06 UPDATE LOG,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP29,공지,2026-06-07 07:18,GOLDEN KEYCAPS UPDATE LOG,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP30,공지,2026-05-31 18:09,WIN STREAK UPDATE LOG 🏆,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP31,공지,2026-05-24 05:57,ITEM SHOP UPDATE LOG,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP32,공지,2026-05-17 12:52,17/05/2026 UPDATE LOG,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP33,공지,2026-05-10 09:17,𝐖𝐎𝐑𝐋𝐃 𝟐 is finally here! 😱,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP34,공지,2026-05-03 07:04,STAGE 15 UPDATE 🤩😱,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP35,공지,2026-02-23 03:28,🚀 SecretShield is Live – Smart & Powerful Anti-Cheat Protection,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP36,공지,2026-02-06 23:05,🍫⚡ NEW GAME RELEASE! ⚡🍫,Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/1074557114,삭제된 글은 셀 수 없음. 한국 시각,report.html#ops
+OP37,코드,2026-05-17 이전(그 날짜 공지가 코드 화면 개편을 언급),(개인별 Social Code),"속도 15,000 · 공식 Discord #social-code에서 버튼으로 발급 · 종료: 생성 뒤 15분, 다음 생성까지 5분 대기(Beebom)",,,[관찰],https://beebom.com/1-speed-keyboard-escape-codes/,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#ops
+OP38,코드,확인 못함,BYP4SS1,"속도 15,000 · 발급 봇 장애 때 쓰는 대체 코드라고 PC Gamer가 설명 · 종료: 01-01 기준 유효로 게재",,,[관찰],https://www.pcgamer.com/roblox/1-speed-keyboard-escape-codes/,코드를 직접 입력하지 않음. 원문 직접 열람,report.html#ops
+OP39,코드,확인 못함,STEAKTREADMILL,훈련대 스킨 · 확인 못함 · 종료: 01-02 기준 유효로 게재,,,[관찰],https://robloxden.com/game-codes/1-speed-keyboard-escape,코드를 직접 입력하지 않음. 1개 출처만. 원문 직접 열람. 다른 매체 목록에는 없음,report.html#ops
+OP40,코드,확인 못함,STEAKISANEGG,승리 67 · 확인 못함 · 종료: 01-02 기준 유효로 게재,,,[관찰],https://robloxden.com/game-codes/1-speed-keyboard-escape,코드를 직접 입력하지 않음. 1개 출처만. 원문 직접 열람,report.html#ops
+OP41,코드,확인 못함,SAMMYLOOSER,Strawberry Milkshake 1개 · 확인 못함 · 종료: 01-02 기준 유효로 게재,,,[관찰],https://robloxden.com/game-codes/1-speed-keyboard-escape,코드를 직접 입력하지 않음. 1개 출처만. 원문 직접 열람,report.html#ops
+OP42,코드,확인 못함,CHOCO2026,확인 못함 · 확인 못함 · 종료: 확인 필요로 게재,,,[관찰],https://robloxden.com/game-codes/1-speed-keyboard-escape,코드를 직접 입력하지 않음. 1개 출처만. 원문 직접 열람,report.html#ops
+OP43,코드,확인 못함,2026,확인 못함 · 확인 못함 · 종료: 만료로 게재,,,[관찰],https://robloxden.com/game-codes/1-speed-keyboard-escape,코드를 직접 입력하지 않음. 1개 출처만. 원문 직접 열람,report.html#ops
+OP44,운영,2026-02-22,부정행위,자체 방지 시스템을 알리며 운영자가 의심 유저의 서버로 바로 간다고 설명했다.,,,[확인],https://groups.roblox.com/v1/groups/1074557114/announcements,공식 API 직접 조회,report.html#ops
+OP45,운영,2026-05-23,지연 사과,모바일 균형 문제로 8단계가 늦어진다고 알리고 사과했다.,,,[확인],https://groups.roblox.com/v1/groups/1074557114/announcements,공식 API 직접 조회,report.html#ops
+OP46,운영,2026-07-25,대형 행사,"래퍼 bbno$ 공연을 열었다. 최고 동시 관객은 850만 명으로 보도됐다. 반응: 사전 관심 등록이 1,100만 명을 넘었다고 한다. 최고 동시 인원을 636만으로 적은 매체도 있다(검색 요약만).",,,[확인],https://www.tubefilter.com/?p=193336,원문 직접 열람,report.html#ops
+OP47,운영,2026-08-15,거래 도입,같은 서버 유저끼리 거래하는 기능과 도감을 넣고 2·3세계 성장을 거의 2배 쉽게 조정했다고 알렸다. 반응: 12월 하순 공식 Discord에서 마지막 순간 아이템을 빼는 사기 제보가 나왔다.,,,[관찰],https://groups.roblox.com/v1/groups/1074557114/announcements,공식 API 직접 조회; 사기 제보는 https://discord.com/topics/1447480888064741406 자동 요약,report.html#ops
+OP48,운영,날짜 미상(Galaxy 2 이후),결제 불만,Galaxy 1에서 산 속도 상품이 Galaxy 2에 적용되지 않았고 환불은 어렵다고 안내한 것으로 전해진다.,,,[미확인],https://allthings.how/1-speed-keyboard-escape-galaxy-2-speed-boost-bug-and-compensation/,검색 요약만. 원문 403,report.html#ops
+OP49,운영,2026-10-16 보도,제작자 소통,운영 책임자가 언론에 방송 후원 연동과 매주 행사 운영을 설명했다. 9~15세가 이용자의 30%라고도 말했다.,,,[확인],https://www.bfmtv.com/tech/gaming/jeu-developpe-en-quelques-mois-millions-de-dollars-a-la-cle-comment-le-studio-secret-verse-compte-faire-de-roblox-un-tremplin-pour-rivaliser-avec-ubisoft_AV-202610160147.html,원문 직접 열람. 제작사 주장,report.html#ops
+OP50,운영,2026-12-31 무렵,행사 조기 종료,Giftsplosion 행사 캐릭터가 공식 종료 전에 사라졌다. 반응: 배지를 못 받은 유저들이 개발사 현지 시간 기준으로 끝난 것이라고 말했다. 142개 메시지가 오간 토론도 있었다.,,,[미확인],https://discord.com/topics/1447480888064741406,원문 직접 열람. 공식 서버 대화의 자동 요약. 제작사 답변은 미확인,report.html#ops

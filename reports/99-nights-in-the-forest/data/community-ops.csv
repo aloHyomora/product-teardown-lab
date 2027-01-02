@@ -1,0 +1,38 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a2-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a2-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a2-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a2-유저-연령대와-커뮤니티-운영
+OP05,연령,2025-10-31,제작 의도: 무섭되 어린 이용자가 멀어지지 않는 수준,비율 없음,,,[확인],https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940,의도이지 실제 이용자 연령이 아님. 나이 구간 없음,report.html#a2-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/79546208627805,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a2-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a2-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · Grandma's Favourite Games,그룹 회원 수,13076390,명,[확인],https://www.roblox.com/communities/6042520,누적 회원이며 지금 활동하는 인원이 아님,report.html#a2-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,Discord · 99 Nights in the Forest,서버 소개문이 공식이라고 밝힘. Beebom과 All Things How의 공식 서버 링크(JyKTaU42ap)가 같은 서버. Roblox 쪽 공식 링크는 로그인 필요로 대조 못 함,682696,명,[관찰],https://discord.gg/nightsintheforest,직접 확인(Discord API). 공식성은 자기소개와 2개 매체 기준,report.html#a2-유저-연령대와-커뮤니티-운영
+OP10,채널,2027-01-02,Discord(팬) · .gg/99nightsintheforest,공식 근거 없음. 게임명과 같은 주소를 쓰는 별개 서버. 공식으로 세지 않음,214,명,[확인],https://discord.gg/99nightsintheforest,직접 확인(Discord API),report.html#a2-유저-연령대와-커뮤니티-운영
+OP11,행사,2026-07-12 02:00,The Dino Kid Update,등록 4일 전,593031,알림 신청,[확인],https://www.roblox.com/events/7035739161680282379,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP12,행사,2026-07-26 02:00,The Bee MINI Biome,등록 11일 전,1189668,알림 신청,[확인],https://www.roblox.com/events/1853231252774191757,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP13,행사,2026-08-09 02:00,Kids have Jobs,등록 5일 전,624570,알림 신청,[확인],https://www.roblox.com/events/6620675127589864033,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP14,행사,2026-08-23 02:00,Biome Refresher,등록 6일 전,678951,알림 신청,[확인],https://www.roblox.com/events/4866643375769649762,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP15,행사,2026-09-06 02:00,New Classes,등록 5일 전,490522,알림 신청,[확인],https://www.roblox.com/events/7405623019055481528,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP16,행사,2026-09-20 02:00,2x Diamond Weekend,등록 3일 전,300783,알림 신청,[확인],https://www.roblox.com/events/2322286110794973969,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP17,행사,2026-10-04 02:00,Helping Happy,등록 4일 전,505473,알림 신청,[확인],https://www.roblox.com/events/5200272520888058506,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP18,행사,2026-10-18 02:00,Trick or Treat,등록 14일 전,1250438,알림 신청,[확인],https://www.roblox.com/events/6179710618371752545,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP19,행사,2026-10-26 00:00,The Hollow Event,등록 38시간 전,295263,알림 신청,[확인],https://www.roblox.com/events/646550818396439186,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP20,행사,2026-11-01 02:00,Hedge Maze Refresh,등록 5일 전,282338,알림 신청,[확인],https://www.roblox.com/events/4046417070894744183,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP21,행사,2026-11-15 03:00,Halloween is Over,등록 39시간 전,191971,알림 신청,[확인],https://www.roblox.com/events/1427917685154513559,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP22,행사,2026-11-26 03:30,Thanksgiving Challenge,등록 4일 전,341019,알림 신청,[확인],https://www.roblox.com/events/8760318467961389670,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP23,행사,2026-12-06 03:00,Thanksgiving Ends,등록 4일 전,225399,알림 신청,[확인],https://www.roblox.com/events/9147243247983264369,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP24,행사,2026-12-13 03:00,CHRISTMAS WEEK 1,등록 10일 전,593636,알림 신청,[확인],https://www.roblox.com/events/7870844301043958546,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP25,행사,2026-12-23 03:30,CHRISTMAS WEEK 2,등록 3일 전,349488,알림 신청,[확인],https://www.roblox.com/events/2841170468698980947,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP26,행사,2027-01-03 03:30,The Snow is Melting,등록 40시간 전 · 조회 시점에 시작 전,67876,알림 신청,[확인],https://www.roblox.com/events/7317220442041877041,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a2-유저-연령대와-커뮤니티-운영
+OP27,코드,2026-09-22(목록에 처음 기록된 날),awardwinner_yay,"다이아 15, 무작위 불꽃 3 · Discord · 종료: 유효로 안내(12-30 점검 자료 있음)",,,[관찰],https://www.pcgamesn.com/99-nights-in-the-forest/codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a2-유저-연령대와-커뮤니티-운영
+OP28,코드,2026-06-13(목록에 처음 기록된 날),forestwakesup26,"다이아 15, 무작위 불꽃 3 · Discord · 종료: 유효로 안내",,,[관찰],https://www.pcgamesn.com/99-nights-in-the-forest/codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a2-유저-연령대와-커뮤니티-운영
+OP29,코드,2025-09-20~21,afterparty,다이아 15 · Discord · 종료: 유효로 안내. 만료로 적은 목록도 1개 있음,,,[관찰],https://www.pcgamesn.com/99-nights-in-the-forest/codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a2-유저-연령대와-커뮤니티-운영
+OP30,코드,미확인,yay fishing,다이아 2. 코드 창이 아니라 낚시 중 채팅에 입력 · 게임 안 비밀 동작 · 종료: 자료마다 다름,,,[관찰],https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a2-유저-연령대와-커뮤니티-운영
+OP31,코드,미확인,happyhalloween,사탕 10 · 미확인 · 종료: 만료,,,[관찰],https://www.pcgamer.com/games/roblox/99-nights-in-the-forest-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a2-유저-연령대와-커뮤니티-운영
+OP32,운영,2025-09-20,사과 보상,화산 2차 업데이트의 시작 문제와 적 등장 오류 뒤 첫 코드 afterparty를 Discord에 배포했다.,,,[관찰],https://www.pcgamesn.com/99-nights-in-the-forest/codes,직접 확인(2차 자료),report.html#a2-유저-연령대와-커뮤니티-운영
+OP33,운영,2025-10,직접 소통,주간 업데이트 직전 개발자가 이용자와 함께 노는 45분 파티를 열어 대화하고 버그를 찾았다. 반응: 제작자는 긍정적 반응이 힘이 됐다고 설명,,,[확인],https://devforum.roblox.com/t/creator-spotlight-the-story-behind-99-nights-in-the-forest/4036940,직접 확인(공식),report.html#a2-유저-연령대와-커뮤니티-운영
+OP34,운영,2026-04-18~06-13,휴식과 주기 변경,공식 이벤트가 56일 비었다가 06-13 복귀 뒤 11-14까지 본 업데이트 12회가 정확히 14일 간격으로 이어졌다(별도 The Hollow 행사 제외).,,,[관찰],https://oofwiki.com/99-nights-in-the-forest/updates,직접 확인(공식 이벤트 날짜 계산과 2차 자료),report.html#a2-유저-연령대와-커뮤니티-운영
+OP35,운영,2026-09-19,기념 행사,Roblox 혁신상 수상을 기념해 다이아 2배 주말과 코드를 열었다.,,,[확인],https://www.roblox.com/games/79546208627805,직접 확인(공식),report.html#a2-유저-연령대와-커뮤니티-운영
+OP36,운영,2026-10-03~11-14,버그 공지,"이벤트 설명에 마우스 고정, Xbox 길들이기 등 고친 문제를 나열하고 DLC가 며칠 늦다고 적었다.",,,[확인],https://www.roblox.com/games/79546208627805,직접 확인(공식),report.html#a2-유저-연령대와-커뮤니티-운영
+OP37,운영,2027-01-02 확인,그룹 놀이,"그룹 소개문에 Bee Swarm Simulator Club과 전쟁 중이라고 적었다. 상대 그룹도 같은 문구로 맞받았다. 반응: 회원 1,308만 대 1,836만. 경쟁이 가입에 준 효과는 미확인",,,[확인],https://www.roblox.com/communities/6042520,직접 확인(공식),report.html#a2-유저-연령대와-커뮤니티-운영

@@ -23,6 +23,8 @@ h1 small{font:700 12px var(--mono);letter-spacing:.03em;color:#ffcf75;vertical-a
 .take{display:flex;gap:26px;align-items:center;font-size:17px;font-weight:600;line-height:1.58;padding:23px 0;letter-spacing:-.034em}
 .take b{font-size:14px;color:var(--pine);white-space:nowrap}
 .take span{max-width:890px}
+.decisions .take a{display:inline;padding:0;height:auto;color:var(--pine);font-size:inherit;text-decoration:underline;text-underline-offset:4px}
+.decisions ul+.take{padding-bottom:0;font-size:15px}
 .decisions ul{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #d2dcda;background:white;border-radius:12px;list-style:none;padding:0;overflow:hidden}
 .decisions li+li{border-left:1px solid #dbe3e1}
 .decisions a{display:block;text-decoration:none;padding:20px 23px;height:100%;color:var(--ink);font-size:15px;line-height:1.65}
@@ -41,7 +43,7 @@ h1 small{font:700 12px var(--mono);letter-spacing:.03em;color:#ffcf75;vertical-a
 .toc-heading{font-weight:750;font-size:14px;color:var(--muted);margin:0 0 13px 12px}
 .chapter-links{display:grid;gap:2px}
 .chapter-links a,.toc-action{display:flex;align-items:center;gap:15px;text-decoration:none;line-height:1.4;padding:8px 12px;color:#415967;font-weight:530;font-size:14px;border-radius:6px}
-.chapter-links a span{font:12px var(--mono);letter-spacing:0;color:#637b85}
+.chapter-links a span{flex:none;font:12px var(--mono);letter-spacing:0;color:#637b85}
 .chapter-links a[aria-current]{background:#dceee9;color:#085b50;font-weight:770}
 .chapter-links a[aria-current] span{font-weight:700;color:#085b50}
 .chapter-links a:hover{background:#e9f0ef}

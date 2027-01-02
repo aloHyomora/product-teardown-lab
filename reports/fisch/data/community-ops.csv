@@ -1,0 +1,55 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a1-유저-연령대와-커뮤니티-운영
+OP05,연령,2024-11-22,제작자 견해: 모든 나이가 즐길 게임을 지향,비율 없음,,,[확인],https://devforum.roblox.com/t/creator-spotlight-woozynate-makes-a-splash-with-fisch/3269481,의도이지 실제 이용자 연령이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/16732694052,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · Fisching,그룹 회원 수,6506392,명,[확인],https://www.roblox.com/communities/7381705,누적 회원이며 지금 활동하는 인원이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,Discord · Fisch,공식 위키 fischipedia.org와 공식 YouTube가 연결. Pocket Tactics 링크도 같은 서버,2236110,명,[확인],https://discord.gg/fisch,직접 확인(공식 위키와 Discord API),report.html#a1-유저-연령대와-커뮤니티-운영
+OP10,채널,2027-01-02,공식 위키 · Official Fisch Wiki,페이지 제목이 공식 위키이고 공식 Discord·X·YouTube로 연결. 편집은 이용자 참여형,,,[관찰],https://fischipedia.org/wiki/Fisch_Wiki,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP11,채널,2027-01-02,YouTube · Fisch,공식 위키가 연결. 채널 소개도 공식 표기,,,[관찰],https://www.youtube.com/@FischONRoblox,직접 확인(채널 소개). 게시물 피드는 503으로 실패,report.html#a1-유저-연령대와-커뮤니티-운영
+OP12,채널,2027-01-02,X · @FischOnROBLOX,공식 위키가 연결,,,[미확인],https://x.com/FischOnROBLOX,접근 실패: 비로그인 요청은 화면 껍데기만 반환해 게시물을 읽지 못함,report.html#a1-유저-연령대와-커뮤니티-운영
+OP13,채널,2027-01-02,Trello · Fisch Trello,Pocket Tactics가 안내. 운영 주체와 최근 갱신은 미확인,,,[관찰],https://trello.com/b/k8WMQFb3,링크만 확인. 내용은 열지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP14,행사,2026-07-05 01:00,Drylands,등록 63일 전,39046,알림 신청,[확인],https://www.roblox.com/events/7291474783118688868,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP15,행사,2026-07-19 01:00,Roaming Fish,등록 6일 전,43722,알림 신청,[확인],https://www.roblox.com/events/1410953028126769763,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP16,행사,2026-08-02 01:00,Harpoon Guns,등록 20일 전,75013,알림 신청,[확인],https://www.roblox.com/events/2809719697707238165,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP17,행사,2026-08-09 01:00,The Deep,등록 27일 전,83251,알림 신청,[확인],https://www.roblox.com/events/526911731973358201,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP18,행사,2026-08-23 01:00,Astral Observatory,등록 10일 전,82706,알림 신청,[확인],https://www.roblox.com/events/5986455281226351203,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP19,행사,2026-09-06 01:00,Skycrest,등록 24일 전,102899,알림 신청,[확인],https://www.roblox.com/events/8472157252915167868,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP20,행사,2026-09-20 01:00,Mariana's Awakening,등록 15일 전,77376,알림 신청,[확인],https://www.roblox.com/events/1736309059382018626,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP21,행사,2026-10-04 01:00,Fisch's 2nd Anniversary,등록 29일 전,85343,알림 신청,[확인],https://www.roblox.com/events/1619083458955575875,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP22,행사,2026-10-18 01:00,FischFright 3,등록 43일 전,342609,알림 신청,[확인],https://www.roblox.com/events/2306862479306785401,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP23,행사,2026-11-01 01:00,Venue Encore,등록 13일 전,83012,알림 신청,[확인],https://www.roblox.com/events/8408724988705768210,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP24,행사,2026-11-15 02:00,Companion Hats,등록 27일 전,113205,알림 신청,[확인],https://www.roblox.com/events/2565747489479197325,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP25,행사,2026-11-25 02:00,Fischgiving,등록 38일 전,151594,알림 신청,[확인],https://www.roblox.com/events/4062151305928508006,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP26,행사,2026-12-06 02:15,2HOLLIS // PIROUETTE,등록 4일 전,108196,알림 신청,[확인],https://www.roblox.com/events/7838008012808782402,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP27,행사,2026-12-13 02:00,Fischmas,등록 56일 전,328620,알림 신청,[확인],https://www.roblox.com/events/3934954371988718352,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP28,공지,2024-12-01 07:46,"Thank you, fischers!",Roblox 그룹 공지,,,[확인],https://www.roblox.com/communities/7381705,삭제된 글은 셀 수 없음. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP29,코드,2026-12-31,Happy2027,"폭죽류 각 27, 페퍼민트 500, 강화 27분 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2027-01-09",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP30,코드,2026-12-12,MerryFischmas3,"페퍼민트 250, 강화 30분 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2027-01-09",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP31,코드,2026-12-19,Chess,"수족관용 체스 탁자 · Discord, 공식 X(위키 설명) · 종료: 없음(상시)",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP32,코드,2026-12-25,ImSoGreen,"낚싯대 스킨 (레벨 1+) · Discord, 공식 X(위키 설명) · 종료: 2026-12-31",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP33,코드,2026-12-25,ImSoRed,"낚싯대 스킨 (레벨 1+) · Discord, 공식 X(위키 설명) · 종료: 2026-12-31",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP34,코드,2026-12-24,MerryChristmas,"페퍼민트 500, 스킨·칭호·미끼, 강화 1시간 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2026-12-27",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP35,코드,2026-12-24,SuperSecretMikuCode249,"미끼 묶음과 스킨 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2026-12-25",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP36,코드,2026-12-19,ImFreezing,"페퍼민트 250, 강화 30분 · Discord, 공식 X(위키 설명) · 종료: 2026-12-21",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP37,코드,2026-12-07,SCARLET,"스칼렛 스킨 · Discord, 공식 X(위키 설명) · 종료: 2026-12-15",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP38,코드,2026-12-05,NorthstarCrashed,"눈송이 찌와 미끼 묶음 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2026-12-07",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP39,코드,2026-11-24,TurkeyTime,"미끼 묶음, 칭호, 강화 30분 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2026-12-01",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP40,코드,2026-11-28,AdventSoon,"미끼 묶음과 동료 모자 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2026-12-01",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP41,코드,2026-11-21,TurkeySoon,"1,000 C$, 칭호, 미끼, 강화 30분 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2026-11-22",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP42,코드,2026-10-17,FischFright2026,"사탕 226, 2,026 C$, 찌, 등불 · Discord, 공식 X(위키 설명) · 종료: 2026-11-09",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP43,코드,2026-11-07,FischFrightFinale,"사탕 1,000과 동료 스킨 (레벨 25) · Discord, 공식 X(위키 설명) · 종료: 2026-11-09",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP44,코드,2026-11-07,ThanksFor2MillionMembers,"사탕 500, 1,000 C$, 칭호, 동료 스킨 (레벨 25) · Discord, 공식 X(위키 설명) · 종료: 2026-11-09",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP45,코드,2026-11-07,NickQandAStage10959,"사탕 500, 1,000 C$, 칭호 (레벨 25) · Discord, 공식 X(위키 설명) · 종료: 2026-11-08",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 1개 자료뿐,report.html#a1-유저-연령대와-커뮤니티-운영
+OP46,코드,2026-10-31,TheVenueEncore,"사탕 250, 배, 미끼 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2026-11-02",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP47,코드,2026-10-24,ChapelTroubles,"사탕 250, 스킨 2종 (레벨 25+) · Discord, 공식 X(위키 설명) · 종료: 2026-10-26",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 일부 목록은 아직 유효로 적음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP48,코드,2026-10-17,ThanksFor5B,"사탕 500, 5,000 C$, 찌, 칭호(50억 방문 기념) (레벨 25) · Discord, 공식 X(위키 설명) · 종료: 2026-10-24",,,[관찰],https://fischipedia.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP49,운영,2025-01-13~15,악용 대응,무한 돈과 복제 악용이 퍼지자 의심 계정을 묶고 악용자 기록만 되돌렸다. 운영진은 거래를 줄이라고 알렸다. 반응: 전체 초기화라는 소문으로 혼란. 잘못 묶인 계정도 있었다고 보도,,,[관찰],https://roonby.com/2025/01/19/roblox-fisch-data-wipe-infinite-money-hack-ban-wave/,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP50,운영,2026-05-25,사과 보상,Shady Bazaar 공개 이틀 뒤 ShadySorry 코드를 약 14시간 열었다. 같은 날 다른 사람이 잡은 물고기를 가져올 수 있던 낚싯대 효과 등을 잠시 뺐다. 반응: 구체적 불만은 미확인. 코드와 효과 제거의 연결은 추정,,,[관찰],https://fischipedia.org/wiki/Version_1.85.0,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP51,운영,2026-07-25,지연 보상,업데이트 당일 Sorry4Delay 코드를 17:30 UTC까지 열었다. 반응: 레벨 25 미만은 못 받음,,,[관찰],https://fischipedia.org/wiki/Codes,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP52,운영,2026-07-26,상점 오류 보상,상점 재고가 갱신되지 않는 문제를 고치고 SorryForShopShenanigans 코드를 이틀 열었다. 반응: 레벨 50 미만은 못 받음. 코드와 이 버그의 연결은 추정,,,[관찰],https://fischipedia.org/wiki/Version_1.94.0,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP53,운영,2026년 전체,정기 코드,위키 기준 83개를 냈고 70개가 토요일이었다. 만료일이 있는 82개 가운데 59개는 2일 안에 끝났다.,,,[관찰],https://fischipedia.org/wiki/Codes,직접 확인(2차 자료를 계산),report.html#a1-유저-연령대와-커뮤니티-운영
+OP54,운영,2024-11,운영 원칙,WoozyNate가 Discord 관리자 지원서와 지침을 일찍 만들고 관리팀이 반복되는 버그를 모아 전달한다고 설명했다. 반응: 댓글에는 보관함 버그를 고쳐 달라는 요청도 있음,,,[확인],https://devforum.roblox.com/t/creator-spotlight-woozynate-makes-a-splash-with-fisch/3269481,직접 확인(공식),report.html#a1-유저-연령대와-커뮤니티-운영

@@ -1,0 +1,39 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a7-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a7-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a7-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a7-유저-연령대와-커뮤니티-운영
+OP05,연령,2026-12-15,아이와 부모가 함께 즐기는 게임으로 소개,비율 없음,,,[확인],https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next,정성 서술. 나이 구간과 표본 미공개,report.html#a7-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/1537690962,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a7-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a7-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · Bee Swarm Simulator Club,그룹 회원 수,18356228,명,[확인],https://www.roblox.com/communities/3982592,누적 회원이며 지금 활동하는 인원이 아님,report.html#a7-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,Discord · Bee Swarm Simulator,"서버 소개문이 공식이라고 밝힘. BSSwiki, Pocket Tactics, All Things How가 모두 같은 서버로 연결",1142601,명,[확인],https://discord.gg/bee,직접 확인(Discord API). 공식성은 자기소개와 3개 자료 기준,report.html#a7-유저-연령대와-커뮤니티-운영
+OP10,채널,2027-01-02,Discord(팬) · Bee Community,소개문이 특정 유튜버의 공식 서버라고 밝힘. 게임 공식 서버가 아님,82079,명,[확인],https://discord.gg/beeswarm,직접 확인(Discord API),report.html#a7-유저-연령대와-커뮤니티-운영
+OP11,채널,2027-01-02,Discord(팬) · Bee Swarm Simulator,게임명과 똑같은 이름이지만 공식 표기 없음. 공식(discord.gg/bee)과 서버 ID가 다름,113663,명,[확인],https://discord.gg/beeswarmsimulator,직접 확인(Discord API),report.html#a7-유저-연령대와-커뮤니티-운영
+OP12,채널,2027-01-02,X · @OnettDev,Pocket Tactics와 All Things How가 제작자 계정으로 안내,,,[미확인],https://x.com/OnettDev,접근 실패: 비로그인 요청은 화면 껍데기만 반환해 게시물을 읽지 못함,report.html#a7-유저-연령대와-커뮤니티-운영
+OP13,채널,2027-01-02,Reddit · r/BeeSwarmSimulator,BSSwiki가 연결. 제작자 운영 여부는 미확인,,,[미확인],https://www.reddit.com/r/BeeSwarmSimulator,접근 실패: 봇 확인 화면,report.html#a7-유저-연령대와-커뮤니티-운영
+OP14,코드,2026-02-20,FOURtunate,"마시멜로 벌, 재료 각 4개, 48시간 Honeyday · Discord, 그룹 포럼(40억 방문 기념) · 종료: 유효",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP15,코드,2026-01-30,FrogFix,"마시멜로 벌, 산 정상 밭 강화 등 · Discord(개구리 멈춤 버그 수정) · 종료: 2026-02-04",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP16,코드,2026-01-18,DiscordMillion,"48시간 Honeyday, 마시멜로 벌 등 · Discord(회원 100만 기념) · 종료: 2026-02-04. All Things How는 유효로 적음",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP17,코드,2024-12-01(2026-01-05 내용 변경),ThreeBeeVee,"마시멜로 벌, 주사위, 산 정상 밭 강화 · Discord, 그룹, 게임 설명(30억 방문 기념) · 종료: 엇갈림. 위키는 만료, Pocket Tactics는 유효",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP18,코드,2025-04-05,777,7가지 강화와 Honeyday · Discord(7주년) · 종료: 2025-12-26,,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP19,코드,2025-04-29,LatePresents,선물 2 · Discord(그룹 회원 전용) · 종료: 2025-04-30,,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP20,코드,2025-02-28,MarchIsMerry,"마시멜로 벌 등 · Discord, 게임 안 대화(그룹 회원 전용) · 종료: 2025-03-15",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP21,코드,2024-03-13,15MMembers,"마시멜로 벌, 재료 각 15개, 밭 강화 · 그룹 담벼락(그룹 회원 전용) · 종료: 유효",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP22,코드,2019-09-26,BeesBuzz123,"구름 병 1, 재료 · 게임 안 퀘스트 · 종료: 유효",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP23,코드,2018-12-19,GumdropsForScience,"검드롭 15 · 게임 안 퀘스트(그룹 회원 전용) · 종료: 엇갈림. 위키는 유효, All Things How는 만료",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP24,코드,2018-11-28,ClubBean,"마법 콩 1, 파인애플 밭 강화 · Discord, 그룹(그룹 회원 전용) · 종료: 유효",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP25,코드,2018-05-18,38217,티켓 5 · 게임 안 숨은 숫자 · 종료: 유효,,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP26,코드,2018-05-18,Bopmaster,티켓 5 · 게임 안 대화 · 종료: 유효,,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP27,코드,2018-05-18,Connoisseur,티켓 5 · 게임 안 숨은 단서 · 종료: 유효,,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP28,코드,2018-05-18,Crawlers,티켓 5 · 게임 안 숨은 장소 · 종료: 유효,,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP29,코드,2018-05-18,Nectar,"꿀 5,000 · 그룹 담벼락 · 종료: 유효",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP30,코드,2018-05-18,Roof,티켓 5 · 게임 안 숨은 장소 · 종료: 유효,,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP31,코드,2018-05-18,Wax,"티켓 5, 꿀 5,000 · 초기 게임 섬네일 · 종료: 유효",,,[관찰],https://www.bsswiki.org/wiki/Codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP32,코드,2026-06-14(1개 목록),Summer,미확인 · 미확인 · 종료: 엇갈림. 5개 목록 중 1개만 유효,,,[관찰],https://www.itechguides.com/bee-swarm-simulator-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 독립 대조 실패,report.html#a7-유저-연령대와-커뮤니티-운영
+OP33,운영,2026-01-29~30,부계정 제한,"스티커 프린터에 계정 나이 7일, 그룹 가입, 배지 조건을 차례로 붙였다.",,,[관찰],https://www.bsswiki.org/wiki/Updates,직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP34,운영,2026-01-30,버그 보상,멈춰 버린 개구리를 고치고 보상 코드 FrogFix를 5일간 열었다.,,,[관찰],https://www.bsswiki.org/wiki/Codes,직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP35,운영,2026-02-23,부정행위 반발,이용자가 순간이동과 전리품 가로채기를 막아 달라고 청원했다. 반응: 확인된 서명 56개. 소수 의견이다. 제작자 답변은 못 찾음,,,[관찰],https://www.change.org/p/the-problem-of-exploiting-in-bss-time-to-act-bee-swarm-simulator-roblox,직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP36,운영,2026-04,시즌 지연,2025년 Beesmas를 한 달 더 연장했다. 남은 퀘스트는 아직 만드는 중이라고 설명했다. 반응: 업데이트는 언제냐는 질문이 이어졌다는 기사,,,[관찰],https://roonby.com/2026/04/02/bee-swarm-simulator-extension-update-beesmas-extended-for-30-more-days/amp/,직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP37,운영,2026-06-08,시즌 종료와 사과,시즌을 끝내며 퀘스트를 마친 사람에게 BBM의 사과라는 이름의 아이템을 줬다.,,,[관찰],https://www.bsswiki.org/wiki/Beesmas,직접 확인(2차 자료),report.html#a7-유저-연령대와-커뮤니티-운영
+OP38,운영,연도 미확인,매크로 허용,제작자가 채집용 매크로는 괜찮다고 여러 번 말했다는 기사가 있다. 반응: 현재 정책인지는 미확인,,,[미확인],https://dotesports.com/roblox/news/how-to-macro-in-bee-swarm-simulator,검색 요약만. 원문은 451로 차단,report.html#a7-유저-연령대와-커뮤니티-운영

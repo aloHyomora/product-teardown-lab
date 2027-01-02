@@ -12,6 +12,10 @@
 
 [공식 게임](https://www.roblox.com/games/117954458043621/Dont-Get-Kicked) · 2CCU ClassMates · 일반 수업 최대 16명 · 2027년 1월 1일 한국 시간 조사 · [장면별 근거](explorer.html#all?q=V1)
 
+**추가 분석에서 더해진 판단**
+
+- [A1. 유저 연령대와 커뮤니티 운영](#a1-유저-연령대와-커뮤니티-운영) · 첫 코드를 게임 설명에 적어 외부 사이트 없이도 첫 장난감을 사게 한다. 행사에는 무엇이 바뀌는지 적는다.
+
 ## 1. 게임 개요와 시장 성과
 
 ### 12월 말 동시 접속
@@ -181,7 +185,9 @@
 
 [관찰] Medal에서 게임 태그가 붙은 [수업 중 엉뚱한 행동](https://medal.tv/games/roblox/clips/1C5xAVdDnZpcSJUtIAz)과 [쳐다보지 말라는 반응](https://medal.tv/games/roblox/clips/1C4qdDF5TnFOmdAVqJk)이 제목으로 쓰였다. 두 게시물 모두 조사 시점에 댓글은 없었다. 제목만 확인해 시선의 주체와 흥행 이유를 단정할 수 없다. 공유 장면 후보는 점수판보다 **교사가 돌아오는 순간에 다른 학생이 벌인 소동까지 겹치는 몇 초**다.
 
-> **미조사** · 플레이 후기와 유저 연령대. 위 두 게시물에는 댓글이 없었다.
+**이어서 볼 추가 분석** · [A1. 유저 연령대와 커뮤니티 운영](#a1-유저-연령대와-커뮤니티-운영)
+
+> **미조사** · 플레이 후기와 이 게임의 유저 연령 비율. 위 두 게시물에는 댓글이 없었다.
 
 ## 8. 소셜과 커뮤니티 운영
 
@@ -201,7 +207,9 @@
 
 [관찰] 우측 실시간 순위, 수업 종료 시상대, [공식 소개의 MOST WANTED](https://www.roblox.com/games/117954458043621/Dont-Get-Kicked)는 따로 보아야 한다. [직전 우승자의 얼굴이 벽에 붙는다는 가이드](https://cavecasualties.org/dont-get-kicked/)와 금지 포스터가 보이는 [메뉴 장면](https://www.youtube.com/watch?v=BSTtR6hUYoE&t=12s)이 있다. 포스터 교체 시점이나 MOST WANTED의 집계 기간, 친구 순위와 보상은 미확인이다.
 
-> **미조사** · Discord와 Roblox 그룹 운영, 제작자의 공지 방식.
+**이어서 볼 추가 분석** · [A1. 유저 연령대와 커뮤니티 운영](#a1-유저-연령대와-커뮤니티-운영)
+
+> **미조사** · 그룹 공지 원문, 장애와 부정행위 대응.
 
 ## 9. 라이브 운영
 
@@ -219,7 +227,9 @@
 
 [관찰] [Giant Hall Weekend](https://www.roblox.com/events/7332453622466347658)는 [가이드 1](https://allthings.how/dont-get-kicked-beginner-guide/)과 [가이드 2](https://cavecasualties.org/dont-get-kicked/)에 따르면 1월 2일 09시부터 4일 09시까지 한국 시간 48시간 예정이었다. 대강당 한 곳에 교사 두 명과 더 많은 학생을 예고했다. 메뉴의 개장 카운트다운은 사전 입장이나 수업 길이와 구분한다. 조사일에는 개장 전이어서 실제 입장 방식, 감시 중첩, 정원, 특별 보상, 일반 수업 복귀와 반복 주기는 확인할 수 없었다.
 
-> **미조사** · 정기 업데이트 간격과 행사 뒤의 복귀.
+**이어서 볼 추가 분석** · [A1. 유저 연령대와 커뮤니티 운영](#a1-유저-연령대와-커뮤니티-운영)
+
+> **미조사** · 이벤트로 등록하지 않은 업데이트의 간격과 행사 뒤의 복귀.
 
 ## 10. 경쟁작과 포지션
 
@@ -251,6 +261,72 @@
 
 ---
 
+## 추가 분석
+
+---
+
+### A1. 유저 연령대와 커뮤니티 운영
+
+*요청일 2027-01-02 · 질문: 미조사로 남은 유저 연령대, 커뮤니티 운영 부분도 분석해*
+
+> **핵심 인사이트 · 이 질문의 결론** [해석] 이 게임의 커뮤니티는 **Roblox 안에 있다.** 그룹은 127만 명인데 Discord는 1,777명이다. 첫 코드를 게임 설명에 적어 둔 것도 같은 방향이다. 외부 링크를 볼 수 없는 어린 유저까지 생각하면 오히려 잘 맞는 선택이다.
+
+#### 유저 연령대는 어디까지 알 수 있나
+
+[확인] Roblox가 공개하는 나이 비율은 **플랫폼 전체** 값뿐이다. 게임별 비율은 제작자만 볼 수 있다.
+
+| 연령대 | 비율 | 세대로 보면 |
+|---|---:|---|
+| 13세 미만 | 34% | 모두 알파세대 |
+| 13~17세 | 37% | 13세는 알파세대, 14세부터 Z세대 |
+| 18세 이상 | 29% | 30세까지 Z세대 |
+
+[확인] 2026년 9월 30일까지 7일 동안 나이를 확인한 일일 이용자를 나눈 [회사 추정치](https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf)다. 나이를 확인한 사람은 전체의 64%다. 세대는 2027년 1월의 나이로 나눴다. 이 비율을 이 게임의 비율로 옮겨 쓰면 안 된다.
+
+[확인] 콘텐츠 등급은 Mild라 등급만 보면 5세부터 이용할 수 있다. 이 게임의 유저 나이를 직접 밝힌 자료는 찾지 못했다. [해석] 학교에서 몰래 장난치는 소재는 학생에게 익숙하지만, 소재만으로 유저 나이를 정할 수 없다.
+
+#### 소식이 닿는 곳
+
+| 채널 | 규모 | 맡은 역할 |
+|---|---:|---|
+| [Roblox 그룹](https://www.roblox.com/communities/574542910) | 1,276,709명 | 가입과 좋아요에 비눗방울 장난을 준다. 공지는 조회되지 않았다. |
+| [게임 설명](https://www.roblox.com/games/117954458043621/Dont-Get-Kicked) | 모든 방문자 | 첫 코드 WELCOME을 적어 두었다. |
+| 공식 이벤트 | 2건 | 상자 기능과 대강당 행사 |
+| [공식을 내세운 Discord](https://discord.gg/kicked) | 1,777명 | 매체마다 공식 여부를 다르게 적었다. |
+
+[확인] 2026년 6월 30일부터 [외부 소셜 링크는 나이를 확인한 16세 이상에게만 보인다](https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717).
+
+#### 업데이트를 알리는 리듬
+
+| 시작(한국 시각) | 행사 | 등록 시점 | 알림 신청 |
+|---|---|---:|---:|
+| 12월 28일(월) 02:00 | New Boxes Feature ! | 44시간 전 | 82 |
+| 1월 2일(토) 09:00 | Giant Hall Weekend | 2일 전 | 9,231 |
+
+[확인] 2026년 7월 이후 시작하는 [공식 이벤트 2건](https://apis.roblox.com/virtual-events/v1/universes/10791474046/virtual-events)을 조회했다. 알림 신청은 1월 2일 오후 2시 무렵의 누적 값이며 실제 참여 인원이 아니다. [전체 기록](explorer.html#file-community-ops)
+
+[확인] 두 행사 모두 이틀 전에 등록했다. 상자 행사는 제목과 짧은 부제만 적었고 신청이 82건이었다. 대강당 행사는 이틀 동안 열린다고 밝혔고 9,231건이었다. [추정] 무엇을 언제까지 할 수 있는지 적은 행사가 더 눈에 띄었을 수 있다. 그 사이 유저도 늘었으므로 설명의 효과로 단정할 수는 없다.
+
+#### 코드와 첫 구매
+
+| 코드 | 보상 | 알려진 배포처 |
+|---|---:|---|
+| WELCOME | $75 | 게임 설명 |
+| CHRISTMAS | $300 | Roblox 그룹 |
+| KICKME | $125 | 확인 못함 |
+
+[관찰] 보상은 [GGRecon](https://www.ggrecon.com/guides/dont-get-kicked-codes/)과 [All Things How](https://allthings.how/dont-get-kicked-codes/)의 입력 기록이다. 세 코드를 합치면 $500이다. CHRISTMAS는 그룹 공지에 올라왔다는 기록이 있지만 조회에서는 찾지 못했다. [해석] 시작하자마자 현금을 쥐면 첫 장난감을 빨리 살 수 있다. 대신 장난을 길게 끌어 돈을 버는 첫 경험을 건너뛸 수 있으므로 코드를 첫 득점 뒤에 안내하는 안도 시험한다.
+
+#### 우리 게임에 적용한다면
+
+| 결정 | 만들 것과 판단 기준 |
+|---|---|
+| 먼저 만들 것 | 게임 설명과 메뉴에 적는 첫 코드. 코드 사용자의 첫 구매와 두 번째 수업 참가율을 본다. |
+| 비교 실험할 것 | 코드를 첫 수업 전에 안내할 때와 첫 득점 뒤에 안내할 때. 첫 퇴장 뒤 재도전율을 비교한다. |
+| 보류할 것 | 외부 커뮤니티 확대. 게임 안 공지와 그룹 글만으로 부족한지 먼저 본다. |
+
+---
+
 ## Reference
 
 - [Roblox 원문](https://www.roblox.com/games/117954458043621/Dont-Get-Kicked) · 2CCU ClassMates · Place 117954458043621 · [Universe 10791474046](https://rocensus.com/games/10791474046/don-t-get-kicked). 2027년 1월 1일 KST 조사. 공식 검색본의 2026년 12월 31일 갱신 표기는 빌드 식별자가 아니다.
@@ -258,3 +334,4 @@
 - [All Things How 입문](https://allthings.how/dont-get-kicked-beginner-guide/) · [적발](https://allthings.how/how-to-not-get-caught-in-dont-get-kicked/) · [장난 카드](https://allthings.how/dont-get-kicked-pranks/) · [수익 실험](https://allthings.how/how-to-get-money-fast-in-dont-get-kicked/) · [코드](https://allthings.how/dont-get-kicked-codes/) · [상자](https://allthings.how/dont-get-kicked-mystery-box-odds/). 동일 매체가 재인용한 수업은 한 사례로 보았다. [CaveCasualties 입문](https://cavecasualties.org/dont-get-kicked/)과 [장난](https://cavecasualties.org/dont-get-kicked/pranks/)에 실린 발췌 화면은 Rondoblox 영상과 중복될 수 있다. 게임 장면은 2CCU ClassMates의 작품이며 이미지별 게시처를 연결했다.
 - [RoCensus](https://rocensus.com/games/10791474046/don-t-get-kicked) · [SpawnRadar](https://www.spawnradar.com/games/10791474046/don-t-get-kicked) · [예정 이벤트](https://www.roblox.com/events/7332453622466347658) · [게시물 1](https://medal.tv/games/roblox/clips/1C5xAVdDnZpcSJUtIAz) · [게시물 2](https://medal.tv/games/roblox/clips/1C4qdDF5TnFOmdAVqJk). 동적으로 갱신되는 기록이다. [출처별 자료](explorer.html#all?q=출처목록)와 [장면 기록](explorer.html#all?q=영상판독)에서 대조할 수 있다.
 - **[확인]** 공식 자료 · **[관찰]** 영상, 화면, 공개 통계와 제삼자 기록 · **[추정]** 조건을 둔 계산 · **[해석]** 설계 판단 · **[미확인]** 자료 부족. 본문의 실험과 지표는 개발 제안이다.
+- **추가 분석 A1**의 조사일은 2027년 1월 2일이다. 그룹 회원과 행사는 오후 2시 무렵 Roblox 공개 API에서, Discord 인원은 초대 정보에서 읽었다. 서버에 들어가거나 코드를 입력하지는 않았다. X 게시물과 로그인이 필요한 공식 링크는 확인하지 못했다. 항목별 출처와 한계는 [연령대와 커뮤니티 운영 자료](explorer.html#file-community-ops)에 있다.

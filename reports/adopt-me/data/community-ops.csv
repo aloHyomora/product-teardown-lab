@@ -1,0 +1,112 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP001,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP002,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP003,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP004,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a1-유저-연령대와-커뮤니티-운영
+OP005,연령,2026년,호주 18세 이상 플레이 시간 순위,2위,2,위,[관찰],https://www.digitalreviews.net/news/industry-news/australia-most-played-roblox-games-2026/,호주 한정. 이용 시간 기준이며 이 게임 안의 성인 비율이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP006,연령,2025-04~2025-12,호주 6~13세가 꼽은 가장 좋아하는 Roblox 게임,5%(공동 2위),5,%,[관찰],https://www.roymorgan.com/findings/10136-yas-roblox-for-young-australians-survey-december-2025,호주 한정. 6~13세만 물었으므로 게임 전체의 연령 분포가 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP007,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/920587237,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP008,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP009,채널,2027-01-02,Roblox 그룹 · Uplift Games,그룹 회원 수,15069596,명,[확인],https://www.roblox.com/communities/295182,누적 회원이며 지금 활동하는 인원이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP010,채널,2027-01-02,Discord · Adopt Me!,공식 사이트 playadopt.me가 직접 연결. Discord 인증(VERIFIED) 표시 있음,753460,명,[확인],https://discord.gg/adoptme,직접 확인(공식 사이트와 Discord API),report.html#a1-유저-연령대와-커뮤니티-운영
+OP011,채널,2027-01-02,공식 사이트 · playadopt.me 뉴스,Uplift Games 운영 사이트,,,[확인],https://www.playadopt.me/news,직접 확인(공식),report.html#a1-유저-연령대와-커뮤니티-운영
+OP012,채널,2027-01-02,YouTube · PlayAdoptMe,채널 페이지가 discord.gg/adoptme와 공식 TikTok으로 연결,,,[관찰],https://www.youtube.com/@PlayAdoptMe,직접 확인(채널 피드),report.html#a1-유저-연령대와-커뮤니티-운영
+OP013,채널,2027-01-02,TikTok · @playadoptme,공식 사이트가 직접 연결. 소개문에도 공식 표기,8400000,명,[관찰],https://www.tiktok.com/@playadoptme,직접 확인. 게시물 날짜는 못 읽음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP014,채널,2027-01-02,X · @playadoptme,공식 사이트가 직접 연결,,,[미확인],https://x.com/playadoptme,접근 실패: 비로그인 요청은 화면 껍데기만 반환해 게시물을 읽지 못함,report.html#a1-유저-연령대와-커뮤니티-운영
+OP015,채널,2027-01-02,고객지원 · Uplift Games 지원 센터,공식 사이트 Support,,,[미확인],https://upliftgames.zendesk.com/hc/en-us,접근 실패: 이번 조사에서는 HTTP 403. 본문이 인용한 문서를 다시 읽지 못함,report.html#a1-유저-연령대와-커뮤니티-운영
+OP016,채널,2027-01-02,크리에이터 프로그램 · Content Creator Club,공식 사이트,,,[확인],https://www.playadopt.me/content-creators,직접 확인(공식),report.html#a1-유저-연령대와-커뮤니티-운영
+OP017,행사,2026-07-04 00:05,ADOPT ME NEW UPDATE!,등록 14일 전,385387,알림 신청,[확인],https://www.roblox.com/events/188987159741596311,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP018,행사,2026-07-05 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,371808,알림 신청,[확인],https://www.roblox.com/events/8377608610959721035,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP019,행사,2026-07-08 08:00,ADOPT ME 2D TUESDAY!,등록 7일 전,380805,알림 신청,[확인],https://www.roblox.com/events/2023014920228045428,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP020,행사,2026-07-11 00:05,ADOPT ME NEW UPDATE!,등록 14일 전,359077,알림 신청,[확인],https://www.roblox.com/events/8325768497632248466,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP021,행사,2026-07-12 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,339139,알림 신청,[확인],https://www.roblox.com/events/3242114290517410404,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP022,행사,2026-07-15 08:00,ADOPT ME 2D TUESDAY!,등록 20일 전,337660,알림 신청,[확인],https://www.roblox.com/events/5451171341694796425,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP023,행사,2026-07-18 00:05,ADOPT ME NEW UPDATE!,등록 14일 전,312488,알림 신청,[확인],https://www.roblox.com/events/1998968029978952241,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP024,행사,2026-07-19 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,309265,알림 신청,[확인],https://www.roblox.com/events/4799848938591093421,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP025,행사,2026-07-21 00:05,ADOPT ME NEW UPDATE!,등록 12일 전,315548,알림 신청,[확인],https://www.roblox.com/events/1405915358510056022,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP026,행사,2026-07-22 08:00,ADOPT ME 2D TUESDAY!,등록 14일 전,287422,알림 신청,[확인],https://www.roblox.com/events/2458219248389063292,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP027,행사,2026-07-25 00:05,ADOPT ME NEW UPDATE!,등록 16일 전,347879,알림 신청,[확인],https://www.roblox.com/events/7102412534250078833,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP028,행사,2026-07-26 01:00,ADOPT ME ADMIN ABUSE!,등록 17일 전,354542,알림 신청,[확인],https://www.roblox.com/events/7667255434377560695,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP029,행사,2026-07-29 08:00,ADOPT ME 2D TUESDAY!,등록 21일 전,439958,알림 신청,[확인],https://www.roblox.com/events/8524895051166384746,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP030,행사,2026-08-01 00:05,ADOPT ME NEW UPDATE!,등록 23일 전,380360,알림 신청,[확인],https://www.roblox.com/events/8949570250479895126,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP031,행사,2026-08-02 01:00,ADOPT ME ADMIN ABUSE!,등록 24일 전,385205,알림 신청,[확인],https://www.roblox.com/events/3991370668657738321,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP032,행사,2026-08-05 08:00,ADOPT ME 2D TUESDAY!,등록 28일 전,398062,알림 신청,[확인],https://www.roblox.com/events/1032743757742735923,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP033,행사,2026-08-08 00:05,ADOPT ME NEW UPDATE!,등록 30일 전,360694,알림 신청,[확인],https://www.roblox.com/events/4184024347297579603,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP034,행사,2026-08-09 01:00,ADOPT ME ADMIN ABUSE!,등록 31일 전,348021,알림 신청,[확인],https://www.roblox.com/events/3449284549668897361,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP035,행사,2026-08-12 08:00,ADOPT ME 2D TUESDAY!,등록 14일 전,377158,알림 신청,[확인],https://www.roblox.com/events/1982080205652623954,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP036,행사,2026-08-15 00:05,ADOPT ME NEW UPDATE!,등록 14일 전,329114,알림 신청,[확인],https://www.roblox.com/events/3855084496319808099,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP037,행사,2026-08-16 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,349366,알림 신청,[확인],https://www.roblox.com/events/8534737625418957363,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP038,행사,2026-08-19 08:00,ADOPT ME 2D TUESDAY!,등록 13일 전,393006,알림 신청,[확인],https://www.roblox.com/events/6424891842915074715,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP039,행사,2026-08-22 00:05,ADOPT ME NEW UPDATE!,등록 14일 전,362483,알림 신청,[확인],https://www.roblox.com/events/569812768539148944,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP040,행사,2026-08-23 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,383713,알림 신청,[확인],https://www.roblox.com/events/1507125162271703825,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP041,행사,2026-08-26 08:00,ADOPT ME 2D TUESDAY!,등록 13일 전,423467,알림 신청,[확인],https://www.roblox.com/events/5548443625416950379,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP042,행사,2026-08-30 01:00,ADOPT ME EGG ADMIN ABUSE!,등록 14일 전,642475,알림 신청,[확인],https://www.roblox.com/events/6858130470362808948,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP043,행사,2026-09-02 08:00,ADOPT ME 2D TUESDAY!,등록 14일 전,559294,알림 신청,[확인],https://www.roblox.com/events/5949841573247320733,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP044,행사,2026-09-05 00:05,ADOPT ME NEW UPDATE!,등록 14일 전,425994,알림 신청,[확인],https://www.roblox.com/events/377516431346107011,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP045,행사,2026-09-06 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,445066,알림 신청,[확인],https://www.roblox.com/events/813529544786051753,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP046,행사,2026-09-09 08:00,ADOPT ME 2D TUESDAY!,등록 13일 전,445327,알림 신청,[확인],https://www.roblox.com/events/6449580823908844192,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP047,행사,2026-09-12 00:05,ADOPT ME NEW UPDATE!,등록 17일 전,362921,알림 신청,[확인],https://www.roblox.com/events/7961204576177226381,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP048,행사,2026-09-13 01:00,ADOPT ME ADMIN ABUSE!,등록 18일 전,407185,알림 신청,[확인],https://www.roblox.com/events/4252614802729468572,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP049,행사,2026-09-16 08:00,ADOPT ME 2D TUESDAY!,등록 13일 전,452158,알림 신청,[확인],https://www.roblox.com/events/6728044819031130762,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP050,행사,2026-09-19 00:05,ADOPT ME NEW UPDATE!,등록 14일 전,435744,알림 신청,[확인],https://www.roblox.com/events/1308410275585720901,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP051,행사,2026-09-20 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,469996,알림 신청,[확인],https://www.roblox.com/events/1733601998135231128,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP052,행사,2026-09-23 08:00,ADOPT ME 2D TUESDAY!,등록 12일 전,470008,알림 신청,[확인],https://www.roblox.com/events/3200856746243523141,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP053,행사,2026-09-26 00:05,ADOPT ME NEW UPDATE!,등록 15일 전,395973,알림 신청,[확인],https://www.roblox.com/events/3966321898094199395,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP054,행사,2026-09-27 01:00,ADOPT ME ADMIN ABUSE!,등록 16일 전,464203,알림 신청,[확인],https://www.roblox.com/events/2067526202381435440,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP055,행사,2026-09-30 08:00,ADOPT ME 2D TUESDAY!,등록 14일 전,489921,알림 신청,[확인],https://www.roblox.com/events/7375271283996623427,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP056,행사,2026-10-04 01:00,ADOPT ME HALLOWEEN!,등록 14일 전,916173,알림 신청,[확인],https://www.roblox.com/events/3225303757168443955,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP057,행사,2026-10-07 08:00,ADOPT ME 2D TUESDAY!,등록 14일 전,606159,알림 신청,[확인],https://www.roblox.com/events/2174821636858053221,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP058,행사,2026-10-10 00:05,ADOPT ME NEW UPDATE!,등록 6일 전,562955,알림 신청,[확인],https://www.roblox.com/events/4417357815232987749,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP059,행사,2026-10-11 01:00,ADOPT ME ADMIN ABUSE!,등록 17일 전,593664,알림 신청,[확인],https://www.roblox.com/events/467897683407929991,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP060,행사,2026-10-14 08:00,ADOPT ME 2D TUESDAY!,등록 15일 전,534557,알림 신청,[확인],https://www.roblox.com/events/8203642938119553696,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP061,행사,2026-10-17 00:05,ADOPT ME NEW UPDATE!,등록 13일 전,524471,알림 신청,[확인],https://www.roblox.com/events/7167544946751308427,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP062,행사,2026-10-18 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,521295,알림 신청,[확인],https://www.roblox.com/events/754412067989095063,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP063,행사,2026-10-21 08:00,ADOPT ME 2D TUESDAY!,등록 14일 전,454549,알림 신청,[확인],https://www.roblox.com/events/687190501950095920,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP064,행사,2026-10-24 00:05,ADOPT ME NEW UPDATE!,등록 14일 전,429307,알림 신청,[확인],https://www.roblox.com/events/3734139826459509297,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP065,행사,2026-10-25 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,443832,알림 신청,[확인],https://www.roblox.com/events/6607388034369454862,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP066,행사,2026-10-28 08:00,ADOPT ME 2D TUESDAY!,등록 14일 전,406700,알림 신청,[확인],https://www.roblox.com/events/6074239551130436369,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP067,행사,2026-11-01 01:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,429448,알림 신청,[확인],https://www.roblox.com/events/6626105724713960097,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP068,행사,2026-11-03 01:05,HALLOWEEN WAGON!,등록 3일 전,493248,알림 신청,[확인],https://www.roblox.com/events/8800370538645160610,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP069,행사,2026-11-04 09:00,ADOPT ME 2D TUESDAY!,등록 13일 전,284507,알림 신청,[확인],https://www.roblox.com/events/5829222047259165322,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP070,행사,2026-11-07 01:05,ADOPT ME NEW UPDATE!,등록 7일 전,377484,알림 신청,[확인],https://www.roblox.com/events/91810186880221797,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP071,행사,2026-11-08 02:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,396971,알림 신청,[확인],https://www.roblox.com/events/5527247164532720176,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP072,행사,2026-11-11 09:00,ADOPT ME 2D TUESDAY!,등록 14일 전,353956,알림 신청,[확인],https://www.roblox.com/events/3582887895540826711,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP073,행사,2026-11-14 01:05,ADOPT ME NEW UPDATE!,등록 7일 전,325756,알림 신청,[확인],https://www.roblox.com/events/2506521377908064828,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP074,행사,2026-11-15 02:00,ADOPT ME ADMIN ABUSE!,등록 15일 전,333062,알림 신청,[확인],https://www.roblox.com/events/8664604492114821769,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP075,행사,2026-11-18 09:00,ADOPT ME 2D TUESDAY!,등록 14일 전,316987,알림 신청,[확인],https://www.roblox.com/events/5153988626849334015,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP076,행사,2026-11-21 01:05,ADOPT ME NEW UPDATE!,등록 14일 전,278390,알림 신청,[확인],https://www.roblox.com/events/5108621404314665624,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP077,행사,2026-11-22 02:00,ADOPT ME ADMIN ABUSE!,등록 14일 전,310975,알림 신청,[확인],https://www.roblox.com/events/4017665772835963467,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP078,행사,2026-11-25 09:00,ADOPT ME 2D TUESDAY!,등록 14일 전,311082,알림 신청,[확인],https://www.roblox.com/events/33601081386861131,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP079,행사,2026-11-28 01:05,ADOPT ME NEW UPDATE!,등록 14일 전,305617,알림 신청,[확인],https://www.roblox.com/events/807345459426361978,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP080,행사,2026-11-29 02:00,ADOPT ME ADMIN ABUSE!,등록 15일 전,387374,알림 신청,[확인],https://www.roblox.com/events/8855781776021389873,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP081,행사,2026-12-02 09:00,ADOPT ME 2D TUESDAY!,등록 18일 전,389016,알림 신청,[확인],https://www.roblox.com/events/4933641830570001056,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP082,행사,2026-12-06 02:00,ADOPT ME ADMIN ABUSE!,등록 10일 전,697296,알림 신청,[확인],https://www.roblox.com/events/3769386525643637299,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP083,행사,2026-12-06 02:15,ADOPT ME XMAS UPDATE!,등록 10일 전,196546,알림 신청,[확인],https://www.roblox.com/events/1634682226415370814,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP084,행사,2026-12-09 09:00,ADOPT ME 2D TUESDAY!,등록 14일 전,518651,알림 신청,[확인],https://www.roblox.com/events/4865922668796445336,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP085,행사,2026-12-12 01:05,ADOPT ME NEW UPDATE!,등록 16일 전,472821,알림 신청,[확인],https://www.roblox.com/events/8910908505798607482,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP086,행사,2026-12-13 02:00,ADOPT ME ADMIN ABUSE!,등록 3일 전,523639,알림 신청,[확인],https://www.roblox.com/events/1647547126355460760,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP087,행사,2026-12-16 09:00,ADOPT ME 2D TUESDAY!,등록 14일 전,435865,알림 신청,[확인],https://www.roblox.com/events/7282924164214817326,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP088,행사,2026-12-19 01:05,ADOPT ME NEW UPDATE!,등록 7일 전,428941,알림 신청,[확인],https://www.roblox.com/events/2467454734565507708,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP089,행사,2026-12-20 02:00,ADOPT ME ADMIN ABUSE!,등록 10일 전,451967,알림 신청,[확인],https://www.roblox.com/events/1161035977211380363,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP090,행사,2026-12-23 09:00,ADOPT ME 2D TUESDAY!,등록 14일 전,417385,알림 신청,[확인],https://www.roblox.com/events/1800859729197662991,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP091,행사,2026-12-25 01:05,ADOPT ME NEW UPDATE!,등록 6일 전,417856,알림 신청,[확인],https://www.roblox.com/events/3103746525229089417,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP092,행사,2026-12-26 02:00,ADOPT ME ADMIN ABUSE!,등록 16일 전,595872,알림 신청,[확인],https://www.roblox.com/events/7717326850457993817,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP093,행사,2026-12-30 09:00,ADOPT ME 2D TUESDAY!,등록 14일 전,429075,알림 신청,[확인],https://www.roblox.com/events/2625947125881635594,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP094,행사,2027-01-02 01:05,1.2x Bonus Weekend!,등록 9일 전,334829,알림 신청,[확인],https://www.roblox.com/events/3621668788004586090,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP095,행사,2027-01-03 02:00,ADOPT ME ADMIN ABUSE!,등록 24일 전 · 조회 시점에 시작 전,251048,알림 신청,[확인],https://www.roblox.com/events/500010686104077067,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP096,행사,2027-01-05 01:05,ADOPT ME NEW UPDATE!,등록 12일 전 · 조회 시점에 시작 전,33849,알림 신청,[확인],https://www.roblox.com/events/7047292921852330585,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP097,행사,2027-01-05 09:00,ADOPT ME 2D TUESDAY!,등록 12일 전 · 조회 시점에 시작 전,23803,알림 신청,[확인],https://www.roblox.com/events/7956066632560935575,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP098,행사,2027-01-09 01:05,ADOPT ME NEW UPDATE!,등록 16일 전 · 조회 시점에 시작 전,30700,알림 신청,[확인],https://www.roblox.com/events/3339936250695123562,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP099,행사,2027-01-10 02:00,ADOPT ME ADMIN ABUSE!,등록 17일 전 · 조회 시점에 시작 전,36148,알림 신청,[확인],https://www.roblox.com/events/2044503436239700748,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP100,코드,미확인,(현재 유효 코드 없음),안전 센터의 Ruhi 요원 옆 단말기에서 입력. 무료 홍보 코드와 상품 코드를 나눠 운영,,,[관찰],https://www.playadopt.me/redeem,코드를 직접 입력하지 않음. 직접 확인(공식). 여러 매체의 기능 삭제 설명은 공식 안내와 어긋남,report.html#a1-유저-연령대와-커뮤니티-운영
+OP101,코드,미확인,PROUDFROG,"개구리 스티커 · 미확인 · 종료: 엇갈림. 12-01 점검 자료는 유효, 01-01 점검 자료는 만료",,,[관찰],https://www.gamesradar.com/games/simulation/adopt-me-codes,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP102,코드,미확인,2xROSS,"4시간 동안 Bucks와 성장 2배 · Discord, 공식 YouTube · 종료: 2024-06-03",,,[관찰],https://allthings.how/adopt-me-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP103,코드,미확인,2xMOSS,"4시간 동안 Bucks와 성장 2배 · Discord, 공식 YouTube · 종료: 2024-05-30",,,[관찰],https://allthings.how/adopt-me-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 날짜는 1개 자료,report.html#a1-유저-연령대와-커뮤니티-운영
+OP104,코드,미확인,2xGARDEN,"4시간 동안 Bucks와 성장 2배 · Discord, 공식 YouTube · 종료: 2024-05-27",,,[관찰],https://allthings.how/adopt-me-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 날짜는 1개 자료,report.html#a1-유저-연령대와-커뮤니티-운영
+OP105,코드,2025-08(400억 방문 행사),40BILLION,"2배 효과 · Discord, 공식 YouTube · 종료: 만료",,,[관찰],https://allthings.how/adopt-me-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 공개월은 행사 설명에 따른 추정,report.html#a1-유저-연령대와-커뮤니티-운영
+OP106,운영,2020-11,사기 대응,"거래 면허, 거래 기록, 불공정 거래 경고를 도입했다. 반응: 신뢰 거래 사기와 외부 현금 거래가 배경",,,[관찰],https://en.wikipedia.org/wiki/Adopt_Me!,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP107,운영,2020-09-30(기사 게시일),장애 대응,거래 중 물건이 사라지는 버그로 거래를 전면 중지하고 공식 X로 사과했다. 반응: 거래하던 이용자가 물건을 잃어 불만,,,[관찰],https://www.distractify.com/p/why-is-trading-disabled-adopt-me,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP108,운영,2026-07-31,거래 개편,"거래 허브를 열고 등록비, 등록 수 제한, 심한 불균형 차단으로 도배성 제안을 줄였다. 공식 시세표는 아니라고 밝혔다. 반응: 의견과 데이터를 보며 고치겠다고 공지",,,[미확인],https://www.playadopt.me/news/trading-hub-notes,직접 확인(공식). 날짜는 검색 요약,report.html#a1-유저-연령대와-커뮤니티-운영
+OP109,운영,2026-11-20,의견 반영,이용자가 요청한 편의 개선을 한 번에 냈다. 허브와 기존 거래 서버를 나눠 시험했다. 반응: 반응 비율은 미확인,,,[관찰],https://www.playadopt.me/news/quality-of-life-improvements,직접 확인(공식). 날짜는 2차 자료,report.html#a1-유저-연령대와-커뮤니티-운영
+OP110,운영,2026-01~2027-01,정례 편성,"공식 이벤트 기준 업데이트 42건 중 39건이 금요일, Admin Abuse 53건 중 52건이 토요일이었다(UTC). 2D Tuesday 53건은 화·수요일로 등록됐다.",,,[확인],https://www.roblox.com/games/920587237,직접 확인(공식),report.html#a1-유저-연령대와-커뮤니티-운영
+OP111,운영,2027-01-02 확인,크리에이터 운영,Discord 역할만 고르면 들어가는 크리에이터 모임과 팔로워 10만 명 이상 또는 월 조회 5만 회 기준의 인플루언서 프로그램을 나눴다.,,,[확인],https://www.playadopt.me/content-creators,직접 확인(공식),report.html#a1-유저-연령대와-커뮤니티-운영

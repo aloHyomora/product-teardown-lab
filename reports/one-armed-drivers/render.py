@@ -37,11 +37,12 @@ GUIDE = {
     'live': '공지와 도로 사건',
     'peers': '비교작',
     'test': '개발 순서와 실험',
+    'ops': 'A1 유저 연령대와 커뮤니티 운영',
     'reference': 'Reference',
 }
 # The shared table of contents (pages/standard.py) and the first chapter of each section.
 PARTS = dict(zip(['market', 'choice', 'start', 'controls', 'cash', 'shop', 'audience', 'crew', 'live', 'peers', 'test'],
-                 standard.NUMBERED, strict=True))
+                 standard.NUMBERED, strict=True)) | {'ops': standard.EXTRA}  # the first requested addition
 # Columns selected for the compact table. All other columns are in the detail pane.
 SECTIONS = {
     '주행과 행동': [
@@ -73,6 +74,7 @@ SECTIONS = {
         ('sampling', '댓글 표본', '영상 채널|표집|원댓글 수|발췌 건수', '기본 4편과 보충 2편. 첫 응답에서 답글을 제외한 원댓글만 셌다.'),
     ],
     '판단과 출처': [
+        ('community-ops', '연령대와 커뮤니티 운영', '구분|날짜|항목|내용', '추가 분석 A1의 근거다. 그룹, 행사, 공지, 코드와 연령 자료의 측정 시각과 한계를 함께 적었다.'),
         ('experiments', '개발 실험', '우선순위|과제|주지표', '검증 전 제안이다. 분모, 함께 볼 값, 변경을 중단할 조건을 제시한다.'),
         ('videos', '플레이 영상', '영상|채널|표시 길이|채택 장면 수', '공개 영상의 특정 구간을 직접 판독했다. 게시 날짜로 촬영 시점은 알 수 없다.'),
         ('screens', '가이드와 홍보 사진', '구간|대체 텍스트|검증 상태', '가이드 18장, 비공식 위키의 소개 그림 1장, 공식 홍보 이미지 4장을 대조했다.'),
@@ -230,11 +232,16 @@ def opening(md):
     intro = clean(tree.find('p'))
     call = clean(tree.find('blockquote')[1]).replace('[해석] ','')
     image = still(tree.xpath('p/img')[0],tree.xpath('p/em')[0])
+    lists = tree.findall('ul')
     picks = []
-    for i,(li, to) in enumerate(zip(tree.findall('ul/li'),('damage','test','shop'),strict=True),1):
+    for i,(li, to) in enumerate(zip(lists[0].findall('li'),('damage','test','shop'),strict=True),1):
         marker = li.find('.//strong')
         picks.append(f'''<li><a href="#{to}"><strong><i>{i:02d}</i>{clean(marker)} <span>↘</span></strong>
 <span>{esc(marker.tail.strip())}</span></a></li>''')
+    added = ''.join('<p>' + esc(li.text or '') + ''.join(write_html(el) + esc(el.tail or '') for el in li) + '</p>'
+                    for li in (lists[1] if len(lists) > 1 else []))
+    if added:
+        added = f'<div class="take"><b>추가 분석에서 더해진 판단</b><div>{added}</div></div>'
     return f'''<section id="verdict" class="opening">
 <div class="hero"><div class="wrap hero-inner">
 <div class="hero-copy">
@@ -245,7 +252,7 @@ def opening(md):
 </div>{image}</div></div>
 <div class="wrap decisions">
 <div class="take"><b>핵심 인사이트 · 결론</b><span>{esc(call)}</span></div>
-<ul>{''.join(picks)}</ul></div></section>'''
+<ul>{''.join(picks)}</ul>{added}</div></section>'''
 
 
 def hands(data):
@@ -403,8 +410,8 @@ def chapter(key, n, markup, data):
 def report(data):
     source = (ROOT/'report.md').read_text(encoding='utf-8')
     intro, rest = re.split(r'<!-- contents -->.*?<!-- /contents -->',source,flags=re.S)
-    standard.validate(md_tree(source), 'one-armed-drivers')
-    parts = re.split(r'<a id="([a-z]+)"></a>\s*',re.sub(r'(?m)^## \d.*\n','',rest))[1:]
+    standard.validate(md_tree(re.sub(r'(?m)^<a id=.*\n','',source)), 'one-armed-drivers')
+    parts = re.split(r'<a id="([a-z]+)"></a>\s*',re.sub(rf'(?m)^(## (\d.*|{standard.EXTRA})|---)\n','',rest))[1:]
     assert parts[::2] == list(GUIDE)[1:]
     chapters = [chapter(key,n,markup,data) for n,(key,markup)
                 in enumerate(zip(parts[::2],parts[1::2],strict=True),1)]

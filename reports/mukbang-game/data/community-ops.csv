@@ -1,0 +1,33 @@
+ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#a1-유저-연령대와-커뮤니티-운영
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#a1-유저-연령대와-커뮤니티-운영
+OP05,연령,2027-01-02,이 게임의 유저 나이,나이를 직접 밝힌 자료를 찾지 못함,,,[미확인],https://www.roblox.com/games/74188431054457,영어 웹 검색 기준. 로그인 뒤 자료와 비공개 대시보드는 보지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP06,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/74188431054457,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#a1-유저-연령대와-커뮤니티-운영
+OP08,채널,2027-01-02,Roblox 그룹 · Mukbang Corner,그룹 회원 수,36756364,명,[확인],https://www.roblox.com/communities/494523617,누적 회원이며 지금 활동하는 인원이 아님,report.html#a1-유저-연령대와-커뮤니티-운영
+OP09,채널,2027-01-02,TikTok · @sorynn22,제작자와 같은 이름. 소개문이 새 계정 @sorynnbites로 안내,2154,명,[관찰],https://www.tiktok.com/@sorynn22,직접 확인,report.html#a1-유저-연령대와-커뮤니티-운영
+OP10,채널,2027-01-02,TikTok · @sorynnbites,@sorynn22 소개문이 직접 안내,,,[미확인],https://www.tiktok.com/@sorynnbites,접근 실패: 계정 정보가 오류로 돌아옴,report.html#a1-유저-연령대와-커뮤니티-운영
+OP11,행사,2026-07-11 06:20,Aquarium Restraunt! 🐟🐟,등록 0시간 전,977,알림 신청,[확인],https://www.roblox.com/events/3088112914855494417,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP12,행사,2026-08-30 22:22,Donuts and Boba Teaa 🍩🧋,등록 14시간 전,21695,알림 신청,[확인],https://www.roblox.com/events/3609714184423604825,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP13,행사,2026-09-13 01:22,Fruits and Tanghulu 🍊🍓,등록 14시간 전,30668,알림 신청,[확인],https://www.roblox.com/events/461602433777402488,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP14,행사,2026-09-20 13:22,Cookies and Cream Soda 🍪,등록 12시간 전,17467,알림 신청,[확인],https://www.roblox.com/events/8240583112904540816,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP15,행사,2026-10-04 13:22,Breakfast and Autumn 🍁🍳,등록 10시간 전,20242,알림 신청,[확인],https://www.roblox.com/events/7600662580742455927,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP16,행사,2026-10-18 05:22,Spaghetti & Candy Apples,등록 3시간 전,4627,알림 신청,[확인],https://www.roblox.com/events/6481545500716827249,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP17,행사,2026-11-01 13:22,Halloween Candy :0 🍬🦇,등록 17시간 전,22299,알림 신청,[확인],https://www.roblox.com/events/7197220086862709515,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP18,행사,2026-11-08 13:22,Fufu & Egusi Soup 🫓🍲 :O,등록 36시간 전,27029,알림 신청,[확인],https://www.roblox.com/events/9171991917546832655,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP19,행사,2026-11-15 13:22,Vietnamese Food :D,등록 13시간 전,17345,알림 신청,[확인],https://www.roblox.com/events/3730784763269743157,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP20,행사,2026-11-19 09:00,[NEW!] Avatar Catalogue,등록 6시간 전,2463,알림 신청,[확인],https://www.roblox.com/events/2922068983255532201,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP21,행사,2026-11-19 09:00,Springrolls 🥖 :D,등록 5시간 전,3719,알림 신청,[확인],https://www.roblox.com/events/1865357082541294346,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP22,행사,2026-12-19 13:22,A Home of Your Own 🏠:O,등록 5시간 전,4686,알림 신청,[확인],https://www.roblox.com/events/8822021309021160071,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP23,행사,2026-12-19 13:22,Here Come Angel Cats!🐈,등록 5시간 전,3202,알림 신청,[확인],https://www.roblox.com/events/6849875818229924458,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP24,행사,2026-12-24 20:00,Our Christmas Feast 🎄:O,등록 8시간 전,2948,알림 신청,[확인],https://www.roblox.com/events/3426370522980680314,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP25,행사,2026-12-28 17:00,Helpers Home 🏠🔨:D,등록 12시간 전,2710,알림 신청,[확인],https://www.roblox.com/events/2135595447146906160,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP26,행사,2026-12-30 13:22,🎉 PARTIES ARE HERE! :D,등록 20시간 전,4709,알림 신청,[확인],https://www.roblox.com/events/8828475765304721999,신청 수이며 참여 인원이 아님. 한국 시각,report.html#a1-유저-연령대와-커뮤니티-운영
+OP27,코드,미확인,(배포된 코드 없음),공식 이벤트 17건 설명에 코드 안내가 없음. 입력 창은 같은 매체 안에서도 있다·없다로 갈림,,,[미확인],https://allthings.how/mukbang-game-codes/,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 다른 매체도 코드 없음(검색 요약),report.html#a1-유저-연령대와-커뮤니티-운영
+OP28,코드,미확인,1500LIKES / FREEHELLOKITTY,실제 코드가 아니라 영상 좋아요 목표 문구라는 설명 · TikTok에서 도는 문구 · 종료: 해당 없음,,,[관찰],https://allthings.how/mukbang-game-roblox-guide-filming-tips-foods-and-collabs/,코드를 직접 입력하지 않음. 직접 확인(2차 자료). 1개 자료,report.html#a1-유저-연령대와-커뮤니티-운영
+OP29,운영,2026-06-13,버그 접수,시험판이라 버그가 많다고 먼저 알리고 그룹에 신고해 달라고 안내했다.,,,[확인],https://www.roblox.com/games/74188431054457,직접 확인(공식),report.html#a1-유저-연령대와-커뮤니티-운영
+OP30,운영,2026-06-13~12-30,잦은 소규모 추가,이벤트 17건으로 음식과 기능을 알렸다. 이벤트 카드는 대개 시작 하루 전에 만들었다. 반응: 첫날 이용자가 전주보다 확실히 늘어난 사례는 집계된 6건 중 1건,,,[관찰],https://playtimestats.com/updates/mukbang-game,직접 확인(공식 이벤트 날짜 계산과 2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영
+OP31,운영,2026-12-28,훼손 위험 안내,"집 꾸미기 도우미가 집을 망칠 수 있다고 경고하고 예산 회수, 권한 끄기, 기존 가구 보호를 함께 넣었다.",,,[확인],https://www.roblox.com/games/74188431054457,직접 확인(공식),report.html#a1-유저-연령대와-커뮤니티-운영
+OP32,운영,2026년,가짜 코드,TikTok 댓글에 도는 코드와 무료 Robux 링크는 사기라고 공략 매체가 경고했다. 반응: 제작자의 직접 경고는 못 찾음,,,[관찰],https://allthings.how/mukbang-game-roblox-guide-filming-tips-foods-and-collabs/,직접 확인(2차 자료),report.html#a1-유저-연령대와-커뮤니티-운영

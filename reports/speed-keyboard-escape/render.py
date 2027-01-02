@@ -33,10 +33,12 @@ SECTIONS = [
     ('pricing', '판매와 무료 선택'), ('shorts', '숏폼 장면 10선'), ('social', '소셜과 재방문'),
     ('live', '관리자 행사'), ('peers', '비교작 17개'), ('vehicle', 'Vehicle Evolve'),
     ('minimum', '핵심 기능 20%'), ('risks', '성공과 위험 요인'), ('experiments', '가설과 검증 지표'),
-    ('questions', '핵심 질문 40개'), ('reference', 'Reference'), ('qa', 'QA 결과와 한계')
+    ('questions', '핵심 질문 40개'), ('ops', 'A1 유저 연령대와 커뮤니티 운영'),
+    ('reference', 'Reference'), ('qa', 'QA 결과와 한계')
 ]
 # The shared table of contents (pages/standard.py) by the position of its first chapter.
 PARTS = dict(zip([1, 4, 6, 8, 12, 18, 19, 20, 21, 22, 24], standard.NUMBERED, strict=True))
+PARTS[28] = standard.EXTRA
 REFERENCE = [key for key, _ in SECTIONS].index('reference')
 
 
@@ -128,6 +130,8 @@ def load_report(tables):
             a.set('rel', 'noopener noreferrer')
             if url.hostname == 'www.youtube.com':
                 a.set('class', 'video')
+        elif not url.path:
+            assert url.fragment in dict(SECTIONS), path
         elif url.path == 'explorer.html' and url.fragment:
             key, _, row = url.fragment.partition('/')
             assert key in tables and (not row or any(r[0] == row for r in tables[key]['rows'])), path
@@ -147,7 +151,7 @@ def load_report(tables):
         tbl.set('class', f'cols-{cols}')
     for p in doc.xpath('./p'):
         if p.text:
-            prefix = re.match(r'^\[(공식 자료|영상 관찰|계산|외부 통계|분석 가설|미확인)\] ', p.text)
+            prefix = re.match(r'^\[(공식 자료|영상 관찰|계산|외부 통계|외부 자료|분석 가설|미확인)\] ', p.text)
             if prefix:
                 tag = html.Element('span', {'class': 'tag', 'data-type': prefix[1]})
                 tag.text = prefix[1]
@@ -188,7 +192,7 @@ def load_report(tables):
         doc.replace(p, frame)
     chunks = [[]]
     for el in doc:
-        if el.tag == 'h2' and el.text != standard.REFERENCE:
+        if el.tag == 'hr' or el.tag == 'h2' and el.text != standard.REFERENCE:
             continue  # report() adds the shared section headings
         if el.tag in ('h2', 'h3'):
             chunks.append([])
@@ -209,7 +213,7 @@ def menu():
 
 
 def intro(ch):
-    heading, lead, quote, steps, key, picture, by = ch
+    heading, lead, quote, steps, key, picture, label, added, by = ch
     short = [
         '반응하는 길과 성장, 정산 선택, 실패 뒤 재출발',
         '키 눌림과 소리, 복귀 거리, 장비 구매 후 획득량 안내',
@@ -228,6 +232,7 @@ def intro(ch):
 </div>
 <ol class="decisions">{decisions}</ol>
 <div class="key">{markup(key)}</div>
+<div class="key">{markup(label)}{markup(added)}</div>
 </div></section>
 <div class="wrap context"><details><summary>판단 근거와 조사 범위</summary>{markup(steps)}{markup(by)}
 <p>독립 시험 계정 없이 공개 화면과 자료를 분석했다. 표본 시각은 원영상 기준이며 플레이 시간, 이탈률과 실제 구매액은 확인하지 못했다.</p></details>

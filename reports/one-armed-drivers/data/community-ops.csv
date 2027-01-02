@@ -1,0 +1,16 @@
+﻿ID,구분,날짜,항목,내용,수치,단위,검증 상태,출처,한계,본문
+OP01,연령,2026-09-30,플랫폼 전체 · 13세 미만,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,34,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#ops
+OP02,연령,2026-09-30,플랫폼 전체 · 13~17세,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,37,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#ops
+OP03,연령,2026-09-30,플랫폼 전체 · 18세 이상,나이를 확인한 일일 이용자 가운데 비율. 7일 기준,29,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,이 게임의 비율이 아님. 회사 추정치,report.html#ops
+OP04,연령,2026-09-30,플랫폼 전체 · 나이 확인율,전체 일일 이용자 가운데 나이를 확인한 비율,64,%,[확인],https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Earnings-Shareholder-Letter.pdf,확인하지 않은 36%의 나이는 모름,report.html#ops
+OP05,연령,2027-01-02,이 게임의 유저 나이,나이를 직접 밝힌 자료를 찾지 못함,,,[미확인],https://www.roblox.com/games/118491569200856,영어 웹 검색 기준. 로그인 뒤 자료와 비공개 대시보드는 보지 않음,report.html#ops
+OP06,등급,2027-01-02,콘텐츠 등급,Minimal · 등급만 보면 5세부터 가능,,,[확인],https://www.roblox.com/games/118491569200856,실제 이용자의 나이가 아님. Kids·Select 목록 포함 여부는 미확인,report.html#ops
+OP07,등급,2026-06-30,외부 소셜 링크 공개 범위,나이를 확인한 16세 이상에게만 표시,16,세 이상,[확인],https://devforum.roblox.com/t/roblox-kids-and-select-global-launch-upcoming-updates-to-eligibility-ads-manager-and-expedited-review/4685717,게임 안에서 직접 시험하지 않음,report.html#ops
+OP08,채널,2027-01-02,Roblox 그룹 · QualifiedGames,그룹 회원 수,242395,명,[확인],https://www.roblox.com/communities/33879112,누적 회원이며 지금 활동하는 인원이 아님,report.html#ops
+OP09,행사,2026-12-27 05:00,NEW CAR!,등록 47시간 전,1112,알림 신청,[확인],https://www.roblox.com/events/3159981925450515044,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP10,행사,2027-01-01 04:00,NEW ROAD EVENTS!,등록 3일 전,18487,알림 신청,[확인],https://www.roblox.com/events/2042002826420421393,신청 수이며 참여 인원이 아님. 한국 시각,report.html#ops
+OP11,코드,해당 없음,(코드 기능 없음),해당 없음 · 로비·상점·차량·스킨 메뉴에 입력창이 없다는 기록(2027-01-01) · 종료: 해당 없음,,,[관찰],https://allthings.how/one-armed-drivers-beginner-guide/,코드를 직접 입력하지 않음. 제3자 원문 직접 확인 1곳. game.guide·Roblox Den에는 게임 항목 자체가 없음(404),report.html#ops
+OP12,운영,2026-12-24,업데이트 예고,새 차를 공개하지 않고 어떤 차인지 맞혀 보라는 이벤트를 이틀 앞서 등록,,,[확인],https://www.roblox.com/events/3159981925450515044,1차 원문 직접 확인(공식 API),report.html#ops
+OP13,운영,2026-12-28,업데이트 예고,새 도로 사건을 사흘 앞서 이벤트로 등록. 시작은 12월 31일 19시 UTC,,,[확인],https://www.roblox.com/events/2042002826420421393,1차 원문 직접 확인(공식 API),report.html#ops
+OP14,운영,2026-12-28,유사작 등장,"한 팔 조종을 비행기로 옮긴 One Armed Pilots 생성 반응: 1월 2일 동접 24명, 누적 방문 1만 6,339회",,,[확인],https://games.roblox.com/v1/games?universeIds=10796447889,1차 원문 직접 확인,report.html#ops
+OP15,운영,2027-01-01,참여 보상 확인,차고 옆 게시판이 좋아요·즐겨찾기·그룹 가입을 마치면 티켓 25장을 준다고 기록됨. 도입일은 미확인,,,[관찰],https://allthings.how/one-armed-drivers-beginner-guide/,제3자 원문 직접 확인,report.html#ops
