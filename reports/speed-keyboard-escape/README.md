@@ -1,6 +1,6 @@
 # +1 Speed Keyboard Escape
 
-[웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html) · [데이터 탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html) · [원고](report.md) · [CSV 70개](data/)
+[웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html) · [데이터 탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html) · [원고](report.md) · [CSV 72개](data/)
 
 SecretVerse Studio의 [공식 게임](https://www.roblox.com/games/95082159892680/)을 2026년 12월 31일 한국 시간 기준으로 분석했다. Place ID는 **95082159892680**, Universe ID는 **9584852943**이다. 동명 게임 81245647985532를 분석 대상에서 제외했다.
 

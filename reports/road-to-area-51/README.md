@@ -11,7 +11,7 @@
 **GitHub에서 바로 읽으려면** [요약과 전체 본문](report.md), [시스템 평가](report.md#시스템-중요도와-의존-관계), [최종 질문 20개](report.md#최종-핵심-질문-20)로 이동한다. 아래의 탐색기 링크는 [저장소 ZIP](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/archive/refs/heads/main.zip)을 풀고 `reports/road-to-area-51` 폴더에서도 사용할 수 있다.
 
 - [웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/report.html)에서 목차로 이동하고 그림을 누르면 확대할 수 있다. 표 이름과 실측 번호를 누르면 [데이터 탐색기](explorer.html)가 열린다. 영상과 외부 출처는 인터넷 연결이 필요하다.
-- [인쇄용 PDF](output/pdf/Road-to-Area-51.pdf)는 A4 125쪽이다. 장 번호 순서로 인쇄한 판이며, 웹 보고서와 Markdown은 같은 장을 [공통 목차](../../prompts/03-report-template.md)에 맞춰 다시 배열했다. 책갈피로 장과 질문에 이동할 수 있다. 첨부 파일 패널을 지원하는 뷰어에서는 45개 CSV를 추출할 수 있다. [data 폴더](data/)에서 [연령대와 커뮤니티 운영](data/community_ops.csv)을 뺀 파일과 내용이 같다. 이 표와 추가 분석 A1은 2027년 1월 2일에 웹 보고서에만 더했고 자료 사전도 그에 맞춰 바꿨다.
+- [인쇄용 PDF](output/pdf/Road-to-Area-51.pdf)는 A4 125쪽이다. 장 번호 순서로 인쇄한 판이며, 웹 보고서와 Markdown은 같은 장을 [공통 목차](../../prompts/03-report-template.md)에 맞춰 다시 배열했다. 책갈피로 장과 질문에 이동할 수 있다. 첨부 파일 패널을 지원하는 뷰어에서는 45개 CSV를 추출할 수 있다. [data 폴더](data/)에서 [연령대와 커뮤니티 운영](data/community_ops.csv)과 [시간대별 동접](data/hourly_pattern.csv)을 뺀 파일과 내용이 같다. 두 표와 추가 분석 A1·A2는 2027년 1월 2일에 웹 보고서에만 더했고 자료 사전도 그에 맞춰 바꿨다.
 - [편집 가능한 Markdown](report.md)은 [figures 폴더](figures/)의 SVG와 JPG를 상대 경로로 불러온다. 웹 보고서는 배포할 때 이 원고에서 만들어진다. PDF와 탐색기는 사본이므로 원고를 수정해도 자동 갱신되지 않는다.
 
 |읽고 싶은 내용|쪽|바로가기|

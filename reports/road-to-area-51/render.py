@@ -55,8 +55,10 @@ def article():
             p.addprevious(line)
             p.addprevious(caption)
         p.drop_tree()
-    addition, = [h for h in tree.iter('h3') if standard.plain(h).startswith('A1. ')]
-    addition.getprevious().set('id', 'ca1')  # the explorer builds its chapter links as c + number
+    for h in tree.iter('h3'):
+        addition = re.match(r'A(\d+)\. ', standard.plain(h))
+        if addition:  # the explorer builds its chapter links as c + number
+            h.getprevious().set('id', 'ca'+addition[1])
     standard.validate(tree, 'road-to-area-51')
     standard.heading_ids(tree)
     return tree, '', ''

@@ -34,6 +34,7 @@ SECTIONS = [
     ('live', '관리자 행사'), ('peers', '비교작 17개'), ('vehicle', 'Vehicle Evolve'),
     ('minimum', '핵심 기능 20%'), ('risks', '성공과 위험 요인'), ('experiments', '가설과 검증 지표'),
     ('questions', '핵심 질문 40개'), ('ops', 'A1 유저 연령대와 커뮤니티 운영'),
+    ('spread', 'A2 숏폼 확산과 공지 원문'),
     ('reference', 'Reference'), ('qa', 'QA 결과와 한계')
 ]
 
