@@ -1,11 +1,11 @@
 ---
 name: teardown
-description: Roblox 게임을 역기획해 표준 목차의 한국어 웹 보고서와 데이터 탐색기로 공개한다. 사용자가 Roblox 게임 링크만 보내거나 "이 게임 분석해", "역기획해", "이 보고서에 이 부분도 분석해"라고 할 때 쓴다. 보고서 화면이나 빌드 코드를 고치는 일에는 쓰지 않는다.
+description: Roblox 게임을 역기획해 표준 목차의 한국어 웹 보고서와 데이터 탐색기로 만든다. 사용자가 Roblox 게임 링크만 보내거나 "이 게임 분석해", "역기획해", "이 보고서에 이 부분도 분석해"라고 할 때 쓴다. 보고서 화면이나 빌드 코드를 고치는 일에는 쓰지 않는다.
 ---
 
 # Roblox 역기획
 
-게임 링크 하나로 조사, 교차 검증, 원고, 공개 확인까지 끝낸다. 단계마다 승인을 기다리지 않는다. 사용자가 초안까지만 원하면 6번의 검사까지 하고 `.draft`를 다시 만든 뒤 커밋하지 않고 멈춘다.
+게임 링크 하나로 조사, 교차 검증, 원고, `main` 반영까지 끝낸다. 단계마다 승인을 기다리지 않는다. 사용자가 초안까지만 원하면 6번의 검사까지 하고 `.draft`를 다시 만든 뒤 커밋하지 않고 멈춘다.
 
 명령의 `python`은 Windows에서 `py`, macOS와 Linux에서 `python3`이다. 저장소 루트에서 실행한다.
 
@@ -58,7 +58,7 @@ python .agents/skills/teardown/scripts/collect.py "<게임 링크>"
 
 원고를 쓰지 않은 에이전트에게 [QA 지시](../../../prompts/02-role-instructions.md#qa)를 맡긴다. 지적받은 곳만 고치고 그 항목만 다시 확인받는다.
 
-## 6. 검사하고 공개한다
+## 6. 검사하고 올린다
 
 ```sh
 python pages/check.py
@@ -66,18 +66,18 @@ python pages/check.py
 
 1. `.draft`를 지우고 실행한다. 실패하면 출력된 원인만 고친다. 통과하면 `--serve`로 열어 보고서와 탐색기를 PC와 모바일 폭에서 한 번씩 본다.
 2. `git add reports/<게임명>`처럼 이번 작업의 경로만 올리고 `git diff --cached --stat`으로 확인한 뒤 커밋한다.
-3. `git pull --rebase` 후 새로 받은 변경이 있으면 검사를 다시 하고 `main`에 푸시한다. 강제 푸시는 하지 않는다. 쓰기 권한이 없으면 브랜치나 포크에서 PR을 연다.
-4. [Actions](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)가 성공하고 [공개 커밋](https://xreal-mafia-tbd.github.io/product-teardown-lab/revision.txt)이 바뀌면 공개된 두 화면을 연다.
+3. `git pull --rebase` 후 새로 받은 변경이 있으면 검사를 다시 하고 `main`에 푸시한다. 강제 푸시는 하지 않는다. 쓰기 권한이 없으면 커밋하지 않고 사용자에게 알린다.
+4. 저장소가 비공개라 공개 사이트는 없다. 푸시가 끝나면 완료다. `gh`를 쓸 수 있으면 [Actions](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)의 검사 결과도 본다.
 
-마지막에 핵심 발견, 조사 한계, 웹 보고서와 데이터 탐색기 링크, 반영 커밋을 알린다. 막힌 곳이 있으면 어디까지 됐는지 구분해 적는다.
+마지막에 핵심 발견, 조사 한계, 원고 경로, `--serve`로 보는 방법, 반영 커밋을 알린다. 막힌 곳이 있으면 어디까지 됐는지 구분해 적는다.
 
 ## 후속 요청
 
 1. `collect.py`가 출력한 목차에서 질문과 관련된 절만 읽는다. 수치가 오래됐으면 이 출력의 현재 값을 쓴다.
 2. 질문에 필요한 묶음만 맡긴다. 자료 한두 곳이면 PM이 직접 한다.
 3. `추가 분석` 맨 아래에 `### A번호. 제목`을 더한다. [표준 양식의 추가 분석](../../../prompts/03-report-template.md#추가-분석)에 적힌 세 곳도 갱신한다. 기본 절의 제목과 순서는 그대로 둔다.
-4. 새 표는 `data/`에 CSV로 넣는다. 전용 `explorer.html`이 있는 게임은 [배포 안내](../../../pages/README.md)를 보고 함께 갱신한다.
-5. 6번으로 공개한다.
+4. 새 표는 `data/`에 CSV로 넣는다. 전용 `explorer.html`이 있는 게임은 [빌드 안내](../../../pages/README.md)를 보고 함께 갱신한다.
+5. 6번으로 검사하고 올린다.
 
 ## 토큰을 아끼는 법
 

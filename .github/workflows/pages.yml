@@ -1,4 +1,5 @@
-name: Publish reports to GitHub Pages
+# The repository is private, so a push only tests and builds. Publishing resumes by itself once it is public.
+name: Check reports
 
 on:
   push:
@@ -36,11 +37,13 @@ jobs:
         run: |
           python pages/build.py _site
           echo "$GITHUB_SHA" > _site/revision.txt
-      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+      - if: ${{ !github.event.repository.private }}
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
 
   deploy:
+    if: ${{ !github.event.repository.private }}
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 12
