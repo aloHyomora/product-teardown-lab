@@ -4,6 +4,8 @@
 
 ## 새 게임 추가
 
+AI로 조사부터 시작한다면 [역기획 Skill](../.agents/skills/teardown/SKILL.md)을 쓴다. 폴더와 원고 뼈대, 공식 수치 CSV까지 만들어 준다. 아래는 원고를 직접 올릴 때의 규칙이다.
+
 `reports/<게임명>/report.md`에 제목과 본문을 작성해서 `main`에 올린다. 폴더 이름은 주소가 되므로 공백 대신 하이픈을 권장한다. 빌드가 게임 목록, 보고서 수와 탐색기 링크를 갱신한다. 별도 목록 편집이나 배포 명령은 필요 없다.
 
 ```text
@@ -15,7 +17,7 @@ reports/my-game/
     first-play.webp
 ```
 
-- **목차는 [보고서 표준 양식](../prompts/03-report-template.md)을 따른다.** [검사](standard.py)가 빠진 절, 순서, 추가 분석의 구분선과 요청일을 확인하고 어긋나면 배포를 멈춘다. 모든 웹 보고서가 같은 화면과 `h2` 목차를 쓰는지 마지막에 한 번 더 대조한다.
+- **목차는 [보고서 표준 양식](../prompts/03-report-template.md)을 따른다.** [검사](standard.py)가 빠진 절, 순서, 추가 분석의 구분선과 요청일을 확인하고 어긋나면 배포를 멈춘다. 모든 웹 보고서가 같은 화면과 같은 절 제목을 쓰는지 마지막에 한 번 더 대조한다.
 - Markdown은 첫 줄에 `# 게임 이름`을 쓰고 본문에 `![첫 플레이](images/first-play.webp)`처럼 상대 경로로 이미지를 연결한다. 첫 문단과 `cover.jpg` 등 표지 이미지 또는 첫 로컬 이미지를 목록에 사용한다.
 - 기존 PM 형식인 `reports/pm-<id>.md`도 첫 줄이 `# 제목`이면 자동으로 추가한다. 공용 이미지는 `images/파일명`으로 연결한다. 같은 보고서를 두 형식에 중복 등록하지 않는다.
 - **화면은 모든 보고서가 같다.** 왼쪽 목차에는 절마다 `###` 소제목이 번호 없이 이어지고, 본문 디자인은 [공통 스타일](lab.css)과 [공통 스크립트](reader.js)가 맡는다. 원본 폴더에 `report.html`을 두면 빌드가 멈춘다.
@@ -34,15 +36,13 @@ Snipe For Animals는 `reports/snipe-for-animals/report.md` 한 편으로 합쳤�
 
 ## 로컬에서 확인하기
 
-저장소 루트에서 Python 3.12를 사용한 예시다. 출력은 비어 있는 디렉터리를 지정한다.
+저장소 루트에서 Python 3.12 이상으로 실행한다. Windows에서는 `python3` 대신 `py`를 쓴다.
 
 ```sh
-work=$(mktemp -d)
-python3 -m venv "$work/venv"
-"$work/venv/bin/python" -m pip install -r pages/requirements.txt
-"$work/venv/bin/python" -m unittest discover -s pages -p 'test_*.py' -v
-"$work/venv/bin/python" pages/build.py "$work/site"
-"$work/venv/bin/python" -m http.server 8000 --bind 127.0.0.1 --directory "$work/site"
+python3 pages/check.py
+python3 pages/check.py --serve
 ```
 
-[로컬 사이트](http://127.0.0.1:8000/)에서 새 카드와 탐색기 검색을 확인할 수 있다.
+[검사 명령](check.py)은 배포 때와 같은 테스트와 사이트 빌드를 실행하고, 전용 기능이 있는 게임의 `verify.py`도 함께 확인한다. 첫 실행에서 [필요한 패키지](requirements.txt)를 `.venv`에 설치한다. 실패하면 원인만 짧게 출력한다. `.draft`가 있는 폴더는 공개할 때처럼 빠지므로 원고를 검사하려면 먼저 지운다.
+
+`--serve`를 붙이면 통과한 사이트를 [로컬 주소](http://127.0.0.1:8000/)에서 볼 수 있다. 새 카드, 보고서의 목차와 그림, 탐색기 검색을 PC와 모바일 폭에서 확인한다.

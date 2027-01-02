@@ -1,50 +1,75 @@
 # product-teardown-lab
 
-**[웹 보고서와 데이터 탐색기 열기 ↗](https://xreal-mafia-tbd.github.io/product-teardown-lab/)**
+Roblox 게임을 역기획해 웹 보고서와 검색할 수 있는 데이터로 공개하는 저장소입니다.
 
-로그인이나 설치 없이 브라우저에서 보고서를 읽고 표를 검색할 수 있습니다.
+**[보고서 읽기 ↗](https://xreal-mafia-tbd.github.io/product-teardown-lab/)** · 로그인이나 설치 없이 전체 게임의 보고서와 데이터 탐색기를 볼 수 있습니다.
 
-새 역기획은 `reports/<게임명>/report.md`를 `main`에 올리면 웹 목록과 데이터 탐색기에 자동으로 반영됩니다. [등록 방법](pages/README.md) · [자동 배포 상태](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)
+## 역기획 시작하기
 
-| 게임 | 웹 보고서 | 데이터 탐색기 |
-|---|---|---|
-| Road to Area 51 | [종합 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/report.html) · [핵심 질문 20개](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/report.html#cjudge) | [자료 검색](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html) · [시스템 평가](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html#bench) |
-| +1 Speed Vehicle Evolve | [경영진용](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/report.html) · [탈것 13종](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/vehicles.html) | [자료 검색](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/explorer.html) · [레벨별 비용](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/explorer.html#levels) |
-| Snipe For Animals | [웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/report.html) · [A1 후속 검증](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/report.html#a1-후속-검증) · [A2 역할별 검증 통합](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/report.html#a2-역할별-검증-통합) | [표·본문·출처](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all) |
-| +1 Speed Keyboard Escape | [경영진용](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html) · [첫 60초](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#sequence) · [성장 계산기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/report.html#growth) | [자료 검색](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html) · [동접 검산](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/speed-keyboard-escape/explorer.html#refresh_hours) · [원자료와 검증 방법](reports/speed-keyboard-escape/) |
+Claude Code나 Codex에서 이 저장소를 열고 게임 링크를 보내면 됩니다.
 
-## +1 Speed Vehicle Evolve · Roblox 역기획
+**1. 저장소를 받습니다.**
 
-**[보고서 읽기](reports/pm-5e6201ea-8bd2-44b1-97a7-107a1b2896da.md)** · [조사 자료](reports/sve-audit/) · [선행 조사 검증](reports/sve-audit/prior-review.csv) · [QA 기록](reports/sve-audit/QA.md)
+```sh
+git clone https://github.com/XREAL-Mafia-TBD/product-teardown-lab.git
+```
 
-**더 멀리 달릴 수 있는데 언제 돌아오는 게 좋을까?** 첫 귀환대에서 1승을 받아 바로 진화한 플레이어와 10승까지 달려 진화 후 9승을 남긴 플레이어의 선택을 비교했다. 공개 영상 4편의 362개 시점과 Roblox 공개 자료를 대조했다. 직접 접속하거나 결제하지 않았다.
+**2. 받은 폴더를 Claude Code나 Codex에서 엽니다.** 역기획 Skill이 저장소에 들어 있어 따로 설치하지 않습니다.
 
-[진화 경로](reports/images/sve-tree.png) · [레벨별 성장 비용](reports/sve-audit/levels.csv) · [초기화와 보존](reports/sve-audit/reset.csv) · [판매 상품 80개](reports/sve-audit/bm-audit.csv) · [비교 게임 14종](reports/sve-audit/market-peers.csv)
+**3. 게임 링크를 보냅니다.**
 
-## Road to Area 51 · Roblox 역기획
+| 도구 | 입력 |
+|---|---|
+| Claude Code | `/teardown https://www.roblox.com/games/게임번호` |
+| Codex | `$teardown https://www.roblox.com/games/게임번호` |
+| 둘 다 | 게임 링크만 보내도 시작합니다. |
 
-**[보고서 읽기](reports/road-to-area-51/report.md)** · [최종 질문 20개](reports/road-to-area-51/report.md#최종-핵심-질문-20) · [PDF 125쪽](reports/road-to-area-51/output/pdf/Road-to-Area-51.pdf) · [자료 안내](reports/road-to-area-51/) · [CSV 45개](reports/road-to-area-51/data/)
+조사, 근거 확인, 원고 작성, 공개까지 한 번에 진행합니다. **완성된 보고서는 `main`에 올라가 공개 사이트에 바로 실립니다.** 먼저 검토하고 싶다면 "초안까지만"이라고 덧붙이세요.
 
-**언제 트럭을 세우고, 누구와 무엇을 태울까?** 길에서 구한 동료가 다음 위기에서 플레이어를 살린다. 2인 플레이 영상에서 [11분 15초에 탑승한 Earl](https://www.youtube.com/watch?v=N8t2__5-Cjw&t=675s)이 [31분 15초에 플레이어를 소생시킨다](https://www.youtube.com/watch?v=N8t2__5-Cjw&t=1875s).
+### 미리 필요한 것
 
-| 먼저 볼 내용 | PDF | 연결 자료 |
-|---|---:|---|
-| 첫 출발과 실패, 다섯 결말 | 11~18쪽 | [첫 플레이 기록](reports/road-to-area-51/data/ftue_milestones.csv) · [진행 흐름도](reports/road-to-area-51/figures/progression.svg) |
-| 솔로·협동의 행동 차이와 보급 간격 | 19~33쪽 | [행동 비중](reports/road-to-area-51/data/time_shares.csv) · [마을 간격 그래프](reports/road-to-area-51/figures/town-gaps.svg) |
-| 35개 시스템의 개발 우선순위 | 104~115쪽 | [평가와 근거](reports/road-to-area-51/data/systems.csv) · [검증 실험 16개](reports/road-to-area-51/data/experiments.csv) |
+- Git과 [Python 3.12 이상](https://www.python.org/downloads/). 필요한 패키지는 첫 검사 때 저장소의 `.venv`에 자동으로 설치됩니다.
+- 바로 공개하려면 이 저장소의 쓰기 권한이 필요합니다. 권한이 없으면 포크한 뒤 PR로 보냅니다.
+- 웹 검색을 쓸 수 있어야 합니다. 영상 장면까지 확인하려면 브라우저 도구도 켭니다.
 
-2026년 12월 30일에 일반 2판과 북극 1판을 직접 플레이했다. 세 판 모두 초반에 실패해 후반과 결말은 [다른 플레이어들의 성공 기록](reports/road-to-area-51/data/run_results.csv)으로 확인했다.
+## 이렇게 요청하세요
 
-### 열기
+| 하고 싶은 일 | 요청 예시 |
+|---|---|
+| 기본 보고서 만들기 | `/teardown <링크>` |
+| 토큰을 적게 쓰고 훑어보기 | `/teardown <링크> 간단히` |
+| 영상을 더 많이 보고 깊게 조사하기 | `/teardown <링크> 심층` |
+| 공개하지 않고 원고만 받기 | `/teardown <링크> 초안까지만` |
+| 있는 보고서에 질문 더하기 | `/teardown Fisch 무과금으로 마지막 섬까지 얼마나 걸리는지도 분석해` |
 
-[웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/report.html)에서 그림을 확대하고 [탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/road-to-area-51/explorer.html)에서 검색과 점수 조정을 할 수 있습니다. 오프라인에서는 [저장소 ZIP](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/archive/refs/heads/main.zip)을 풀고 [인쇄용 PDF](reports/road-to-area-51/output/pdf/Road-to-Area-51.pdf)나 `reports/road-to-area-51/explorer.html`을 엽니다.
+Codex에서는 `/teardown` 대신 `$teardown`을 씁니다. 후속 질문의 답은 새 보고서를 만들지 않고 그 게임의 `추가 분석`에 쌓입니다.
 
-## Snipe For Animals · Roblox 역기획
+### 토큰을 아끼려면
 
-첫 포획에서 우리 배치, 반복 수입과 훈련을 거쳐 다음 구역에 진입하는 과정을 분석했습니다. 2026년 12월에 따로 냈던 네 편을 [보고서 한 편](reports/snipe-for-animals/report.md)으로 합쳤습니다. 표와 본문 문단, 인용 출처를 [데이터 탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/snipe-for-animals/explorer.html#all)에서 함께 검색할 수 있습니다.
+- 먼저 **간단히**로 훑고, 궁금한 부분만 후속 질문으로 더합니다. 조사하지 않은 항목은 목차에 `미조사 있음`으로 표시됩니다.
+- 2027년 1월 2일 시험에서 **간단히** 한 편은 Claude Code로 약 4분, 14만 5천 토큰이 들었습니다. 영상은 보지 않은 초안 기준입니다. 표준과 심층은 여러 에이전트가 나눠 조사하므로 더 듭니다.
+- 게임마다 새 대화를 엽니다. 앞 게임의 조사 내용을 계속 들고 가지 않습니다.
+- 공식 수치, 상품, 이벤트, 배지, 일별 동접은 스크립트가 모읍니다. AI는 요약만 읽고 해석에 집중합니다.
 
-[경영진용 원문](reports/pm-488a3438-371b-49b7-b879-c03ab6a580f9.md) · [후속 검증 통합 원문](reports/pm-759fe574-1e48-4009-a5f0-6dfb64f2850d.md) · [후속 검증 원문](reports/pm-938ead75-5841-48d2-a7fb-eea830bb09a1.md) · [최종본 원문](reports/pm-59922590-2372-42f0-86bb-4c093bcc89db.md)
+## 보고서에서 볼 수 있는 것
 
----
+모든 보고서는 [같은 목차](prompts/03-report-template.md)를 씁니다. 시장 성과, 반복 루프, 첫 플레이, 화면과 연출, 성장과 경제, 수익화, 유저, 커뮤니티, 라이브 운영, 경쟁작, 제작 시사점 순서입니다. 첫 화면에는 먼저 만들 것, 비교 실험할 것, 보류할 것이 나옵니다.
 
-[웹 배포본 생성과 갱신 방법](pages/README.md)
+본문의 `[확인]`, `[관찰]`, `[추정]`, `[해석]`, `[미확인]`은 [근거의 종류](prompts/01-executive-report-standard.md#근거)입니다. 매출이나 리텐션처럼 밖에서 볼 수 없는 값은 `[미확인]`으로 둡니다.
+
+## 저장소 안내
+
+| 위치 | 내용 |
+|---|---|
+| `reports/<게임명>/` | 원고 `report.md`, 표 `data/`, 그림 `images/` |
+| [`.agents/skills/teardown/`](.agents/skills/teardown/SKILL.md) | 역기획 절차와 자료 수집 스크립트. Claude Code용 `.claude/skills/teardown/`도 이 절차를 읽습니다. |
+| [`prompts/`](prompts/) | 표준 목차, 쓰기 기준, 역할별 지시 |
+| [`pages/`](pages/README.md) | 웹 사이트 빌드, 검사, 배포 방법 |
+
+직접 쓴 원고도 `reports/<게임명>/report.md`에 넣으면 자동으로 등록됩니다. 올리기 전에 검사를 실행하세요.
+
+```sh
+python3 pages/check.py --serve
+```
+
+Windows에서는 `python3` 대신 `py`를 씁니다. 통과하면 로컬 주소에서 공개될 화면을 미리 볼 수 있습니다. 공개가 늦어지거나 실패하면 [배포 기록](https://github.com/XREAL-Mafia-TBD/product-teardown-lab/actions/workflows/pages.yml)에서 원인을 확인합니다.
