@@ -12,6 +12,8 @@
 
 [관찰] [협동 영상 1:11:10](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4270s)에는 아직 91일이다. [15초 뒤](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4285s) 침대 넷과 아이 넷이 ×9 옆에 뜨고 [1:11:30](https://www.youtube.com/watch?v=AmDaFnyw1sQ&t=4290s)에는 100일이다. 99일을 목표로 삼아도 실제로 밤 99번을 견딜 필요는 없다. [남은 밤 계산표](data/03-nights.csv) · [장면별 근거](data/01-timeline.csv)
 
+[공식 게임](https://www.roblox.com/games/79546208627805/99-Nights-in-the-Forest) · Grandma’s Favourite Games · Place 79546208627805 · Universe 7326934954 · 2027-01-01 조사
+
 **추가 분석에서 더해진 판단**
 
 - [A1. 장기 인기와 주말 복귀](#a1-장기-인기와-주말-복귀) · 99일을 함께 넘긴 친구가 다음 주에는 반대 방향의 기록을 노린다. 완주 뒤 역할 교대나 기록 단축을 제안하는 실험을 비교 대상에 더한다.

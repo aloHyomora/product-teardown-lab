@@ -14,6 +14,8 @@
 
 *화면 1 · 상단의 탈출 지시, 중앙의 커다란 배, 우측 하단의 나무 재생 시각을 함께 본다. [All Things How 진행 가이드](https://allthings.how/chop-a-tree-and-grow-an-egg-how-to-play-in-roblox/)에 실린 CloudyHouse Studio 게임 화면이다.*
 
+[공식 게임](https://www.roblox.com/games/86473586185495/Chop-a-Tree-and-Grow-an-Egg) · CloudyHouse Studio · Place 86473586185495 · Universe 10774649708 · 2027-01-01 조사
+
 **추가 분석에서 더해진 판단**
 
 - [A1. 유저 연령대와 커뮤니티 운영](#a1-유저-연령대와-커뮤니티-운영) · 업데이트 글 하나에 바뀐 점, 고친 버그, 코드를 함께 담는다. 행사 종료일은 모든 안내에서 같은 값으로 맞춘다.

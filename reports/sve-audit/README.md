@@ -2,7 +2,7 @@
 
 [보고서 열기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/report.html) · [PM 원문](../pm-5e6201ea-8bd2-44b1-97a7-107a1b2896da.md) · [검증 기록](QA.md) · [사진으로 보는 탈것](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/sve-audit/vehicles.html)
 
-2026년 12월 30일 KST 기준이다. PM 원문을 고치면 배포할 때 웹 보고서가 공통 화면으로 다시 만들어진다. 예전 주소는 [render.py](render.py)가 유지한다.
+2026년 12월 30일 KST 기준이다. [연령대와 커뮤니티 운영](community-ops.csv), [업데이트와 상품 기록](update-log.csv), [영상 확산](shorts.csv)은 2027년 1월 2일에 더한 추가 분석의 자료다. PM 원문을 고치면 배포할 때 웹 보고서가 공통 화면으로 다시 만들어진다. 예전 주소는 [render.py](render.py)가 유지한다.
 
 ## 화면과 계산
 
@@ -19,22 +19,6 @@ raw의 bm-passes와 bm-products는 판매 목록이다. bm-icons와 bm-sve는 �
 
 독립 작업 기록은 [기획](game.md), [공간](visual.md), [연출](direction.md), [BM](bm.md), [시장](market.md), [QA](qa-independent.md)에서 볼 수 있다. game-levels.csv, game-states.csv, bm-checks.csv와 초기 담당자 메모에는 선행 전사를 전제로 계산한 내용이 남아 있다. 충돌하는 경우 최종 보고서와 재판독 원장, QA의 수정 기록을 우선한다. 선행 원본을 참조하는 일부 메모는 기존 저장소의 speed-vehicle-evolve-20261230 폴더를 이용한다.
 
-## 검토 화면
+## 당시 검토 화면
 
-[저장 결과](dashboard.json) · [브라우저 검사](view-check.json) · [파란 카드](review-card.png) · [본문](review-view.png)
-
-[로컬 대시보드](http://127.0.0.1:4174/)는 이 PC에서 프로세스가 실행되는 동안 이용할 수 있다. 임시 폴더의 별도 작업 공간이 삭제되면 대시보드 기록이 사라질 수 있다. 저장소의 보고서와 이 폴더는 독립적으로 읽을 수 있다. 대시보드 소스는 [Codex-Multi-Agent-Workspace](https://github.com/aloHyomora/Codex-Multi-Agent-Workspace/tree/bfd8907d88d034040be64e1fba4d681c4d5e05db)다.
-
-브라우저를 닫은 뒤에도 서버가 실행 중이면 같은 주소를 다시 열 수 있다. 프로세스가 종료됐고 임시 설치 폴더와 상태가 남아 있으면 다음 PowerShell 명령으로 이 검토 화면을 다시 시작할 수 있다.
-
-```powershell
-$workspace = Join-Path $env:LOCALAPPDATA 'Temp\sve-review-workspace'
-$node = Join-Path $workspace 'node_modules\node-win-x64\bin\node.exe'
-if ((Test-Path -LiteralPath (Join-Path $workspace '.workspace-state')) -and
-    (Test-Path -LiteralPath $node) -and
-    -not (Get-NetTCPConnection -LocalPort 4174 -State Listen -ErrorAction SilentlyContinue)) {
-    $env:WORKSPACE_STATE = Join-Path $workspace '.workspace-state'
-    $env:WORKSPACE_PORT = '4174'
-    Start-Process -WindowStyle Hidden -WorkingDirectory $workspace -FilePath $node -ArgumentList 'src/dashboard.ts'
-}
-```
+[저장 결과](dashboard.json) · [브라우저 검사](view-check.json) · [파란 카드](review-card.png) · [본문](review-view.png)은 2026년 12월 30일의 검토 기록이다. 그때 쓴 로컬 대시보드는 지금 쓰지 않는다. 현재 화면은 위의 공개 보고서에서 본다.

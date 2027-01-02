@@ -2,7 +2,7 @@
 
 [웹 보고서](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/one-armed-drivers/report.html) · [데이터 탐색기](https://xreal-mafia-tbd.github.io/product-teardown-lab/reports/one-armed-drivers/explorer.html) · [공식 게임](https://www.roblox.com/games/118491569200856/One-Armed-Drivers)
 
-2027년 1월 1일 UTC 기준으로 조사했다. [원고](report.md)의 마지막 절에서 영상 7편의 채널과 관찰 조건을 확인할 수 있다. 장면 판독은 공개 플레이 영상에 근거한다. 직접 플레이와 결제, 원본 효과음 식별, 내부 지표 검증은 하지 못했다.
+2027년 1월 1일 UTC 기준으로 조사했다. 추가 분석 A1(연령대와 커뮤니티 운영)과 A2(숏폼 확산과 제보, 가입 선물)는 1월 2일에 더했다. [원고](report.md)의 마지막 절에서 영상 7편의 채널과 관찰 조건을 확인할 수 있다. 장면 판독은 공개 플레이 영상에 근거한다. 직접 플레이와 결제, 원본 효과음 식별, 내부 지표 검증은 하지 못했다.
 
 ## 기록을 따라가는 방법
 
@@ -13,13 +13,11 @@
 
 ## 업데이트와 검증
 
-[사이트 의존성](../../pages/requirements.txt)을 설치한 뒤 저장소 루트에서 실행한다.
+저장소 루트에서 실행한다. [검사 명령](../../pages/check.py)을 처음 실행하면 필요한 패키지가 `.venv`에 설치된다. Windows에서는 `.venv/bin/python` 대신 `.venv\Scripts\python`을 쓴다.
 
 ```sh
-python reports/one-armed-drivers/render.py
-python reports/one-armed-drivers/verify.py
-python -m unittest discover -s pages -p 'test_*.py' -v
-python pages/build.py "$(mktemp -d)/site"
+.venv/bin/python reports/one-armed-drivers/render.py
+python3 pages/check.py
 ```
 
 `report.md`, `data/*.csv`, `images/`가 원자료다. `render.py`의 `article()`은 본문에 그래프와 계산기를 더하고, 사이트 빌더가 이를 공통 보고서 화면에 넣는다. 탐색기는 저장소의 `explorer.html`을 그대로 게시하므로 원자료가 바뀌면 `render.py`로 다시 만들어 함께 커밋한다. `assets/widgets.*`는 보고서의 전용 기능, 나머지는 탐색기가 쓴다.
